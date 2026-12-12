@@ -1,0 +1,468 @@
+{
+  "alternate_selection": {
+    "measurements": {
+      "SLICE_X12Y108": {
+        "position": "00020501_016_23",
+        "selected_input": "CE",
+        "shared_enable": true,
+        "value": 1
+      },
+      "SLICE_X12Y109": {
+        "position": "00020501_018_23",
+        "selected_input": "WE",
+        "shared_enable": false,
+        "value": 0
+      },
+      "SLICE_X14Y108": {
+        "position": "00020581_016_23",
+        "selected_input": "CE",
+        "shared_enable": true,
+        "value": 1
+      },
+      "SLICE_X14Y109": {
+        "position": "00020581_018_23",
+        "selected_input": "WE",
+        "shared_enable": false,
+        "value": 0
+      }
+    },
+    "route_counts": {
+      "fully routed nets": 20,
+      "nets with routing errors": 0,
+      "routable nets": 20
+    },
+    "scope": "Separate RAM and flip-flop enables exercise the dedicated WE input",
+    "sha256": {
+      "actual.tsv": "810597013e63277d9c3a643c267f35f36e4a5d67e47d028550ab1813bde437d8",
+      "probe.v": "f140eeb7631d7dd0509e0f8046d4600bf97b801cf00a8e92e2bd01aa1b66259a",
+      "reference.bit": "7c402915b411c39f854bc93283db0dec8ee569b008a7edf092cbb62e84b6b19a",
+      "reference.dcp": "2d444da5cdfaeee02c3b0f9b7774a5256ba3665d2e95796486e5e0ceca45afe8",
+      "run.tcl": "438b5ac80859cd5ef52e4b017f3d94e4566fff03f24b52a0532ca26516fe622b",
+      "sites.txt": "18f06b3d7ce22d12f251a5511aa30783a56603154209e4b425735db4197ff05f"
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00000181",
+          "frames": 1
+        },
+        {
+          "first": "00000281",
+          "frames": 1
+        },
+        {
+          "first": "00000381",
+          "frames": 1
+        },
+        {
+          "first": "00000401",
+          "frames": 1
+        },
+        {
+          "first": "00000501",
+          "frames": 1
+        },
+        {
+          "first": "00000581",
+          "frames": 1
+        },
+        {
+          "first": "00000a01",
+          "frames": 1
+        },
+        {
+          "first": "00000b01",
+          "frames": 1
+        },
+        {
+          "first": "00000c81",
+          "frames": 1
+        },
+        {
+          "first": "00000d81",
+          "frames": 1
+        },
+        {
+          "first": "00000e81",
+          "frames": 1
+        },
+        {
+          "first": "00001001",
+          "frames": 1
+        },
+        {
+          "first": "00001081",
+          "frames": 1
+        },
+        {
+          "first": "00001181",
+          "frames": 1
+        },
+        {
+          "first": "00001201",
+          "frames": 1
+        },
+        {
+          "first": "00001381",
+          "frames": 1
+        },
+        {
+          "first": "00001481",
+          "frames": 1
+        },
+        {
+          "first": "00020181",
+          "frames": 1
+        },
+        {
+          "first": "00020281",
+          "frames": 1
+        },
+        {
+          "first": "00020381",
+          "frames": 1
+        },
+        {
+          "first": "00020401",
+          "frames": 1
+        },
+        {
+          "first": "00020501",
+          "frames": 1
+        },
+        {
+          "first": "00020581",
+          "frames": 1
+        },
+        {
+          "first": "00020a01",
+          "frames": 1
+        },
+        {
+          "first": "00020b01",
+          "frames": 1
+        },
+        {
+          "first": "00020c81",
+          "frames": 1
+        },
+        {
+          "first": "00021001",
+          "frames": 1
+        },
+        {
+          "first": "00021081",
+          "frames": 1
+        },
+        {
+          "first": "00021181",
+          "frames": 1
+        },
+        {
+          "first": "00021201",
+          "frames": 1
+        },
+        {
+          "first": "00400181",
+          "frames": 1
+        },
+        {
+          "first": "00400281",
+          "frames": 1
+        },
+        {
+          "first": "00400381",
+          "frames": 1
+        },
+        {
+          "first": "00400401",
+          "frames": 1
+        },
+        {
+          "first": "00400501",
+          "frames": 1
+        },
+        {
+          "first": "00400581",
+          "frames": 1
+        },
+        {
+          "first": "00400a01",
+          "frames": 1
+        },
+        {
+          "first": "00400b01",
+          "frames": 1
+        },
+        {
+          "first": "00400c81",
+          "frames": 1
+        },
+        {
+          "first": "00400d81",
+          "frames": 1
+        },
+        {
+          "first": "00400e81",
+          "frames": 1
+        },
+        {
+          "first": "00401001",
+          "frames": 1
+        },
+        {
+          "first": "00401081",
+          "frames": 1
+        },
+        {
+          "first": "00401181",
+          "frames": 1
+        },
+        {
+          "first": "00401201",
+          "frames": 1
+        },
+        {
+          "first": "00401381",
+          "frames": 1
+        },
+        {
+          "first": "00401481",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "00800000",
+        "10": "00800000",
+        "12": "00800000",
+        "14": "00800000",
+        "16": "00800000",
+        "18": "00800000",
+        "2": "00800000",
+        "20": "00800000",
+        "22": "00800000",
+        "24": "00800000",
+        "26": "00800000",
+        "28": "00800000",
+        "30": "00800000",
+        "32": "00800000",
+        "34": "00800000",
+        "36": "00800000",
+        "38": "00800000",
+        "4": "00800000",
+        "40": "00800000",
+        "42": "00800000",
+        "44": "00800000",
+        "46": "00800000",
+        "48": "00800000",
+        "51": "00800000",
+        "53": "00800000",
+        "55": "00800000",
+        "57": "00800000",
+        "59": "00800000",
+        "6": "00800000",
+        "61": "00800000",
+        "63": "00800000",
+        "65": "00800000",
+        "67": "00800000",
+        "69": "00800000",
+        "71": "00800000",
+        "73": "00800000",
+        "75": "00800000",
+        "77": "00800000",
+        "79": "00800000",
+        "8": "00800000",
+        "81": "00800000",
+        "83": "00800000",
+        "85": "00800000",
+        "87": "00800000",
+        "89": "00800000",
+        "91": "00800000",
+        "93": "00800000",
+        "95": "00800000",
+        "97": "00800000",
+        "99": "00800000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020d81",
+          "frames": 1
+        },
+        {
+          "first": "00020e81",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "51": "00800000",
+        "53": "00800000",
+        "55": "00800000",
+        "57": "00800000",
+        "59": "00800000",
+        "61": "00800000",
+        "63": "00800000",
+        "65": "00800000",
+        "67": "00800000",
+        "69": "00800000",
+        "71": "00800000",
+        "73": "00800000",
+        "75": "00800000",
+        "77": "00800000",
+        "79": "00800000",
+        "81": "00800000",
+        "83": "00800000",
+        "85": "00800000",
+        "87": "00800000",
+        "89": "00800000",
+        "91": "00800000",
+        "93": "00800000",
+        "95": "00800000",
+        "97": "00800000",
+        "99": "00800000"
+      }
+    }
+  ],
+  "part": "xc7a35tcpg236-1",
+  "physical_pilot": {
+    "calibration_sha256": "fa3427a0178ee541ac11b780081843a3387e4180decccc46f574e53bc735a612",
+    "driver_sha256": "3a3bb0aa467ceeb0c0e1baa63cac3c7535c684dc3e37ce651c90974413305f40",
+    "measurements": {
+      "SLICE_X12Y100": {
+        "position": "00020501_000_23",
+        "primitive": "LUT6",
+        "selected_input": null
+      },
+      "SLICE_X12Y101": {
+        "position": "00020501_002_23",
+        "primitive": "RAMS64E",
+        "selected_input": "CE"
+      },
+      "SLICE_X12Y102": {
+        "position": "00020501_004_23",
+        "primitive": "RAMS32",
+        "selected_input": "CE"
+      },
+      "SLICE_X12Y103": {
+        "position": "00020501_006_23",
+        "primitive": "SRLC32E",
+        "selected_input": "CE"
+      },
+      "SLICE_X12Y104": {
+        "position": "00020501_008_23",
+        "primitive": "SRL16E",
+        "selected_input": "CE"
+      },
+      "SLICE_X14Y100": {
+        "position": "00020581_000_23",
+        "primitive": "LUT6",
+        "selected_input": null
+      },
+      "SLICE_X14Y101": {
+        "position": "00020581_002_23",
+        "primitive": "RAMS64E",
+        "selected_input": "CE"
+      },
+      "SLICE_X14Y102": {
+        "position": "00020581_004_23",
+        "primitive": "RAMS32",
+        "selected_input": "CE"
+      },
+      "SLICE_X14Y103": {
+        "position": "00020581_006_23",
+        "primitive": "SRLC32E",
+        "selected_input": "CE"
+      },
+      "SLICE_X14Y104": {
+        "position": "00020581_008_23",
+        "primitive": "SRL16E",
+        "selected_input": "CE"
+      }
+    },
+    "reference_checkpoint_sha256": "b4a73e01cd0d18ee721effa280cd86c1f04a13b4ee6b784258c09623d48fa3fb",
+    "site_pips_sha256": "aa5e48799b0d054cef69f70d934a0914acde6c5c8af3a7602803bc51349229fc"
+  },
+  "positions": 2400,
+  "scope": "WEMUX.CE asserted in RAM32 and SRL32 and clear in pure-LUT banks",
+  "site_inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d",
+  "status": "controlled-slicem-write-enable-verified",
+  "verified_bank_evidence": {
+    "basys3-lut6-init-transfer-batch01.json": {
+      "bitstream_sha256": "0ad91708dfd1ea925aef862134da2953a7b4c27a905fc290e10501dec94b4b03",
+      "definition_sha256": "eb7bbc2834d696c97e82ad9ebee1918bf3a84bf7f0e7a8989a00766a42f946a9",
+      "selected_ce": false,
+      "sites": 180
+    },
+    "basys3-lut6-init-transfer-batch02.json": {
+      "bitstream_sha256": "9001248d2aeb706dc24a5b85be9bd837258e720d85f81498818d277234ae1edb",
+      "definition_sha256": "efec8f338797b8d3cbba60fd25e4d41e5417042e83fc66ca6fc998280290d716",
+      "selected_ce": false,
+      "sites": 670
+    },
+    "basys3-lut6-init-transfer-batch03.json": {
+      "bitstream_sha256": "67db7adcf5a7961f3a8020062c1be6db3ad0a34a601849e59ece9435f88680e0",
+      "definition_sha256": "36b2f4d9af062aa27669e2256d08130f29390afd26e2a760da24384d4e23b9af",
+      "selected_ce": false,
+      "sites": 15
+    },
+    "basys3-lut6-init-transfer-batch04.json": {
+      "bitstream_sha256": "95c9ba0e952644f32ded4438e94e4050f80fd122769f4a6f587011a3909a7006",
+      "definition_sha256": "4fdc7ea033f1c62e76165df2accc21bd7a4584a5af0f3e62edfe25125d493d7e",
+      "selected_ce": false,
+      "sites": 680
+    },
+    "basys3-lut6-init-transfer-batch05.json": {
+      "bitstream_sha256": "5f67a565a797e13a483c7bc9077e40a1a298e40c2261e1a3afeb039da160e29e",
+      "definition_sha256": "f723b3a1b3e8ec1cf601d32371ac73cac5d87ca436147def113723624ef5f400",
+      "selected_ce": false,
+      "sites": 180
+    },
+    "basys3-lut6-init-transfer-batch06.json": {
+      "bitstream_sha256": "466a604cc97e0412d34c78d7ad5d8dffadb3095aad9384e706f2decf63b2b6fa",
+      "definition_sha256": "22faf7e0d60d88f672660be0d6c7c3a4d3b65bacd35e2fa2d87e6421b2753180",
+      "selected_ce": false,
+      "sites": 675
+    },
+    "basys3-slicem-storage-ram32-batch1.json": {
+      "bitstream_sha256": "d729ad6564fda9337ea1a279c6f2b71b0371146afadf92d3369ed840b5a83a37",
+      "definition_sha256": "89930ed66054b6562622dab90cbbe0c27d07765e48ba3eda1c8040b4574b00cf",
+      "selected_ce": true,
+      "sites": 800
+    },
+    "basys3-slicem-storage-ram32-batch2.json": {
+      "bitstream_sha256": "b0304d48bae6ab3c8d713583aafcb83782fa9a21a55412cdbb47970e6c609cae",
+      "definition_sha256": "02aa47521ce5685c8371a4eba4578441403116a924e77375f8002e2e5e60fcd5",
+      "selected_ce": true,
+      "sites": 800
+    },
+    "basys3-slicem-storage-ram32-batch3.json": {
+      "bitstream_sha256": "a1995109615ca2607268494bffe359ef6fd032382041908daf52510bf435ab16",
+      "definition_sha256": "344d53a0adc09bfb326b4b16b35e4a4a7d1c8de11ad9895a518f3fe210f1c6cf",
+      "selected_ce": true,
+      "sites": 800
+    },
+    "basys3-slicem-storage-srl32-batch1.json": {
+      "bitstream_sha256": "b6e921bf83389efd77eeb338949c24d6acdbd001b99a630925cc477cd7558272",
+      "definition_sha256": "3d095a411ddd67d10765690366df1e84c8c9086a38f877964a14e8f2675091a6",
+      "selected_ce": true,
+      "sites": 800
+    },
+    "basys3-slicem-storage-srl32-batch2.json": {
+      "bitstream_sha256": "9c8d6d47e37ff0e034d164cd2ee1cf431497832d06b603cc9431b4037d36089f",
+      "definition_sha256": "1da9dd2741a688d43dc075de86dd1643b8c8b2fca55a6361ed5c196764bba10d",
+      "selected_ce": true,
+      "sites": 800
+    },
+    "basys3-slicem-storage-srl32-batch3.json": {
+      "bitstream_sha256": "1ce8e62775adaa210381951eb8c469730c117d71dc6905f9e97c62f8504bbe75",
+      "definition_sha256": "0fa488fb033da6ec575d51d8c3d5e3e4320e47b9457fe7143913bb04ed0b9ee6",
+      "selected_ce": true,
+      "sites": 800
+    }
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

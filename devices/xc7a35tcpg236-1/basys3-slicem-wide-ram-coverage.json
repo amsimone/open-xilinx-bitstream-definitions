@@ -1,0 +1,727 @@
+{
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00000180",
+          "frames": 1
+        },
+        {
+          "first": "00000280",
+          "frames": 1
+        },
+        {
+          "first": "00000380",
+          "frames": 1
+        },
+        {
+          "first": "00000400",
+          "frames": 1
+        },
+        {
+          "first": "00000500",
+          "frames": 1
+        },
+        {
+          "first": "00000580",
+          "frames": 1
+        },
+        {
+          "first": "00000a00",
+          "frames": 1
+        },
+        {
+          "first": "00000b00",
+          "frames": 1
+        },
+        {
+          "first": "00000c80",
+          "frames": 1
+        },
+        {
+          "first": "00000d80",
+          "frames": 1
+        },
+        {
+          "first": "00000e80",
+          "frames": 1
+        },
+        {
+          "first": "00001000",
+          "frames": 1
+        },
+        {
+          "first": "00001080",
+          "frames": 1
+        },
+        {
+          "first": "00001180",
+          "frames": 1
+        },
+        {
+          "first": "00001200",
+          "frames": 1
+        },
+        {
+          "first": "00001380",
+          "frames": 1
+        },
+        {
+          "first": "00001480",
+          "frames": 1
+        },
+        {
+          "first": "00020180",
+          "frames": 1
+        },
+        {
+          "first": "00020280",
+          "frames": 1
+        },
+        {
+          "first": "00020380",
+          "frames": 1
+        },
+        {
+          "first": "00020400",
+          "frames": 1
+        },
+        {
+          "first": "00020500",
+          "frames": 1
+        },
+        {
+          "first": "00020580",
+          "frames": 1
+        },
+        {
+          "first": "00020a00",
+          "frames": 1
+        },
+        {
+          "first": "00020b00",
+          "frames": 1
+        },
+        {
+          "first": "00020c80",
+          "frames": 1
+        },
+        {
+          "first": "00021000",
+          "frames": 1
+        },
+        {
+          "first": "00021080",
+          "frames": 1
+        },
+        {
+          "first": "00021180",
+          "frames": 1
+        },
+        {
+          "first": "00021200",
+          "frames": 1
+        },
+        {
+          "first": "00400180",
+          "frames": 1
+        },
+        {
+          "first": "00400280",
+          "frames": 1
+        },
+        {
+          "first": "00400380",
+          "frames": 1
+        },
+        {
+          "first": "00400400",
+          "frames": 1
+        },
+        {
+          "first": "00400500",
+          "frames": 1
+        },
+        {
+          "first": "00400580",
+          "frames": 1
+        },
+        {
+          "first": "00400a00",
+          "frames": 1
+        },
+        {
+          "first": "00400b00",
+          "frames": 1
+        },
+        {
+          "first": "00400c80",
+          "frames": 1
+        },
+        {
+          "first": "00400d80",
+          "frames": 1
+        },
+        {
+          "first": "00400e80",
+          "frames": 1
+        },
+        {
+          "first": "00401000",
+          "frames": 1
+        },
+        {
+          "first": "00401080",
+          "frames": 1
+        },
+        {
+          "first": "00401180",
+          "frames": 1
+        },
+        {
+          "first": "00401200",
+          "frames": 1
+        },
+        {
+          "first": "00401380",
+          "frames": 1
+        },
+        {
+          "first": "00401480",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "1": "00000100",
+        "100": "00000100",
+        "11": "00000100",
+        "13": "00000100",
+        "15": "00000100",
+        "17": "00000100",
+        "19": "00000100",
+        "21": "00000100",
+        "23": "00000100",
+        "25": "00000100",
+        "27": "00000100",
+        "29": "00000100",
+        "3": "00000100",
+        "31": "00000100",
+        "33": "00000100",
+        "35": "00000100",
+        "37": "00000100",
+        "39": "00000100",
+        "41": "00000100",
+        "43": "00000100",
+        "45": "00000100",
+        "47": "00000100",
+        "49": "00000100",
+        "5": "00000100",
+        "52": "00000100",
+        "54": "00000100",
+        "56": "00000100",
+        "58": "00000100",
+        "60": "00000100",
+        "62": "00000100",
+        "64": "00000100",
+        "66": "00000100",
+        "68": "00000100",
+        "7": "00000100",
+        "70": "00000100",
+        "72": "00000100",
+        "74": "00000100",
+        "76": "00000100",
+        "78": "00000100",
+        "80": "00000100",
+        "82": "00000100",
+        "84": "00000100",
+        "86": "00000100",
+        "88": "00000100",
+        "9": "00000100",
+        "90": "00000100",
+        "92": "00000100",
+        "94": "00000100",
+        "96": "00000100",
+        "98": "00000100"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00000181",
+          "frames": 1
+        },
+        {
+          "first": "00000281",
+          "frames": 1
+        },
+        {
+          "first": "00000381",
+          "frames": 1
+        },
+        {
+          "first": "00000401",
+          "frames": 1
+        },
+        {
+          "first": "00000501",
+          "frames": 1
+        },
+        {
+          "first": "00000581",
+          "frames": 1
+        },
+        {
+          "first": "00000a01",
+          "frames": 1
+        },
+        {
+          "first": "00000b01",
+          "frames": 1
+        },
+        {
+          "first": "00000c81",
+          "frames": 1
+        },
+        {
+          "first": "00000d81",
+          "frames": 1
+        },
+        {
+          "first": "00000e81",
+          "frames": 1
+        },
+        {
+          "first": "00001001",
+          "frames": 1
+        },
+        {
+          "first": "00001081",
+          "frames": 1
+        },
+        {
+          "first": "00001181",
+          "frames": 1
+        },
+        {
+          "first": "00001201",
+          "frames": 1
+        },
+        {
+          "first": "00001381",
+          "frames": 1
+        },
+        {
+          "first": "00001481",
+          "frames": 1
+        },
+        {
+          "first": "00020181",
+          "frames": 1
+        },
+        {
+          "first": "00020281",
+          "frames": 1
+        },
+        {
+          "first": "00020381",
+          "frames": 1
+        },
+        {
+          "first": "00020401",
+          "frames": 1
+        },
+        {
+          "first": "00020501",
+          "frames": 1
+        },
+        {
+          "first": "00020581",
+          "frames": 1
+        },
+        {
+          "first": "00020a01",
+          "frames": 1
+        },
+        {
+          "first": "00020b01",
+          "frames": 1
+        },
+        {
+          "first": "00020c81",
+          "frames": 1
+        },
+        {
+          "first": "00021001",
+          "frames": 1
+        },
+        {
+          "first": "00021081",
+          "frames": 1
+        },
+        {
+          "first": "00021181",
+          "frames": 1
+        },
+        {
+          "first": "00021201",
+          "frames": 1
+        },
+        {
+          "first": "00400181",
+          "frames": 1
+        },
+        {
+          "first": "00400281",
+          "frames": 1
+        },
+        {
+          "first": "00400381",
+          "frames": 1
+        },
+        {
+          "first": "00400401",
+          "frames": 1
+        },
+        {
+          "first": "00400501",
+          "frames": 1
+        },
+        {
+          "first": "00400581",
+          "frames": 1
+        },
+        {
+          "first": "00400a01",
+          "frames": 1
+        },
+        {
+          "first": "00400b01",
+          "frames": 1
+        },
+        {
+          "first": "00400c81",
+          "frames": 1
+        },
+        {
+          "first": "00400d81",
+          "frames": 1
+        },
+        {
+          "first": "00400e81",
+          "frames": 1
+        },
+        {
+          "first": "00401001",
+          "frames": 1
+        },
+        {
+          "first": "00401081",
+          "frames": 1
+        },
+        {
+          "first": "00401181",
+          "frames": 1
+        },
+        {
+          "first": "00401201",
+          "frames": 1
+        },
+        {
+          "first": "00401381",
+          "frames": 1
+        },
+        {
+          "first": "00401481",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "08000000",
+        "10": "08000000",
+        "12": "08000000",
+        "14": "08000000",
+        "16": "08000000",
+        "18": "08000000",
+        "2": "08000000",
+        "20": "08000000",
+        "22": "08000000",
+        "24": "08000000",
+        "26": "08000000",
+        "28": "08000000",
+        "30": "08000000",
+        "32": "08000000",
+        "34": "08000000",
+        "36": "08000000",
+        "38": "08000000",
+        "4": "08000000",
+        "40": "08000000",
+        "42": "08000000",
+        "44": "08000000",
+        "46": "08000000",
+        "48": "08000000",
+        "51": "08000000",
+        "53": "08000000",
+        "55": "08000000",
+        "57": "08000000",
+        "59": "08000000",
+        "6": "08000000",
+        "61": "08000000",
+        "63": "08000000",
+        "65": "08000000",
+        "67": "08000000",
+        "69": "08000000",
+        "71": "08000000",
+        "73": "08000000",
+        "75": "08000000",
+        "77": "08000000",
+        "79": "08000000",
+        "8": "08000000",
+        "81": "08000000",
+        "83": "08000000",
+        "85": "08000000",
+        "87": "08000000",
+        "89": "08000000",
+        "91": "08000000",
+        "93": "08000000",
+        "95": "08000000",
+        "97": "08000000",
+        "99": "08000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020d80",
+          "frames": 1
+        },
+        {
+          "first": "00020e80",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "100": "00000100",
+        "52": "00000100",
+        "54": "00000100",
+        "56": "00000100",
+        "58": "00000100",
+        "60": "00000100",
+        "62": "00000100",
+        "64": "00000100",
+        "66": "00000100",
+        "68": "00000100",
+        "70": "00000100",
+        "72": "00000100",
+        "74": "00000100",
+        "76": "00000100",
+        "78": "00000100",
+        "80": "00000100",
+        "82": "00000100",
+        "84": "00000100",
+        "86": "00000100",
+        "88": "00000100",
+        "90": "00000100",
+        "92": "00000100",
+        "94": "00000100",
+        "96": "00000100",
+        "98": "00000100"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020d81",
+          "frames": 1
+        },
+        {
+          "first": "00020e81",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "51": "08000000",
+        "53": "08000000",
+        "55": "08000000",
+        "57": "08000000",
+        "59": "08000000",
+        "61": "08000000",
+        "63": "08000000",
+        "65": "08000000",
+        "67": "08000000",
+        "69": "08000000",
+        "71": "08000000",
+        "73": "08000000",
+        "75": "08000000",
+        "77": "08000000",
+        "79": "08000000",
+        "81": "08000000",
+        "83": "08000000",
+        "85": "08000000",
+        "87": "08000000",
+        "89": "08000000",
+        "91": "08000000",
+        "93": "08000000",
+        "95": "08000000",
+        "97": "08000000",
+        "99": "08000000"
+      }
+    }
+  ],
+  "driver_sha256": "314cecbd451755e373de01bfb98f28f9b89a2446e34f6218205cbcd687f03216",
+  "legal_widths": [
+    64,
+    128,
+    256
+  ],
+  "lut_model_sha256": "8d26120a8d0967be456230c76e51e417518a12c4e580d7c996bdf500d4e53eb8",
+  "model_sha256": "a49174b6a90be37d42daa564923a44a5a9c0f347597cf1fe131e52180b70c011",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 4800,
+  "scope": "Both write-address controls at every Vivado-visible SLICEM in all three single-port RAM widths",
+  "site_inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d",
+  "sites": 2400,
+  "status": "controlled-slicem-wide-ram-transferred",
+  "verified_profiles": {
+    "profile0-batch1": {
+      "bitstreams_sha256": {
+        "held_out.bit": "6a0870b6fba8257c2a785afb9402e036b08cd8445c51439a6de4ebf2c7569efe",
+        "ones.bit": "9ac4c3a3545cce4a1b044b97db9f22c160667650c14cc3d0dac10c41200c8ff8",
+        "reference.bit": "5e9c00621c32e098bc93b196f13bf752bc71b88744b5d121f7dc20c6821df716"
+      },
+      "exact_init_frame_matches": [
+        "ones",
+        "held_out"
+      ],
+      "route_counts": {
+        "fully routed nets": 1642,
+        "nets with routing errors": 0,
+        "routable nets": 1642
+      },
+      "sites": 1200,
+      "verification_sha256": "0af50450042f05e23f490a3db84b10e2554a6bec813681f96346f9f6d468bcfe",
+      "width_site_counts": {
+        "128": 400,
+        "256": 400,
+        "64": 400
+      }
+    },
+    "profile0-batch2": {
+      "bitstreams_sha256": {
+        "held_out.bit": "a12164f1807fad99aba388733cdc5eb3a1961a00d65c222806ceb11bd7052327",
+        "ones.bit": "de4a72d6124e807b87d2454343a1312f4415b06fcae1a118baa714f6698f78da",
+        "reference.bit": "4d50cdc4e033a249a1b7778fade3e6052917cb0c586bacc9db293a1cb3b7972e"
+      },
+      "exact_init_frame_matches": [
+        "ones",
+        "held_out"
+      ],
+      "route_counts": {
+        "fully routed nets": 1641,
+        "nets with routing errors": 0,
+        "routable nets": 1641
+      },
+      "sites": 1200,
+      "verification_sha256": "47d610a62034dba9afdb950ac15a5f19d9e20a7108b4dddeee35ff29e70a7724",
+      "width_site_counts": {
+        "128": 400,
+        "256": 400,
+        "64": 400
+      }
+    },
+    "profile1-batch1": {
+      "bitstreams_sha256": {
+        "held_out.bit": "c35ca07039652953c99c2e7d6a8cc4972380c507b5670f4785a6a9e181e960fd",
+        "ones.bit": "f05b3ca25aad93ab918074a83ca9d330108ee27e6402351546d21b5ec0d9523b",
+        "reference.bit": "af541fa47e9fa3fefe2f3b92a65c6a80ccb81ab6232cde04e5da489be9015fc6"
+      },
+      "exact_init_frame_matches": [
+        "ones",
+        "held_out"
+      ],
+      "route_counts": {
+        "fully routed nets": 1634,
+        "nets with routing errors": 0,
+        "routable nets": 1634
+      },
+      "sites": 1200,
+      "verification_sha256": "92fdec73064b2ff483723492e1877a31430fa206f8c53801e98b1fa8cb937a0b",
+      "width_site_counts": {
+        "128": 400,
+        "256": 400,
+        "64": 400
+      }
+    },
+    "profile1-batch2": {
+      "bitstreams_sha256": {
+        "held_out.bit": "e21640eec910fa87c212001691160d83d5611c4c2d6b930b17d15b04acc4b4f6",
+        "ones.bit": "9875fa5a563ca0d03cd30e78369a6ef2586d1f4a835b21a86139c76a82886548",
+        "reference.bit": "3e1a022d579c92e467d3c4c53309cda43eea85f4c4ba8105cf7cdea020486468"
+      },
+      "exact_init_frame_matches": [
+        "ones",
+        "held_out"
+      ],
+      "route_counts": {
+        "fully routed nets": 1631,
+        "nets with routing errors": 0,
+        "routable nets": 1631
+      },
+      "sites": 1200,
+      "verification_sha256": "707618f278728226a8a3445e8c688eb9db071f6bdb26fc3a689d7f088968f764",
+      "width_site_counts": {
+        "128": 400,
+        "256": 400,
+        "64": 400
+      }
+    },
+    "profile2-batch1": {
+      "bitstreams_sha256": {
+        "held_out.bit": "83de3352206f9171443559aa08d947d2c6d82a575a16c982184a5956928014d7",
+        "ones.bit": "21a34c432f57b3fb06200de8bead0640278fdbcd4ec1263a88a175045aacaea8",
+        "reference.bit": "203f43ea7e722cfbf45c6b3e643ae4cecb9d31e16b21dd35324921f4c3ee9559"
+      },
+      "exact_init_frame_matches": [
+        "ones",
+        "held_out"
+      ],
+      "route_counts": {
+        "fully routed nets": 1629,
+        "nets with routing errors": 0,
+        "routable nets": 1629
+      },
+      "sites": 1200,
+      "verification_sha256": "5447c72861ad9f16f659698f86a4657dc9ea1ba116653d5ad7092fd6d71eead5",
+      "width_site_counts": {
+        "128": 400,
+        "256": 400,
+        "64": 400
+      }
+    },
+    "profile2-batch2": {
+      "bitstreams_sha256": {
+        "held_out.bit": "11b01414bb5ecdab60087eb533e9db9839f94772b230e7a079a663eb3026597e",
+        "ones.bit": "b1a83ddc0d6460d706edd1082a72d2576c723acb02755429ef25d43ed4273687",
+        "reference.bit": "b79c8973381c03797245591b91239bc5921d18462b5f4e3f7e4308e8a09f508d"
+      },
+      "exact_init_frame_matches": [
+        "ones",
+        "held_out"
+      ],
+      "route_counts": {
+        "fully routed nets": 1629,
+        "nets with routing errors": 0,
+        "routable nets": 1629
+      },
+      "sites": 1200,
+      "verification_sha256": "da92225e843b60d4ff20ce20fe319fadb490b583a4fd5166f1002e1a3a5f34c1",
+      "width_site_counts": {
+        "128": 400,
+        "256": 400,
+        "64": 400
+      }
+    }
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

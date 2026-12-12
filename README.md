@@ -45,6 +45,12 @@ The [SLICEM storage model](devices/xc7a35tcpg236-1/basys3-slicem-storage-model.j
 
 The [SLICEM transfer coverage](devices/xc7a35tcpg236-1/basys3-slicem-storage-coverage.json) verified both states of 28,800 mode positions across all 2,400 SLICEM slices using complementary RAM32 and SRL32 fixtures. All six 800-slice transfers matched the complete decoded frame data for the reference, zero, all-ones, and held-out INIT cases.
 
+The [wide RAM model](devices/xc7a35tcpg236-1/basys3-slicem-wide-ram-model.json) checks `WA7USED` and `WA8USED` for 64-, 128-, and 256-deep single-port RAM at six sites across both tile orientations. It records the physical LUT holding each 64-bit INIT subword. The [matched-placement reference](devices/xc7a35tcpg236-1/basys3-slicem-wide-ram-reference.json) verifies 950 mode, write-address, and INIT positions in independent Vivado and open builds.
+
+The [wide RAM transfer record](devices/xc7a35tcpg236-1/basys3-slicem-wide-ram-coverage.json) verifies 4,800 write-address positions across all 2,400 SLICEM sites in each of the three tested widths. Both complete decoded INIT comparisons passed in each of the six runs.
+
+The [SLICEM write-enable record](devices/xc7a35tcpg236-1/basys3-slicem-write-enable-coverage.json) verifies the `WEMUX.CE` position at all 2,400 SLICEM slices. Vivado's site routing shows the CE path in the distributed RAM and SRL controls. The held-out pure-LUT banks give the clear state at every site. In a separate four-site fixture, the RAM uses CE when it shares its enable with the flip-flop and WE when the enables are separate. The two physical choices set and clear the bit, respectively, in both tile orientations.
+
 The capture register at the same slice has controlled evidence for the [local LUT and fabric bypass mux inputs](devices/xc7a35tcpg236-1/basys3-affmux-x0y2.json) and [initialization, reset, and clock inversion](devices/xc7a35tcpg236-1/basys3-aff-modes-x0y2.json). Both records include comparisons with the open build.
 
 The [RAMB36E1 INIT record](devices/xc7a35tcpg236-1/basys3-ram-init-x0y5.json) covers all 36,864 initialization bits at `RAMB36_X0Y5`. Sixteen Vivado bitstreams independently identified each position and an additional bitstream matched the predicted frame image. The comparison reconciles the RAM contents of the open and Vivado builds using the open build's effective data and parity pin ordering. The [DSP register record](devices/xc7a35tcpg236-1/basys3-dsp-registers-x0y8.json) verifies the `MREG` and `PREG` positions across all four settings at `DSP48_X0Y8`.

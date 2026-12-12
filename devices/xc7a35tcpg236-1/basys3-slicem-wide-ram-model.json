@@ -1,0 +1,120 @@
+{
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00020500",
+          "frames": 1
+        },
+        {
+          "first": "00020580",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "1": "00000100",
+        "3": "00000100",
+        "5": "00000100"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020501",
+          "frames": 1
+        },
+        {
+          "first": "00020581",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "08000000",
+        "2": "08000000",
+        "4": "08000000"
+      }
+    }
+  ],
+  "driver_sha256": "314cecbd451755e373de01bfb98f28f9b89a2446e34f6218205cbcd687f03216",
+  "legal_widths": [
+    64,
+    128,
+    256
+  ],
+  "logical_subwords_to_bels": {
+    "128": [
+      "D6LUT",
+      "C6LUT"
+    ],
+    "256": [
+      "D6LUT",
+      "C6LUT",
+      "B6LUT",
+      "A6LUT"
+    ],
+    "64": [
+      "D6LUT"
+    ]
+  },
+  "lut_model_sha256": "8d26120a8d0967be456230c76e51e417518a12c4e580d7c996bdf500d4e53eb8",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 12,
+  "profiles": [
+    {
+      "rotation": 0,
+      "route_counts": {
+        "fully routed nets": 19,
+        "nets with routing errors": 0,
+        "routable nets": 19
+      },
+      "sha256": {
+        "predictions.json": "54952450ac266d2baa0cadb71ef55e026cf2748d2b801d7410c44e2107d0e5a6",
+        "reference.bit": "86d296ff25355b1d9e404ea9824233921b2ab629c7fda7986e54421f138dc7c8",
+        "reference.dcp": "89129fb4b61afeb08bd6d928bdd98f3b3da8d92b1e6843e8c946112351b8fac0",
+        "wide.v": "69b18cbbbd173963a12de375ee4cd2763e4bd4006d4ecf311f766d12b8f24cd8"
+      }
+    },
+    {
+      "rotation": 1,
+      "route_counts": {
+        "fully routed nets": 19,
+        "nets with routing errors": 0,
+        "routable nets": 19
+      },
+      "sha256": {
+        "predictions.json": "d51e9dbef5c7c713dda7b66b150d0ea35dc0cca5d982aeb23a947183037bd18f",
+        "reference.bit": "18abc99385b606ee958215096ac981f0a8e2d4e641e2a342a0f00ff40b05f466",
+        "reference.dcp": "a8ee5251d2006c1c0876587dde68bb59fa9470df262ac8f5ccde070fac4f7767",
+        "wide.v": "7cc0a6f8eb6074a760fd51a470b6b7ad3b388c67c00be498dff731eae885f69e"
+      }
+    },
+    {
+      "rotation": 2,
+      "route_counts": {
+        "fully routed nets": 19,
+        "nets with routing errors": 0,
+        "routable nets": 19
+      },
+      "sha256": {
+        "predictions.json": "1a928fa21d1a0b6113d65ca0ff392e78a8437b0a1bb226f3c56bfbf9776c148e",
+        "reference.bit": "8350f81a34162f4d2428b4ee0ba6979cb66e3270b88b53a2fdf1bc4c9bce9a4f",
+        "reference.dcp": "9e7feb3703c038e6bda74b3e78fccc4df98ee8c1d6a281f989bc7520c90b7cbe",
+        "wide.v": "442afbae70239e427ba4151d62263be12295861f7992cac85cd243a97f575782"
+      }
+    }
+  ],
+  "scope": "WA7USED and WA8USED in the three single-port 64-bit-subword RAM modes",
+  "site_inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d",
+  "sites": [
+    "SLICE_X12Y100",
+    "SLICE_X12Y101",
+    "SLICE_X12Y102",
+    "SLICE_X14Y100",
+    "SLICE_X14Y101",
+    "SLICE_X14Y102"
+  ],
+  "status": "controlled-slicem-wide-ram-extracted",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
