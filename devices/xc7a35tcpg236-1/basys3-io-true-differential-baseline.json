@@ -1,0 +1,108 @@
+{
+  "banks": {
+    "14": {
+      "baseline_sha256": "458c8e3285e5b32a3e38c9e3137b705c3523e42ae3a8c42606d2b409213a82ce",
+      "cases": {
+        "mini-a": "71a8b720b0d5b12a797539e7fe1f3ae9df4b11a0e4ecd5272b980a17e1a88eb0",
+        "mini-b": "4e483c610b35e60038873b5881c724458692d0ee52fb64f61469f7518727e1bd",
+        "mini-c": "4dbeb8cf6936097adaaadfaeca7e9c07bd1461ea5593fb08894bd3bd5c8f2523",
+        "slot-a": "78f8189c822227c1a6c2ebb60a0f8f0afaad9ec4b022a10f2100589678eb92b0",
+        "slot-b": "d9bf1c26172705f3b1236ca737ea6a66a279143854288ea9d74b630a4a375403",
+        "slot-c": "5277e5670c928b54eb7522c6866a6003192f17660a324adb9cdb673d50e1397d",
+        "slot-d": "c2f9bb055122e24a05237646bb9924675d786350f61d0efdd9d1554af7257633"
+      },
+      "pins_by_pair": [
+        [
+          "V16",
+          "V17"
+        ],
+        [
+          "U15",
+          "U16"
+        ],
+        [
+          "U19",
+          "V19"
+        ],
+        [
+          "E18",
+          "E19"
+        ]
+      ],
+      "tiles_by_pair": [
+        "LIOB33_X0Y11",
+        "LIOB33_X0Y3",
+        "LIOB33_X0Y19",
+        "LIOB33_X0Y43"
+      ]
+    },
+    "34": {
+      "baseline_sha256": "d40411d0da46122c06024bd31aadc330eb079aea08ebe327e274c5cff7e589ff",
+      "cases": {
+        "right-a": "7f575467804768b5c209ba8d720c7c11478a18b6964d82a7f6ebf0db05135174",
+        "right-b": "8edac7f2facc360159f18fa563c84a0bf82d2ee5b4557a1eb074a8292d5b9aa7",
+        "right-c": "25927eb4d42804d84cce930d3f1599d9d6ce90686abde87ae6d8384a8f2ae9d5"
+      },
+      "pins_by_pair": [
+        [
+          "V2",
+          "W2"
+        ],
+        [
+          "W5",
+          "W4"
+        ],
+        [
+          "U3",
+          "U2"
+        ],
+        [
+          "W7",
+          "W6"
+        ]
+      ],
+      "tiles_by_pair": [
+        "RIOB33_X43Y39",
+        "RIOB33_X43Y25",
+        "RIOB33_X43Y31",
+        "RIOB33_X43Y23"
+      ]
+    }
+  },
+  "baseline_set_fields": [
+    "38_02",
+    "38_08",
+    "38_100",
+    "38_102",
+    "38_118",
+    "38_14",
+    "38_64",
+    "38_74",
+    "38_76",
+    "38_94",
+    "38_98",
+    "39_09",
+    "39_113",
+    "39_119",
+    "39_125",
+    "39_33",
+    "39_65",
+    "39_75",
+    "39_97"
+  ],
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "relative_frames": [
+    38,
+    39
+  ],
+  "scope": "Absolute IOB33 fields of four true differential output pairs per bank",
+  "source_models_sha256": {
+    "basys3-io-differential-standard-slots-bank34.json": "c2f241818a16fe436bba6a805220545c7c09429687d2d81b3bfa461ae3467b68",
+    "basys3-io-differential-standard-slots-mini-lvds.json": "e97b0cd3ce9a9aadb3cb7e9a605e9309d532edd840db12274d4422050e518fe7",
+    "basys3-io-differential-standard-slots.json": "fca2c527bb64ef7acb00f0e91bd529d86dca2e45acc5751b564fcf9c00365984"
+  },
+  "status": "controlled-io-true-differential-baseline-verified",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
