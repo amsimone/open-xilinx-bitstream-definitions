@@ -197,6 +197,14 @@
       "replay_feature_evidence_sha256": "372a0fb76aed04137ab2ee1257ca0ca3408b214187343b4aab4bab7822ccbec0",
       "seed": 37,
       "top": "routing_probe"
+    },
+    {
+      "bitstream_sha256": "126be1c96d871648acee1208918954ff2b52d0fa4ce608d0512759cf385a59a2",
+      "feature_ledger_sha256": "7347c59a75ad991d7c58a3690d2448b60bb47ffe28ccbd240d370b06889641e2",
+      "frames_sha256": "784852e3faf06d029c210aafc9acd0a0a6bfd714d876c9d4a0d13932b0df274d",
+      "replay_feature_evidence_sha256": "fdd5209ffa28198768f1ceac44e7f989de6cf555f3fd67c6d9a2522933251420",
+      "seed": 34,
+      "top": "routing_probe"
     }
   ],
   "by_block": {
@@ -224,16 +232,16 @@
       "essential_without_role": 212,
       "frame_ecc": 56992,
       "observed_set_without_xray": 177,
-      "open_assigned": 272007,
-      "open_set": 240492,
+      "open_assigned": 310958,
+      "open_set": 280233,
       "positions": 14169088,
-      "positions_corroborated_or_controlled": 2479797,
+      "positions_corroborated_or_controlled": 2507109,
       "tile_window": 12564244,
       "unattributed_data_positions": 2254766,
       "unexplained": 0,
-      "unobserved_data_positions": 10620197,
-      "vivado_corroborated": 260456,
-      "vivado_set": 1922487,
+      "unobserved_data_positions": 10597935,
+      "vivado_corroborated": 300086,
+      "vivado_set": 1952917,
       "xray_candidate": 11857330
     }
   },
@@ -342,16 +350,16 @@
     "essential_without_role": 212,
     "frame_ecc": 70304,
     "observed_set_without_xray": 177,
-    "open_assigned": 290420,
-    "open_set": 258905,
+    "open_assigned": 329371,
+    "open_set": 298646,
     "positions": 17478656,
-    "positions_corroborated_or_controlled": 5244597,
+    "positions_corroborated_or_controlled": 5271909,
     "tile_window": 15636244,
     "unattributed_data_positions": 2786222,
     "unexplained": 0,
-    "unobserved_data_positions": 11151653,
-    "vivado_corroborated": 260456,
-    "vivado_set": 1940900,
+    "unobserved_data_positions": 11129391,
+    "vivado_corroborated": 300086,
+    "vivado_set": 1971330,
     "xray_candidate": 14622130
   },
   "prjxray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
@@ -549,6 +557,7 @@
   "vivado_reference_bitstreams": {
     "040ef0c98da5d4a3e8c10743a9abed6ba2c7a9fa9df5f5f61e22168260aba0a9": 21647,
     "0569a17d61e117e44e3407a4cfea5089988c365df2dbc3d455ec6ed120561836": 1764,
+    "05cffce29495ad2644fc521e5f8e00d8f163a93e5d21c623aa501c97feb042cd": 104474,
     "0a7dc30bf9038b13d4e04c6d6f887fad652e49f8f3cd446ac30fd5e3b1fecc1e": 20734,
     "0cde92ceb6e94b9f0b874c7abe4028fe71b7e0999a1d2a0ce23e6628ecb445da": 21649,
     "0e4cad3408d57f15c873f57cbb9940f986a538ddb48859039e2054d720ad1a34": 10930,
