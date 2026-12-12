@@ -89,6 +89,8 @@ Four more rounds at the 120 transfer locations verified 480 selections at 4,862 
 
 The updated ledger ranked another round of 204 distinct choices at those 204 locations. The whole frame image matched Vivado at 4,132 changed positions. [Fourth ranked round](devices/xc7a35tcpg236-1/basys3-imux-bank-ledger-ranked-round4.json)
 
+Another round at the 48 original pilot endpoints matched 972 changed positions. The routing driver checked ownership of each candidate input node before attempting a path. [Pilot follow-up](devices/xc7a35tcpg236-1/basys3-imux-bank-pilot-round4.json)
+
 The routing comparisons identified paths that Vivado implements by programming a LUT to pass its routed input through. The extraction cases established the INIT pattern and the `O6` selection on a path through the slice output mux. The model matched the 448 additional INIT bits across 14 held-out pass-through LUTs, including an independent input pin. Two added bidirectional PIPs also matched the signed assignments for their direction of travel. [Extraction and held-out input](devices/xc7a35tcpg236-1/basys3-imux-bank-other-choices.json) · [Across-tile transfer](devices/xc7a35tcpg236-1/basys3-imux-bank-ledger-ranked.json)
 
 The [flip-flop INIT model](devices/xc7a35tcpg236-1/basys3-ff-init-bank-model.json) covers the FDRE initialization bits and the shared slice clock polarity bit in four CLB tile types. The pilot recovered 216 positions across 24 slices and matched a held-out frame image. Project X-Ray geometry supplied the frame address translation. The feature assignments were compared after extraction. The model also matched every predicted INIT and clock polarity position in three OpenXC7 designs and their fixed-route Vivado replays.
