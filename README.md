@@ -99,6 +99,8 @@ The [flip-flop reset model](devices/xc7a35tcpg236-1/basys3-ff-reset-bank-model.j
 
 The [differential input control record](devices/xc7a35tcpg236-1/basys3-io-differential-v16-v17.json) verifies four positions for termination and input power at V16/V17. The combined LVDS_25 setting reproduces the entire predicted frame image.
 
+The mixed differential output tests verified a two-bit selector per pair for the bank's second output standard. Four held-out `LVDS_25`, `RSDS_25`, and `PPDS_25` combinations matched their complete predicted frames in Bank 14, assigning roles to five pending essential positions. Three further combinations matched in Bank 34 with the same translated pair and bank fields. The W5/W4 selector resolved one more essential position. [Bank 14 model](devices/xc7a35tcpg236-1/basys3-io-differential-standard-slots.json) · [Bank 34 transfer](devices/xc7a35tcpg236-1/basys3-io-differential-standard-slots-bank34.json)
+
 The [SSTL15 split termination record](devices/xc7a35tcpg236-1/basys3-io-sstl-v16-v17.json) verifies six per-pin positions and 55 shared changes. The shared response matches 54 Project X-Ray STEPDOWN positions and a one-bit transition between the named input encodings at E18, the PUDC_B pin. The held-out combination matched the entire predicted frame image.
 
 The [bidirectional SSTL15 split termination record](devices/xc7a35tcpg236-1/basys3-io-buffer-disable-termination.json) verifies 40 positions at ten pins in banks 14 and 34. All signed termination settings matched the Project X-Ray assignments and both mixed per-pin settings matched the complete frame images. The three buffer-disable settings produced identical frame data with the fixture's fixed routes and no split termination.
