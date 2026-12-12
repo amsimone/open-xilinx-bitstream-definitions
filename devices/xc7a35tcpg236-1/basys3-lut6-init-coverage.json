@@ -1,0 +1,22 @@
+{
+  "configuration_data_positions": 2086400,
+  "held_out_transfer_batches": 6,
+  "lut6_bels": 32600,
+  "model_sha256": "8d26120a8d0967be456230c76e51e417518a12c4e580d7c996bdf500d4e53eb8",
+  "part": "xc7a35tcpg236-1",
+  "scope": "LUT6 INIT roles for the fixed six-pin identity mapping, with route and pin controls verified",
+  "slice_sites": 8150,
+  "status": "all-vivado-visible-lut6-init-sites-verified",
+  "tiles": 4075,
+  "transfer_records_sha256": {
+    "basys3-lut6-init-transfer-batch01.json": "eb7bbc2834d696c97e82ad9ebee1918bf3a84bf7f0e7a8989a00766a42f946a9",
+    "basys3-lut6-init-transfer-batch02.json": "efec8f338797b8d3cbba60fd25e4d41e5417042e83fc66ca6fc998280290d716",
+    "basys3-lut6-init-transfer-batch03.json": "36b2f4d9af062aa27669e2256d08130f29390afd26e2a760da24384d4e23b9af",
+    "basys3-lut6-init-transfer-batch04.json": "4fdc7ea033f1c62e76165df2accc21bd7a4584a5af0f3e62edfe25125d493d7e",
+    "basys3-lut6-init-transfer-batch05.json": "f723b3a1b3e8ec1cf601d32371ac73cac5d87ca436147def113723624ef5f400",
+    "basys3-lut6-init-transfer-batch06.json": "22faf7e0d60d88f672660be0d6c7c3a4d3b65bacd35e2fa2d87e6421b2753180"
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330",
+  "vivado_site_inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d"
+}

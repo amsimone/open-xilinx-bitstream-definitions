@@ -1,0 +1,56 @@
+{
+  "part": "xc7a35tcpg236-1",
+  "site": "SLICE_X0Y62",
+  "bel": "SLICEL.A6LUT",
+  "input_pin_map": [
+    "I0:A3",
+    "I1:A6"
+  ],
+  "vivado": {
+    "version": "2026.2",
+    "build": 6713330
+  },
+  "mapping_sha256": "7f9f31ec657a4bfb807008e930bbd42582f64e6c18c3d03b680d5a19e04129bc",
+  "routed_checkpoint_sha256": "c985b76e36419dbb9cdba4e443cb4e4336e7bd941fa7001c5cc00794253d3efc",
+  "driver_sha256": "1b5db14a79711399a0115255381e541fc808112fdacf9e5ee13b5ea92085c9f4",
+  "existing_init_values": [
+    "2",
+    "4",
+    "6",
+    "7",
+    "B",
+    "E"
+  ],
+  "predicted_raw_sha256": {
+    "0": "68506b783e94945c8b27c0dde8e0d25309f79efbf0224bf35159c03638afe66b",
+    "1": "e523152aa232b07e343e5ece681fef9f0761763832bd416012cde18c61b27681",
+    "3": "b0fe09cc7027818fb8d9d7d8bab3784f36245ba376e65a9e875a46d30f50de5b",
+    "5": "a9d988339f96c37bde284fae00f4a5e2d3f09247d3b38b683ce31ad979b3edda",
+    "8": "6523646060b6a5818cbdcfb47d5f7c70b5ef271894f64c7c803c6f80f421383f",
+    "9": "801d24f15ba3c9ef377c23a55224115aca2d0a837625ac09f77d661220568fa2",
+    "A": "53bb3bd2d82affc087b50d33805fa4e3e1aa4180d8aa20f8846d6ecc618986b4",
+    "C": "ac244d14cc33f8820537ed445b28fd3654f2e035c4e3767487dc1889d36371fa",
+    "D": "74f23ae6c006850b4695ecf5774d597d77457600905322e4d2eb0511b41450b8",
+    "F": "4045c60a700e6c060ae37cd549e59606adfd8c442b3032f8dae220cbc65fee3f"
+  },
+  "prediction_sha256": "3da82d7526ec367dd707ec326e06b08858dfa40788f5dd5d389ee2e8ef094828",
+  "vivado_manifest_sha256": "4909c1a2385f7b42632e214878935cdcccd7cbc4be040b749b95b7983b00eef2",
+  "observed_raw_sha256": {
+    "0": "68506b783e94945c8b27c0dde8e0d25309f79efbf0224bf35159c03638afe66b",
+    "1": "e523152aa232b07e343e5ece681fef9f0761763832bd416012cde18c61b27681",
+    "3": "b0fe09cc7027818fb8d9d7d8bab3784f36245ba376e65a9e875a46d30f50de5b",
+    "5": "a9d988339f96c37bde284fae00f4a5e2d3f09247d3b38b683ce31ad979b3edda",
+    "8": "6523646060b6a5818cbdcfb47d5f7c70b5ef271894f64c7c803c6f80f421383f",
+    "9": "801d24f15ba3c9ef377c23a55224115aca2d0a837625ac09f77d661220568fa2",
+    "A": "53bb3bd2d82affc087b50d33805fa4e3e1aa4180d8aa20f8846d6ecc618986b4",
+    "C": "ac244d14cc33f8820537ed445b28fd3654f2e035c4e3767487dc1889d36371fa",
+    "D": "74f23ae6c006850b4695ecf5774d597d77457600905322e4d2eb0511b41450b8",
+    "F": "4045c60a700e6c060ae37cd549e59606adfd8c442b3032f8dae220cbc65fee3f"
+  },
+  "mismatches": {},
+  "new_byte_exact_matches": 10,
+  "new_comparisons": 10,
+  "verified_legal_init_values": 16,
+  "legal_init_values": 16,
+  "vivado_elapsed_seconds": 153
+}

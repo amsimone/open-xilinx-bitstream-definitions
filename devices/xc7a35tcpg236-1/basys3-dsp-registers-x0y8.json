@@ -1,0 +1,94 @@
+{
+  "additional_changed_positions": [],
+  "experiment": {
+    "part": "xc7a35tcpg236-1",
+    "route_counts": {
+      "fully routed nets": 86,
+      "nets with routing errors": 0,
+      "routable nets": 86
+    },
+    "site": "DSP48_X0Y8",
+    "vivado": "2026.2",
+    "vivado_build": "6713330"
+  },
+  "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "prediction": {
+    "cases": {
+      "m0_p0": {
+        "ZMREG": 1,
+        "ZPREG": 1
+      },
+      "m0_p1": {
+        "ZMREG": 1,
+        "ZPREG": 0
+      },
+      "m1_p0": {
+        "ZMREG": 0,
+        "ZPREG": 1
+      },
+      "m1_p1": {
+        "ZMREG": 0,
+        "ZPREG": 0
+      },
+      "open": {
+        "ZMREG": 0,
+        "ZPREG": 1
+      }
+    },
+    "checkpoint_sha256": "c645e46d18606171e74555f9b1ec0a5ef286fd706edd3ab3d595b23e5aaf2af9",
+    "coordinates": {
+      "ZMREG": "0040049a_041_06",
+      "ZPREG": "0040049b_042_11"
+    },
+    "driver_sha256": "52ca8a1705e1b279301bd3c0cc42d935a99d990c75c92a713917bb614910490d",
+    "open_bitstream_sha256": "4891d6892aa179e16df97da81d504d4fc5a55eee9d1ff078e49b505c5791c26b",
+    "part": "xc7a35tcpg236-1",
+    "prediction_source": "Project X-Ray DSP_R.DSP48.DSP_0 feature assignments at the routed tile",
+    "site": "DSP48_X0Y8",
+    "tile": "DSP_R_X9Y20"
+  },
+  "prediction_sha256": "c8ad6ccd3b9d861841580d111c5d9bdd4c63a23d58d273b08e4c8f6278d3cef6",
+  "results": {
+    "m0_p0": {
+      "bitstream_sha256": "2b3f1c5e3425c7d2a91701d925adfa9fc8243e19ddc0ae31671401f4d9a37359",
+      "matched": true,
+      "observed": {
+        "ZMREG": 1,
+        "ZPREG": 1
+      }
+    },
+    "m0_p1": {
+      "bitstream_sha256": "1fbecc6e544fe981069f6e34a9bd2125d65a53fb6c442c47c2e01c7e425f3a84",
+      "matched": true,
+      "observed": {
+        "ZMREG": 1,
+        "ZPREG": 0
+      }
+    },
+    "m1_p0": {
+      "bitstream_sha256": "4991104ccd3dbc5b6bef20597807d5907427e401ed8cb3f94060fb4b215528c4",
+      "matched": true,
+      "observed": {
+        "ZMREG": 0,
+        "ZPREG": 1
+      }
+    },
+    "m1_p1": {
+      "bitstream_sha256": "7fc6dd4d71a82be330f169b4210383502f6b300d170fcfb3dafc42d5480bd0f8",
+      "matched": true,
+      "observed": {
+        "ZMREG": 0,
+        "ZPREG": 0
+      }
+    },
+    "open": {
+      "bitstream_sha256": "4891d6892aa179e16df97da81d504d4fc5a55eee9d1ff078e49b505c5791c26b",
+      "matched": true,
+      "observed": {
+        "ZMREG": 0,
+        "ZPREG": 1
+      }
+    }
+  },
+  "scope": "MREG and PREG configuration at the nominated DSP48E1 site"
+}

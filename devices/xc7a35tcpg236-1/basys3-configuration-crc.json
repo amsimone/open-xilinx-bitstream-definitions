@@ -1,0 +1,41 @@
+{
+  "part": "xc7a35tcpg236-1",
+  "vivado": "2026.2",
+  "vivado_build": "6713330",
+  "scope": "Full uncompressed raw programming profile, two configuration CRC words per pair",
+  "frame_data_source": "Each CRC-off Vivado reference, decoded as physical frame assignments",
+  "reference_pairs": [
+    {
+      "crc-off": {
+        "bitstream_sha256": "910beb07b5b33bc014c15d44efcae4f767f859e8ef30ea7528d7d12fd0d2efff",
+        "byte_exact_raw_payload_sha256": "87cc54683f7d6a8931d6424ccb7c1d4c50f10a6dc6c409d63a41d030fb4fce7c"
+      },
+      "crc-on": {
+        "bitstream_sha256": "8d09d331895122325490b3d653b12695d206243294f809d310be5950e0637c5b",
+        "byte_exact_raw_payload_sha256": "2ff043a62e16db9230160e839813e938bb849dbd113f8fe2cbbfa4bbdc4a8fc4"
+      }
+    },
+    {
+      "crc-off": {
+        "bitstream_sha256": "3a6682677d33c33373804d0715428e112d4a3a3000f9f61cca46ce8fbff50ff5",
+        "byte_exact_raw_payload_sha256": "abe364adc4efa5e2bc79bf08659ff958f07d97639b68a2e65a3d985b0009ee2a"
+      },
+      "crc-on": {
+        "bitstream_sha256": "19930de23912e72b258022828452a9e682fcc1a387a6b0470ed278ab791fc98d",
+        "byte_exact_raw_payload_sha256": "883aba19384d396a94bb0c5db6af4a209e83000ef30cf4af8cc8cb3efaec5161"
+      }
+    },
+    {
+      "crc-off": {
+        "bitstream_sha256": "52ced36f59b3fdcd555b60caf38669339e2269b1f049c763f5d06b9ce6d266f1",
+        "byte_exact_raw_payload_sha256": "b3395cfc59dd3d0825c9920b7e68471050716ce3502c845ce1c71fd38b22e754"
+      },
+      "crc-on": {
+        "bitstream_sha256": "b930bfd4d5d35a6fc71a6fd8e9e2727126d8d00465a952058d260903e60013a2",
+        "byte_exact_raw_payload_sha256": "362d0e25906e517b828e54c1aff02f50e21689141e0de77c2ff694e95d8be502"
+      }
+    }
+  ],
+  "part_layout_sha256": "7e953b7bd75321afca03966923b47941f5a96ebf62406b0ebe473d51f18a484e",
+  "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d"
+}

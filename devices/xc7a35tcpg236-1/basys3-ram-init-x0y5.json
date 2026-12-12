@@ -1,0 +1,131 @@
+{
+  "build_comparison": {
+    "bitstreams_sha256": {
+      "open": "3d0b3e7af7f63a3ae8a33443bfa178b641ee7c06bbeba1e760ecf4b9ad9811fc",
+      "vivado": "0a7dc30bf9038b13d4e04c6d6f887fad652e49f8f3cd446ac30fd5e3b1fecc1e"
+    },
+    "differing_data_positions_between_builds": 13814,
+    "observed_set_positions": {
+      "open": 18413,
+      "vivado": 18413
+    },
+    "open_physical_to_logical_pin_order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      8,
+      17,
+      26,
+      35
+    ],
+    "open_routed_json_sha256": "1a1b8f72e6f6cd50b5eab6584f0e3a3e95e412c7e8fd762dcce6a031d4e92763",
+    "result": "Both streams match every INIT and INITP bit predicted from their cell properties",
+    "vivado_properties_sha256": "2406c0db79a737b2b9d441945f071371f338efad86c6d577534a1ca868566145"
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00c00000",
+          "frames": 128
+        }
+      ],
+      "word_masks": {
+        "51": "ffffffff",
+        "52": "ffffffff",
+        "53": "ffffffff",
+        "54": "ffffffff",
+        "55": "0000ffff",
+        "56": "ffff0000",
+        "57": "ffffffff",
+        "58": "ffffffff",
+        "59": "ffffffff",
+        "60": "ffffffff"
+      }
+    }
+  ],
+  "experiment": {
+    "bitstreams_sha256": {
+      "held_out": "c51bc09ceefbf421ac04f769989f2a1f776147784f909b909d9329c53ecd2e27",
+      "plane_00": "17da5183d0b27f27cbbbd424bf15d889b36c0b87a95a47f5e02dde3980488b3e",
+      "plane_01": "b0f3f069d1c30d5aced1362eb19090e01af2ed9bf9405c8b71cdaad84089cd3d",
+      "plane_02": "1e9856792a2de6a5e1ec432add14347201e0a897768bb11607112ad27515c0cf",
+      "plane_03": "be808c58fe45d805bda6039036715402576ab898ed7389f64a7eeffae6fdbfd2",
+      "plane_04": "1f43d3fad6ee7264a5e6303a148276d9b65c57e5f3280a23ab11112a1e1af5de",
+      "plane_05": "aed6e2d6c8a01e50acf0643052bd9f3bd40396ad8789d6d5b28a1b24956fa268",
+      "plane_06": "c168a9df11300e15c01b64c021c69dde4ae36056dd140280d7f044c6ca86f3eb",
+      "plane_07": "ce59ed72b371a7215d7a78983de3ceeda6dd67c089df7edbc24cab3fc7a561a4",
+      "plane_08": "a0d19f1501b9141eb69fad50556c666621fcbced27c0cfe54739b73ebac08e28",
+      "plane_09": "a2bd253dd08de98c8430565a58f63bfef7caef1d2a414a5142c222ad1494b42e",
+      "plane_10": "2d1dcd290d8706464bd965d5d75cf0a03162ead4d58077f18714f03080c0c9b3",
+      "plane_11": "6535aceefcb9603358488b671ac5c28198926e0f3d5abc146c01ee630a26fe2f",
+      "plane_12": "c4fa19f16e964c546a29a29bda80e2ba9d9f826c40de66d0db0ccf9c9c2d5821",
+      "plane_13": "0dc8d5ed1ae840b4a6bc43b1fc1bea9906fd7173f8b58ad0951b79c02c60282c",
+      "plane_14": "b1a6b4de06f793fccc29b82ce516c1d40fef461344fb9db5b57ba08a9d12ac62",
+      "plane_15": "8822f538a0e3f38644e255214f950ca3c8e3878adfdab2eb709a162be5120fca",
+      "zero": "0857de7c348f9bce5febda1e33c61a66dc19263b73c99c858b1c2862bde9bd6e"
+    },
+    "checkpoint_sha256": "bfcc0c05889cc992caabdcaca526a09c47bd048db66726a0cb97319148ebf861",
+    "code_planes": 16,
+    "confirmed_positions": 36864,
+    "driver_sha256": "2d03a77a62f6ef09d18d16af2e18830b2e7edfd71f77f731d62cfd298e821532",
+    "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+    "held_out_result": "exact-decoded-frame-data-match",
+    "held_out_set_positions": 18399,
+    "init_bit_positions": 36864,
+    "mapping_sha256": "418a32071df7ca7d307fa66015a362e7310185a6be9c539f1060e653bc346131",
+    "matrix_sha256": "1e81f904c63027886817e2c3e399d498894a41b2fdf1dd07d85ebb87521fa667",
+    "part": "xc7a35tcpg236-1",
+    "prediction": "Each configurable INIT and INITP bit has a unique nonzero signature. All changed positions are within the site's block RAM configuration region.",
+    "routes": {
+      "fully routed nets": 97,
+      "nets with routing errors": 0,
+      "routable nets": 97
+    },
+    "scope": "All RAMB36E1 INIT and INITP bits at the nominated site, with placement and routing fixed",
+    "seed": 1,
+    "site": "RAMB36_X0Y5",
+    "vivado": "2026.2",
+    "vivado_build": "6713330"
+  },
+  "part": "xc7a35tcpg236-1",
+  "scope": "All INIT and INITP bits at the routed RAMB36E1 site",
+  "site": "RAMB36_X0Y5",
+  "status": "controlled-ram-init-verified",
+  "tile": "BRAM_L_X6Y25",
+  "verification_sha256": "71f3b66f6a44d2cc7c4c5360f36a7a6cb60312e638f5be051947c2b93930f009",
+  "xray_reference": {
+    "matched_positions": 36864,
+    "rule": "For parameter index n and bit b, use RAMB18_Y(b mod 2), parameter index floor(n/2), and bit 128*(n mod 2)+floor(b/2).",
+    "tile_type": "BRAM_L"
+  }
+}

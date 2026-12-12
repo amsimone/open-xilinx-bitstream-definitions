@@ -1,0 +1,43 @@
+{
+  "held_out_frame_images": 4,
+  "model_sha256": "6c423465832cbb6a2b33ea2789164254857556e7fdb98b40302971bb6a65c328",
+  "part": "xc7a35tcpg236-1",
+  "positions": 73350,
+  "positions_by_role": {
+    "fdre_init": 65200,
+    "slice_clock_inversion": 8150
+  },
+  "scope": "All placeable Basys 3 slice sites, FDRE INIT on eight BELs per slice and shared clock polarity",
+  "sites_by_type": {
+    "SLICEL": 5750,
+    "SLICEM": 2400
+  },
+  "status": "all-slice-sites-transfer-verified",
+  "transfer_records": {
+    "basys3-ff-init-transfer-batch01.json": {
+      "positions": 18342,
+      "sha256": "580c5d2e8b0b6b7f62d28529c7a68c1a972435414dbef4e6b17b5894db5faf36",
+      "sites": 2038
+    },
+    "basys3-ff-init-transfer-batch02.json": {
+      "positions": 18342,
+      "sha256": "f5e9e897642af03b03ced01c570373eb66f50cb978413fb835303e7784022c9b",
+      "sites": 2038
+    },
+    "basys3-ff-init-transfer-batch03.json": {
+      "positions": 18342,
+      "sha256": "c5ea65612b3cdf22ce8f76ec5a703a2dec40b0f4ecc1b9e3d0d7bc95d6854495",
+      "sites": 2038
+    },
+    "basys3-ff-init-transfer-batch04.json": {
+      "positions": 18324,
+      "sha256": "acc05ca0aef9cc06cd8aa2b8e9468453a79d763324fd332ea844d72c4594f0c9",
+      "sites": 2036
+    }
+  },
+  "vacant_placeable_sites": 0,
+  "verified_frame_images_excluding_baselines": 32,
+  "vivado": "2026.2",
+  "vivado_build": "6713330",
+  "vivado_site_inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d"
+}

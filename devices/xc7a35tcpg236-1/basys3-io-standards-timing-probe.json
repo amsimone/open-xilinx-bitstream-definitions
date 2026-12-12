@@ -1,0 +1,1340 @@
+{
+  "bitstreams_sha256": {
+    "lvcmos12": "489496704f7f663979c1c9aa75e651eaf706745d1d0c52b30c2d7074c3ffc404",
+    "lvcmos15": "643d5208971823482a59fa8c4b7dedb3f399007ba288a57e878b85991aeb17ed",
+    "lvcmos18": "67ad82801f659c404cc4b1f268ffcccb36f495b7fee3e4f2e0f79a7b4f74aa1f",
+    "lvcmos18_fast": "cc717b08075cc55c8d197b8834cd2a0ef3ff265f587ecc2be69ab36e4008ff93",
+    "lvcmos25": "5f112f3b3facb2068f8c15c0da977dd77458a5fc1397d0cea764364703547682",
+    "lvcmos25_fast": "73414e3fa82ab5df6aba8ec21ee94c4aa6d9d5f522431da7d561cedd32659843",
+    "lvcmos33": "f572aec0b4ab708b099ec39b7d6c7025a41c9a07dcdcfd45841759e936226338",
+    "lvcmos33_fast": "efd74761a0953a0fa73d518855a02705283d20110ab23a817c61809cf1f43c60",
+    "lvttl": "16ff0d529a75a444ddaa287d4c003bca1f59fddc6e8245de6809844fa1b2d685"
+  },
+  "changed_positions_by_case": {
+    "lvcmos12": 116,
+    "lvcmos15": 114,
+    "lvcmos18": 114,
+    "lvcmos18_fast": 118,
+    "lvcmos25": 2,
+    "lvcmos25_fast": 6,
+    "lvcmos33": 0,
+    "lvcmos33_fast": 4,
+    "lvttl": 0
+  },
+  "checkpoint_sha256": "da153a554fc4a75fb3b1e1f9e382c77350db9f07117c5bf6c3b7c2f9f33e81c9",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00400026",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "100": "00000001",
+        "11": "00000001",
+        "15": "00000001",
+        "19": "00000001",
+        "23": "00000101",
+        "27": "00000001",
+        "3": "00000001",
+        "31": "00000001",
+        "35": "00000001",
+        "39": "00000001",
+        "43": "00000001",
+        "47": "00000001",
+        "50": "00008000",
+        "52": "00000001",
+        "56": "00000001",
+        "6": "00444001",
+        "60": "00000001",
+        "64": "00000001",
+        "68": "00000001",
+        "7": "00000001",
+        "72": "00000001",
+        "76": "00000001",
+        "80": "00000001",
+        "84": "00000001",
+        "88": "00000001",
+        "92": "00000001",
+        "96": "00000001"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400027",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "80000000",
+        "12": "80000000",
+        "16": "80000000",
+        "20": "80000000",
+        "24": "80800000",
+        "28": "80000000",
+        "32": "80000000",
+        "36": "80000000",
+        "4": "80000000",
+        "40": "80000000",
+        "44": "80000000",
+        "48": "80000000",
+        "50": "0001c000",
+        "53": "80000000",
+        "57": "80000000",
+        "6": "00228002",
+        "61": "80000000",
+        "65": "80000000",
+        "69": "80000000",
+        "73": "80000000",
+        "77": "80000000",
+        "8": "80000000",
+        "81": "80000000",
+        "85": "80000000",
+        "89": "80800000",
+        "93": "80000000",
+        "97": "80000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a6",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "100": "00000001",
+        "11": "00000001",
+        "15": "00000001",
+        "19": "00000001",
+        "23": "00000001",
+        "27": "00000001",
+        "3": "00000001",
+        "31": "00000001",
+        "35": "00000001",
+        "39": "00000001",
+        "43": "00000001",
+        "47": "00000001",
+        "50": "00008000",
+        "52": "00000001",
+        "56": "00000001",
+        "60": "00000001",
+        "64": "00000001",
+        "68": "00000001",
+        "7": "00000001",
+        "72": "00000001",
+        "76": "00000001",
+        "80": "00000001",
+        "84": "00000001",
+        "88": "00000001",
+        "92": "00000001",
+        "96": "00000001"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a7",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "80000000",
+        "12": "80000000",
+        "16": "80000000",
+        "20": "80000000",
+        "24": "80000000",
+        "28": "80000000",
+        "32": "80000000",
+        "36": "80000000",
+        "4": "80000000",
+        "40": "80000000",
+        "44": "80000000",
+        "48": "80000000",
+        "50": "0001c000",
+        "53": "80800000",
+        "57": "80000000",
+        "61": "80000000",
+        "65": "80000000",
+        "69": "80000000",
+        "73": "80000000",
+        "77": "80000000",
+        "8": "80000000",
+        "81": "80000000",
+        "85": "80000000",
+        "89": "80000000",
+        "93": "80000000",
+        "97": "80000000"
+      }
+    }
+  ],
+  "driver_sha256": "af7b23b8d3dfe6f5e9d3a595209a98609b02c38a3975b8ebc05673dd534f477c",
+  "essential_unmapped_sha256": "1cdadfa43b2d06988da80ff1b7fed0a36857fb562ee27c842d7a01ae5661202f",
+  "formerly_unattributed_essential_positions_tested": 0,
+  "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "held_out_results": {
+    "lvcmos18_fast": "exact-decoded-frame-data-match",
+    "lvcmos25_fast": "exact-decoded-frame-data-match"
+  },
+  "part": "xc7a35tcpg236-1",
+  "ports": {
+    "clk": "W5",
+    "led": "U16",
+    "switch0": "V17",
+    "switch1": "V16"
+  },
+  "position_signatures": [
+    {
+      "position": "00400026_003_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_006_00",
+      "set_in": [
+        "lvcmos33",
+        "lvcmos25",
+        "lvcmos18",
+        "lvcmos15",
+        "lvttl",
+        "lvcmos33_fast",
+        "lvcmos25_fast",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_006_14",
+      "set_in": [
+        "lvcmos25",
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos25_fast",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_006_18",
+      "set_in": [
+        "lvcmos33",
+        "lvcmos25",
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvttl"
+      ]
+    },
+    {
+      "position": "00400026_006_22",
+      "set_in": [
+        "lvcmos33",
+        "lvcmos25",
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvttl"
+      ]
+    },
+    {
+      "position": "00400026_007_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_011_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_015_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_019_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_023_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_023_08",
+      "set_in": [
+        "lvcmos33",
+        "lvcmos25",
+        "lvttl",
+        "lvcmos33_fast",
+        "lvcmos25_fast"
+      ]
+    },
+    {
+      "position": "00400026_027_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_031_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_035_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_039_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_043_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_047_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_050_15",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_052_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_056_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_060_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_064_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_068_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_072_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_076_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_080_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_084_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_088_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_092_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_096_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400026_100_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_000_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_004_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_006_01",
+      "set_in": [
+        "lvcmos12"
+      ]
+    },
+    {
+      "position": "00400027_006_15",
+      "set_in": [
+        "lvcmos25",
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos25_fast",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_006_17",
+      "set_in": [
+        "lvcmos33",
+        "lvcmos25",
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvttl"
+      ]
+    },
+    {
+      "position": "00400027_006_21",
+      "set_in": [
+        "lvcmos33",
+        "lvcmos25",
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvttl"
+      ]
+    },
+    {
+      "position": "00400027_008_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_012_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_016_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_020_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_024_23",
+      "set_in": [
+        "lvcmos33",
+        "lvcmos25",
+        "lvttl",
+        "lvcmos33_fast",
+        "lvcmos25_fast"
+      ]
+    },
+    {
+      "position": "00400027_024_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_028_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_032_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_036_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_040_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_044_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_048_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_050_14",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_050_15",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_050_16",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_053_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_057_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_061_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_065_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_069_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_073_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_077_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_081_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_085_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_089_23",
+      "set_in": [
+        "lvcmos33",
+        "lvcmos25",
+        "lvttl",
+        "lvcmos33_fast",
+        "lvcmos25_fast"
+      ]
+    },
+    {
+      "position": "00400027_089_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_093_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "00400027_097_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_003_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_007_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_011_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_015_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_019_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_023_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_027_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_031_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_035_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_039_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_043_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_047_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_050_15",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_052_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_056_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_060_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_064_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_068_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_072_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_076_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_080_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_084_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_088_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_092_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_096_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a6_100_00",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_000_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_004_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_008_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_012_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_016_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_020_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_024_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_028_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_032_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_036_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_040_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_044_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_048_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_050_14",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_050_15",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_050_16",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_053_23",
+      "set_in": [
+        "lvcmos33",
+        "lvcmos25",
+        "lvttl",
+        "lvcmos33_fast",
+        "lvcmos25_fast"
+      ]
+    },
+    {
+      "position": "004015a7_053_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_057_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_061_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_065_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_069_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_073_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_077_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_081_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_085_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_089_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_093_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    },
+    {
+      "position": "004015a7_097_31",
+      "set_in": [
+        "lvcmos18",
+        "lvcmos15",
+        "lvcmos12",
+        "lvcmos18_fast"
+      ]
+    }
+  ],
+  "positions": 120,
+  "route_counts": {
+    "fully routed nets": 10,
+    "nets with fixed routing": 10,
+    "nets with routing errors": 0,
+    "routable nets": 10
+  },
+  "same_decoded_frames_as_lvcmos33": [
+    "lvttl"
+  ],
+  "scope": "Six single-ended I/O standards on fixed package pins, at drive strength 4",
+  "settings": {
+    "lvcmos12": [
+      "LVCMOS12",
+      "SLOW"
+    ],
+    "lvcmos15": [
+      "LVCMOS15",
+      "SLOW"
+    ],
+    "lvcmos18": [
+      "LVCMOS18",
+      "SLOW"
+    ],
+    "lvcmos18_fast": [
+      "LVCMOS18",
+      "FAST"
+    ],
+    "lvcmos25": [
+      "LVCMOS25",
+      "SLOW"
+    ],
+    "lvcmos25_fast": [
+      "LVCMOS25",
+      "FAST"
+    ],
+    "lvcmos33": [
+      "LVCMOS33",
+      "SLOW"
+    ],
+    "lvcmos33_fast": [
+      "LVCMOS33",
+      "FAST"
+    ],
+    "lvttl": [
+      "LVTTL",
+      "SLOW"
+    ]
+  },
+  "settings_sha256": "4d1639aa075761e3453ca0f68c32d3414b88e4840d2db48e3c14775e1df0950f",
+  "status": "controlled-io-verified",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

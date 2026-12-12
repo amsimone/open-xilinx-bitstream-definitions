@@ -1,0 +1,157 @@
+{
+  "scope": "Capture AFF at this site, independently controlled initialization, reset and clock settings",
+  "experiment": {
+    "vivado": "2026.2",
+    "vivado_build": "6713330",
+    "part": "xc7a35tcpg236-1",
+    "site": "SLICE_X0Y2",
+    "bel": "SLICEL.AFF",
+    "baseline": "FDRE INIT=0 inverted_clock=0",
+    "init1": "FDRE INIT=1 inverted_clock=0",
+    "set_low": "FDSE INIT=0 inverted_clock=0",
+    "async": "FDCE INIT=0 inverted_clock=0",
+    "inverted": "FDRE INIT=0 inverted_clock=1"
+  },
+  "prediction": {
+    "coordinates": {
+      "zini": "0040011f_004_03",
+      "zrst": "0040011e_004_12",
+      "ffsync": "00400100_005_16",
+      "invert": "00400101_005_19"
+    },
+    "cases": {
+      "baseline": {
+        "zini": 1,
+        "zrst": 1,
+        "ffsync": 1,
+        "invert": 0
+      },
+      "init1": {
+        "zini": 0,
+        "zrst": 1,
+        "ffsync": 1,
+        "invert": 0
+      },
+      "set_low": {
+        "zini": 1,
+        "zrst": 0,
+        "ffsync": 1,
+        "invert": 0
+      },
+      "async": {
+        "zini": 1,
+        "zrst": 1,
+        "ffsync": 0,
+        "invert": 0
+      },
+      "inverted": {
+        "zini": 1,
+        "zrst": 1,
+        "ffsync": 1,
+        "invert": 1
+      }
+    }
+  },
+  "prediction_sha256": "081c7bc319310ff94fbcb07b4918c1bf437b979a8dfe584bedaeb0484ccaefba",
+  "driver_sha256": "5a31866a178e2ad495d3451eba16de8e63d1e3e654cd3e15b1b04f4a76de1c17",
+  "checkpoint_sha256": "8bae8dfa58fe36dcb8021c8799dd668a179155a06f4d2269518a5b8539f292fb",
+  "vivado_elapsed_seconds": 197,
+  "results": {
+    "baseline": {
+      "expected": {
+        "zini": 1,
+        "zrst": 1,
+        "ffsync": 1,
+        "invert": 0
+      },
+      "observed": {
+        "zini": 1,
+        "zrst": 1,
+        "ffsync": 1,
+        "invert": 0
+      },
+      "matched": true,
+      "bitstream_sha256": "c47b59c9850b9ec984c6ca13bbfdad5f168a213096f7a9fbe0bc44ca7e167819"
+    },
+    "init1": {
+      "expected": {
+        "zini": 0,
+        "zrst": 1,
+        "ffsync": 1,
+        "invert": 0
+      },
+      "observed": {
+        "zini": 0,
+        "zrst": 1,
+        "ffsync": 1,
+        "invert": 0
+      },
+      "matched": true,
+      "bitstream_sha256": "90fe68da085a8d60b7594af8397e5bd75b6c44506b16441aeca17775ad4a2e85"
+    },
+    "set_low": {
+      "expected": {
+        "zini": 1,
+        "zrst": 0,
+        "ffsync": 1,
+        "invert": 0
+      },
+      "observed": {
+        "zini": 1,
+        "zrst": 0,
+        "ffsync": 1,
+        "invert": 0
+      },
+      "matched": true,
+      "bitstream_sha256": "4dbf51879f50aa5d6551867909068c81cc212165ff362c156ce8330037e6946a"
+    },
+    "async": {
+      "expected": {
+        "zini": 1,
+        "zrst": 1,
+        "ffsync": 0,
+        "invert": 0
+      },
+      "observed": {
+        "zini": 1,
+        "zrst": 1,
+        "ffsync": 0,
+        "invert": 0
+      },
+      "matched": true,
+      "bitstream_sha256": "f952ef78a9fca328b189fdd2d81164b415c63649271507bb31e51baa5ad80b4a"
+    },
+    "inverted": {
+      "expected": {
+        "zini": 1,
+        "zrst": 1,
+        "ffsync": 1,
+        "invert": 1
+      },
+      "observed": {
+        "zini": 1,
+        "zrst": 1,
+        "ffsync": 1,
+        "invert": 1
+      },
+      "matched": true,
+      "bitstream_sha256": "9e1e99e09fc4c9cbf08032492e83a1324fe1fe7bd48dd4eb84dead3d8f316c6e"
+    },
+    "open": {
+      "expected": {
+        "zini": 1,
+        "zrst": 1,
+        "ffsync": 1,
+        "invert": 0
+      },
+      "observed": {
+        "zini": 1,
+        "zrst": 1,
+        "ffsync": 1,
+        "invert": 0
+      },
+      "matched": true,
+      "bitstream_sha256": "973b26c2d05fd090f1dfdd9a5126e5dca2c05c557d93ddb936f3239560e91004"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "bitstreams_sha256": {
+    "baseline": "ddf8971f6c49f6d3c42e089498261f14f8b0cb2d573b028bf31fde8f37ee1f22",
+    "drive16": "97d816ad05b37ff364b8ba813dbfe6d98c29f6460ddab98a9747929eb0e8bad0",
+    "drive4": "a5e0b16b15e7bbca5cb1c25e00fa6928628f05b53c30ec4be227dbf80480c7d3",
+    "drive8": "98352db80a8e8ddde21a5ee59c6871020f25c2a8a7824a38d41d2cffee71ecf3",
+    "fast": "4208bf4a6d3fcaa898e0cea6236a617b5b4ab37da51f5aa791abe3ff35d3f4ce",
+    "held_out": "78a3dd559ab011dde5d9a8e656147cf7493f0370ffaafa30a1a75a2cbd7ab2d1",
+    "pulldown": "5a646cbc39fe2e57ac90d32abdb0bac8853775fc2014ce7b568a0ac09b4470df",
+    "pullup": "73d900eb0a8fc2b24b8344e908741b2790e8346fa745882644330e4c6c5c1ac5"
+  },
+  "changed_positions": [
+    {
+      "baseline": 1,
+      "changes_in": [
+        "drive8",
+        "held_out"
+      ],
+      "position": "00400026_006_00"
+    },
+    {
+      "baseline": 1,
+      "changes_in": [
+        "drive16"
+      ],
+      "position": "00400026_006_02"
+    },
+    {
+      "baseline": 0,
+      "changes_in": [
+        "drive8",
+        "held_out"
+      ],
+      "position": "00400026_006_08"
+    },
+    {
+      "baseline": 0,
+      "changes_in": [
+        "drive16"
+      ],
+      "position": "00400026_006_10"
+    },
+    {
+      "baseline": 1,
+      "changes_in": [
+        "fast",
+        "held_out"
+      ],
+      "position": "00400026_006_18"
+    },
+    {
+      "baseline": 1,
+      "changes_in": [
+        "fast",
+        "held_out"
+      ],
+      "position": "00400026_006_22"
+    },
+    {
+      "baseline": 0,
+      "changes_in": [
+        "pullup",
+        "held_out"
+      ],
+      "position": "00400026_023_02"
+    },
+    {
+      "baseline": 1,
+      "changes_in": [
+        "drive4",
+        "drive16"
+      ],
+      "position": "00400027_006_01"
+    },
+    {
+      "baseline": 0,
+      "changes_in": [
+        "drive4",
+        "drive16"
+      ],
+      "position": "00400027_006_09"
+    },
+    {
+      "baseline": 1,
+      "changes_in": [
+        "fast",
+        "held_out"
+      ],
+      "position": "00400027_006_17"
+    },
+    {
+      "baseline": 1,
+      "changes_in": [
+        "fast",
+        "held_out"
+      ],
+      "position": "00400027_006_21"
+    },
+    {
+      "baseline": 1,
+      "changes_in": [
+        "pulldown"
+      ],
+      "position": "00400027_023_01"
+    }
+  ],
+  "checkpoint_sha256": "da153a554fc4a75fb3b1e1f9e382c77350db9f07117c5bf6c3b7c2f9f33e81c9",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00400026",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "23": "00000004",
+        "6": "00440505"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400027",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "23": "00000002",
+        "6": "00220202"
+      }
+    }
+  ],
+  "driver_sha256": "e93a5f5d1723a890d67fc9b5b2179502a5e53c0800fff42a471985dab2c3e4d5",
+  "essential_unmapped_sha256": "1cdadfa43b2d06988da80ff1b7fed0a36857fb562ee27c842d7a01ae5661202f",
+  "formerly_unattributed_essential_positions_tested": 0,
+  "held_out_result": "exact-decoded-frame-data-match",
+  "part": "xc7a35tcpg236-1",
+  "route_counts": {
+    "fully routed nets": 10,
+    "nets with fixed routing": 10,
+    "nets with routing errors": 0,
+    "routable nets": 10
+  },
+  "scope": "LVCMOS33 drive and slew at U16, and pull control at V17, with routes fixed",
+  "settings": {
+    "baseline": [
+      "12",
+      "SLOW",
+      "NONE"
+    ],
+    "drive16": [
+      "16",
+      "SLOW",
+      "NONE"
+    ],
+    "drive4": [
+      "4",
+      "SLOW",
+      "NONE"
+    ],
+    "drive8": [
+      "8",
+      "SLOW",
+      "NONE"
+    ],
+    "fast": [
+      "12",
+      "FAST",
+      "NONE"
+    ],
+    "held_out": [
+      "8",
+      "FAST",
+      "PULLUP"
+    ],
+    "pulldown": [
+      "12",
+      "SLOW",
+      "PULLDOWN"
+    ],
+    "pullup": [
+      "12",
+      "SLOW",
+      "PULLUP"
+    ]
+  },
+  "settings_sha256": "ea047b7bff9603dff8cf53e79d50c1eddc7ebedd5361b1584536a79efa7249d4",
+  "status": "controlled-io-verified",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

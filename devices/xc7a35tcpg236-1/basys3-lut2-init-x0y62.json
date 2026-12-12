@@ -1,0 +1,181 @@
+{
+  "part": "xc7a35tcpg236-1",
+  "site": "SLICE_X0Y62",
+  "bel": "SLICEL.A6LUT",
+  "feature": "LUT2.INIT",
+  "scope": "The routed Basys 3 LUT probe placement and input routing",
+  "status": "transfer-verified",
+  "vivado": {
+    "version": "2026.2",
+    "build": 6713330
+  },
+  "experiment": {
+    "driver": "vivado/lut_sweep.tcl",
+    "driver_sha256": "540e31c91d06fd9ba8a471592aeae8435a131f13007b6160910e2ae4e75fe368",
+    "routed_checkpoint_sha256": "fdde8b453469b6e33ed8946266604692fd29aaad287e4ed64f2f10db63c9d877",
+    "frame_address_reference": {
+      "tool": "Project X-Ray bitread",
+      "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d"
+    },
+    "init_values": {
+      "baseline": "4'h6",
+      "flip0": "4'h7",
+      "flip1": "4'h4",
+      "flip2": "4'h2",
+      "flip3": "4'hE",
+      "holdout": "4'hB"
+    },
+    "raw_sha256": {
+      "baseline": "b3395cfc59dd3d0825c9920b7e68471050716ce3502c845ce1c71fd38b22e754",
+      "flip0": "2711f73f2f042bda64f73860e2644bea5df5e55bda59cc75da7847483ed5f9e2",
+      "flip1": "f91fc042cfd51b459e37b020ca9789ce87f7c3d0824dae740108cac1af5299bb",
+      "flip2": "949e0b14610e06fadc1065c2075d921a30f3703b9c4c18aec6cf12bba79979f4",
+      "flip3": "3e1fd8ac82e34f6c9d2d778a1bbf1a3d5c4c47ab9c51c03219c33cf72d55305f",
+      "holdout": "fda41950fa2726a840a178f331960e4939853564fe9c0421a0f3aa4cca4e4463",
+      "board-reference": "362d0e25906e517b828e54c1aff02f50e21689141e0de77c2ff694e95d8be502"
+    },
+    "holdout_matches_vivado_raw_byte_for_byte": true,
+    "relocated_checkpoint_sha256": "c985b76e36419dbb9cdba4e443cb4e4336e7bd941fa7001c5cc00794253d3efc",
+    "vivado_elapsed_seconds": 139
+  },
+  "entries": [
+    {
+      "init_bit": 0,
+      "configuration_bits": 16,
+      "set_when_init_bit_is": 1,
+      "words": [
+        {
+          "frame": "0x00000120",
+          "word": 24,
+          "mask": "0x0000cc00"
+        },
+        {
+          "frame": "0x00000121",
+          "word": 24,
+          "mask": "0x0000cc00"
+        },
+        {
+          "frame": "0x00000122",
+          "word": 24,
+          "mask": "0x0000cc00"
+        },
+        {
+          "frame": "0x00000123",
+          "word": 24,
+          "mask": "0x0000cc00"
+        }
+      ]
+    },
+    {
+      "init_bit": 1,
+      "configuration_bits": 16,
+      "set_when_init_bit_is": 1,
+      "words": [
+        {
+          "frame": "0x00000120",
+          "word": 24,
+          "mask": "0x00003300"
+        },
+        {
+          "frame": "0x00000121",
+          "word": 24,
+          "mask": "0x00003300"
+        },
+        {
+          "frame": "0x00000122",
+          "word": 24,
+          "mask": "0x00003300"
+        },
+        {
+          "frame": "0x00000123",
+          "word": 24,
+          "mask": "0x00003300"
+        }
+      ]
+    },
+    {
+      "init_bit": 2,
+      "configuration_bits": 16,
+      "set_when_init_bit_is": 1,
+      "words": [
+        {
+          "frame": "0x00000120",
+          "word": 24,
+          "mask": "0x000000cc"
+        },
+        {
+          "frame": "0x00000121",
+          "word": 24,
+          "mask": "0x000000cc"
+        },
+        {
+          "frame": "0x00000122",
+          "word": 24,
+          "mask": "0x000000cc"
+        },
+        {
+          "frame": "0x00000123",
+          "word": 24,
+          "mask": "0x000000cc"
+        }
+      ]
+    },
+    {
+      "init_bit": 3,
+      "configuration_bits": 16,
+      "set_when_init_bit_is": 1,
+      "words": [
+        {
+          "frame": "0x00000120",
+          "word": 24,
+          "mask": "0x00000033"
+        },
+        {
+          "frame": "0x00000121",
+          "word": 24,
+          "mask": "0x00000033"
+        },
+        {
+          "frame": "0x00000122",
+          "word": 24,
+          "mask": "0x00000033"
+        },
+        {
+          "frame": "0x00000123",
+          "word": 24,
+          "mask": "0x00000033"
+        }
+      ]
+    }
+  ],
+  "input_pin_map": [
+    "I0:A3",
+    "I1:A6"
+  ],
+  "transfer": {
+    "prediction_sha256": "041d857a059977e3d36ca5602964163d5d19b49f51ad46e893e6eefe15bc4c26",
+    "source_site": "SLICE_X0Y11",
+    "source_mapping_sha256": "52f20ddc8d94319f413f0f2045cc7cd6d20036bccea086a723fba2af35e07bd3",
+    "source_tile": "CLBLL_L_X2Y11",
+    "target_tile": "CLBLL_L_X2Y62",
+    "tile_type": "CLBLL_L",
+    "tilegrid_sha256": "84d4da13bc1bbe8da3f18ef4f514473de576c46e2d7e49ca89a58e9cab3cca3e",
+    "tile_configuration_window": {
+      "baseaddr": "0x00000100",
+      "frames": 36,
+      "offset": 24,
+      "words": 2
+    },
+    "coverage": {
+      "legal_init_values": 16,
+      "vivado_init_values_tested": 6,
+      "verified_truth_table_entries": 4,
+      "declared_truth_table_entries": 4,
+      "tile_configuration_positions": 2304,
+      "mapped_positions": 64,
+      "verified_overhead_positions": 0,
+      "observed_unexplained_positions": 0,
+      "unobserved_positions": 2240
+    }
+  }
+}

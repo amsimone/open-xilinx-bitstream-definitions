@@ -1,0 +1,86 @@
+{
+  "prediction": {
+    "site": "SLICE_X0Y2",
+    "feature": "CLBLL_L_X2Y2.SLICEL_X0.AFFMUX.O6",
+    "upstream_ledger_sha256": "be3004debea217af16eab490d70a11e67331d34bd532f48b35532b387793b196",
+    "local": {
+      "0040011e_004_00": 0,
+      "0040011e_004_01": 0,
+      "0040011e_004_02": 0,
+      "0040011e_004_03": 1
+    },
+    "bypass": {
+      "0040011e_004_00": 0,
+      "0040011e_004_01": 1,
+      "0040011e_004_02": 0,
+      "0040011e_004_03": 0
+    }
+  },
+  "scope": "A FF input-mux field for O6 and AX at this physical site",
+  "experiment": {
+    "vivado": "2026.2",
+    "vivado_build": "6713330",
+    "part": "xc7a35tcpg236-1",
+    "site": "SLICE_X0Y2",
+    "bel": "SLICEL.AFF",
+    "local_source": "lut_out",
+    "local_route": "{}",
+    "bypass_source": "switch0_IBUF",
+    "bypass_route": " { LIOB33_X0Y11/IOB_IBUF1 LIOI3_X0Y11/LIOI_I1 LIOI3_X0Y11/LIOI_ILOGIC1_D LIOI3_X0Y11/IOI_ILOGIC1_O LIOI3_X0Y11/IOI_LOGIC_OUTS18_0 IO_INT_INTERFACE_L_X0Y11/INT_INTERFACE_LOGIC_OUTS_L18 INT_L_X0Y11/SE6BEG0 INT_L_X2Y7/SS6BEG0 INT_L_X2Y1/NR1BEG0 INT_L_X2Y2/BYP_ALT1  { INT_L_X2Y2/BYP_L1 CLBLL_L_X2Y2/CLBLL_LL_AX }  INT_L_X2Y2/BYP_BOUNCE1 INT_L_X2Y2/GFAN1 INT_L_X2Y2/IMUX_L7 CLBLL_L_X2Y2/CLBLL_LL_A1 }  "
+  },
+  "driver_sha256": "8f393dd14161709dc323e8d1ccf5a0822b446ed301855432d0670bc3e468dfcb",
+  "input_checkpoint_sha256": "e7e16edcdf4f9c03e1e9f6bc596d4dcd3d779128c02705bb93d8e1c11cd3369c",
+  "prediction_sha256": "07bddea7cbea3b45ab822cc4efb9a65edcebce55720c5d385bea0e78efdeaa85",
+  "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "vivado_elapsed_seconds": 90,
+  "results": {
+    "local": {
+      "expected": {
+        "0040011e_004_00": 0,
+        "0040011e_004_01": 0,
+        "0040011e_004_02": 0,
+        "0040011e_004_03": 1
+      },
+      "observed": {
+        "0040011e_004_00": 0,
+        "0040011e_004_01": 0,
+        "0040011e_004_02": 0,
+        "0040011e_004_03": 1
+      },
+      "matched": true,
+      "bitstream_sha256": "55c9db6485c6a65ae247ee2ae2c82232d3cb12e2dee4f0f139723ed942a8fdd6"
+    },
+    "bypass": {
+      "expected": {
+        "0040011e_004_00": 0,
+        "0040011e_004_01": 1,
+        "0040011e_004_02": 0,
+        "0040011e_004_03": 0
+      },
+      "observed": {
+        "0040011e_004_00": 0,
+        "0040011e_004_01": 1,
+        "0040011e_004_02": 0,
+        "0040011e_004_03": 0
+      },
+      "matched": true,
+      "bitstream_sha256": "6665c740f5df8b96f4aecef02e985c720e1f7ebd1b87d34dccec54f1b9f3c376"
+    },
+    "open": {
+      "expected": {
+        "0040011e_004_00": 0,
+        "0040011e_004_01": 0,
+        "0040011e_004_02": 0,
+        "0040011e_004_03": 1
+      },
+      "observed": {
+        "0040011e_004_00": 0,
+        "0040011e_004_01": 0,
+        "0040011e_004_02": 0,
+        "0040011e_004_03": 1
+      },
+      "matched": true,
+      "bitstream_sha256": "973b26c2d05fd090f1dfdd9a5126e5dca2c05c557d93ddb936f3239560e91004"
+    }
+  }
+}

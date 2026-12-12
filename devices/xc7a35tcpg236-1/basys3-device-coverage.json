@@ -1,0 +1,355 @@
+{
+  "builds": [
+    {
+      "bitstream_sha256": "3d0b3e7af7f63a3ae8a33443bfa178b641ee7c06bbeba1e760ecf4b9ad9811fc",
+      "feature_ledger_sha256": "04d9f72aed534df73da73ffa46ac01fa2f7319f9039e8c9ea05c472177f57b11",
+      "frames_sha256": "3fca6ba096f6890799f33367887c972614fa7c25b15333c93235bbd2c1c0e8d0",
+      "seed": 1,
+      "top": "ram_probe"
+    },
+    {
+      "bitstream_sha256": "4891d6892aa179e16df97da81d504d4fc5a55eee9d1ff078e49b505c5791c26b",
+      "feature_ledger_sha256": "c23ae7a8f20e8ebabd3633a8b1ae199acfbf1351fa207c6d746b5ee288904145",
+      "frames_sha256": "e6351b7bbc4119517b7d297b63b2626af58d66bf1ac5576246eef1596552dd78",
+      "seed": 1,
+      "top": "dsp_probe"
+    },
+    {
+      "bitstream_sha256": "a5a7bf1c88877a3373c8e968fc37df3928579a909e4d4178ecd7eab2d1f5ee62",
+      "feature_ledger_sha256": "e10e1f1e0eddf2a4c54355473d89c16af517984b843618b3f8ff317cc9a13923",
+      "frames_sha256": "302337ead4630978db9f492239457c3a4304b7b479e719aadb2e25b6e1a9973a",
+      "seed": 1,
+      "top": "distributed_probe"
+    },
+    {
+      "bitstream_sha256": "973b26c2d05fd090f1dfdd9a5126e5dca2c05c557d93ddb936f3239560e91004",
+      "feature_ledger_sha256": "be3004debea217af16eab490d70a11e67331d34bd532f48b35532b387793b196",
+      "frames_sha256": "2316a1ae71ee6daf25eb0fbf88f1a8622924e2b4fef6134f84b7f0230c14b1fb",
+      "replay_feature_evidence_sha256": "24203722b20618c883016786e1b7fa50f0aff383f05b8d4c69da22d02a1b390a",
+      "seed": 1,
+      "top": "timing_probe"
+    },
+    {
+      "bitstream_sha256": "e213c5d3c896671b1c286c758995fa345fd640354e966151d997397e9b34d6ce",
+      "feature_ledger_sha256": "5e9a8da48696796c6f960cb236b58a323758f5058a2749357623b81636c5170e",
+      "frames_sha256": "eabe153417ecf3fa3f1333ac9057efee4d8e2ca1a1ee5720b6b64a41a4ab0f03",
+      "replay_feature_evidence_sha256": "7a532e1799a2d2b1b7fe848293d21e363f8f3f1c8a7cd276cad8021f1cdaef21",
+      "seed": 3,
+      "top": "top"
+    },
+    {
+      "bitstream_sha256": "b7c571b7abce785eb3d9e364dc371d71ff866e24a570c3118f6364c063329468",
+      "feature_ledger_sha256": "d5b83aa43b7d1a7e4421b9a523cf84feb84b0df2880dcf6bcbc10fbbb27c8a5b",
+      "frames_sha256": "a4e35312eb9067fa1e99c7ef117eecfe19cef72c88a1fe9788978ab757862a21",
+      "replay_feature_evidence_sha256": "120292957fe06543d67112c7e2f81a35ea8bbd3065c24b6165aa18e404b54e5f",
+      "seed": 19,
+      "top": "routing_probe"
+    },
+    {
+      "bitstream_sha256": "81c8fadf3f659b64063057dbd2dad041e8ed7623f7c1fb69c6aa7543cb4d4185",
+      "feature_ledger_sha256": "13df62f95b839a5fe6dbe083b40a6cac502561456fe3df3598e71f8cfd469767",
+      "frames_sha256": "4ee74bae3dbd46ec625815845c8483a915d106083021295331fecee1b2180819",
+      "replay_feature_evidence_sha256": "c03b2069dbbaa5fb22ca2a2ff5b10e6e7b35c4720d887d7085da4d6cfa823df0",
+      "seed": 7,
+      "top": "routing_probe"
+    }
+  ],
+  "by_block": {
+    "BLOCK_RAM": {
+      "controlled": 2764800,
+      "data_without_tile_window": 224256,
+      "essential_without_role": 0,
+      "frame_ecc": 13312,
+      "observed_set_without_xray": 0,
+      "open_assigned": 18413,
+      "open_set": 18413,
+      "positions": 3309568,
+      "positions_corroborated_or_controlled": 2764800,
+      "tile_window": 3072000,
+      "unattributed_data_positions": 531456,
+      "unexplained": 0,
+      "unobserved_data_positions": 531456,
+      "vivado_corroborated": 0,
+      "vivado_set": 18413,
+      "xray_candidate": 2764800
+    },
+    "CLB_IO_CLK": {
+      "controlled": 2160007,
+      "data_without_tile_window": 1547852,
+      "essential_without_role": 233,
+      "frame_ecc": 56992,
+      "observed_set_without_xray": 0,
+      "open_assigned": 45682,
+      "open_set": 39906,
+      "positions": 14169088,
+      "positions_corroborated_or_controlled": 2186126,
+      "tile_window": 12564244,
+      "unattributed_data_positions": 2254766,
+      "unexplained": 0,
+      "unobserved_data_positions": 11919162,
+      "vivado_corroborated": 39876,
+      "vivado_set": 39699,
+      "xray_candidate": 11857330
+    }
+  },
+  "controlled_records_sha256": {
+    "basys3-aff-modes-x0y2.json": "870dc0c5cfb72d31cc7ccb88ed4c70111e6491ef37f5138221bc34fe37e58dfa",
+    "basys3-affmux-x0y2.json": "14d5f735d3b497196318335dcfb8c271cbc969ce3a9980ecb1c95b8640b3ae82",
+    "basys3-directed-route-int-l-x2y2-imux-l11.json": "827100a8f91aab8cab59b65d5e75b55c384052e4075e3ac4883b5284b829800e",
+    "basys3-directed-route-int-l-x2y2-imux-l7.json": "3c8db16df8c81f3ed95c1fb985137dd01df7995804b4f29452de7b7035338052",
+    "basys3-dsp-registers-x0y8.json": "7a4161c0f563932ce7cccf01b324c65982a027e8d6322e08e52a330a3a8ef22c",
+    "basys3-ff-init-bank-model.json": "6c423465832cbb6a2b33ea2789164254857556e7fdb98b40302971bb6a65c328",
+    "basys3-ff-init-transfer-batch01.json": "580c5d2e8b0b6b7f62d28529c7a68c1a972435414dbef4e6b17b5894db5faf36",
+    "basys3-ff-init-transfer-batch02.json": "f5e9e897642af03b03ced01c570373eb66f50cb978413fb835303e7784022c9b",
+    "basys3-ff-init-transfer-batch03.json": "c5ea65612b3cdf22ce8f76ec5a703a2dec40b0f4ecc1b9e3d0d7bc95d6854495",
+    "basys3-ff-init-transfer-batch04.json": "acc05ca0aef9cc06cd8aa2b8e9468453a79d763324fd332ea844d72c4594f0c9",
+    "basys3-idelay-iddr-v17.json": "325e72971c690f6902ae78dccf36167a553c056ec4b94b5cf58392fff978ba6a",
+    "basys3-io-controls-U16-V17.json": "19c092889beac860a0044ae958330c1f6dfd5060c5a4205464ce6e3b52bd9b7d",
+    "basys3-io-standards-timing-probe.json": "861be5d0c3e03d94e245454f16e10e383635b191e61aa1b9c3839b8ea8848503",
+    "basys3-lut2-init-x0y2.json": "451653ceef686f18a7d7dce1014c6983676a09d4fc1c955cd0a39831a16d1b8d",
+    "basys3-lut2-init-x0y62.json": "7f9f31ec657a4bfb807008e930bbd42582f64e6c18c3d03b680d5a19e04129bc",
+    "basys3-lut2-init.json": "52f20ddc8d94319f413f0f2045cc7cd6d20036bccea086a723fba2af35e07bd3",
+    "basys3-lut6-init-model.json": "8d26120a8d0967be456230c76e51e417518a12c4e580d7c996bdf500d4e53eb8",
+    "basys3-lut6-init-transfer-batch01.json": "eb7bbc2834d696c97e82ad9ebee1918bf3a84bf7f0e7a8989a00766a42f946a9",
+    "basys3-lut6-init-transfer-batch02.json": "efec8f338797b8d3cbba60fd25e4d41e5417042e83fc66ca6fc998280290d716",
+    "basys3-lut6-init-transfer-batch03.json": "36b2f4d9af062aa27669e2256d08130f29390afd26e2a760da24384d4e23b9af",
+    "basys3-lut6-init-transfer-batch04.json": "4fdc7ea033f1c62e76165df2accc21bd7a4584a5af0f3e62edfe25125d493d7e",
+    "basys3-lut6-init-transfer-batch05.json": "f723b3a1b3e8ec1cf601d32371ac73cac5d87ca436147def113723624ef5f400",
+    "basys3-lut6-init-transfer-batch06.json": "22faf7e0d60d88f672660be0d6c7c3a4d3b65bacd35e2fa2d87e6421b2753180",
+    "basys3-ram-init-transfer-batch1.json": "6ff56f84af9dffe3831bdd7e055f9f6a7715f6f0adad0131217eee629ab16f10",
+    "basys3-ram-init-transfer-batch2.json": "51939d24825cbd85da8ce65a247ae2dfd831e1dbfecd80b1d5fd96603a17da8f",
+    "basys3-ram-init-x0y5.json": "ef7e70b5b8904ba0f4ff8512f74e5897b6be90c98eeb1e8315fac11d56fb2a08"
+  },
+  "essential_audit_reports_sha256": {
+    "7f046cd9110b59aeeb014597b36b7c11df236fc312334c55f3c29069007cdaf3": "1803a51443c566ea3f321d6708ace6a90e3cca14e17f23c3e600d423529e5caf",
+    "e839788e26853eecd168eedd10fd9fd92b2e0e0fbb79f11a55d587143068a075": "f9f5ce2702626992e30b3be1112165f7a29f593c66f35c56795167598cac6453"
+  },
+  "field_comparisons_sha256": {
+    "basys3-srl-reference-x2y17.json": "15ec4fe5f7079320de21bc965e139da12543f6b16279526c3ac15b022b348b4c"
+  },
+  "frames": 5408,
+  "idcode": "0362d093",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": {
+    "controlled": 4924807,
+    "data_without_tile_window": 1772108,
+    "essential_without_role": 233,
+    "frame_ecc": 70304,
+    "observed_set_without_xray": 0,
+    "open_assigned": 64095,
+    "open_set": 58319,
+    "positions": 17478656,
+    "positions_corroborated_or_controlled": 4950926,
+    "tile_window": 15636244,
+    "unattributed_data_positions": 2786222,
+    "unexplained": 0,
+    "unobserved_data_positions": 12450618,
+    "vivado_corroborated": 39876,
+    "vivado_set": 58112,
+    "xray_candidate": 14622130
+  },
+  "prjxray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
+  "scope": "Addressable configuration frame positions for the Basys 3 part",
+  "tilegrid_sha256": "84d4da13bc1bbe8da3f18ef4f514473de576c46e2d7e49ca89a58e9cab3cca3e",
+  "tiles": 18055,
+  "tiles_with_configuration_windows": 10373,
+  "vivado_device_view": {
+    "metadata_sha256": "8f8f3301b7459a645d65ca6c978c5a050eac400b47e48e3d8d4f77ab0c660f77",
+    "names_only_in_vivado": 0,
+    "names_only_in_xray": 0,
+    "scope": "Vivado-visible sites and PROHIBIT values. Placement and routing tests establish legal use.",
+    "site_table_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d",
+    "type_differences_for_shared_names": 4,
+    "visible_sites": 15509,
+    "visible_types": {
+      "BSCAN": {
+        "reported": 4,
+        "reported_prohibited": 0
+      },
+      "BUFGCTRL": {
+        "reported": 32,
+        "reported_prohibited": 0
+      },
+      "BUFHCE": {
+        "reported": 72,
+        "reported_prohibited": 0
+      },
+      "BUFIO": {
+        "reported": 20,
+        "reported_prohibited": 0
+      },
+      "BUFMRCE": {
+        "reported": 10,
+        "reported_prohibited": 0
+      },
+      "BUFR": {
+        "reported": 20,
+        "reported_prohibited": 0
+      },
+      "CAPTURE": {
+        "reported": 1,
+        "reported_prohibited": 0
+      },
+      "DCIRESET": {
+        "reported": 1,
+        "reported_prohibited": 0
+      },
+      "DNA_PORT": {
+        "reported": 1,
+        "reported_prohibited": 0
+      },
+      "DSP48E1": {
+        "reported": 120,
+        "reported_prohibited": 0
+      },
+      "EFUSE_USR": {
+        "reported": 1,
+        "reported_prohibited": 0
+      },
+      "FIFO18E1": {
+        "reported": 75,
+        "reported_prohibited": 0
+      },
+      "FRAME_ECC": {
+        "reported": 1,
+        "reported_prohibited": 0
+      },
+      "GTPE2_CHANNEL": {
+        "reported": 4,
+        "reported_prohibited": 0
+      },
+      "GTPE2_COMMON": {
+        "reported": 1,
+        "reported_prohibited": 0
+      },
+      "IBUFDS_GTE2": {
+        "reported": 2,
+        "reported_prohibited": 0
+      },
+      "ICAP": {
+        "reported": 2,
+        "reported_prohibited": 0
+      },
+      "IDELAYCTRL": {
+        "reported": 5,
+        "reported_prohibited": 0
+      },
+      "IDELAYE2": {
+        "reported": 250,
+        "reported_prohibited": 0
+      },
+      "ILOGICE3": {
+        "reported": 250,
+        "reported_prohibited": 0
+      },
+      "IN_FIFO": {
+        "reported": 20,
+        "reported_prohibited": 0
+      },
+      "IOB33": {
+        "reported": 14,
+        "reported_prohibited": 0
+      },
+      "IOB33M": {
+        "reported": 118,
+        "reported_prohibited": 0
+      },
+      "IOB33S": {
+        "reported": 118,
+        "reported_prohibited": 0
+      },
+      "IPAD": {
+        "reported": 14,
+        "reported_prohibited": 0
+      },
+      "MMCME2_ADV": {
+        "reported": 5,
+        "reported_prohibited": 0
+      },
+      "OLOGICE3": {
+        "reported": 250,
+        "reported_prohibited": 0
+      },
+      "OPAD": {
+        "reported": 8,
+        "reported_prohibited": 0
+      },
+      "OUT_FIFO": {
+        "reported": 20,
+        "reported_prohibited": 0
+      },
+      "PCIE_2_1": {
+        "reported": 1,
+        "reported_prohibited": 0
+      },
+      "PHASER_IN_PHY": {
+        "reported": 20,
+        "reported_prohibited": 0
+      },
+      "PHASER_OUT_PHY": {
+        "reported": 20,
+        "reported_prohibited": 0
+      },
+      "PHASER_REF": {
+        "reported": 5,
+        "reported_prohibited": 0
+      },
+      "PHY_CONTROL": {
+        "reported": 5,
+        "reported_prohibited": 0
+      },
+      "PLLE2_ADV": {
+        "reported": 5,
+        "reported_prohibited": 0
+      },
+      "PMV2": {
+        "reported": 1,
+        "reported_prohibited": 0
+      },
+      "RAMB18E1": {
+        "reported": 75,
+        "reported_prohibited": 0
+      },
+      "RAMBFIFO36E1": {
+        "reported": 75,
+        "reported_prohibited": 0
+      },
+      "SLICEL": {
+        "reported": 5750,
+        "reported_prohibited": 0
+      },
+      "SLICEM": {
+        "reported": 2400,
+        "reported_prohibited": 0
+      },
+      "STARTUP": {
+        "reported": 1,
+        "reported_prohibited": 0
+      },
+      "TIEOFF": {
+        "reported": 5710,
+        "reported_prohibited": 0
+      },
+      "USR_ACCESS": {
+        "reported": 1,
+        "reported_prohibited": 0
+      },
+      "XADC": {
+        "reported": 1,
+        "reported_prohibited": 0
+      }
+    }
+  },
+  "vivado_reference_bitstreams": {
+    "040ef0c98da5d4a3e8c10743a9abed6ba2c7a9fa9df5f5f61e22168260aba0a9": 21647,
+    "0569a17d61e117e44e3407a4cfea5089988c365df2dbc3d455ec6ed120561836": 1764,
+    "0a7dc30bf9038b13d4e04c6d6f887fad652e49f8f3cd446ac30fd5e3b1fecc1e": 20734,
+    "6406d7e670659f4b1b7e708c35471926978b9e9811779c037611e25fbad46809": 21785,
+    "9047d0b167c4283c9a65a8f6e5e3c2af3b587777ec3b8e123c1b911b2fa9408d": 853,
+    "b1cb055870c9fa598e286dd521318aa4de8cedd8867bb9495ad06d587358ef26": 1417,
+    "e01f1991ec2e9020eb71987d606637a6c03e55f6a932bf79f6c43588c5b5155d": 203
+  },
+  "xray_feature_instances_with_dedicated_bits": 26305482,
+  "xray_template_entries_outside_tile_windows": 2286
+}

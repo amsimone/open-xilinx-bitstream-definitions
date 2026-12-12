@@ -1,0 +1,244 @@
+{
+  "bitstreams_sha256": {
+    "baseline": "e2f87e6f1887ceb4e423b82ab9755cb2b10b22b525b16a2f5ec07e2aa5ca247c",
+    "fast_delay": "cf37ebff3049e69420f2a7e46fbf59dc648969be2803b4f7a16db4dac7ee68b9",
+    "held_out": "966682b21afdbce67e4e4d5c8971335359b06f559b9e9e77eb1df0a29c12a920",
+    "invert_delay": "0b4c628cc1be1e6c12b472094be3acdcd4dcc35e471e9d8b1b99c737d05a1419",
+    "opposite": "aed5e8a12529d9a243e87b8d7a36fcb94af1469cdaedccddc2b62fe8cbb2d189",
+    "pipelined": "6ca853630b1a4da3bad2b8ab45c713131b6764a89dc9c534cbbb195c60bec2d3",
+    "tap1": "ae506b6c5c3f524f410e0bf5e0cb03ddc7bf68d65d474b80420bd7d974f81775",
+    "tap16": "fd7a7873313197828913cec1aa5364724520fd8714f1d8596d67ae068be80781",
+    "tap2": "4568e59e1ebefa9b14500ab8e46e5b20acc53638fc684c06231bfdbff458dd56",
+    "tap4": "fabdcf887e041cbb59e8b238885c376dafe341386ddef0428c22298fb0f11e2a",
+    "tap8": "7b859d4a189aeb5d3811e9284b75c1542ae6c9c72d58553f8fa9f2f130690226"
+  },
+  "capture_site": "ILOGIC_X0Y11",
+  "changes_by_setting": {
+    "fast_delay": {
+      "00400021_022_18": 1
+    },
+    "held_out": {
+      "0040001a_022_29": 1,
+      "0040001b_022_28": 0,
+      "0040001c_023_02": 0,
+      "0040001c_023_10": 0,
+      "0040001d_023_01": 0,
+      "0040001d_023_09": 0,
+      "00400021_022_18": 1,
+      "00400023_022_05": 1,
+      "00400023_022_07": 0,
+      "00400023_022_17": 1,
+      "00400023_022_19": 0,
+      "00400023_022_31": 1,
+      "00400023_023_01": 0
+    },
+    "invert_delay": {
+      "00400020_023_23": 1
+    },
+    "opposite": {
+      "0040001a_022_29": 1,
+      "0040001b_022_28": 0,
+      "0040001c_023_02": 0,
+      "0040001c_023_10": 0,
+      "0040001d_023_01": 0,
+      "0040001d_023_09": 0
+    },
+    "pipelined": {
+      "0040001b_022_28": 0
+    },
+    "tap1": {
+      "00400023_022_05": 1,
+      "00400023_022_07": 0
+    },
+    "tap16": {
+      "00400023_022_31": 1,
+      "00400023_023_01": 0
+    },
+    "tap2": {
+      "00400023_022_11": 1,
+      "00400023_022_13": 0
+    },
+    "tap4": {
+      "00400023_022_17": 1,
+      "00400023_022_19": 0
+    },
+    "tap8": {
+      "00400023_022_25": 1,
+      "00400023_022_27": 0
+    }
+  },
+  "checkpoint_sha256": "85e4e1cfb1bfbce2937f14f36e22bbad949f08e11c0957003a66e9c50d71a172",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040001a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "22": "20000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040001b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "22": "10000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040001c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "23": "00000404"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040001d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "23": "00000202"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400020",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "23": "00800000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400021",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "22": "00040000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400023",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "22": "8a0a28a0",
+        "23": "00000002"
+      }
+    }
+  ],
+  "delay_site": "IDELAY_X0Y11",
+  "driver_sha256": "3ec68ba18e4ce906ca65245c1ea1fddb3be06369794252021de5207ddf4086b9",
+  "essential_unmapped_sha256": "1cdadfa43b2d06988da80ff1b7fed0a36857fb562ee27c842d7a01ae5661202f",
+  "formerly_unattributed_essential_positions": [],
+  "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "held_out_components": [
+    "tap1",
+    "tap4",
+    "tap16",
+    "fast_delay",
+    "opposite"
+  ],
+  "held_out_result": "exact-decoded-frame-data-match",
+  "part": "xc7a35tcpg236-1",
+  "positions": 18,
+  "route_counts": {
+    "fully routed nets": 17,
+    "nets with routing errors": 0,
+    "routable nets": 17
+  },
+  "scope": "Input delay and DDR capture controls at the fixed Basys 3 V17 site",
+  "settings": {
+    "baseline": [
+      0,
+      "FALSE",
+      "0",
+      "SAME_EDGE"
+    ],
+    "fast_delay": [
+      0,
+      "TRUE",
+      "0",
+      "SAME_EDGE"
+    ],
+    "held_out": [
+      21,
+      "TRUE",
+      "0",
+      "OPPOSITE_EDGE"
+    ],
+    "invert_delay": [
+      0,
+      "FALSE",
+      "1",
+      "SAME_EDGE"
+    ],
+    "opposite": [
+      0,
+      "FALSE",
+      "0",
+      "OPPOSITE_EDGE"
+    ],
+    "pipelined": [
+      0,
+      "FALSE",
+      "0",
+      "SAME_EDGE_PIPELINED"
+    ],
+    "tap1": [
+      1,
+      "FALSE",
+      "0",
+      "SAME_EDGE"
+    ],
+    "tap16": [
+      16,
+      "FALSE",
+      "0",
+      "SAME_EDGE"
+    ],
+    "tap2": [
+      2,
+      "FALSE",
+      "0",
+      "SAME_EDGE"
+    ],
+    "tap4": [
+      4,
+      "FALSE",
+      "0",
+      "SAME_EDGE"
+    ],
+    "tap8": [
+      8,
+      "FALSE",
+      "0",
+      "SAME_EDGE"
+    ]
+  },
+  "settings_sha256": "db760c6ad7f0d474568cec24cdd4c83c79bb393a7f79e89cf1dbcb56af124aee",
+  "status": "controlled-io-verified",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

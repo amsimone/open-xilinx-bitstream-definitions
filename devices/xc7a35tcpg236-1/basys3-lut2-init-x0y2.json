@@ -1,0 +1,94 @@
+{
+  "part": "xc7a35tcpg236-1",
+  "site": "SLICE_X0Y2",
+  "bel": "SLICEL.A6LUT",
+  "feature": "LUT2.INIT",
+  "scope": "The routed Basys 3 LUT probe placement and input routing",
+  "status": "held-out-verified",
+  "vivado": {
+    "version": "2026.2",
+    "build": 6713330
+  },
+  "experiment": {
+    "driver": "vivado/lut_sweep.tcl",
+    "driver_sha256": "ed931ac827b283ad283b29b0c46da5d2f16b2d0048ebfaa755892f5a1722eee0",
+    "routed_checkpoint_sha256": "fdde8b453469b6e33ed8946266604692fd29aaad287e4ed64f2f10db63c9d877",
+    "frame_address_reference": {
+      "tool": "Project X-Ray bitread",
+      "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d"
+    },
+    "init_values": {
+      "baseline": "4'h6",
+      "flip0": "4'h7",
+      "flip1": "4'h4",
+      "flip2": "4'h2",
+      "flip3": "4'hE",
+      "holdout": "4'hB"
+    },
+    "raw_sha256": {
+      "baseline": "87cc54683f7d6a8931d6424ccb7c1d4c50f10a6dc6c409d63a41d030fb4fce7c",
+      "flip0": "30b1c8c05e5384522aa37e88cc74651d8068f73d701993062375686d301bf0fd",
+      "flip1": "aa319e467a0976b73032b05c94c9ccc5b31ee21c80c7d2a68ecf5440c733fdff",
+      "flip2": "2ec08800f09f5ec147049a71d914c01e57352ec3cb84b6553c89121ed3cc041a",
+      "flip3": "5fec5d81f73121b4c965b7d0afaed0733a51ea25f6af504a80ede0ccadaa5030",
+      "holdout": "71d14d153314194e35351951f60fb22b33bb4db66f7e1e80cf3d1418e4251317",
+      "board-reference": "2ff043a62e16db9230160e839813e938bb849dbd113f8fe2cbbfa4bbdc4a8fc4"
+    },
+    "holdout_matches_vivado_raw_byte_for_byte": true,
+    "relocated_checkpoint_sha256": "e7e16edcdf4f9c03e1e9f6bc596d4dcd3d779128c02705bb93d8e1c11cd3369c"
+  },
+  "entries": [
+    {
+      "init_bit": 0,
+      "configuration_bits": 16,
+      "set_when_init_bit_is": 1,
+      "words": [
+        {
+          "frame": "0x00400120",
+          "word": 4,
+          "mask": "0x0000ffff"
+        }
+      ]
+    },
+    {
+      "init_bit": 1,
+      "configuration_bits": 16,
+      "set_when_init_bit_is": 1,
+      "words": [
+        {
+          "frame": "0x00400121",
+          "word": 4,
+          "mask": "0x0000ffff"
+        }
+      ]
+    },
+    {
+      "init_bit": 2,
+      "configuration_bits": 16,
+      "set_when_init_bit_is": 1,
+      "words": [
+        {
+          "frame": "0x00400123",
+          "word": 4,
+          "mask": "0x0000ffff"
+        }
+      ]
+    },
+    {
+      "init_bit": 3,
+      "configuration_bits": 16,
+      "set_when_init_bit_is": 1,
+      "words": [
+        {
+          "frame": "0x00400122",
+          "word": 4,
+          "mask": "0x0000ffff"
+        }
+      ]
+    }
+  ],
+  "input_pin_map": [
+    "I0:A1",
+    "I1:A4"
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "bitstreams_sha256": {
+    "held_out": "4e727f4744c075fa8dc9a8e44f51553466c8393b613f1da8b47fd04ae5ebcf25",
+    "plane_00": "a66a95515d462aad9d6314cd2f2bb38c304e74bec5f1ed25b9248af12f87af05",
+    "plane_01": "f0796c05a059a207e67842562ab2773b0b91af5583b82ef431475ee173994560",
+    "plane_02": "c05341bf62a7f07f6d33caedf9931e6ae9308683772c638a4ff2a416efc8d3f9",
+    "plane_03": "8fc7ed7385ff045473b9850381ddec04e8aa89e7a2e9ac3bc70648620cea5961",
+    "plane_04": "b3b79e6edd62b22c0ffda52da1e691a11019cc34aafdd96d89849a5491257e51",
+    "plane_05": "b92a72417a2990743efd5d952c96ffd22b7a6cb8b9ca8005f125a19dbe556612",
+    "plane_06": "ef63250a07dc1c9c40a462000fe12abc2555d48249b256851131af9a2ad0963a",
+    "plane_07": "aa51bf557ac090e5d7dfce744d32ef6cd999f1c0bc66407ab21069d14940664c",
+    "plane_08": "64f8ef840405263f15bb0ec7e819551956e7a982452f88b9894e6e2eeeef3e4c",
+    "plane_09": "34fed8565b26bf60746b8c1e7b10f1174eb370a2b47243e8736f7891bb857997",
+    "plane_10": "016212f399099a18a0baced4de475dcf328c3c8b5c26dcd2b67b717839437656",
+    "plane_11": "20dda4cd4665abc476654fbf65a611bd1b348f321825c13fb0735ad6bdca7ee1",
+    "plane_12": "35a99f25a81a8b6e2fc535de07bc0319a1438c1738f18ba83e39d7e2af1eeb77",
+    "plane_13": "e96dedc8a2f8d13a38136d1297aa21d109a1bd309cacaa74ac1376ad92ef817c",
+    "plane_14": "43774b29eb254d3f3d62f6e1112b4f5f6f712342baf524ee2a0d97bb84d01fc6",
+    "plane_15": "8c9da91fd074a335c5b51b567754f259e579bb5285b6b22258c9efcfcc21d46c",
+    "zero": "7e4db28978dc604b27f9ccc84c0cb503f974a6d33fc3ae662089a71410b08174"
+  },
+  "expected": "All coded bit planes and the held-out frame data transfer without collateral changes.",
+  "extraction_record_sha256": "ef7e70b5b8904ba0f4ff8512f74e5897b6be90c98eeb1e8315fac11d56fb2a08",
+  "matrix_prediction_sha256": "d838d1dea9a36c38bfc1eea1124e1bbfe89ffbe12dbd4f3e71167e23e4fe8794",
+  "part": "xc7a35tcpg236-1",
+  "positions": 1290240,
+  "prjxray_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "relative_word_masks": {
+    "0": "ffffffff",
+    "1": "ffffffff",
+    "2": "ffffffff",
+    "3": "ffffffff",
+    "4": "0000ffff",
+    "5": "ffff0000",
+    "6": "ffffffff",
+    "7": "ffffffff",
+    "8": "ffffffff",
+    "9": "ffffffff"
+  },
+  "result": "All 16 coded planes and the independent held-out pattern matched across the whole device frame image.",
+  "route_counts": {
+    "fully routed nets": 69,
+    "nets with routing errors": 0,
+    "routable nets": 69
+  },
+  "sites": [
+    "RAMB36_X1Y13",
+    "RAMB36_X2Y13",
+    "RAMB36_X0Y14",
+    "RAMB36_X1Y14",
+    "RAMB36_X2Y14",
+    "RAMB36_X0Y15",
+    "RAMB36_X1Y15",
+    "RAMB36_X2Y15",
+    "RAMB36_X0Y16",
+    "RAMB36_X1Y16",
+    "RAMB36_X2Y16",
+    "RAMB36_X0Y17",
+    "RAMB36_X1Y17",
+    "RAMB36_X2Y17",
+    "RAMB36_X0Y18",
+    "RAMB36_X1Y18",
+    "RAMB36_X2Y18",
+    "RAMB36_X0Y19",
+    "RAMB36_X1Y19",
+    "RAMB36_X2Y19",
+    "RAMB36_X0Y20",
+    "RAMB36_X0Y21",
+    "RAMB36_X0Y22",
+    "RAMB36_X0Y23",
+    "RAMB36_X0Y24",
+    "RAMB36_X0Y25",
+    "RAMB36_X1Y25",
+    "RAMB36_X0Y26",
+    "RAMB36_X1Y26",
+    "RAMB36_X0Y27",
+    "RAMB36_X1Y27",
+    "RAMB36_X0Y28",
+    "RAMB36_X1Y28",
+    "RAMB36_X0Y29",
+    "RAMB36_X1Y29"
+  ],
+  "status": "ram-init-transfer-verified",
+  "tile_windows": [
+    {
+      "first": "00800080",
+      "frames": 128,
+      "site": "RAMB36_X1Y13",
+      "tile": "BRAM_L_X30Y65",
+      "word_offset": 30
+    },
+    {
+      "first": "00800100",
+      "frames": 128,
+      "site": "RAMB36_X2Y13",
+      "tile": "BRAM_R_X37Y65",
+      "word_offset": 30
+    },
+    {
+      "first": "00800000",
+      "frames": 128,
+      "site": "RAMB36_X0Y14",
+      "tile": "BRAM_L_X6Y70",
+      "word_offset": 40
+    },
+    {
+      "first": "00800080",
+      "frames": 128,
+      "site": "RAMB36_X1Y14",
+      "tile": "BRAM_L_X30Y70",
+      "word_offset": 40
+    },
+    {
+      "first": "00800100",
+      "frames": 128,
+      "site": "RAMB36_X2Y14",
+      "tile": "BRAM_R_X37Y70",
+      "word_offset": 40
+    },
+    {
+      "first": "00800000",
+      "frames": 128,
+      "site": "RAMB36_X0Y15",
+      "tile": "BRAM_L_X6Y75",
+      "word_offset": 51
+    },
+    {
+      "first": "00800080",
+      "frames": 128,
+      "site": "RAMB36_X1Y15",
+      "tile": "BRAM_L_X30Y75",
+      "word_offset": 51
+    },
+    {
+      "first": "00800100",
+      "frames": 128,
+      "site": "RAMB36_X2Y15",
+      "tile": "BRAM_R_X37Y75",
+      "word_offset": 51
+    },
+    {
+      "first": "00800000",
+      "frames": 128,
+      "site": "RAMB36_X0Y16",
+      "tile": "BRAM_L_X6Y80",
+      "word_offset": 61
+    },
+    {
+      "first": "00800080",
+      "frames": 128,
+      "site": "RAMB36_X1Y16",
+      "tile": "BRAM_L_X30Y80",
+      "word_offset": 61
+    },
+    {
+      "first": "00800100",
+      "frames": 128,
+      "site": "RAMB36_X2Y16",
+      "tile": "BRAM_R_X37Y80",
+      "word_offset": 61
+    },
+    {
+      "first": "00800000",
+      "frames": 128,
+      "site": "RAMB36_X0Y17",
+      "tile": "BRAM_L_X6Y85",
+      "word_offset": 71
+    },
+    {
+      "first": "00800080",
+      "frames": 128,
+      "site": "RAMB36_X1Y17",
+      "tile": "BRAM_L_X30Y85",
+      "word_offset": 71
+    },
+    {
+      "first": "00800100",
+      "frames": 128,
+      "site": "RAMB36_X2Y17",
+      "tile": "BRAM_R_X37Y85",
+      "word_offset": 71
+    },
+    {
+      "first": "00800000",
+      "frames": 128,
+      "site": "RAMB36_X0Y18",
+      "tile": "BRAM_L_X6Y90",
+      "word_offset": 81
+    },
+    {
+      "first": "00800080",
+      "frames": 128,
+      "site": "RAMB36_X1Y18",
+      "tile": "BRAM_L_X30Y90",
+      "word_offset": 81
+    },
+    {
+      "first": "00800100",
+      "frames": 128,
+      "site": "RAMB36_X2Y18",
+      "tile": "BRAM_R_X37Y90",
+      "word_offset": 81
+    },
+    {
+      "first": "00800000",
+      "frames": 128,
+      "site": "RAMB36_X0Y19",
+      "tile": "BRAM_L_X6Y95",
+      "word_offset": 91
+    },
+    {
+      "first": "00800080",
+      "frames": 128,
+      "site": "RAMB36_X1Y19",
+      "tile": "BRAM_L_X30Y95",
+      "word_offset": 91
+    },
+    {
+      "first": "00800100",
+      "frames": 128,
+      "site": "RAMB36_X2Y19",
+      "tile": "BRAM_R_X37Y95",
+      "word_offset": 91
+    },
+    {
+      "first": "00820000",
+      "frames": 128,
+      "site": "RAMB36_X0Y20",
+      "tile": "BRAM_L_X6Y100",
+      "word_offset": 0
+    },
+    {
+      "first": "00820000",
+      "frames": 128,
+      "site": "RAMB36_X0Y21",
+      "tile": "BRAM_L_X6Y105",
+      "word_offset": 10
+    },
+    {
+      "first": "00820000",
+      "frames": 128,
+      "site": "RAMB36_X0Y22",
+      "tile": "BRAM_L_X6Y110",
+      "word_offset": 20
+    },
+    {
+      "first": "00820000",
+      "frames": 128,
+      "site": "RAMB36_X0Y23",
+      "tile": "BRAM_L_X6Y115",
+      "word_offset": 30
+    },
+    {
+      "first": "00820000",
+      "frames": 128,
+      "site": "RAMB36_X0Y24",
+      "tile": "BRAM_L_X6Y120",
+      "word_offset": 40
+    },
+    {
+      "first": "00820000",
+      "frames": 128,
+      "site": "RAMB36_X0Y25",
+      "tile": "BRAM_L_X6Y125",
+      "word_offset": 51
+    },
+    {
+      "first": "00820080",
+      "frames": 128,
+      "site": "RAMB36_X1Y25",
+      "tile": "BRAM_L_X30Y125",
+      "word_offset": 51
+    },
+    {
+      "first": "00820000",
+      "frames": 128,
+      "site": "RAMB36_X0Y26",
+      "tile": "BRAM_L_X6Y130",
+      "word_offset": 61
+    },
+    {
+      "first": "00820080",
+      "frames": 128,
+      "site": "RAMB36_X1Y26",
+      "tile": "BRAM_L_X30Y130",
+      "word_offset": 61
+    },
+    {
+      "first": "00820000",
+      "frames": 128,
+      "site": "RAMB36_X0Y27",
+      "tile": "BRAM_L_X6Y135",
+      "word_offset": 71
+    },
+    {
+      "first": "00820080",
+      "frames": 128,
+      "site": "RAMB36_X1Y27",
+      "tile": "BRAM_L_X30Y135",
+      "word_offset": 71
+    },
+    {
+      "first": "00820000",
+      "frames": 128,
+      "site": "RAMB36_X0Y28",
+      "tile": "BRAM_L_X6Y140",
+      "word_offset": 81
+    },
+    {
+      "first": "00820080",
+      "frames": 128,
+      "site": "RAMB36_X1Y28",
+      "tile": "BRAM_L_X30Y140",
+      "word_offset": 81
+    },
+    {
+      "first": "00820000",
+      "frames": 128,
+      "site": "RAMB36_X0Y29",
+      "tile": "BRAM_L_X6Y145",
+      "word_offset": 91
+    },
+    {
+      "first": "00820080",
+      "frames": 128,
+      "site": "RAMB36_X1Y29",
+      "tile": "BRAM_L_X30Y145",
+      "word_offset": 91
+    }
+  ],
+  "transfer_prediction_sha256": "59ba34c5df103e48804cd05471e8facd53371986134d3aaba4e4f40403a155eb",
+  "verifier_sha256": "7a49937a64a429ec02477ce9565af36f595becbffa56b1ddf40ed4a2aaa8d20b",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

@@ -1,0 +1,375 @@
+{
+  "bitstreams_sha256": {
+    "held_out": "eccf271ce47cf02eebe78100d195f2c7008a22be02e67adcb4de83bf5e085dec",
+    "plane_00": "daca93aeef81a047bc24c007c170e1a9dec860c9b77544d350c69060b3921486",
+    "plane_01": "65963cf7e451eb45fceaa5fa5e299fb1a3242ddf60b61f10f581e8932977bb09",
+    "plane_02": "9512d778697102b07221d5416e1d428fa25f1c13082e4926172f4434154cbbf1",
+    "plane_03": "43f2d5f7df86cc3d2cb0f3f4f10d4d8c81051a16746dab9a4ea1af5af03e2629",
+    "plane_04": "d6cc0ca1959d4011e7f236645aca65266393183fdf8c2647ca5d65662880261b",
+    "plane_05": "2e3ddf395ea67fff3f8cc94c7b0dd53cab0dc0b9bc9b32c3771ec422ecfff5f6",
+    "plane_06": "5015be99cc285a283bbe3eb205cee46212afefa5aa2be0961e241cac6a7b175e",
+    "plane_07": "efb6d465411a44786d31008843025d931614ecc97a17daf7cadd468860b29709",
+    "plane_08": "9217f1bf60b786662f005bedf3880b613c358588d4a64aec23d7e11912233890",
+    "plane_09": "9a2ca55d3e7aee87fd795ae3db430944f2fe7bbc459298cd79f8666ff0e64d23",
+    "plane_10": "13e3fa894536d9ad62cf5d30d9fbdfa6f9017169eacc2a4f617f1bc93f0b8066",
+    "plane_11": "e025cbd5d1c965a6e39f195175d973d86c4e43d89e55e6b5ad94108a60164c29",
+    "plane_12": "7d91316bdbd50703bfb0ddf0f4c5d4d82a73e18fe1ced1d55dd4928cfe2920d9",
+    "plane_13": "a594f2718c77279de242819af28f5110b861d999a9676f1e475860ea396ca84b",
+    "plane_14": "b6830505056bcbed8bf8fea7bd20b86bbd9393a0d2d04aa77a2315b93fc89baa",
+    "plane_15": "1e4491f358f140a59d8d832e681372c303ab00b75353ffd0d97abe33ae3dad2f",
+    "zero": "0ccac01c1bf22e057199451f593fc7ed11933f8b32af3101a2501d8d9a7d9eda"
+  },
+  "expected": "All coded bit planes and the held-out frame data transfer without collateral changes.",
+  "extraction_record_sha256": "ef7e70b5b8904ba0f4ff8512f74e5897b6be90c98eeb1e8315fac11d56fb2a08",
+  "matrix_prediction_sha256": "fe4b00e820fc7cf1805d1c98c85943642e8d9603f5082c346c5e40f4065a27ff",
+  "part": "xc7a35tcpg236-1",
+  "positions": 1474560,
+  "prjxray_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "relative_word_masks": {
+    "0": "ffffffff",
+    "1": "ffffffff",
+    "2": "ffffffff",
+    "3": "ffffffff",
+    "4": "0000ffff",
+    "5": "ffff0000",
+    "6": "ffffffff",
+    "7": "ffffffff",
+    "8": "ffffffff",
+    "9": "ffffffff"
+  },
+  "result": "All 16 coded planes and the independent held-out pattern matched across the whole device frame image.",
+  "route_counts": {
+    "fully routed nets": 75,
+    "nets with routing errors": 0,
+    "routable nets": 75
+  },
+  "sites": [
+    "RAMB36_X0Y0",
+    "RAMB36_X1Y0",
+    "RAMB36_X2Y0",
+    "RAMB36_X0Y1",
+    "RAMB36_X1Y1",
+    "RAMB36_X2Y1",
+    "RAMB36_X0Y2",
+    "RAMB36_X1Y2",
+    "RAMB36_X2Y2",
+    "RAMB36_X0Y3",
+    "RAMB36_X1Y3",
+    "RAMB36_X2Y3",
+    "RAMB36_X0Y4",
+    "RAMB36_X1Y4",
+    "RAMB36_X2Y4",
+    "RAMB36_X0Y5",
+    "RAMB36_X1Y5",
+    "RAMB36_X2Y5",
+    "RAMB36_X0Y6",
+    "RAMB36_X1Y6",
+    "RAMB36_X2Y6",
+    "RAMB36_X0Y7",
+    "RAMB36_X1Y7",
+    "RAMB36_X2Y7",
+    "RAMB36_X0Y8",
+    "RAMB36_X1Y8",
+    "RAMB36_X2Y8",
+    "RAMB36_X0Y9",
+    "RAMB36_X1Y9",
+    "RAMB36_X2Y9",
+    "RAMB36_X0Y10",
+    "RAMB36_X1Y10",
+    "RAMB36_X2Y10",
+    "RAMB36_X0Y11",
+    "RAMB36_X1Y11",
+    "RAMB36_X2Y11",
+    "RAMB36_X0Y12",
+    "RAMB36_X1Y12",
+    "RAMB36_X2Y12",
+    "RAMB36_X0Y13"
+  ],
+  "status": "ram-init-transfer-verified",
+  "tile_windows": [
+    {
+      "first": "00c00000",
+      "frames": 128,
+      "site": "RAMB36_X0Y0",
+      "tile": "BRAM_L_X6Y0",
+      "word_offset": 0
+    },
+    {
+      "first": "00c00080",
+      "frames": 128,
+      "site": "RAMB36_X1Y0",
+      "tile": "BRAM_L_X30Y0",
+      "word_offset": 0
+    },
+    {
+      "first": "00c00100",
+      "frames": 128,
+      "site": "RAMB36_X2Y0",
+      "tile": "BRAM_R_X37Y0",
+      "word_offset": 0
+    },
+    {
+      "first": "00c00000",
+      "frames": 128,
+      "site": "RAMB36_X0Y1",
+      "tile": "BRAM_L_X6Y5",
+      "word_offset": 10
+    },
+    {
+      "first": "00c00080",
+      "frames": 128,
+      "site": "RAMB36_X1Y1",
+      "tile": "BRAM_L_X30Y5",
+      "word_offset": 10
+    },
+    {
+      "first": "00c00100",
+      "frames": 128,
+      "site": "RAMB36_X2Y1",
+      "tile": "BRAM_R_X37Y5",
+      "word_offset": 10
+    },
+    {
+      "first": "00c00000",
+      "frames": 128,
+      "site": "RAMB36_X0Y2",
+      "tile": "BRAM_L_X6Y10",
+      "word_offset": 20
+    },
+    {
+      "first": "00c00080",
+      "frames": 128,
+      "site": "RAMB36_X1Y2",
+      "tile": "BRAM_L_X30Y10",
+      "word_offset": 20
+    },
+    {
+      "first": "00c00100",
+      "frames": 128,
+      "site": "RAMB36_X2Y2",
+      "tile": "BRAM_R_X37Y10",
+      "word_offset": 20
+    },
+    {
+      "first": "00c00000",
+      "frames": 128,
+      "site": "RAMB36_X0Y3",
+      "tile": "BRAM_L_X6Y15",
+      "word_offset": 30
+    },
+    {
+      "first": "00c00080",
+      "frames": 128,
+      "site": "RAMB36_X1Y3",
+      "tile": "BRAM_L_X30Y15",
+      "word_offset": 30
+    },
+    {
+      "first": "00c00100",
+      "frames": 128,
+      "site": "RAMB36_X2Y3",
+      "tile": "BRAM_R_X37Y15",
+      "word_offset": 30
+    },
+    {
+      "first": "00c00000",
+      "frames": 128,
+      "site": "RAMB36_X0Y4",
+      "tile": "BRAM_L_X6Y20",
+      "word_offset": 40
+    },
+    {
+      "first": "00c00080",
+      "frames": 128,
+      "site": "RAMB36_X1Y4",
+      "tile": "BRAM_L_X30Y20",
+      "word_offset": 40
+    },
+    {
+      "first": "00c00100",
+      "frames": 128,
+      "site": "RAMB36_X2Y4",
+      "tile": "BRAM_R_X37Y20",
+      "word_offset": 40
+    },
+    {
+      "first": "00c00000",
+      "frames": 128,
+      "site": "RAMB36_X0Y5",
+      "tile": "BRAM_L_X6Y25",
+      "word_offset": 51
+    },
+    {
+      "first": "00c00080",
+      "frames": 128,
+      "site": "RAMB36_X1Y5",
+      "tile": "BRAM_L_X30Y25",
+      "word_offset": 51
+    },
+    {
+      "first": "00c00100",
+      "frames": 128,
+      "site": "RAMB36_X2Y5",
+      "tile": "BRAM_R_X37Y25",
+      "word_offset": 51
+    },
+    {
+      "first": "00c00000",
+      "frames": 128,
+      "site": "RAMB36_X0Y6",
+      "tile": "BRAM_L_X6Y30",
+      "word_offset": 61
+    },
+    {
+      "first": "00c00080",
+      "frames": 128,
+      "site": "RAMB36_X1Y6",
+      "tile": "BRAM_L_X30Y30",
+      "word_offset": 61
+    },
+    {
+      "first": "00c00100",
+      "frames": 128,
+      "site": "RAMB36_X2Y6",
+      "tile": "BRAM_R_X37Y30",
+      "word_offset": 61
+    },
+    {
+      "first": "00c00000",
+      "frames": 128,
+      "site": "RAMB36_X0Y7",
+      "tile": "BRAM_L_X6Y35",
+      "word_offset": 71
+    },
+    {
+      "first": "00c00080",
+      "frames": 128,
+      "site": "RAMB36_X1Y7",
+      "tile": "BRAM_L_X30Y35",
+      "word_offset": 71
+    },
+    {
+      "first": "00c00100",
+      "frames": 128,
+      "site": "RAMB36_X2Y7",
+      "tile": "BRAM_R_X37Y35",
+      "word_offset": 71
+    },
+    {
+      "first": "00c00000",
+      "frames": 128,
+      "site": "RAMB36_X0Y8",
+      "tile": "BRAM_L_X6Y40",
+      "word_offset": 81
+    },
+    {
+      "first": "00c00080",
+      "frames": 128,
+      "site": "RAMB36_X1Y8",
+      "tile": "BRAM_L_X30Y40",
+      "word_offset": 81
+    },
+    {
+      "first": "00c00100",
+      "frames": 128,
+      "site": "RAMB36_X2Y8",
+      "tile": "BRAM_R_X37Y40",
+      "word_offset": 81
+    },
+    {
+      "first": "00c00000",
+      "frames": 128,
+      "site": "RAMB36_X0Y9",
+      "tile": "BRAM_L_X6Y45",
+      "word_offset": 91
+    },
+    {
+      "first": "00c00080",
+      "frames": 128,
+      "site": "RAMB36_X1Y9",
+      "tile": "BRAM_L_X30Y45",
+      "word_offset": 91
+    },
+    {
+      "first": "00c00100",
+      "frames": 128,
+      "site": "RAMB36_X2Y9",
+      "tile": "BRAM_R_X37Y45",
+      "word_offset": 91
+    },
+    {
+      "first": "00800000",
+      "frames": 128,
+      "site": "RAMB36_X0Y10",
+      "tile": "BRAM_L_X6Y50",
+      "word_offset": 0
+    },
+    {
+      "first": "00800080",
+      "frames": 128,
+      "site": "RAMB36_X1Y10",
+      "tile": "BRAM_L_X30Y50",
+      "word_offset": 0
+    },
+    {
+      "first": "00800100",
+      "frames": 128,
+      "site": "RAMB36_X2Y10",
+      "tile": "BRAM_R_X37Y50",
+      "word_offset": 0
+    },
+    {
+      "first": "00800000",
+      "frames": 128,
+      "site": "RAMB36_X0Y11",
+      "tile": "BRAM_L_X6Y55",
+      "word_offset": 10
+    },
+    {
+      "first": "00800080",
+      "frames": 128,
+      "site": "RAMB36_X1Y11",
+      "tile": "BRAM_L_X30Y55",
+      "word_offset": 10
+    },
+    {
+      "first": "00800100",
+      "frames": 128,
+      "site": "RAMB36_X2Y11",
+      "tile": "BRAM_R_X37Y55",
+      "word_offset": 10
+    },
+    {
+      "first": "00800000",
+      "frames": 128,
+      "site": "RAMB36_X0Y12",
+      "tile": "BRAM_L_X6Y60",
+      "word_offset": 20
+    },
+    {
+      "first": "00800080",
+      "frames": 128,
+      "site": "RAMB36_X1Y12",
+      "tile": "BRAM_L_X30Y60",
+      "word_offset": 20
+    },
+    {
+      "first": "00800100",
+      "frames": 128,
+      "site": "RAMB36_X2Y12",
+      "tile": "BRAM_R_X37Y60",
+      "word_offset": 20
+    },
+    {
+      "first": "00800000",
+      "frames": 128,
+      "site": "RAMB36_X0Y13",
+      "tile": "BRAM_L_X6Y65",
+      "word_offset": 30
+    }
+  ],
+  "transfer_prediction_sha256": "78d062097238b7eb004bd6dccba6d17ca04c8672b7302826d826a1b1dba5ce0a",
+  "verifier_sha256": "7a49937a64a429ec02477ce9565af36f595becbffa56b1ddf40ed4a2aaa8d20b",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
