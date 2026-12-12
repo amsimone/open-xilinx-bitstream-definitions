@@ -1,0 +1,230 @@
+{
+  "bitstreams_sha256": {
+    "baseline": "def68f28a39b221c84e861a2babaf110a20c540df7a7b67668db7bb8bfbb65cc",
+    "dyn_clk": "621d591f388b540b68b9bc3d10cd8249c98fb7e2db568fe7189661f2aa4c2221",
+    "dyn_clkdiv": "b0ded36b0e79ff4a6c45b8a88a2fc2092892a1b9892f5d63ad2174f32af4831f",
+    "held_v16": "bc4bc42681273d762714077479a611b08177ccf4cc3e2e4db96ae2d5f4738d32",
+    "held_v17": "5fe864569f0731612c326121cd69bc57527c6cddcd445168c555e63a596ff694",
+    "init_q1": "715b84c022fcbf46ca2f8efcbbd164de581b4d1aeadfceafe4ca2b23d4bbffc0",
+    "init_q2": "dcd40e0bdeab0f1131a1658c867818cddc3bc85508a2b3d227605796fe4fb0de",
+    "init_q3": "540fad3ddef8bf4fa4687dcb407a1523f11fafcce76faced152768e6e90d9c3e",
+    "init_q4": "c0b78cb87afaafe53d79593bd8b4214729642d8d8b4d0b870b64798926e8db5c",
+    "num_ce": "8d1369a21b7fe2590cb38b868f9e511796c82073edf69da7ab598b1c53e4329b",
+    "reference": "66f7ca036afdd3d41693503c4c84e4b27ac139da3918a62a2ab62f5e68e27429",
+    "srval_q1": "bb71933d643b65dd8fe9050c93a87138c0dbc40014074be9626972151566be86",
+    "srval_q2": "ddfda196f3bf88805144bb42620c6a7cd15da5a5e0e86414c0f4c2c7ed324196",
+    "srval_q3": "1e1507ed4c1ba468d9b23a83aaa32b92c83b099385f6e82d57252772fc6d4866",
+    "srval_q4": "e582b4ef1c83695a4818557e40323072b04a9c011bc457530f5643a2ad2809ec"
+  },
+  "changes_by_pin": {
+    "V16": {
+      "dyn_clk": {
+        "0040001d_025_31": 1
+      },
+      "dyn_clkdiv": {
+        "0040001b_025_22": 1
+      },
+      "init_q1": {
+        "0040001c_024_08": 0
+      },
+      "init_q2": {
+        "0040001c_024_12": 0
+      },
+      "init_q3": {
+        "0040001c_024_22": 0
+      },
+      "init_q4": {
+        "0040001c_024_30": 0
+      },
+      "num_ce": {
+        "0040001b_024_16": 0
+      },
+      "srval_q1": {
+        "0040001d_024_07": 0
+      },
+      "srval_q2": {
+        "0040001d_024_11": 0
+      },
+      "srval_q3": {
+        "0040001d_024_21": 0
+      },
+      "srval_q4": {
+        "0040001d_024_29": 0
+      }
+    },
+    "V17": {
+      "dyn_clk": {
+        "0040001c_022_00": 1
+      },
+      "dyn_clkdiv": {
+        "0040001a_022_09": 1
+      },
+      "init_q1": {
+        "0040001d_023_23": 0
+      },
+      "init_q2": {
+        "0040001d_023_19": 0
+      },
+      "init_q3": {
+        "0040001d_023_09": 0
+      },
+      "init_q4": {
+        "0040001d_023_01": 0
+      },
+      "num_ce": {
+        "0040001a_023_15": 0
+      },
+      "srval_q1": {
+        "0040001c_023_24": 0
+      },
+      "srval_q2": {
+        "0040001c_023_20": 0
+      },
+      "srval_q3": {
+        "0040001c_023_10": 0
+      },
+      "srval_q4": {
+        "0040001c_023_02": 0
+      }
+    }
+  },
+  "checkpoint_sha256": "07dbaeac658239037270ba2d86211c19ffe77966e9f8a2935c67a1a1c23ccb26",
+  "constraints_sha256": "faac64605d56a7b9ab0573292cd61b7d55ebd88b05acbe6476edfed713f66489",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040001a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "22": "00000200",
+        "23": "00008000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040001b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "24": "00010000",
+        "25": "00400000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040001c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "22": "00000001",
+        "23": "01100404",
+        "24": "40401100"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040001d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "23": "00880202",
+        "24": "20200880",
+        "25": "80000000"
+      }
+    }
+  ],
+  "driver_sha256": "077f16eb0b36b187b6ca5faa8c574a06214ba77626fd8b656437749a633e20bc",
+  "essential_unmapped_sha256": "1cdadfa43b2d06988da80ff1b7fed0a36857fb562ee27c842d7a01ae5661202f",
+  "formerly_unattributed_essential_positions": [],
+  "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "held_out_components_by_pin": {
+    "V16": [
+      "init_q2",
+      "init_q3",
+      "srval_q1",
+      "srval_q4",
+      "dyn_clkdiv"
+    ],
+    "V17": [
+      "init_q1",
+      "init_q4",
+      "srval_q2",
+      "srval_q3",
+      "num_ce",
+      "dyn_clk"
+    ]
+  },
+  "held_out_result": "exact-decoded-frame-data-match",
+  "part": "xc7a35tcpg236-1",
+  "positions": 22,
+  "route_counts": {
+    "fully routed nets": 22,
+    "nets with routing errors": 0,
+    "routable nets": 22
+  },
+  "scope": "DDR width-four networking ISERDESE2 input controls with fixed receiver sites and routes",
+  "settings": {
+    "dyn_clk": [
+      "DYN_CLK_INV_EN",
+      "TRUE"
+    ],
+    "dyn_clkdiv": [
+      "DYN_CLKDIV_INV_EN",
+      "TRUE"
+    ],
+    "init_q1": [
+      "INIT_Q1",
+      "1"
+    ],
+    "init_q2": [
+      "INIT_Q2",
+      "1"
+    ],
+    "init_q3": [
+      "INIT_Q3",
+      "1"
+    ],
+    "init_q4": [
+      "INIT_Q4",
+      "1"
+    ],
+    "num_ce": [
+      "NUM_CE",
+      "1"
+    ],
+    "srval_q1": [
+      "SRVAL_Q1",
+      "1"
+    ],
+    "srval_q2": [
+      "SRVAL_Q2",
+      "1"
+    ],
+    "srval_q3": [
+      "SRVAL_Q3",
+      "1"
+    ],
+    "srval_q4": [
+      "SRVAL_Q4",
+      "1"
+    ]
+  },
+  "settings_sha256": "c3e6ed00f50de7dfd650a5c44244c47522dd5ecf113ad13203d20868f4b17935",
+  "sites_by_pin": {
+    "V16": "ILOGIC_X0Y12",
+    "V17": "ILOGIC_X0Y11"
+  },
+  "source_sha256": "138ab645f9d78142d3beecccae717ca476da8ba7776d3229fcbe14c3940b1c5b",
+  "status": "controlled-io-verified",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

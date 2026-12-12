@@ -79,4 +79,6 @@ The PCI33_3 versus LVCMOS33 sweeps assigned roles to 15 previously unattributed 
 
 The [E19 output serialization sweep](devices/xc7a35tcpg236-1/basys3-io-oserdes-e19.json) verifies 13 OSERDESE2 positions for initialization, reset, and tristate modes. A held-out combination matched the full decoded frame image.
 
+The [V16 and V17 input deserialization sweep](devices/xc7a35tcpg236-1/basys3-io-iserdes-v16-v17.json) verifies 22 ISERDESE2 positions for initialization, reset, clock enables, and dynamic inversion in DDR width-four networking mode. Both held-out combinations matched the complete decoded frame data.
+
 The [device coverage snapshot](devices/xc7a35tcpg236-1/basys3-device-coverage.json) counts all physical frame positions and records the current evidence by configuration block. Device exhaustion depends on evidence for the remaining positions, legal feature settings, and their interactions.
