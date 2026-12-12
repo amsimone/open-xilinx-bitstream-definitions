@@ -1,0 +1,68 @@
+{
+  "checkpoint_sha256": "beff5f1eef8527cf830788a8658ebd40582971b98584fc3f110644d79323dd8a",
+  "control_bitstreams_sha256": {
+    "read_unused": "52ca69f958e32e98236b152aa8dccf2d85377a801a3174777d2ea96954dca46d",
+    "width36": "b62dd7d9f53fc83f8ee796780465c2f7c0970ffd406a26e993839a1030d21260",
+    "write_unused": "f07feca9bc4073da4f6db77eb9033522f18eb81578a5288c482f539711abb49a"
+  },
+  "control_matrix_sha256": "c09a9325493f82ba162cc9aa91c304aad7d2369dcdf557d76011c7a49ef3b7f7",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040031b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "1": "00200020",
+        "8": "08000800"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040129b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "1": "20002000",
+        "8": "00080008"
+      }
+    }
+  ],
+  "driver_sha256": "d35ecd62515349dc432727ec20f051963c2cdf763ebb125cb60b920fb1040b9e",
+  "effective_heldout_matrix_sha256": "e050d7365b9f723e795b668008d7d46df2136ce4995018edfa4f4b7a1cf15baa",
+  "held_out_bitstream_sha256": "ec329d168946f658167a575e02b235102213a2ecfef6fd4ee3ce7f173e7e87e5",
+  "held_out_changes": {
+    "0040031b_001_05": 0,
+    "0040031b_001_21": 0,
+    "0040031b_008_11": 0,
+    "0040031b_008_27": 0,
+    "0040129b_001_13": 0,
+    "0040129b_001_29": 0,
+    "0040129b_008_03": 0,
+    "0040129b_008_19": 0
+  },
+  "heldout_matrix_sha256": "e050d7365b9f723e795b668008d7d46df2136ce4995018edfa4f4b7a1cf15baa",
+  "inactive_port_by_site": {
+    "RAMB36_X0Y0": "A",
+    "RAMB36_X2Y0": "B"
+  },
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 8,
+  "prediction_sha256": "e81df7b8eb014877283ad9e63cd581564628f7812e2a0f7ddd70414adbc8ac92",
+  "route_counts": {
+    "fully routed nets": 105,
+    "nets with routing errors": 0,
+    "routable nets": 105
+  },
+  "scope": "Width zero for unused read and write directions of two fixed TDP sites",
+  "site_inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d",
+  "source_sha256": "dd27363cfd7baa7414c297a79566d12c098ff41ea5a3115ac3fd65c01bc19d29",
+  "status": "controlled-ram36-disabled-ports-verified",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
