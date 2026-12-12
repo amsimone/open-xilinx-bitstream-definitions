@@ -1,0 +1,126 @@
+{
+  "batch": null,
+  "bitstreams_sha256": {
+    "dual": "99a68ee565a38c11cab7c08440141207b57bc733efe0a99881bee598ce27d32e",
+    "dynamic": "0b09e581fa4a48c8d900f6566e4f0d5c2465efefed2ec93d13bce0c519dbc7fd",
+    "quad": "20b4a75d4739cf797d2726a636bd9e270db038a7ccf6b5d7ccea9651f2949fcf",
+    "single": "8f5013bd9d2e95fc019980d0467bd196ccd909b73eb62e9e0d5e4bcb5707af5a"
+  },
+  "checkpoint_sha256": "cd69cb9f5e88c713d02ff6729b6db5a4d15ea1491032877be4340a838d5e849a",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040049a",
+          "frames": 1
+        },
+        {
+          "first": "0040111a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "2": "00300000",
+        "4": "00008000",
+        "7": "00300000",
+        "9": "00008000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040049b",
+          "frames": 1
+        },
+        {
+          "first": "0040111b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "1": "00100000",
+        "6": "00100000"
+      }
+    }
+  ],
+  "inputs_sha256": {
+    "matrix.tsv": "210a4cf36c05383ba31e98f489156e72606541310cc33ab46fa23781386e0caf",
+    "settings.tsv": "210a4cf36c05383ba31e98f489156e72606541310cc33ab46fa23781386e0caf"
+  },
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 16,
+  "route_counts": {
+    "fully routed nets": 36,
+    "nets with routing errors": 0,
+    "routable nets": 36
+  },
+  "scope": "Fixed-layout DSP48E1 arithmetic modes with a concatenated A:B adder",
+  "sites": [
+    "DSP48_X0Y0",
+    "DSP48_X0Y1",
+    "DSP48_X1Y0",
+    "DSP48_X1Y1"
+  ],
+  "status": "controlled-dsp-arithmetic-extracted",
+  "templates": {
+    "DSP_L.0": {
+      "dual": {
+        "26_084": 1
+      },
+      "dynamic": {
+        "26_085": 0
+      },
+      "quad": {
+        "26_084": 1,
+        "26_143": 1,
+        "27_052": 1
+      },
+      "single": {}
+    },
+    "DSP_L.1": {
+      "dual": {
+        "26_244": 1
+      },
+      "dynamic": {
+        "26_245": 0
+      },
+      "quad": {
+        "26_244": 1,
+        "26_303": 1,
+        "27_212": 1
+      },
+      "single": {}
+    },
+    "DSP_R.0": {
+      "dual": {
+        "26_084": 1
+      },
+      "dynamic": {
+        "26_085": 0
+      },
+      "quad": {
+        "26_084": 1,
+        "26_143": 1,
+        "27_052": 1
+      },
+      "single": {}
+    },
+    "DSP_R.1": {
+      "dual": {
+        "26_244": 1
+      },
+      "dynamic": {
+        "26_245": 0
+      },
+      "quad": {
+        "26_244": 1,
+        "26_303": 1,
+        "27_212": 1
+      },
+      "single": {}
+    }
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

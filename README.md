@@ -67,6 +67,8 @@ The DSP pilot extracted MASK and PATTERN positions independently for both tile o
 
 The DSP register pilot extracted 72 signed positions across four tile halves and orientations, including the four legal stage and cascade combinations for each A and B input. The two 60-site transfers verified 2,160 positions across the Vivado site inventory. Both batches matched every predicted frame image. ADREG and DREG changes produced identical frames in the scoped fixture with the D port disabled. [DSP register model](devices/xc7a35tcpg236-1/basys3-dsp-register-bank-model.json) · [Register coverage and transfer records](devices/xc7a35tcpg236-1/basys3-dsp-register-coverage.json)
 
+The DSP arithmetic pilot measured the `ONE48`, `TWO24`, and `FOUR12` settings and the bit that clears when `USE_MULT` changes from `NONE` to `DYNAMIC`. Both 60-site transfers reproduced the complete decoded frames for the reference settings and each held-out mixture. The model assigns four arithmetic mode positions at each of the 120 DSP48E1 sites. [Arithmetic model](devices/xc7a35tcpg236-1/basys3-dsp-arithmetic-mode-model.json) · [First transfer](devices/xc7a35tcpg236-1/basys3-dsp-arithmetic-mode-batch1.json) · [Second transfer](devices/xc7a35tcpg236-1/basys3-dsp-arithmetic-mode-batch2.json)
+
 The DSP preadder pilot separated `USE_DPORT`, `ADREG`, and `DREG` at four sites with the D input routed. Both 60-site transfers matched the complete frame data, covering all 360 positions. Setting both register attributes with the D port disabled reproduced the disabled baseline throughout the transfer. [DSP D-port coverage](devices/xc7a35tcpg236-1/basys3-dsp-dport-bank-coverage.json)
 
 The RAM INIT mapping transferred to all 75 RAMB36 placement sites reported by Vivado. Each batch compared the whole decoded frame image for all coded patterns and a separate held-out pattern. These tests cover 2,764,800 data and parity initialization positions. [First transfer batch](devices/xc7a35tcpg236-1/basys3-ram-init-transfer-batch1.json) · [Second transfer batch](devices/xc7a35tcpg236-1/basys3-ram-init-transfer-batch2.json)
@@ -88,6 +90,8 @@ The grouped routing pilot and its independent transfer changed three source choi
 Four more rounds at the 120 transfer locations verified 480 selections at 4,862 distinct changed positions. An independent bank ranked with the device position ledger verified 612 of 4,692 mapped candidate choices at 204 new locations, covering 6,845 distinct changed positions. All seven decoded frame images matched their full predictions. [Additional choices](devices/xc7a35tcpg236-1/basys3-imux-bank-other-choices.json) · [Ledger-ranked transfer](devices/xc7a35tcpg236-1/basys3-imux-bank-ledger-ranked.json)
 
 The updated ledger ranked another round of 204 distinct choices at those 204 locations. The whole frame image matched Vivado at 4,132 changed positions. [Fourth ranked round](devices/xc7a35tcpg236-1/basys3-imux-bank-ledger-ranked-round4.json)
+
+The fifth ranked round also matched the complete frame image, covering 4,694 positions across another 204 distinct input choices. [Fifth ranked round](devices/xc7a35tcpg236-1/basys3-imux-bank-ledger-ranked-round5.json)
 
 Another round at the 48 original pilot endpoints matched 972 changed positions. The routing driver checked ownership of each candidate input node before attempting a path. [Pilot follow-up](devices/xc7a35tcpg236-1/basys3-imux-bank-pilot-round4.json)
 
