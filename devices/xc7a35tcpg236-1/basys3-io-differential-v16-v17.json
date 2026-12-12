@@ -1,0 +1,88 @@
+{
+  "bitstreams_sha256": {
+    "baseline": "d1d0f473229a85d1bfd0f391623b4d27a5c5cda3358ecd87b51f820a02cbb3a3",
+    "full_power": "80c192e4af85c0b479d06cedb1c2f1c86ce5415e105980e39e2fc1b716619f4f",
+    "held_out": "4b5379dabad99bd3f286e22039bd2396b2f73e08ceca5ce31275cc2e54854974",
+    "termination": "2d726c08821b962446523315e4b6f7a3fc2290751be89448b12d1ec9de3649c3"
+  },
+  "checkpoint_sha256": "1de22b71184865408fd2e232d4353218b0f33e40d7eb0d5072f5863d70f420b1",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00400026",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "23": "00001000",
+        "25": "00000010"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400027",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "24": "00080000",
+        "25": "00000002"
+      }
+    }
+  ],
+  "driver_sha256": "60e37640fcff0794cab6964c8243638db848e7717eb4e1d869a0085386dc2046",
+  "essential_unmapped_sha256": "1cdadfa43b2d06988da80ff1b7fed0a36857fb562ee27c842d7a01ae5661202f",
+  "formerly_unattributed_essential_positions": [],
+  "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "held_out_result": "exact-decoded-frame-data-match",
+  "negative_pin": "V17",
+  "output_pin": "V3",
+  "package_pins_sha256": "89d8d472bad8232a422a5d52f6dec96215269aad78a16281ed7d2f9cc71e3a71",
+  "part": "xc7a35tcpg236-1",
+  "positions": 4,
+  "positive_pin": "V16",
+  "relative_controls": {
+    "full_power": [
+      "38_01_12_1",
+      "39_02_19_1"
+    ],
+    "termination": [
+      "38_03_04_1",
+      "39_03_01_1"
+    ]
+  },
+  "route_counts": {
+    "fully routed nets": 2,
+    "nets with routing errors": 0,
+    "routable nets": 2
+  },
+  "scope": "Differential input termination and power at fixed package pins",
+  "settings": {
+    "baseline": [
+      0,
+      1
+    ],
+    "full_power": [
+      0,
+      0
+    ],
+    "held_out": [
+      1,
+      0
+    ],
+    "termination": [
+      1,
+      1
+    ]
+  },
+  "settings_sha256": "f265953b7d2bfa41ba2aa13777284d3cb9ba21b4c38046f002fe3c1804730d0d",
+  "source_sha256": "f73e17851ca5fdbe140cecc0718f451aa8ec540d5c8b2d1e1ce713cc1a90c7c5",
+  "standard": "LVDS_25",
+  "status": "controlled-io-verified",
+  "tile": "LIOB33_X0Y11",
+  "tile_type": "LIOB33",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

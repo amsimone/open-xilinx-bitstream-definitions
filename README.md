@@ -45,6 +45,10 @@ The capture register at the same slice has controlled evidence for the [local LU
 
 The [RAMB36E1 INIT record](devices/xc7a35tcpg236-1/basys3-ram-init-x0y5.json) covers all 36,864 initialization bits at `RAMB36_X0Y5`. Sixteen Vivado bitstreams independently identified each position and an additional bitstream matched the predicted frame image. The comparison reconciles the RAM contents of the open and Vivado builds using the open build's effective data and parity pin ordering. The [DSP register record](devices/xc7a35tcpg236-1/basys3-dsp-registers-x0y8.json) verifies the `MREG` and `PREG` positions across all four settings at `DSP48_X0Y8`.
 
+At that DSP site, the [MASK and PATTERN comparison](devices/xc7a35tcpg236-1/basys3-dsp-pattern-reference-x0y8.json) corroborates all 96 frame positions using the OpenXC7 and Vivado builds with pattern detection disabled.
+
+The [coded DSP sweep](devices/xc7a35tcpg236-1/basys3-dsp-pattern-sweep-x0y8.json) recovers all 96 MASK and PATTERN positions at the same site. Both pattern detection settings use the recovered mapping in the held-out case.
+
 The RAM INIT mapping transferred to all 75 RAMB36 placement sites reported by Vivado. Each batch compared the whole decoded frame image for all coded patterns and a separate held-out pattern. These tests cover 2,764,800 data and parity initialization positions. [First transfer batch](devices/xc7a35tcpg236-1/basys3-ram-init-transfer-batch1.json) · [Second transfer batch](devices/xc7a35tcpg236-1/basys3-ram-init-transfer-batch2.json)
 
 The [SRLC32E comparison](devices/xc7a35tcpg236-1/basys3-srl-reference-x2y17.json) checks all 65 INIT and mode positions for the distributed probe's setting at `SLICE_X2Y17/B6LUT`.
@@ -60,5 +64,13 @@ Two directed routing checks used the build ledger and Project X-Ray assignments 
 The [flip-flop INIT model](devices/xc7a35tcpg236-1/basys3-ff-init-bank-model.json) covers the FDRE initialization bits and the shared slice clock polarity bit in four CLB tile types. The pilot recovered 216 positions across 24 slices and matched a held-out frame image. Project X-Ray geometry supplied the frame address translation. The feature assignments were compared after extraction. The model also matched every predicted INIT and clock polarity position in three OpenXC7 designs and their fixed-route Vivado replays.
 
 [Device-wide flip-flop coverage](devices/xc7a35tcpg236-1/basys3-ff-init-coverage.json) verifies INIT at 65,200 FDRE BELs and clock polarity at all 8,150 placeable slices. All 32 transfer frame images matched their predictions, including four held-out combinations.
+
+The [flip-flop reset model](devices/xc7a35tcpg236-1/basys3-ff-reset-bank-model.json) identifies the synchronous reset-value role for every FF BEL in four CLB tile types. The coded pilot recovered 192 signed positions, matched a held-out frame image and agreed with the Project X-Ray assignments. The FDRE and FDSE fixture verifies both reset values in the OpenXC7 build and its fixed-route Vivado replay.
+
+[Device-wide reset coverage](devices/xc7a35tcpg236-1/basys3-ff-reset-coverage.json) verifies both synchronous reset values at 65,200 BELs in all 8,150 placeable slices. All eight transfer frame images matched, including four independently selected mixes of reset and set cells.
+
+The [differential input control record](devices/xc7a35tcpg236-1/basys3-io-differential-v16-v17.json) verifies four positions for termination and input power at V16/V17. The combined LVDS_25 setting reproduces the entire predicted frame image.
+
+The [SSTL15 split termination record](devices/xc7a35tcpg236-1/basys3-io-sstl-v16-v17.json) verifies six per-pin positions and 55 shared changes. The shared response matches 54 Project X-Ray STEPDOWN positions and a one-bit transition between the named input encodings at E18, the PUDC_B pin. The held-out combination matched the entire predicted frame image.
 
 The [device coverage snapshot](devices/xc7a35tcpg236-1/basys3-device-coverage.json) counts all physical frame positions and records the current evidence by configuration block. Device exhaustion depends on evidence for the remaining positions, legal feature settings, and their interactions.

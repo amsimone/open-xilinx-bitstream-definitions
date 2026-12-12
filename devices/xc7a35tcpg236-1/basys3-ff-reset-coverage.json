@@ -1,0 +1,42 @@
+{
+  "held_out_frame_images": 4,
+  "model_sha256": "5212f3c4175226a306599ea680778ef8afc834562cc29ac940604dd65377f2f4",
+  "part": "xc7a35tcpg236-1",
+  "positions": 65200,
+  "reset_values": [
+    0,
+    1
+  ],
+  "scope": "Both synchronous reset values at all eight storage BELs of every placeable Basys 3 slice",
+  "sites_by_type": {
+    "SLICEL": 5750,
+    "SLICEM": 2400
+  },
+  "status": "all-ff-reset-sites-transfer-verified",
+  "transfer_records": {
+    "basys3-ff-reset-transfer-batch01.json": {
+      "positions": 16304,
+      "sha256": "c1182bdb75d78d4c153f0086ff58c968e4cb35d7e8cb5e7461e29cd20943a142",
+      "sites": 2038
+    },
+    "basys3-ff-reset-transfer-batch02.json": {
+      "positions": 16304,
+      "sha256": "5b2eeed7d70d4fbeff0cb5823ffba9a680b86864529a2dab85dc54c62b27c1df",
+      "sites": 2038
+    },
+    "basys3-ff-reset-transfer-batch03.json": {
+      "positions": 16304,
+      "sha256": "4d6a538b8513a4399b2572a96999d0e265cff492e8e06d1f9370272ac1bcea0b",
+      "sites": 2038
+    },
+    "basys3-ff-reset-transfer-batch04.json": {
+      "positions": 16288,
+      "sha256": "6b3a7c84a90140be1c303e21e716fe5b1ffa8fd5a4cf36a6aecc4e3495c297ca",
+      "sites": 2036
+    }
+  },
+  "verified_frame_images_excluding_baselines": 8,
+  "vivado": "2026.2",
+  "vivado_build": "6713330",
+  "vivado_site_inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d"
+}
