@@ -1,0 +1,23 @@
+{
+  "inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d",
+  "matches_across_transfer_batches": 10,
+  "model_sha256": "42a0d2abf49f9ef10163da2c9bf9af13ea850aa4c9e5e0995ff4dc5f714abf35",
+  "output_value_positions": 10800,
+  "part": "xc7a35tcpg236-1",
+  "port_mode_positions": 900,
+  "positions": 11700,
+  "scope": "Registered true dual port RAMB36E1 width-36 output initial and reset values, write modes and reset priorities",
+  "sites_by_column": {
+    "RAMB36_X0": 30,
+    "RAMB36_X1": 25,
+    "RAMB36_X2": 20
+  },
+  "status": "all-ram36-output-sites-transfer-verified",
+  "transfer_records_sha256": {
+    "basys3-ram36-output-bank-transfer-batch1.json": "397f04ab2d6e906961434c783d7f1f85077442eeb4ef3bb8b36cc318fb913a3b",
+    "basys3-ram36-output-bank-transfer-batch2.json": "d0994ce708b54734e6435c943fa4e16afbdaa3fa2d70d029c6918e580929c0d0"
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330",
+  "vivado_transfer_bitgen_elapsed_seconds": 194
+}

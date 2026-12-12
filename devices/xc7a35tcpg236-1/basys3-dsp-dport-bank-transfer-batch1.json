@@ -1,0 +1,176 @@
+{
+  "batch": 1,
+  "bitstreams_sha256": {
+    "both": "bdcf3f29d868419bcf0434a4f95eb78366686ffa7f68d7d9da0454d8512d82fc",
+    "dport_off": "4f346564222f55cb70b73bb1584deebf28025337d28ae7d963b59e90b4a21906",
+    "held_out": "964cbc5affd3e3c32943b5f28a383574926b0182e7486ae14a2210f0ffea7729",
+    "off_requested_regs": "70c3bbf8d24a1864eb3a83d394cad2cd776f8f3283bea94bbfa1fd933ae21299",
+    "zero": "c3a52045fa726b68510686ceb776f5708aa2fc7fbacf399036b263e085ab02f8"
+  },
+  "checkpoint_sha256": "e0088422a47987567305dc834af9f96966de60e0d68029ccb52cd6f457155d84",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0000049a",
+          "frames": 1
+        },
+        {
+          "first": "0002049a",
+          "frames": 1
+        },
+        {
+          "first": "0040049a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "12": "80000000",
+        "17": "80000000",
+        "2": "80000000",
+        "22": "80000000",
+        "27": "80000000",
+        "32": "80000000",
+        "37": "80000000",
+        "42": "80000000",
+        "47": "80000000",
+        "53": "80000000",
+        "58": "80000000",
+        "63": "80000000",
+        "68": "80000000",
+        "7": "80000000",
+        "73": "80000000",
+        "78": "80000000",
+        "83": "80000000",
+        "88": "80000000",
+        "93": "80000000",
+        "98": "80000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0000049b",
+          "frames": 1
+        },
+        {
+          "first": "0002049b",
+          "frames": 1
+        },
+        {
+          "first": "0040049b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "12": "a0000000",
+        "17": "a0000000",
+        "2": "a0000000",
+        "22": "a0000000",
+        "27": "a0000000",
+        "32": "a0000000",
+        "37": "a0000000",
+        "42": "a0000000",
+        "47": "a0000000",
+        "53": "a0000000",
+        "58": "a0000000",
+        "63": "a0000000",
+        "68": "a0000000",
+        "7": "a0000000",
+        "73": "a0000000",
+        "78": "a0000000",
+        "83": "a0000000",
+        "88": "a0000000",
+        "93": "a0000000",
+        "98": "a0000000"
+      }
+    }
+  ],
+  "driver_sha256": "d35ecd62515349dc432727ec20f051963c2cdf763ebb125cb60b920fb1040b9e",
+  "exact_frame_matches": [
+    "zero",
+    "both",
+    "dport_off",
+    "off_requested_regs",
+    "held_out"
+  ],
+  "inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d",
+  "model_sha256": "2d2e6c313ecc01cf4684e770f459f0d9f7e0ca1fad35813b30c66abdfbd45dea",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 180,
+  "predictions_sha256": "72aca941e190922176535ae2523b121d51778d50051a21a6cd126bab52e23f97",
+  "route_counts": {
+    "fully routed nets": 154,
+    "nets with routing errors": 0,
+    "routable nets": 154
+  },
+  "scope": "DSP48E1 USE_DPORT, ADREG and DREG with fixed D-plus-A preadder inputs and routed DSP sites",
+  "settings_sha256": "bfaa1c66df50a33d22eeebf565eb0f9a9efc2a931b34931ee17c90a1d6db8bc7",
+  "sites": [
+    "DSP48_X0Y0",
+    "DSP48_X0Y1",
+    "DSP48_X0Y2",
+    "DSP48_X0Y3",
+    "DSP48_X0Y4",
+    "DSP48_X0Y5",
+    "DSP48_X0Y6",
+    "DSP48_X0Y7",
+    "DSP48_X0Y8",
+    "DSP48_X0Y9",
+    "DSP48_X0Y10",
+    "DSP48_X0Y11",
+    "DSP48_X0Y12",
+    "DSP48_X0Y13",
+    "DSP48_X0Y14",
+    "DSP48_X0Y15",
+    "DSP48_X0Y16",
+    "DSP48_X0Y17",
+    "DSP48_X0Y18",
+    "DSP48_X0Y19",
+    "DSP48_X0Y20",
+    "DSP48_X0Y21",
+    "DSP48_X0Y22",
+    "DSP48_X0Y23",
+    "DSP48_X0Y24",
+    "DSP48_X0Y25",
+    "DSP48_X0Y26",
+    "DSP48_X0Y27",
+    "DSP48_X0Y28",
+    "DSP48_X0Y29",
+    "DSP48_X0Y30",
+    "DSP48_X0Y31",
+    "DSP48_X0Y32",
+    "DSP48_X0Y33",
+    "DSP48_X0Y34",
+    "DSP48_X0Y35",
+    "DSP48_X0Y36",
+    "DSP48_X0Y37",
+    "DSP48_X0Y38",
+    "DSP48_X0Y39",
+    "DSP48_X0Y40",
+    "DSP48_X0Y41",
+    "DSP48_X0Y42",
+    "DSP48_X0Y43",
+    "DSP48_X0Y44",
+    "DSP48_X0Y45",
+    "DSP48_X0Y46",
+    "DSP48_X0Y47",
+    "DSP48_X0Y48",
+    "DSP48_X0Y49",
+    "DSP48_X0Y50",
+    "DSP48_X0Y51",
+    "DSP48_X0Y52",
+    "DSP48_X0Y53",
+    "DSP48_X0Y54",
+    "DSP48_X0Y55",
+    "DSP48_X0Y56",
+    "DSP48_X0Y57",
+    "DSP48_X0Y58",
+    "DSP48_X0Y59"
+  ],
+  "source_sha256": "c81a6bef3455d15a32c1623ed9c48f834306cceb2ff11d164c57b265cf872e6a",
+  "status": "controlled-dsp-dport-transferred",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

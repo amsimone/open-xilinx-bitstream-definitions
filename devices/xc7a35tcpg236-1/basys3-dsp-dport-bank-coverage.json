@@ -1,0 +1,20 @@
+{
+  "inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d",
+  "matches_across_transfer_batches": 10,
+  "model_sha256": "2d2e6c313ecc01cf4684e770f459f0d9f7e0ca1fad35813b30c66abdfbd45dea",
+  "part": "xc7a35tcpg236-1",
+  "positions": 360,
+  "scope": "DSP48E1 USE_DPORT, ADREG and DREG with fixed D-plus-A preadder inputs and routed DSP sites",
+  "sites_by_column": {
+    "DSP48_X0": 60,
+    "DSP48_X1": 60
+  },
+  "status": "all-dsp-dport-sites-transfer-verified",
+  "transfer_records_sha256": {
+    "basys3-dsp-dport-bank-transfer-batch1.json": "ec3c0d3f57041e60f6d3b6bf6b4ba5a8e70031d83eee05532db78afcac49f507",
+    "basys3-dsp-dport-bank-transfer-batch2.json": "c10df03b39fb5ff35e18d6d250af616727ed3e3bbe19976e0450f7fede2b1a90"
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330",
+  "vivado_transfer_bitgen_elapsed_seconds": 166
+}
