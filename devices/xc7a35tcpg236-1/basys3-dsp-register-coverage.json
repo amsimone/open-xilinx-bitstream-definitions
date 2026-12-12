@@ -1,0 +1,28 @@
+{
+  "held_out_transfer_images": 4,
+  "inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d",
+  "model_sha256": "cfb721f8f6b55a9fb1d9614df80d88f8bacaa77f3a3ad0f26f67010278d1ba84",
+  "part": "xc7a35tcpg236-1",
+  "positions": 2160,
+  "scope": "DSP pipeline and A/B cascade configurations with fixed PATDET and USE_DPORT false",
+  "sites_by_column": {
+    "DSP48_X0": 60,
+    "DSP48_X1": 60
+  },
+  "status": "all-dsp-register-sites-transfer-verified",
+  "transfer_images_matched": 12,
+  "transfer_records": {
+    "basys3-dsp-register-transfer-batch1.json": {
+      "positions": 1080,
+      "sha256": "dd1b68a351b2d8bdd576ef1bac85bc6314376dea44c7f9ef4f3e68403bc93760",
+      "sites": 60
+    },
+    "basys3-dsp-register-transfer-batch2.json": {
+      "positions": 1080,
+      "sha256": "221e656a6db9b20e6d94591e1a2b241d1a1f2799143c90aad1403b49047cf973",
+      "sites": 60
+    }
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

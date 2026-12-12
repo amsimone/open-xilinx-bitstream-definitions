@@ -1,0 +1,740 @@
+{
+  "batch": null,
+  "bitstreams_sha256": {
+    "adreg": "e12558355aaf7c62b0d2b300777da89705b7d6f02f4a29f62be24cfe28791367",
+    "alumodereg": "d8f2bc4c5532c7f5f1a43e51f8320a4ae89b7c33fd73a48a5308813330989c1b",
+    "areg1": "6be1c1a2ce743f983a5d727a563d31d558d07155cd04dbaf0bcc8a9671af39bc",
+    "areg2c1": "1cd92a031e8c96d6f12ac779c141e22e9181ce6dc56f1c71b1ec2139f4f7aa68",
+    "areg2c2": "f57635f7ebc60a82a50d6571d58ede741d7b8008ca0704b69570001e73b1299d",
+    "breg1": "c0d8f99d75d5b98f673aa9eac11a0a3040bc8553171c3f3537198e9aec14c597",
+    "breg2c1": "5e7987b63f42ba92db7b05e9d01fdb624fe58daede72afdd7c161dd6d2d1fad9",
+    "breg2c2": "9670a9c9645053f34a81325609a4c2398f89985b28884aba1d6e63c1fcedc7ec",
+    "carryinreg": "1e57c1156dbadc25cee46c6524a3a36376d735feaa563a4aeeb6625b31563c31",
+    "carryinselreg": "f69a029a9f3269f65257e63d5e979272b6cdacd651e1373fa7cb719bd0dc8f1d",
+    "creg": "65a65cf20822cc5b21b3ce0a78a98ee58728476c6abd3623b570c4ba3ec50cba",
+    "dreg": "6d1529f605fd48a8a60508aa1c9c92e72b0428ed2e96fae56346c7c33a744ccb",
+    "held_out_0": "6c57a159a0a68882411307468d90a7fa302c41980540feb1fa638c4c65b70bb5",
+    "held_out_1": "f2e06066ebd5a3c9f27a47369fe7b6b82af7264c3479d030facfa5b1967f8675",
+    "inmodereg": "a8271d79e474c5b23226c0f7d9af1ab6ebd6e350794cb7760a685481c41ba853",
+    "mreg": "05116ed07e5a05ed52d8504a1a3337c89c1b8d254910f786bd610b7dc342497d",
+    "opmodereg": "66b843d07ef5ec823209da8b4c94d9f604107703f1212701eac5ebee16d1a485",
+    "preg": "52d7b0cf83c68b024ba2467509c10a154d667be7f38e1bb114ccd3c74c10c34a",
+    "zero": "73990a183a2634a70c387013eac82fa1abc8c1b6ddaf1c860214265ef666304b"
+  },
+  "checkpoint_sha256": "3c9bd931c38d37c8477b16515a089643cd6d8a790a0628deba7ed97ed8df51ab",
+  "components": {
+    "adreg": {
+      "ADREG": 1
+    },
+    "alumodereg": {
+      "ALUMODEREG": 1
+    },
+    "areg1": {
+      "ACASCREG": 1,
+      "AREG": 1
+    },
+    "areg2c1": {
+      "ACASCREG": 1,
+      "AREG": 2
+    },
+    "areg2c2": {
+      "ACASCREG": 2,
+      "AREG": 2
+    },
+    "breg1": {
+      "BCASCREG": 1,
+      "BREG": 1
+    },
+    "breg2c1": {
+      "BCASCREG": 1,
+      "BREG": 2
+    },
+    "breg2c2": {
+      "BCASCREG": 2,
+      "BREG": 2
+    },
+    "carryinreg": {
+      "CARRYINREG": 1
+    },
+    "carryinselreg": {
+      "CARRYINSELREG": 1
+    },
+    "creg": {
+      "CREG": 1
+    },
+    "dreg": {
+      "DREG": 1
+    },
+    "inmodereg": {
+      "INMODEREG": 1
+    },
+    "mreg": {
+      "MREG": 1
+    },
+    "opmodereg": {
+      "OPMODEREG": 1
+    },
+    "preg": {
+      "PREG": 1
+    }
+  },
+  "components_without_frame_change_by_kind": {
+    "DSP_L.0": [
+      "adreg",
+      "dreg"
+    ],
+    "DSP_L.1": [
+      "adreg",
+      "dreg"
+    ],
+    "DSP_R.0": [
+      "adreg",
+      "dreg"
+    ],
+    "DSP_R.1": [
+      "adreg",
+      "dreg"
+    ]
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040049a",
+          "frames": 1
+        },
+        {
+          "first": "0040111a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "02000004",
+        "1": "00410140",
+        "2": "00801000",
+        "3": "00020000",
+        "4": "00000a00",
+        "5": "02000004",
+        "6": "00410140",
+        "7": "00801000",
+        "8": "00020000",
+        "9": "00000a00"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040049b",
+          "frames": 1
+        },
+        {
+          "first": "0040111b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "00000400",
+        "1": "00028040",
+        "2": "00000800",
+        "3": "00008000",
+        "4": "00000100",
+        "5": "00000400",
+        "6": "00028040",
+        "7": "00000800",
+        "8": "00008000",
+        "9": "00000100"
+      }
+    }
+  ],
+  "driver_sha256": "0d1a545623c0b92e02a9759d47302eefea9c466827322545d2739e1b8023c819",
+  "exact_decoded_frame_matches": [
+    "zero",
+    "areg1",
+    "areg2c1",
+    "areg2c2",
+    "breg1",
+    "breg2c1",
+    "breg2c2",
+    "adreg",
+    "alumodereg",
+    "carryinreg",
+    "carryinselreg",
+    "creg",
+    "dreg",
+    "inmodereg",
+    "mreg",
+    "opmodereg",
+    "preg",
+    "held_out_0",
+    "held_out_1"
+  ],
+  "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d",
+  "nextpnr_project_xray_comparison": {
+    "differences": [
+      {
+        "component": "areg1",
+        "positions": {
+          "0040049a_004_11": {
+            "project_xray": 0,
+            "vivado": null
+          },
+          "0040049b_003_15": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X0Y0"
+      },
+      {
+        "component": "areg2c2",
+        "positions": {
+          "0040049a_004_11": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X0Y0"
+      },
+      {
+        "component": "breg1",
+        "positions": {
+          "0040049b_001_06": {
+            "project_xray": 0,
+            "vivado": null
+          },
+          "0040049b_001_17": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X0Y0"
+      },
+      {
+        "component": "breg2c2",
+        "positions": {
+          "0040049b_001_17": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X0Y0"
+      },
+      {
+        "component": "adreg",
+        "positions": {
+          "0040049b_002_31": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X0Y0"
+      },
+      {
+        "component": "dreg",
+        "positions": {
+          "0040049b_002_29": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X0Y0"
+      },
+      {
+        "component": "areg1",
+        "positions": {
+          "0040049a_009_11": {
+            "project_xray": 0,
+            "vivado": null
+          },
+          "0040049b_008_15": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X0Y1"
+      },
+      {
+        "component": "areg2c2",
+        "positions": {
+          "0040049a_009_11": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X0Y1"
+      },
+      {
+        "component": "breg1",
+        "positions": {
+          "0040049b_006_06": {
+            "project_xray": 0,
+            "vivado": null
+          },
+          "0040049b_006_17": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X0Y1"
+      },
+      {
+        "component": "breg2c2",
+        "positions": {
+          "0040049b_006_17": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X0Y1"
+      },
+      {
+        "component": "adreg",
+        "positions": {
+          "0040049b_007_31": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X0Y1"
+      },
+      {
+        "component": "dreg",
+        "positions": {
+          "0040049b_007_29": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X0Y1"
+      },
+      {
+        "component": "areg1",
+        "positions": {
+          "0040111a_004_11": {
+            "project_xray": 0,
+            "vivado": null
+          },
+          "0040111b_003_15": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X1Y0"
+      },
+      {
+        "component": "areg2c2",
+        "positions": {
+          "0040111a_004_11": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X1Y0"
+      },
+      {
+        "component": "breg1",
+        "positions": {
+          "0040111b_001_06": {
+            "project_xray": 0,
+            "vivado": null
+          },
+          "0040111b_001_17": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X1Y0"
+      },
+      {
+        "component": "breg2c2",
+        "positions": {
+          "0040111b_001_17": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X1Y0"
+      },
+      {
+        "component": "adreg",
+        "positions": {
+          "0040111b_002_31": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X1Y0"
+      },
+      {
+        "component": "dreg",
+        "positions": {
+          "0040111b_002_29": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X1Y0"
+      },
+      {
+        "component": "areg1",
+        "positions": {
+          "0040111a_009_11": {
+            "project_xray": 0,
+            "vivado": null
+          },
+          "0040111b_008_15": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X1Y1"
+      },
+      {
+        "component": "areg2c2",
+        "positions": {
+          "0040111a_009_11": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X1Y1"
+      },
+      {
+        "component": "breg1",
+        "positions": {
+          "0040111b_006_06": {
+            "project_xray": 0,
+            "vivado": null
+          },
+          "0040111b_006_17": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X1Y1"
+      },
+      {
+        "component": "breg2c2",
+        "positions": {
+          "0040111b_006_17": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X1Y1"
+      },
+      {
+        "component": "adreg",
+        "positions": {
+          "0040111b_007_31": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X1Y1"
+      },
+      {
+        "component": "dreg",
+        "positions": {
+          "0040111b_007_29": {
+            "project_xray": 0,
+            "vivado": null
+          }
+        },
+        "site": "DSP48_X1Y1"
+      }
+    ],
+    "signed_component_matches": 40
+  },
+  "part": "xc7a35tcpg236-1",
+  "positions": 72,
+  "project_xray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
+  "route_counts": {
+    "fully routed nets": 16,
+    "nets with routing errors": 0,
+    "routable nets": 16
+  },
+  "scope": "Fixed-route DSP pipeline register and A/B cascade controls with USE_DPORT false and PATDET enabled",
+  "settings_sha256": "8b4e67716c332373f3c8ce51057a8dac39254f3296560637e23f68f39a8ea1ac",
+  "sites": [
+    "DSP48_X0Y0",
+    "DSP48_X0Y1",
+    "DSP48_X1Y0",
+    "DSP48_X1Y1"
+  ],
+  "status": "controlled-dsp-register-bank-extracted",
+  "templates": {
+    "DSP_L.0": {
+      "adreg": [],
+      "alumodereg": [
+        "26_01_22_0"
+      ],
+      "areg1": [
+        "26_03_17_0",
+        "26_04_09_0"
+      ],
+      "areg2c1": [
+        "26_03_17_0",
+        "26_04_09_0",
+        "26_04_11_0",
+        "27_03_15_0",
+        "27_04_08_1"
+      ],
+      "areg2c2": [
+        "26_03_17_0",
+        "26_04_09_0",
+        "27_03_15_0",
+        "27_04_08_1"
+      ],
+      "breg1": [
+        "26_01_08_0",
+        "26_01_16_0"
+      ],
+      "breg2c1": [
+        "26_01_08_0",
+        "26_01_16_0",
+        "27_01_06_0",
+        "27_01_15_1",
+        "27_01_17_0"
+      ],
+      "breg2c2": [
+        "26_01_08_0",
+        "26_01_16_0",
+        "27_01_06_0",
+        "27_01_15_1"
+      ],
+      "carryinreg": [
+        "26_00_02_0"
+      ],
+      "carryinselreg": [
+        "27_00_10_0"
+      ],
+      "creg": [
+        "26_02_12_0"
+      ],
+      "dreg": [],
+      "inmodereg": [
+        "26_02_23_0"
+      ],
+      "mreg": [
+        "26_01_06_0"
+      ],
+      "opmodereg": [
+        "26_00_25_0"
+      ],
+      "preg": [
+        "27_02_11_0"
+      ]
+    },
+    "DSP_L.1": {
+      "adreg": [],
+      "alumodereg": [
+        "26_06_22_0"
+      ],
+      "areg1": [
+        "26_08_17_0",
+        "26_09_09_0"
+      ],
+      "areg2c1": [
+        "26_08_17_0",
+        "26_09_09_0",
+        "26_09_11_0",
+        "27_08_15_0",
+        "27_09_08_1"
+      ],
+      "areg2c2": [
+        "26_08_17_0",
+        "26_09_09_0",
+        "27_08_15_0",
+        "27_09_08_1"
+      ],
+      "breg1": [
+        "26_06_08_0",
+        "26_06_16_0"
+      ],
+      "breg2c1": [
+        "26_06_08_0",
+        "26_06_16_0",
+        "27_06_06_0",
+        "27_06_15_1",
+        "27_06_17_0"
+      ],
+      "breg2c2": [
+        "26_06_08_0",
+        "26_06_16_0",
+        "27_06_06_0",
+        "27_06_15_1"
+      ],
+      "carryinreg": [
+        "26_05_02_0"
+      ],
+      "carryinselreg": [
+        "27_05_10_0"
+      ],
+      "creg": [
+        "26_07_12_0"
+      ],
+      "dreg": [],
+      "inmodereg": [
+        "26_07_23_0"
+      ],
+      "mreg": [
+        "26_06_06_0"
+      ],
+      "opmodereg": [
+        "26_05_25_0"
+      ],
+      "preg": [
+        "27_07_11_0"
+      ]
+    },
+    "DSP_R.0": {
+      "adreg": [],
+      "alumodereg": [
+        "26_01_22_0"
+      ],
+      "areg1": [
+        "26_03_17_0",
+        "26_04_09_0"
+      ],
+      "areg2c1": [
+        "26_03_17_0",
+        "26_04_09_0",
+        "26_04_11_0",
+        "27_03_15_0",
+        "27_04_08_1"
+      ],
+      "areg2c2": [
+        "26_03_17_0",
+        "26_04_09_0",
+        "27_03_15_0",
+        "27_04_08_1"
+      ],
+      "breg1": [
+        "26_01_08_0",
+        "26_01_16_0"
+      ],
+      "breg2c1": [
+        "26_01_08_0",
+        "26_01_16_0",
+        "27_01_06_0",
+        "27_01_15_1",
+        "27_01_17_0"
+      ],
+      "breg2c2": [
+        "26_01_08_0",
+        "26_01_16_0",
+        "27_01_06_0",
+        "27_01_15_1"
+      ],
+      "carryinreg": [
+        "26_00_02_0"
+      ],
+      "carryinselreg": [
+        "27_00_10_0"
+      ],
+      "creg": [
+        "26_02_12_0"
+      ],
+      "dreg": [],
+      "inmodereg": [
+        "26_02_23_0"
+      ],
+      "mreg": [
+        "26_01_06_0"
+      ],
+      "opmodereg": [
+        "26_00_25_0"
+      ],
+      "preg": [
+        "27_02_11_0"
+      ]
+    },
+    "DSP_R.1": {
+      "adreg": [],
+      "alumodereg": [
+        "26_06_22_0"
+      ],
+      "areg1": [
+        "26_08_17_0",
+        "26_09_09_0"
+      ],
+      "areg2c1": [
+        "26_08_17_0",
+        "26_09_09_0",
+        "26_09_11_0",
+        "27_08_15_0",
+        "27_09_08_1"
+      ],
+      "areg2c2": [
+        "26_08_17_0",
+        "26_09_09_0",
+        "27_08_15_0",
+        "27_09_08_1"
+      ],
+      "breg1": [
+        "26_06_08_0",
+        "26_06_16_0"
+      ],
+      "breg2c1": [
+        "26_06_08_0",
+        "26_06_16_0",
+        "27_06_06_0",
+        "27_06_15_1",
+        "27_06_17_0"
+      ],
+      "breg2c2": [
+        "26_06_08_0",
+        "26_06_16_0",
+        "27_06_06_0",
+        "27_06_15_1"
+      ],
+      "carryinreg": [
+        "26_05_02_0"
+      ],
+      "carryinselreg": [
+        "27_05_10_0"
+      ],
+      "creg": [
+        "26_07_12_0"
+      ],
+      "dreg": [],
+      "inmodereg": [
+        "26_07_23_0"
+      ],
+      "mreg": [
+        "26_06_06_0"
+      ],
+      "opmodereg": [
+        "26_05_25_0"
+      ],
+      "preg": [
+        "27_07_11_0"
+      ]
+    }
+  },
+  "vivado": "2026.2",
+  "vivado_bitstream_elapsed": [
+    "00:00:31",
+    "00:00:13",
+    "00:00:11",
+    "00:00:11",
+    "00:00:11",
+    "00:00:11",
+    "00:00:11",
+    "00:00:11",
+    "00:00:11",
+    "00:00:12",
+    "00:00:11",
+    "00:00:13",
+    "00:00:11",
+    "00:00:11",
+    "00:00:10",
+    "00:00:11",
+    "00:00:11",
+    "00:00:11",
+    "00:00:11"
+  ],
+  "vivado_build": "6713330"
+}
