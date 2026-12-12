@@ -1,0 +1,303 @@
+{
+  "banks": {
+    "14": {
+      "cases": {
+        "held-a": {
+          "bitstream_sha256": "cdceaf4244ef7b43ae76499b553d7f7b65b23bcece71f6572d86578d314ca97a",
+          "modes": [
+            "DIFF_HSTL_II",
+            "DIFF_HSTL_I",
+            "DIFF_HSTL_II",
+            "DIFF_HSTL_I"
+          ]
+        },
+        "held-b": {
+          "bitstream_sha256": "894d2d98fa0ac7a100c3ed4900d1fa0c38dccb2ea475357b1de691fd0420d33a",
+          "modes": [
+            "DIFF_SSTL15_R",
+            "DIFF_SSTL15",
+            "DIFF_SSTL15",
+            "DIFF_SSTL15_R"
+          ]
+        },
+        "held-c": {
+          "bitstream_sha256": "eb494940c270782f4388f9aa0b724d32048144e95f8b34470750acb8cbb112bb",
+          "modes": [
+            "DIFF_HSTL_II",
+            "DIFF_SSTL15",
+            "DIFF_HSTL_II",
+            "DIFF_SSTL15"
+          ]
+        },
+        "hstl-i": {
+          "bitstream_sha256": "08a6703d3bd29753026c922283bdea18c75c700424e7effe536c90c8490e7abf",
+          "modes": [
+            "DIFF_HSTL_I",
+            "DIFF_HSTL_I",
+            "DIFF_HSTL_I",
+            "DIFF_HSTL_I"
+          ]
+        },
+        "hstl-ii": {
+          "bitstream_sha256": "a6a3319c356faecb3a82dae440dabfd3384db8462ffcf29e743a500089d5cffd",
+          "modes": [
+            "DIFF_HSTL_II",
+            "DIFF_HSTL_II",
+            "DIFF_HSTL_II",
+            "DIFF_HSTL_II"
+          ]
+        },
+        "sstl15": {
+          "bitstream_sha256": "faa84eba5472a8090965bd5d25107b8c0a1fff3df95c7a133d92b28059cd6894",
+          "modes": [
+            "DIFF_SSTL15",
+            "DIFF_SSTL15",
+            "DIFF_SSTL15",
+            "DIFF_SSTL15"
+          ]
+        },
+        "sstl15-r": {
+          "bitstream_sha256": "12a0a451e311724a6ba9effc17be4da23cb939819fd704982a47ddce202752f4",
+          "modes": [
+            "DIFF_SSTL15_R",
+            "DIFF_SSTL15_R",
+            "DIFF_SSTL15_R",
+            "DIFF_SSTL15_R"
+          ]
+        }
+      },
+      "pins_by_pair": [
+        [
+          "V16",
+          "V17"
+        ],
+        [
+          "U15",
+          "U16"
+        ],
+        [
+          "U19",
+          "V19"
+        ],
+        [
+          "E18",
+          "E19"
+        ]
+      ],
+      "tiles_by_pair": [
+        "LIOB33_X0Y11",
+        "LIOB33_X0Y3",
+        "LIOB33_X0Y19",
+        "LIOB33_X0Y43"
+      ]
+    },
+    "34": {
+      "cases": {
+        "hstl-i": {
+          "bitstream_sha256": "5b723333cbd0e4a23614d116ff049dc4e9d248693a3d9dfab8c2a3769debd17e",
+          "modes": [
+            "DIFF_HSTL_I",
+            "DIFF_HSTL_I",
+            "DIFF_HSTL_I",
+            "DIFF_HSTL_I"
+          ]
+        },
+        "right-a": {
+          "bitstream_sha256": "b72ecf185017451e4eebdd5b5fb7b092aa4267672b92d4b05e73e80dac7f98ef",
+          "modes": [
+            "DIFF_HSTL_I",
+            "DIFF_HSTL_II",
+            "DIFF_HSTL_I",
+            "DIFF_HSTL_II"
+          ]
+        },
+        "right-b": {
+          "bitstream_sha256": "7f279032a37f9a494c52cf11cdf99a27179302a9263260eb317963146c5ec78f",
+          "modes": [
+            "DIFF_SSTL15_R",
+            "DIFF_SSTL15",
+            "DIFF_SSTL15",
+            "DIFF_SSTL15_R"
+          ]
+        },
+        "right-c": {
+          "bitstream_sha256": "ed0281fe25f36dd72da061d3c600e8aaf39a86142f560e19105c9850a10a589f",
+          "modes": [
+            "DIFF_SSTL15",
+            "DIFF_HSTL_II",
+            "DIFF_SSTL15",
+            "DIFF_HSTL_II"
+          ]
+        }
+      },
+      "pins_by_pair": [
+        [
+          "V2",
+          "W2"
+        ],
+        [
+          "W5",
+          "W4"
+        ],
+        [
+          "U3",
+          "U2"
+        ],
+        [
+          "W7",
+          "W6"
+        ]
+      ],
+      "tiles_by_pair": [
+        "RIOB33_X43Y39",
+        "RIOB33_X43Y25",
+        "RIOB33_X43Y31",
+        "RIOB33_X43Y23"
+      ]
+    }
+  },
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "relative_frames": [
+    38,
+    39
+  ],
+  "relative_set_fields": {
+    "DIFF_HSTL_I": [
+      "38_00",
+      "38_02",
+      "38_08",
+      "38_106",
+      "38_110",
+      "38_112",
+      "38_126",
+      "38_14",
+      "38_18",
+      "38_22",
+      "38_32",
+      "38_62",
+      "38_64",
+      "38_94",
+      "39_01",
+      "39_105",
+      "39_109",
+      "39_113",
+      "39_119",
+      "39_125",
+      "39_127",
+      "39_15",
+      "39_17",
+      "39_21",
+      "39_33",
+      "39_59",
+      "39_61",
+      "39_63",
+      "39_65",
+      "39_95"
+    ],
+    "DIFF_HSTL_II": [
+      "38_08",
+      "38_10",
+      "38_106",
+      "38_110",
+      "38_112",
+      "38_118",
+      "38_126",
+      "38_14",
+      "38_18",
+      "38_22",
+      "38_32",
+      "38_62",
+      "38_64",
+      "38_94",
+      "39_01",
+      "39_09",
+      "39_105",
+      "39_109",
+      "39_113",
+      "39_117",
+      "39_119",
+      "39_15",
+      "39_17",
+      "39_21",
+      "39_33",
+      "39_59",
+      "39_61",
+      "39_63",
+      "39_65",
+      "39_95"
+    ],
+    "DIFF_SSTL15": [
+      "38_00",
+      "38_10",
+      "38_106",
+      "38_110",
+      "38_112",
+      "38_118",
+      "38_126",
+      "38_14",
+      "38_18",
+      "38_22",
+      "38_32",
+      "38_62",
+      "38_64",
+      "38_94",
+      "39_01",
+      "39_09",
+      "39_105",
+      "39_109",
+      "39_113",
+      "39_117",
+      "39_127",
+      "39_15",
+      "39_17",
+      "39_21",
+      "39_33",
+      "39_59",
+      "39_61",
+      "39_63",
+      "39_65",
+      "39_95"
+    ],
+    "DIFF_SSTL15_R": [
+      "38_00",
+      "38_02",
+      "38_08",
+      "38_106",
+      "38_110",
+      "38_112",
+      "38_126",
+      "38_14",
+      "38_18",
+      "38_22",
+      "38_32",
+      "38_62",
+      "38_64",
+      "38_94",
+      "39_01",
+      "39_105",
+      "39_109",
+      "39_113",
+      "39_119",
+      "39_125",
+      "39_127",
+      "39_15",
+      "39_17",
+      "39_21",
+      "39_33",
+      "39_59",
+      "39_61",
+      "39_63",
+      "39_65",
+      "39_95"
+    ]
+  },
+  "scope": "Absolute IOB33 output-pair fields at four fixed pairs per bank",
+  "source_models_sha256": {
+    "basys3-io-pseudo-differential-bank14.json": "fad09398f647e5987c144eb37ad971ecc6a0af07445b4f68030dbad12e17c6c8",
+    "basys3-io-pseudo-differential-bank34.json": "16154015ebcb75615a3eb25779f4b2c094c7deb47a4db518c61d36f766df0d13"
+  },
+  "status": "controlled-io-pseudo-differential-output-encoding-verified",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
