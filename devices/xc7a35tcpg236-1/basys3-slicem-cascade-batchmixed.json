@@ -1,0 +1,33 @@
+{
+  "batch": 1,
+  "declared_combinations_per_group": 8,
+  "driver_sha256": "a1d51fcdee90d2794da44630e1e53dc81a80a924a657effe3bdde4be27202200",
+  "inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d",
+  "lut_model_sha256": "8d26120a8d0967be456230c76e51e417518a12c4e580d7c996bdf500d4e53eb8",
+  "model_sha256": "7a7c6c8cdedc3bf7114310dd4fa1068705aa379b87967a68dad21a3ac940dcfc",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 288,
+  "route_counts": {
+    "fully routed nets": 489,
+    "nets with routing errors": 0,
+    "routable nets": 489
+  },
+  "scope": "All eight local fabric and dedicated SRL input combinations in each tile orientation and configuration row",
+  "sha256": {
+    "actual.tsv": "fa07f647eb22f92cf95d42aa19228fcb7ab29f1e30cb4211dc533958a99fa5a4",
+    "cascade.v": "1149151831d9ed254502197d0d477ca2248502c879d6c0b5414bbbdda9f12e49",
+    "experiment.json": "6f85744581cb3c6631fa810bc91999dee733616b52f61c30437bf971f51a3fac",
+    "mux-predictions.json": "2ffc8863ebdcc8297d22ae81555054961bc07ef1150ab4ecce5040f72a5e387e",
+    "plan.json": "22b43b0899a7d693e61a619d2718981c13599ce8ca928580cd98bf228023f37e",
+    "reference.bit": "8b63f83a1fdac606ff30fd09536e890e8c4ea4da4cf990ac935ef070a11feaf9",
+    "reference.dcp": "ff874c9b907a25944b789251e0a2b9f49e7760c428959df9091928920b48c904",
+    "site-pips.txt": "6dd01c1ea0babcd325c5636b9e615fbc960a020034cdcb8d42c6ef739797713d",
+    "sites.txt": "84e37a921aebdd0c3d40d71b121bccce94bb9fa34c6d23f2b7542f81702f1ecd"
+  },
+  "sites": 96,
+  "status": "all-mixed-srl-cascade-combinations-verified",
+  "storage_model_sha256": "fa3427a0178ee541ac11b780081843a3387e4180decccc46f574e53bc735a612",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

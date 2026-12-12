@@ -1,0 +1,65 @@
+{
+  "driver_sha256": "a1d51fcdee90d2794da44630e1e53dc81a80a924a657effe3bdde4be27202200",
+  "inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d",
+  "lut_model_sha256": "8d26120a8d0967be456230c76e51e417518a12c4e580d7c996bdf500d4e53eb8",
+  "model_sha256": "7a7c6c8cdedc3bf7114310dd4fa1068705aa379b87967a68dad21a3ac940dcfc",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 7200,
+  "scope": "Dedicated SRL cascades and the corresponding fabric inputs across every Vivado-visible SLICEM",
+  "sites": 2400,
+  "status": "all-slicem-srl-cascade-sites-verified",
+  "storage_model_sha256": "fa3427a0178ee541ac11b780081843a3387e4180decccc46f574e53bc735a612",
+  "verified_batches": {
+    "batch1": {
+      "bitstreams_sha256": {
+        "held_out.bit": "7c8e545be7793d226d51692c1976d8c6aea4101e3d5ddf587ff0c0b409b3d67e",
+        "ones.bit": "d880d0ea7c9bdf1cca6ea5f6e3d409c265dd548ec4e4b07eab5e3e7e9c6168b5",
+        "reference.bit": "c4422243bd914f7fe51aa650340313c6c70904e14bce339bde0f0120c18ae4da"
+      },
+      "exact_init_frame_matches": [
+        "ones",
+        "held_out"
+      ],
+      "positions": 2400,
+      "site_count": 800,
+      "verification_sha256": "e45b635e4a1f96b847f43d8d1bfb39763c76c2a980d0ff26dc815066ad997c5b"
+    },
+    "batch2": {
+      "bitstreams_sha256": {
+        "held_out.bit": "550a601d3b859fc3f48754a8dd48a3a609a82511d6342cf992d6314632e1976f",
+        "ones.bit": "f12f161bf59e6735e245c9a594cda5e8255d02b60123b50470a83767911bc00a",
+        "reference.bit": "be61b06d20590b5fc9ad48c9ed93892a57b872bc30c4fd92b9f41c3db84eab42"
+      },
+      "exact_init_frame_matches": [
+        "ones",
+        "held_out"
+      ],
+      "positions": 2400,
+      "site_count": 800,
+      "verification_sha256": "f0d5c97fd54c5126795d4f6bf8986acf09ebad56cce545d6604bc822ef400f20"
+    },
+    "batch3": {
+      "bitstreams_sha256": {
+        "held_out.bit": "813a76b151e88f0841be428c2e565d771a514ed07755059855d62da92cd37d1a",
+        "ones.bit": "2b20c127eef2f19708cfb0bfb32c20c8f9f925027c2278ad1208a751ef485b25",
+        "reference.bit": "04a28f34d9204779ba8adaee897af8211fcefab44a35af1e2ca1b07923e9e8e6"
+      },
+      "exact_init_frame_matches": [
+        "ones",
+        "held_out"
+      ],
+      "positions": 2400,
+      "site_count": 800,
+      "verification_sha256": "808ed26093f5b4a9b1f9e4c8d3c75ccac9eae10bf570fb375e0af0902fa4fafc"
+    }
+  },
+  "verified_mixed_combinations": {
+    "combinations_per_group": 8,
+    "positions": 288,
+    "sites": 96,
+    "verification_sha256": "87721d375837187b71b9b0e3f2c641105639f1b8eba484d499145014314c22e1"
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

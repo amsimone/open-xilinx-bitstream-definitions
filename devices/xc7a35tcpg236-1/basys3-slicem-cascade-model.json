@@ -1,0 +1,199 @@
+{
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00020500",
+          "frames": 1
+        },
+        {
+          "first": "00020580",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "26": "00100001",
+        "28": "00100001"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020501",
+          "frames": 1
+        },
+        {
+          "first": "00020581",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "27": "00000800",
+        "29": "00000800"
+      }
+    }
+  ],
+  "driver_sha256": "a1d51fcdee90d2794da44630e1e53dc81a80a924a657effe3bdde4be27202200",
+  "inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d",
+  "lut_model_sha256": "8d26120a8d0967be456230c76e51e417518a12c4e580d7c996bdf500d4e53eb8",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "pilot": {
+    "mismatches": [],
+    "observed": [
+      {
+        "direct": true,
+        "expected": {
+          "CLBLM_L.SLICEM_X0.ALUT.DI1MUX.AI": {
+            "position": "00020500_026_00",
+            "value": 1
+          },
+          "CLBLM_L.SLICEM_X0.BLUT.DI1MUX.BI": {
+            "position": "00020500_026_20",
+            "value": 1
+          },
+          "CLBLM_L.SLICEM_X0.CLUT.DI1MUX.CI": {
+            "position": "00020501_027_11",
+            "value": 1
+          }
+        },
+        "selected_site_pips": [
+          "SLICE_X12Y113/ADI1MUX:AI",
+          "SLICE_X12Y113/BDI1MUX:BI",
+          "SLICE_X12Y113/CDI1MUX:CI"
+        ],
+        "site": "SLICE_X12Y113",
+        "tile": "CLBLM_L_X10Y113",
+        "values": {
+          "CLBLM_L.SLICEM_X0.ALUT.DI1MUX.AI": 1,
+          "CLBLM_L.SLICEM_X0.BLUT.DI1MUX.BI": 1,
+          "CLBLM_L.SLICEM_X0.CLUT.DI1MUX.CI": 1
+        }
+      },
+      {
+        "direct": false,
+        "expected": {
+          "CLBLM_L.SLICEM_X0.ALUT.DI1MUX.AI": {
+            "position": "00020500_028_00",
+            "value": 0
+          },
+          "CLBLM_L.SLICEM_X0.BLUT.DI1MUX.BI": {
+            "position": "00020500_028_20",
+            "value": 0
+          },
+          "CLBLM_L.SLICEM_X0.CLUT.DI1MUX.CI": {
+            "position": "00020501_029_11",
+            "value": 0
+          }
+        },
+        "selected_site_pips": [
+          "SLICE_X12Y114/ADI1MUX:BMC31",
+          "SLICE_X12Y114/BDI1MUX:CMC31",
+          "SLICE_X12Y114/CDI1MUX:DMC31"
+        ],
+        "site": "SLICE_X12Y114",
+        "tile": "CLBLM_L_X10Y114",
+        "values": {
+          "CLBLM_L.SLICEM_X0.ALUT.DI1MUX.AI": 0,
+          "CLBLM_L.SLICEM_X0.BLUT.DI1MUX.BI": 0,
+          "CLBLM_L.SLICEM_X0.CLUT.DI1MUX.CI": 0
+        }
+      },
+      {
+        "direct": true,
+        "expected": {
+          "CLBLM_R.SLICEM_X0.ALUT.DI1MUX.AI": {
+            "position": "00020580_026_00",
+            "value": 1
+          },
+          "CLBLM_R.SLICEM_X0.BLUT.DI1MUX.BI": {
+            "position": "00020580_026_20",
+            "value": 1
+          },
+          "CLBLM_R.SLICEM_X0.CLUT.DI1MUX.CI": {
+            "position": "00020581_027_11",
+            "value": 1
+          }
+        },
+        "selected_site_pips": [
+          "SLICE_X14Y113/ADI1MUX:AI",
+          "SLICE_X14Y113/BDI1MUX:BI",
+          "SLICE_X14Y113/CDI1MUX:CI"
+        ],
+        "site": "SLICE_X14Y113",
+        "tile": "CLBLM_R_X11Y113",
+        "values": {
+          "CLBLM_R.SLICEM_X0.ALUT.DI1MUX.AI": 1,
+          "CLBLM_R.SLICEM_X0.BLUT.DI1MUX.BI": 1,
+          "CLBLM_R.SLICEM_X0.CLUT.DI1MUX.CI": 1
+        }
+      },
+      {
+        "direct": false,
+        "expected": {
+          "CLBLM_R.SLICEM_X0.ALUT.DI1MUX.AI": {
+            "position": "00020580_028_00",
+            "value": 0
+          },
+          "CLBLM_R.SLICEM_X0.BLUT.DI1MUX.BI": {
+            "position": "00020580_028_20",
+            "value": 0
+          },
+          "CLBLM_R.SLICEM_X0.CLUT.DI1MUX.CI": {
+            "position": "00020581_029_11",
+            "value": 0
+          }
+        },
+        "selected_site_pips": [
+          "SLICE_X14Y114/ADI1MUX:BMC31",
+          "SLICE_X14Y114/BDI1MUX:CMC31",
+          "SLICE_X14Y114/CDI1MUX:DMC31"
+        ],
+        "site": "SLICE_X14Y114",
+        "tile": "CLBLM_R_X11Y114",
+        "values": {
+          "CLBLM_R.SLICEM_X0.ALUT.DI1MUX.AI": 0,
+          "CLBLM_R.SLICEM_X0.BLUT.DI1MUX.BI": 0,
+          "CLBLM_R.SLICEM_X0.CLUT.DI1MUX.CI": 0
+        }
+      }
+    ],
+    "part": "xc7a35tcpg236-1",
+    "position_checks": 12,
+    "route_counts": {
+      "fully routed nets": 29,
+      "nets with routing errors": 0,
+      "routable nets": 29
+    },
+    "sha256": {
+      "cascade.v": "85acb91025cfe96eb9b7a7ab0089c0fac99d77f0b810a6ada6ab221672073982",
+      "predictions.json": "7ed2fe78a98819ca7708220fe2c1a4d0ae46139bb1254dc3be2bdd6544811dc3",
+      "reference.bit": "6897921b567266f5e435c59a953cd40b1dacd420acc9e3b5f80e4ca255c9a55c",
+      "reference.dcp": "a08b4d5f61c29e4017ec30f231e48389943e71ae353a13fe549ae63baabf201d",
+      "site-pips.tsv": "f296b7515ae8ba71ac47e2da50bdf92301b5d7acbb485fc1e214c482b46c2588"
+    },
+    "vivado": "2026.2",
+    "vivado_build": "6713330"
+  },
+  "pilot_sha256": "51e12c027da63bf1d9dd364f017208340816d7b21bbfbacb6024a371bfbf2aa2",
+  "positions": 12,
+  "scope": "Dedicated MC31 and corresponding local fabric input for each A, B, and C SRL",
+  "status": "controlled-slicem-cascade-extracted",
+  "storage_model_sha256": "fa3427a0178ee541ac11b780081843a3387e4180decccc46f574e53bc735a612",
+  "switch_choices": {
+    "A": {
+      "clear": "BMC31",
+      "set": "AI"
+    },
+    "B": {
+      "clear": "CMC31",
+      "set": "BI"
+    },
+    "C": {
+      "clear": "DMC31",
+      "set": "CI"
+    }
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
