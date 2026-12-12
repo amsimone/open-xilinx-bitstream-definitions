@@ -1,0 +1,44 @@
+{
+  "luts": 9600,
+  "model_sha256": "fa3427a0178ee541ac11b780081843a3387e4180decccc46f574e53bc735a612",
+  "part": "xc7a35tcpg236-1",
+  "positions": 28800,
+  "scope": "RAM, SRL and SMALL controls across all Vivado-listed Basys 3 SLICEM sites in complementary RAM32 and SRL32 settings",
+  "site_inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d",
+  "sites": 2400,
+  "status": "all-slicem-storage-mode-sites-transfer-verified",
+  "verified_transfer_records": {
+    "basys3-slicem-storage-ram32-batch1.json": {
+      "positions": 9600,
+      "sha256": "89930ed66054b6562622dab90cbbe0c27d07765e48ba3eda1c8040b4574b00cf",
+      "sites": 800
+    },
+    "basys3-slicem-storage-ram32-batch2.json": {
+      "positions": 9600,
+      "sha256": "02aa47521ce5685c8371a4eba4578441403116a924e77375f8002e2e5e60fcd5",
+      "sites": 800
+    },
+    "basys3-slicem-storage-ram32-batch3.json": {
+      "positions": 9600,
+      "sha256": "344d53a0adc09bfb326b4b16b35e4a4a7d1c8de11ad9895a518f3fe210f1c6cf",
+      "sites": 800
+    },
+    "basys3-slicem-storage-srl32-batch1.json": {
+      "positions": 9600,
+      "sha256": "3d095a411ddd67d10765690366df1e84c8c9086a38f877964a14e8f2675091a6",
+      "sites": 800
+    },
+    "basys3-slicem-storage-srl32-batch2.json": {
+      "positions": 9600,
+      "sha256": "1da9dd2741a688d43dc075de86dd1643b8c8b2fca55a6361ed5c196764bba10d",
+      "sites": 800
+    },
+    "basys3-slicem-storage-srl32-batch3.json": {
+      "positions": 9600,
+      "sha256": "0fa488fb033da6ec575d51d8c3d5e3e4320e47b9457fe7143913bb04ed0b9ee6",
+      "sites": 800
+    }
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

@@ -41,6 +41,10 @@ The [LUT6 INIT model](devices/xc7a35tcpg236-1/basys3-lut6-init-model.json) assig
 
 [Device-wide LUT6 INIT coverage](devices/xc7a35tcpg236-1/basys3-lut6-init-coverage.json) verifies all 2,086,400 INIT positions across 32,600 BELs in 8,150 slices. All six held-out transfer bitstreams matched. Two routed builds also matched predictions derived from the model and their effective pin assignments, including shared inputs.
 
+The [SLICEM storage model](devices/xc7a35tcpg236-1/basys3-slicem-storage-model.json) verified the RAM, SRL, and SMALL mode bits in 40 LUTs across both tile orientations. Its coded INIT sweep measured the physical mappings for RAM32X1S, RAM64X1S, SRL16E, and SRLC32E. An independent Vivado build at the same placements as the patched open compiler matched all 268 predicted mode and INIT positions. [Open build comparison](devices/xc7a35tcpg236-1/basys3-slicem-storage-reference.json)
+
+The [SLICEM transfer coverage](devices/xc7a35tcpg236-1/basys3-slicem-storage-coverage.json) verified both states of 28,800 mode positions across all 2,400 SLICEM slices using complementary RAM32 and SRL32 fixtures. All six 800-slice transfers matched the complete decoded frame data for the reference, zero, all-ones, and held-out INIT cases.
+
 The capture register at the same slice has controlled evidence for the [local LUT and fabric bypass mux inputs](devices/xc7a35tcpg236-1/basys3-affmux-x0y2.json) and [initialization, reset, and clock inversion](devices/xc7a35tcpg236-1/basys3-aff-modes-x0y2.json). Both records include comparisons with the open build.
 
 The [RAMB36E1 INIT record](devices/xc7a35tcpg236-1/basys3-ram-init-x0y5.json) covers all 36,864 initialization bits at `RAMB36_X0Y5`. Sixteen Vivado bitstreams independently identified each position and an additional bitstream matched the predicted frame image. The comparison reconciles the RAM contents of the open and Vivado builds using the open build's effective data and parity pin ordering. The [DSP register record](devices/xc7a35tcpg236-1/basys3-dsp-registers-x0y8.json) verifies the `MREG` and `PREG` positions across all four settings at `DSP48_X0Y8`.
