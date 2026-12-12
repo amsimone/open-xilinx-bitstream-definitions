@@ -1,0 +1,330 @@
+{
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0002051e",
+          "frames": 1
+        },
+        {
+          "first": "0002059e",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "41": "42100000",
+        "43": "40000000",
+        "45": "02100000",
+        "51": "00000400",
+        "52": "02100000",
+        "53": "00000400",
+        "54": "02100000",
+        "55": "00000400",
+        "56": "02100000",
+        "57": "00000400",
+        "58": "02100000"
+      }
+    }
+  ],
+  "feature_corrections": {
+    "CLBLM_L.SLICEM_X0.DOUTMUX.MC31": {
+      "bits": [
+        "!30_51",
+        "30_52",
+        "!30_56",
+        "30_57"
+      ],
+      "upstream_bits": [
+        "30_10",
+        "!30_51",
+        "30_52",
+        "!30_56",
+        "30_57"
+      ]
+    },
+    "CLBLM_R.SLICEM_X0.DOUTMUX.MC31": {
+      "bits": [
+        "!30_51",
+        "30_52",
+        "!30_56",
+        "30_57"
+      ],
+      "upstream_bits": [
+        "30_10",
+        "!30_51",
+        "30_52",
+        "!30_56",
+        "30_57"
+      ]
+    }
+  },
+  "part": "xc7a35tcpg236-1",
+  "positions": 36,
+  "scope": "MC31 fabric and register output choices and an independent A5FFMUX.IN_B control",
+  "status": "controlled-slicem-mc31-mux-verified",
+  "verified_cases": {
+    "a5ff": {
+      "evidence_sha256": {
+        "inspect.tcl": "6cb7042639164c47292f1c19e686daeb4094e7382a004b3135d51954082afe2e",
+        "probe.v": "7d84a4966cdb02b034b9617f665b9103c4aeddddd2da1573fe4d7ebac0589605",
+        "reference.bit": "3b0ffcf049d65bca92027f880cf4e50a839323c4d18388d66394d1a920bf36f6",
+        "reference.dcp": "ae28a3cbc100b921dbf16b5690325608dfe15b401a35e481c3ca739c7891d87b",
+        "site-pips.txt": "bd8a481bb44935d60a9f9a226ca411e8b55596a446f0a9c2328fe990f117b81b",
+        "sites.txt": "012ec574b8c680cda089167f3db5440f5cfaac4c07fdf19d9f08ad33af4a3bf0"
+      },
+      "route_counts": {
+        "fully routed nets": 25,
+        "nets with routing errors": 0,
+        "routable nets": 25
+      },
+      "sites": {
+        "SLICE_X12Y125": {
+          "assignments": {
+            "0002051e_051_10": 0,
+            "0002051e_052_19": 0,
+            "0002051e_052_20": 0,
+            "0002051e_052_24": 0,
+            "0002051e_052_25": 0
+          },
+          "mc31": false,
+          "site_pips": [],
+          "tile": "CLBLM_L_X10Y125"
+        },
+        "SLICE_X12Y126": {
+          "assignments": {
+            "0002051e_053_10": 0,
+            "0002051e_054_19": 0,
+            "0002051e_054_20": 1,
+            "0002051e_054_24": 0,
+            "0002051e_054_25": 1
+          },
+          "mc31": true,
+          "site_pips": [
+            "SLICE_X12Y126/DOUTMUX:MC31"
+          ],
+          "tile": "CLBLM_L_X10Y126"
+        },
+        "SLICE_X12Y127": {
+          "assignments": {
+            "0002051e_055_10": 1,
+            "0002051e_056_19": 0,
+            "0002051e_056_20": 0,
+            "0002051e_056_24": 0,
+            "0002051e_056_25": 0
+          },
+          "mc31": false,
+          "site_pips": [
+            "SLICE_X12Y127/A5FFMUX:IN_B"
+          ],
+          "tile": "CLBLM_L_X10Y127"
+        },
+        "SLICE_X12Y128": {
+          "assignments": {
+            "0002051e_057_10": 1,
+            "0002051e_058_19": 0,
+            "0002051e_058_20": 1,
+            "0002051e_058_24": 0,
+            "0002051e_058_25": 1
+          },
+          "mc31": true,
+          "site_pips": [
+            "SLICE_X12Y128/A5FFMUX:IN_B",
+            "SLICE_X12Y128/DOUTMUX:MC31"
+          ],
+          "tile": "CLBLM_L_X10Y128"
+        },
+        "SLICE_X14Y125": {
+          "assignments": {
+            "0002059e_051_10": 0,
+            "0002059e_052_19": 0,
+            "0002059e_052_20": 0,
+            "0002059e_052_24": 0,
+            "0002059e_052_25": 0
+          },
+          "mc31": false,
+          "site_pips": [],
+          "tile": "CLBLM_R_X11Y125"
+        },
+        "SLICE_X14Y126": {
+          "assignments": {
+            "0002059e_053_10": 0,
+            "0002059e_054_19": 0,
+            "0002059e_054_20": 1,
+            "0002059e_054_24": 0,
+            "0002059e_054_25": 1
+          },
+          "mc31": true,
+          "site_pips": [
+            "SLICE_X14Y126/DOUTMUX:MC31"
+          ],
+          "tile": "CLBLM_R_X11Y126"
+        },
+        "SLICE_X14Y127": {
+          "assignments": {
+            "0002059e_055_10": 1,
+            "0002059e_056_19": 0,
+            "0002059e_056_20": 0,
+            "0002059e_056_24": 0,
+            "0002059e_056_25": 0
+          },
+          "mc31": false,
+          "site_pips": [
+            "SLICE_X14Y127/A5FFMUX:IN_B"
+          ],
+          "tile": "CLBLM_R_X11Y127"
+        },
+        "SLICE_X14Y128": {
+          "assignments": {
+            "0002059e_057_10": 1,
+            "0002059e_058_19": 0,
+            "0002059e_058_20": 1,
+            "0002059e_058_24": 0,
+            "0002059e_058_25": 1
+          },
+          "mc31": true,
+          "site_pips": [
+            "SLICE_X14Y128/A5FFMUX:IN_B",
+            "SLICE_X14Y128/DOUTMUX:MC31"
+          ],
+          "tile": "CLBLM_R_X11Y128"
+        }
+      }
+    },
+    "fabric": {
+      "evidence_sha256": {
+        "inspect.tcl": "1bfa7e0dab53483c78b8529cf075825eba56092893f3f09253d6fea883733272",
+        "probe.v": "8062fb307c94339df182db73c3fae1e351bb1cd6b42c2a01bdcbd3bd7e785c96",
+        "reference.bit": "97c1cc769ca0d1625f7b04b3703b58a94441ea356c491f7076abc0a17cca1638",
+        "reference.dcp": "82c529f6255313b9c88354ebda8a052edb569e0ab6e4fa6df2c031c26970f897",
+        "site-pips.txt": "cac9deb953607eb58e38118e2c6e67a3a40b7a42f517396f8dd0e4778a6bac30",
+        "sites.txt": "f1b25beb911ff70bac906deec8d70043e7aecbd0f4fa5508eec09254ee1ceb74"
+      },
+      "route_counts": {
+        "fully routed nets": 15,
+        "nets with routing errors": 0,
+        "routable nets": 15
+      },
+      "sites": {
+        "SLICE_X12Y120": {
+          "assignments": {
+            "0002051e_041_19": 0,
+            "0002051e_041_20": 0,
+            "0002051e_041_24": 0,
+            "0002051e_041_25": 0
+          },
+          "mc31": false,
+          "site_pips": [],
+          "tile": "CLBLM_L_X10Y120"
+        },
+        "SLICE_X12Y122": {
+          "assignments": {
+            "0002051e_045_19": 0,
+            "0002051e_045_20": 1,
+            "0002051e_045_24": 0,
+            "0002051e_045_25": 1
+          },
+          "mc31": true,
+          "site_pips": [
+            "SLICE_X12Y122/DOUTMUX:MC31"
+          ],
+          "tile": "CLBLM_L_X10Y122"
+        },
+        "SLICE_X14Y120": {
+          "assignments": {
+            "0002059e_041_19": 0,
+            "0002059e_041_20": 0,
+            "0002059e_041_24": 0,
+            "0002059e_041_25": 0
+          },
+          "mc31": false,
+          "site_pips": [],
+          "tile": "CLBLM_R_X11Y120"
+        },
+        "SLICE_X14Y122": {
+          "assignments": {
+            "0002059e_045_19": 0,
+            "0002059e_045_20": 1,
+            "0002059e_045_24": 0,
+            "0002059e_045_25": 1
+          },
+          "mc31": true,
+          "site_pips": [
+            "SLICE_X14Y122/DOUTMUX:MC31"
+          ],
+          "tile": "CLBLM_R_X11Y122"
+        }
+      }
+    },
+    "register": {
+      "evidence_sha256": {
+        "inspect.tcl": "1bfa7e0dab53483c78b8529cf075825eba56092893f3f09253d6fea883733272",
+        "probe.v": "9334e40470922772e01a0dbffe8d1b3f4e2da4d31cf2a5039cf19d360f7c2b5b",
+        "reference.bit": "48858bc2cc79d925718780cd6e7a17f78570d848d8ce6e6ec184164350f64309",
+        "reference.dcp": "6fa55fd1baa00bba9bbfb8d49ff7228ab960dfb8d55e0158e3fef8eacbb2768d",
+        "site-pips.txt": "5595691b916247716f5a5d9edf69f82a7c288fb8a0da63da47fc3cb5486dde15",
+        "sites.txt": "e5ec8ac2df2960d96f4a15d5e8fcf1dd3e3086dd6f9f4c5101266cfd7e3bebaa"
+      },
+      "route_counts": {
+        "fully routed nets": 17,
+        "nets with routing errors": 0,
+        "routable nets": 17
+      },
+      "sites": {
+        "SLICE_X12Y120": {
+          "assignments": {
+            "0002051e_041_27": 0,
+            "0002051e_041_28": 0,
+            "0002051e_041_29": 1,
+            "0002051e_041_30": 0
+          },
+          "mc31": false,
+          "site_pips": [
+            "SLICE_X12Y120/DFFMUX:DX"
+          ],
+          "tile": "CLBLM_L_X10Y120"
+        },
+        "SLICE_X12Y121": {
+          "assignments": {
+            "0002051e_043_27": 0,
+            "0002051e_043_28": 0,
+            "0002051e_043_29": 1,
+            "0002051e_043_30": 1
+          },
+          "mc31": true,
+          "site_pips": [
+            "SLICE_X12Y121/DFFMUX:MC31"
+          ],
+          "tile": "CLBLM_L_X10Y121"
+        },
+        "SLICE_X14Y120": {
+          "assignments": {
+            "0002059e_041_27": 0,
+            "0002059e_041_28": 0,
+            "0002059e_041_29": 1,
+            "0002059e_041_30": 0
+          },
+          "mc31": false,
+          "site_pips": [
+            "SLICE_X14Y120/DFFMUX:DX"
+          ],
+          "tile": "CLBLM_R_X11Y120"
+        },
+        "SLICE_X14Y121": {
+          "assignments": {
+            "0002059e_043_27": 0,
+            "0002059e_043_28": 0,
+            "0002059e_043_29": 1,
+            "0002059e_043_30": 1
+          },
+          "mc31": true,
+          "site_pips": [
+            "SLICE_X14Y121/DFFMUX:MC31"
+          ],
+          "tile": "CLBLM_R_X11Y121"
+        }
+      }
+    }
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
