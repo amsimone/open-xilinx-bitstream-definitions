@@ -1,0 +1,31 @@
+{
+  "field_positions": {
+    "MASK": 5760,
+    "PATTERN": 5760
+  },
+  "held_out_frame_images": 2,
+  "inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d",
+  "model_sha256": "8d6a81e3bcdcace2306ce2acfe50a493ce14a1e2274896a83f2d143795e73824",
+  "part": "xc7a35tcpg236-1",
+  "positions": 11520,
+  "scope": "MASK and PATTERN fields at every listed 7-series DSP48E1 site on this part",
+  "sites_by_column": {
+    "DSP48_X0": 60,
+    "DSP48_X1": 60
+  },
+  "status": "all-dsp-pattern-sites-transfer-verified",
+  "transfer_records": {
+    "basys3-dsp-pattern-transfer-batch1.json": {
+      "positions": 5760,
+      "sha256": "5ccab4cb2e027b664f1db32e4f4b41d086d730db8376ebc3d037a043d6ec0739",
+      "sites": 60
+    },
+    "basys3-dsp-pattern-transfer-batch2.json": {
+      "positions": 5760,
+      "sha256": "558e75d74608822938f757a593f43b80d239d688cc6de2754e010873a975e76c",
+      "sites": 60
+    }
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

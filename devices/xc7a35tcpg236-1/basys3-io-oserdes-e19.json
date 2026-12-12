@@ -1,0 +1,171 @@
+{
+  "bitstreams_sha256": {
+    "baseline": "c1189201a3458b6b9993f22c6158a8afc8981004784be0313389c79f721a79da",
+    "buffer": "eb33b12fcea9ef32d7abb602b22c6cff335a82da467ce38f23a999bf7cface83",
+    "held_out": "577cf78eeb081fc74dd1f61d95a606cf3228062631b1d85a0f282d61c32663da",
+    "init_oq": "c38fe47ff21313f0abbb4f3560b4e89828c1bb4547c8ad2875c53000c5776aef",
+    "init_tq": "1fe62419bf284462207f474f50583c27c8eae5c6c3769ab1fe3fe6a829650c4b",
+    "sdr": "77c399fdeb71fe56fd155705d4c37c3efe3efde8eda262102cd7706f1508aa25",
+    "srval_oq": "68d1d67e378565fcf2a034f2ae41235f46a8fb5991b5a7614b40dd78f5929bf4",
+    "srval_tq": "65a984327be1cc1de05376398b5afc75acbd4f158718362390e15cb83c8fefe4"
+  },
+  "changes_by_setting": {
+    "buffer": {
+      "00400020_088_06": 0,
+      "00400021_088_05": 0,
+      "00400021_088_25": 0,
+      "00400021_088_29": 1
+    },
+    "init_oq": {
+      "00400020_087_30": 0
+    },
+    "init_tq": {
+      "0040001f_088_20": 0
+    },
+    "sdr": {
+      "00400020_088_26": 1,
+      "00400021_088_05": 0,
+      "00400021_088_25": 0
+    },
+    "srval_oq": {
+      "00400020_087_20": 0,
+      "00400020_088_00": 0,
+      "00400021_087_19": 0
+    },
+    "srval_tq": {
+      "00400020_088_14": 0,
+      "00400020_088_20": 0,
+      "00400021_088_13": 0
+    }
+  },
+  "checkpoint_sha256": "918ef4bccca04b6dc86f14052dbba1cce9d8143b96dc6a89e41588f4b853417e",
+  "constraints_sha256": "6c77743b3e15a32eec42a8d5dd8a4f6d4bbfc263d68e2a6bf16d6413ab68978f",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040001f",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "88": "00100000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400020",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "87": "40100000",
+        "88": "04104041"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400021",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "87": "00080000",
+        "88": "22002020"
+      }
+    }
+  ],
+  "driver_sha256": "bf54c9b224eb1e774b37b1c1c905b81180643f397286817e499ee4a7006105f4",
+  "essential_unmapped_sha256": "1cdadfa43b2d06988da80ff1b7fed0a36857fb562ee27c842d7a01ae5661202f",
+  "formerly_unattributed_essential_positions": [],
+  "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "held_out_components": [
+    "init_oq",
+    "srval_tq",
+    "sdr"
+  ],
+  "held_out_result": "exact-decoded-frame-data-match",
+  "output_pin": "E19",
+  "part": "xc7a35tcpg236-1",
+  "positions": 13,
+  "route_counts": {
+    "fully routed nets": 14,
+    "nets with routing errors": 0,
+    "routable nets": 14
+  },
+  "scope": "DDR width-four OSERDES data with fixed placement and routes and varied tristate controls",
+  "settings": {
+    "baseline": [
+      "DDR",
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "buffer": [
+      "BUF",
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "held_out": [
+      "SDR",
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "init_oq": [
+      "DDR",
+      4,
+      1,
+      0,
+      0,
+      0
+    ],
+    "init_tq": [
+      "DDR",
+      4,
+      0,
+      1,
+      0,
+      0
+    ],
+    "sdr": [
+      "SDR",
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "srval_oq": [
+      "DDR",
+      4,
+      0,
+      0,
+      1,
+      0
+    ],
+    "srval_tq": [
+      "DDR",
+      4,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "settings_sha256": "94e6e0e158f731d0f1615ed9dcee57747f457e0dd99bfd2a3b42457934e2d30d",
+  "site": "OLOGIC_X0Y43",
+  "source_sha256": "aa9e6231f82fa311a71936adb39107a71ea1e4af0ff2d4ddb9472c7f60cb94b6",
+  "status": "controlled-io-verified",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

@@ -1,0 +1,213 @@
+{
+  "bitstreams_sha256": {
+    "baseline": "cb8adb70d4205fd4ed56348217b07100ed316b04a090c9b843cc82fd2ecede90",
+    "bidir_e18": "9e1a4f48d0656bcb63ee34e504c2f83599907575c56d91d5b08ba080bd573685",
+    "bidir_e19": "b9f99ed3e5ef6e37c89e53aa48da2914b6e6dcdd4436c26a72b658079622e482",
+    "bidir_u15": "4bf0ac63be3b4a0356cb22c9415ca57faa7eef76d2e5af077925c905a75d87e0",
+    "bidir_u16": "b9fd003212aa601761177340979be4ecac62312fc7dfaa3591b1df6c0ef71081",
+    "bidir_u19": "0af17bf3489bcf1663361615b1fabbc0f892efc2cb1e80d1bbf3942558f9c76c",
+    "bidir_v16": "46fc61761e63b8a0bd382fe224ff864df5a80908c446d717063e0a534a385402",
+    "bidir_v16_bidir_u15_bidir_u19_bidir_e18_bidir_w4": "7e5fc23375b6e8b94039534b625241c0b40b46f4c427879a9abb6ab7fe188bf5",
+    "bidir_v16_bidir_v17_bidir_u15_bidir_u16_bidir_u19_bidir_v19_bidir_e18_bidir_e19_bidir_w4": "7bb08b48fad6f9d02bca64a5865dfd12bbe6a7547717dea5425caf56c82ad38c",
+    "bidir_v17": "bd414b92503bfc18ad6e9c1b044231bf395a46a55fad4064d369e436ab701940",
+    "bidir_v17_bidir_u16_bidir_v19_bidir_e19": "309d366739d47b3ff5ebe8689665ea4963f14ca29e8824748695fd385be5e355",
+    "bidir_v19": "49c78454206727be8f2c3cff4327c34bb12d49fe25d2bb3740a5c66d46d51587",
+    "bidir_w4": "4ed421b02ee203a0efadbff2dc7c2d7adf7a9533eedcfc6a0fedba8ef715b9e2"
+  },
+  "checkpoint_sha256": "f238d4e127e7c03d637735b4886678334f9db356153262b45faf290014b112ec",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00400026",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "22": "00550404",
+        "23": "00004000",
+        "25": "00110000",
+        "38": "00550404",
+        "39": "00004000",
+        "41": "00110000",
+        "6": "00550404",
+        "7": "00004000",
+        "87": "00550404",
+        "88": "00004000",
+        "9": "00110000",
+        "90": "00110000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400027",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "22": "00008800",
+        "24": "00020000",
+        "25": "2020aa00",
+        "38": "00008800",
+        "40": "00020000",
+        "41": "2020aa00",
+        "6": "00008800",
+        "8": "00020000",
+        "87": "00008800",
+        "89": "00020000",
+        "9": "2020aa00",
+        "90": "2020aa00"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a6",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "51": "00550404",
+        "52": "00004000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a7",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "51": "00008800"
+      }
+    }
+  ],
+  "driver_sha256": "16cb740f87ea341a9b72c263a6fc737f3acda20e466a6ebded2d3d26ba42e331",
+  "essential_unmapped_sha256": "1cdadfa43b2d06988da80ff1b7fed0a36857fb562ee27c842d7a01ae5661202f",
+  "fixture": "bidir",
+  "formerly_unattributed_essential_positions": {
+    "E18": [
+      "00400026_090_20",
+      "00400027_089_17"
+    ],
+    "E19": [
+      "00400026_088_14",
+      "00400027_087_11"
+    ],
+    "U16": [
+      "00400026_007_14",
+      "00400027_006_11"
+    ],
+    "U19": [
+      "00400026_041_20",
+      "00400027_040_17"
+    ],
+    "V16": [
+      "00400026_025_20",
+      "00400027_024_17"
+    ],
+    "V17": [
+      "00400026_023_14",
+      "00400027_022_11"
+    ],
+    "V19": [
+      "00400026_039_14",
+      "00400027_038_11"
+    ]
+  },
+  "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "held_out_results": {
+    "bidir_v16_bidir_u15_bidir_u19_bidir_e18_bidir_w4": "exact-decoded-frame-data-match",
+    "bidir_v16_bidir_v17_bidir_u15_bidir_u16_bidir_u19_bidir_v19_bidir_e18_bidir_e19_bidir_w4": "exact-decoded-frame-data-match",
+    "bidir_v17_bidir_u16_bidir_v19_bidir_e19": "exact-decoded-frame-data-match"
+  },
+  "package_sha256": "89d8d472bad8232a422a5d52f6dec96215269aad78a16281ed7d2f9cc71e3a71",
+  "part": "xc7a35tcpg236-1",
+  "plan_sha256": "6d134ebe8b749894fd880c1357031998c2ca29388f6b61e930b534c1af0b9e8d",
+  "ports": {
+    "pad[0]": [
+      "V16",
+      "bidir"
+    ],
+    "pad[1]": [
+      "V17",
+      "bidir"
+    ],
+    "pad[2]": [
+      "U15",
+      "bidir"
+    ],
+    "pad[3]": [
+      "U16",
+      "bidir"
+    ],
+    "pad[4]": [
+      "U19",
+      "bidir"
+    ],
+    "pad[5]": [
+      "V19",
+      "bidir"
+    ],
+    "pad[6]": [
+      "E18",
+      "bidir"
+    ],
+    "pad[7]": [
+      "E19",
+      "bidir"
+    ],
+    "pad[8]": [
+      "W4",
+      "bidir"
+    ]
+  },
+  "positions": 81,
+  "route_counts": {
+    "fully routed nets": 13,
+    "nets with routing errors": 0,
+    "routable nets": 13
+  },
+  "scope": "PCI33_3 versus LVCMOS33 per-port changes with fixed placement and physical routes",
+  "settings_sha256": "ce9a36111ecfd5986bee37c242d38a9177ffb7056abf0a2add2d8bf8457b15a4",
+  "status": "controlled-io-pci-extracted",
+  "templates": {
+    "LIOB33.0.bidir": [
+      "38_03_16_1",
+      "38_03_20_1",
+      "39_02_17_1",
+      "39_03_09_0",
+      "39_03_11_1",
+      "39_03_13_0",
+      "39_03_15_1",
+      "39_03_21_1",
+      "39_03_29_0"
+    ],
+    "LIOB33.1.bidir": [
+      "38_00_02_0",
+      "38_00_10_1",
+      "38_00_16_1",
+      "38_00_18_0",
+      "38_00_20_1",
+      "38_00_22_0",
+      "38_01_14_1",
+      "39_00_11_1",
+      "39_00_15_1"
+    ],
+    "RIOB33.1.bidir": [
+      "38_00_02_0",
+      "38_00_10_1",
+      "38_00_16_1",
+      "38_00_18_0",
+      "38_00_20_1",
+      "38_00_22_0",
+      "38_01_14_1",
+      "39_00_11_1",
+      "39_00_15_1"
+    ]
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

@@ -49,6 +49,8 @@ At that DSP site, the [MASK and PATTERN comparison](devices/xc7a35tcpg236-1/basy
 
 The [coded DSP sweep](devices/xc7a35tcpg236-1/basys3-dsp-pattern-sweep-x0y8.json) recovers all 96 MASK and PATTERN positions at the same site. Both pattern detection settings use the recovered mapping in the held-out case.
 
+The DSP pilot extracted MASK and PATTERN positions independently for both tile orientations and both DSP halves. The model then predicted all 11,520 positions at the 120 DSP sites in the Vivado inventory. Both 60-site transfers matched the full decoded frame data for all-ones and held-out values. [DSP model](devices/xc7a35tcpg236-1/basys3-dsp-pattern-bank-model.json) · [Device coverage and transfer records](devices/xc7a35tcpg236-1/basys3-dsp-pattern-coverage.json)
+
 The RAM INIT mapping transferred to all 75 RAMB36 placement sites reported by Vivado. Each batch compared the whole decoded frame image for all coded patterns and a separate held-out pattern. These tests cover 2,764,800 data and parity initialization positions. [First transfer batch](devices/xc7a35tcpg236-1/basys3-ram-init-transfer-batch1.json) · [Second transfer batch](devices/xc7a35tcpg236-1/basys3-ram-init-transfer-batch2.json)
 
 The [SRLC32E comparison](devices/xc7a35tcpg236-1/basys3-srl-reference-x2y17.json) checks all 65 INIT and mode positions for the distributed probe's setting at `SLICE_X2Y17/B6LUT`.
@@ -72,5 +74,9 @@ The [flip-flop reset model](devices/xc7a35tcpg236-1/basys3-ff-reset-bank-model.j
 The [differential input control record](devices/xc7a35tcpg236-1/basys3-io-differential-v16-v17.json) verifies four positions for termination and input power at V16/V17. The combined LVDS_25 setting reproduces the entire predicted frame image.
 
 The [SSTL15 split termination record](devices/xc7a35tcpg236-1/basys3-io-sstl-v16-v17.json) verifies six per-pin positions and 55 shared changes. The shared response matches 54 Project X-Ray STEPDOWN positions and a one-bit transition between the named input encodings at E18, the PUDC_B pin. The held-out combination matched the entire predicted frame image.
+
+The PCI33_3 versus LVCMOS33 sweeps assigned roles to 15 previously unattributed essential positions across the timing, routing, and bidirectional I/O fixtures. The routing transfer verified five pre-recorded per-port predictions and identified additional tile and direction templates. The bidirectional fixture verified 81 changed positions across nine ports. All held-out combinations matched the complete decoded frame data. [Timing extraction](devices/xc7a35tcpg236-1/basys3-io-pci-timing-model.json) · [Routing transfer](devices/xc7a35tcpg236-1/basys3-io-pci-routing-transfer.json) · [Bidirectional sweep](devices/xc7a35tcpg236-1/basys3-io-pci-bidir.json)
+
+The [E19 output serialization sweep](devices/xc7a35tcpg236-1/basys3-io-oserdes-e19.json) verifies 13 OSERDESE2 positions for initialization, reset, and tristate modes. A held-out combination matched the full decoded frame image.
 
 The [device coverage snapshot](devices/xc7a35tcpg236-1/basys3-device-coverage.json) counts all physical frame positions and records the current evidence by configuration block. Device exhaustion depends on evidence for the remaining positions, legal feature settings, and their interactions.

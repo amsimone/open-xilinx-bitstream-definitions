@@ -1,0 +1,206 @@
+{
+  "bitstreams_sha256": {
+    "baseline": "33c59e98b62074072983ba3d2f81ecf61aa3fbc810f9fc7dce636f74f51175c0",
+    "input_v16": "f03b7e53dfe8714ef4a943180c067c85be42d1b6eebf492e02d46104c0d971a4",
+    "input_v17": "a84542faf758c296556b748ec899d78addf76dafe4de17cc5dcc25b549c6fe6b",
+    "input_v17_input_v16_output_u16_output_v19": "e420f1143fb49cb727a4d0a91bdf51731f8f63ddfd4dc896be7ba7f7b0ed165f",
+    "input_w5": "84764cb95ebd2c504e014d55a14347cf59c2a9748addeffb35b18ada0e54a19f",
+    "input_w5_input_v17_input_v16_output_u16_output_e19_output_u19_output_v19": "7a73d882bf35cee83e47c9ed3fb9d87a361eef501cadbbfdbbce02d53724ead0",
+    "input_w5_output_e19_output_u19": "e1576f3057598ed20da37ac746314c324e6a11209775977f2225e07cc97cb9ae",
+    "output_e19": "80f7d0eaab7f4e87a9bfe51932319129b09a716bb0a7c16a839885e51368eca4",
+    "output_u16": "1621fee2319c1bc3ace4cd0d11abca781d56e11d3332e11a66a2730f3e275eba",
+    "output_u19": "d4d6167625c268b44394969dce3efe152162b8b995ae8761a4d21a38199989a9",
+    "output_v19": "c834897609d50e9a522d747679367e83ee73a773c741f0d119c02df7fc1a4146"
+  },
+  "checkpoint_sha256": "2faf9c01f103297f3df16af5f9d9cd3bb7b2c5d6b6111a19ee9bb7c8a3826f49",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00400026",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "23": "00004000",
+        "38": "00550404",
+        "41": "00110000",
+        "6": "00550404",
+        "87": "00550404"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400027",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "24": "00020000",
+        "38": "00008800",
+        "41": "2020aa00",
+        "6": "00008800",
+        "87": "00008800"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a7",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "53": "00020000"
+      }
+    }
+  ],
+  "driver_sha256": "16cb740f87ea341a9b72c263a6fc737f3acda20e466a6ebded2d3d26ba42e331",
+  "essential_unmapped_sha256": "1cdadfa43b2d06988da80ff1b7fed0a36857fb562ee27c842d7a01ae5661202f",
+  "fixture": "routing",
+  "formerly_unattributed_essential_positions": {
+    "E19": [
+      "00400027_087_11"
+    ],
+    "U16": [
+      "00400027_006_11"
+    ],
+    "U19": [
+      "00400026_041_20"
+    ],
+    "V16": [
+      "00400027_024_17"
+    ],
+    "V17": [
+      "00400026_023_14"
+    ],
+    "V19": [
+      "00400027_038_11"
+    ],
+    "W5": [
+      "004015a7_053_17"
+    ]
+  },
+  "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "held_out_results": {
+    "input_v17_input_v16_output_u16_output_v19": "exact-decoded-frame-data-match",
+    "input_w5_input_v17_input_v16_output_u16_output_e19_output_u19_output_v19": "exact-decoded-frame-data-match",
+    "input_w5_output_e19_output_u19": "exact-decoded-frame-data-match"
+  },
+  "model_sha256": "b19ff0cc4607b1e29eb2003f6d568620e3309c428fc4c6d2094ac9e1c6180922",
+  "package_sha256": "89d8d472bad8232a422a5d52f6dec96215269aad78a16281ed7d2f9cc71e3a71",
+  "part": "xc7a35tcpg236-1",
+  "plan_sha256": "c14fda7236d380a89731472ae1198dd8ca0814514093f47bb0a7dca1e5c45030",
+  "ports": {
+    "clk": [
+      "W5",
+      "input"
+    ],
+    "led[0]": [
+      "U16",
+      "output"
+    ],
+    "led[1]": [
+      "E19",
+      "output"
+    ],
+    "led[2]": [
+      "U19",
+      "output"
+    ],
+    "led[3]": [
+      "V19",
+      "output"
+    ],
+    "switch0": [
+      "V17",
+      "input"
+    ],
+    "switch1": [
+      "V16",
+      "input"
+    ]
+  },
+  "positions": 35,
+  "route_counts": {
+    "fully routed nets": 265,
+    "nets with fixed routing": 265,
+    "nets with routing errors": 0,
+    "routable nets": 265
+  },
+  "scope": "PCI33_3 versus LVCMOS33 per-port changes with fixed placement and physical routes",
+  "settings_sha256": "cedabf42c55cd400ffa1eed6c46fe3eaa90df8c7b6b80bbb7dac7389a7306048",
+  "status": "controlled-io-pci-transferred",
+  "templates": {
+    "LIOB33.0.input": [
+      "39_02_17_1"
+    ],
+    "LIOB33.0.output": [
+      "38_03_16_1",
+      "38_03_20_1",
+      "39_03_09_0",
+      "39_03_11_1",
+      "39_03_13_0",
+      "39_03_15_1",
+      "39_03_21_1",
+      "39_03_29_0"
+    ],
+    "LIOB33.1.input": [
+      "38_01_14_1"
+    ],
+    "LIOB33.1.output": [
+      "38_00_02_0",
+      "38_00_10_1",
+      "38_00_16_1",
+      "38_00_18_0",
+      "38_00_20_1",
+      "38_00_22_0",
+      "39_00_11_1",
+      "39_00_15_1"
+    ],
+    "RIOB33.0.input": [
+      "39_02_17_1"
+    ]
+  },
+  "transferred_port_predictions": {
+    "led[0]": {
+      "00400026_006_02": 0,
+      "00400026_006_10": 1,
+      "00400026_006_16": 1,
+      "00400026_006_18": 0,
+      "00400026_006_20": 1,
+      "00400026_006_22": 0,
+      "00400027_006_11": 1,
+      "00400027_006_15": 1
+    },
+    "led[1]": {
+      "00400026_087_02": 0,
+      "00400026_087_10": 1,
+      "00400026_087_16": 1,
+      "00400026_087_18": 0,
+      "00400026_087_20": 1,
+      "00400026_087_22": 0,
+      "00400027_087_11": 1,
+      "00400027_087_15": 1
+    },
+    "led[3]": {
+      "00400026_038_02": 0,
+      "00400026_038_10": 1,
+      "00400026_038_16": 1,
+      "00400026_038_18": 0,
+      "00400026_038_20": 1,
+      "00400026_038_22": 0,
+      "00400027_038_11": 1,
+      "00400027_038_15": 1
+    },
+    "switch0": {
+      "00400026_023_14": 1
+    },
+    "switch1": {
+      "00400027_024_17": 1
+    }
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

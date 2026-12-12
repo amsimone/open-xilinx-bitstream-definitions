@@ -1,0 +1,130 @@
+{
+  "bitstreams_sha256": {
+    "baseline": "6f4143f06fd7782b0ed54e7648b1ced721c49ab8665ca91464c7145c7eb489ac",
+    "input_v16": "0c7669a39fbc68f2a861689ad5e959402d121ac5c4742e5b2f7b9aefb1b9889d",
+    "input_v16_output_u16": "060e6736fe86ee1ab0b68a60aaa60acc109cd078c569b129dcb1cd157ea04858",
+    "input_v17": "69d9137da24e6d97d4d0c48027731558a9b66e3c50f6f8730d6c970094421a97",
+    "input_v17_input_v16": "8b3fe72e492d6fa61ef1de4ecd20f0f092aef737c671480bfa1122890d5a8a9c",
+    "input_v17_input_v16_output_u16": "02673bcdd4c6a95f1f658d478187810936a5f370a44929252621e1710a0cc3f5",
+    "input_v17_output_u16": "cd5ce208152b70bc47429b7db0f84ec7b75d4613b6342b08d943617e519dfb49",
+    "output_u16": "21d104d76fef4d3ca749cbfe67db937429f8a6d51789bbee9e42bd0910fe02dc"
+  },
+  "checkpoint_sha256": "da153a554fc4a75fb3b1e1f9e382c77350db9f07117c5bf6c3b7c2f9f33e81c9",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00400026",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "23": "00004000",
+        "6": "00550404"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400027",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "24": "00020000",
+        "6": "00008800"
+      }
+    }
+  ],
+  "discovery_census": {
+    "bitstreams_sha256": {
+      "baseline": "731c1ee0cdbb6f9b31dfe16cc8f1f03ae653268d72cca0ebb85884f5c9310fbc",
+      "input_v17_input_v16_output_u16": "df2e9f0a47b870b4f4ae7c6694101ef197392cdd3ee5d4b1d5addd3967083ff3"
+    },
+    "census_sha256": "28e2661cfd8865343c4b2fcbb559d3ad270ee05f8e12459fe88a836ee3cc7db2",
+    "generated_standards": [
+      "HSTL_I",
+      "HSTL_II",
+      "HSTL_II_18",
+      "HSTL_I_18",
+      "HSUL_12",
+      "LVCMOS33",
+      "MOBILE_DDR",
+      "PCI33_3",
+      "SSTL135",
+      "SSTL135_R",
+      "SSTL15",
+      "SSTL15_R",
+      "SSTL18_I",
+      "SSTL18_II"
+    ]
+  },
+  "driver_sha256": "16cb740f87ea341a9b72c263a6fc737f3acda20e466a6ebded2d3d26ba42e331",
+  "essential_unmapped_sha256": "1cdadfa43b2d06988da80ff1b7fed0a36857fb562ee27c842d7a01ae5661202f",
+  "fixture": "timing",
+  "formerly_unattributed_essential_positions": {
+    "U16": [
+      "00400027_006_11"
+    ],
+    "V16": [
+      "00400027_024_17"
+    ],
+    "V17": [
+      "00400026_023_14"
+    ]
+  },
+  "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "held_out_results": {
+    "input_v16_output_u16": "exact-decoded-frame-data-match",
+    "input_v17_input_v16": "exact-decoded-frame-data-match",
+    "input_v17_input_v16_output_u16": "exact-decoded-frame-data-match",
+    "input_v17_output_u16": "exact-decoded-frame-data-match"
+  },
+  "package_sha256": "89d8d472bad8232a422a5d52f6dec96215269aad78a16281ed7d2f9cc71e3a71",
+  "part": "xc7a35tcpg236-1",
+  "plan_sha256": "ba875885b1a26413690e8d9235381ddd83d5a7d073765f04507ae143bdba4e4c",
+  "ports": {
+    "led": [
+      "U16",
+      "output"
+    ],
+    "switch0": [
+      "V17",
+      "input"
+    ],
+    "switch1": [
+      "V16",
+      "input"
+    ]
+  },
+  "positions": 10,
+  "route_counts": {
+    "fully routed nets": 10,
+    "nets with fixed routing": 10,
+    "nets with routing errors": 0,
+    "routable nets": 10
+  },
+  "scope": "PCI33_3 versus LVCMOS33 per-port changes with fixed placement and physical routes",
+  "settings_sha256": "fe4769b03f47f47dace44b1e8004af268a6e2fcfeadd26d50126876c8b5a2100",
+  "status": "controlled-io-pci-extracted",
+  "templates": {
+    "LIOB33.0.input": [
+      "39_02_17_1"
+    ],
+    "LIOB33.1.input": [
+      "38_01_14_1"
+    ],
+    "LIOB33.1.output": [
+      "38_00_02_0",
+      "38_00_10_1",
+      "38_00_16_1",
+      "38_00_18_0",
+      "38_00_20_1",
+      "38_00_22_0",
+      "39_00_11_1",
+      "39_00_15_1"
+    ]
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
