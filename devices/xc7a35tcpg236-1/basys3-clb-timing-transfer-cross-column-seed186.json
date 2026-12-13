@@ -1,0 +1,217 @@
+{
+  "build_top": "mixed_clb_probe",
+  "calibration_model_sha256": "d00fb0c940740f354299826c27b449f68997d958c802cb35dfb38f7a5851faef",
+  "checkpoint_sha256": "b383be8fe9a9a5648f961f77ab934546d4038f30e160ea69d186d59d9665f0ae",
+  "clock_period_ns": 10,
+  "false_passes_against_vivado": null,
+  "false_passes_missing_evidence": "Comparable setup or hold slack estimates at a deliberately stressed constraint for this fixture",
+  "hardware": "pending",
+  "metrics": {
+    "SLICEL": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 1175.0,
+          "median_abs_ps": 737.0,
+          "optimistic_data_estimates": 72,
+          "p95_abs_ps": 1106.0,
+          "paths": 72
+        },
+        "fit": {
+          "max_abs_ps": 211,
+          "median_abs_ps": 49.5,
+          "optimistic_data_estimates": 35,
+          "p95_abs_ps": 191,
+          "paths": 72
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 942.0,
+          "median_abs_ps": 442.0,
+          "optimistic_data_estimates": 72,
+          "p95_abs_ps": 849.0,
+          "paths": 72
+        },
+        "fit": {
+          "max_abs_ps": 497,
+          "median_abs_ps": 121.0,
+          "optimistic_data_estimates": 39,
+          "p95_abs_ps": 420,
+          "paths": 72
+        }
+      }
+    },
+    "SLICEM": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 1102.0,
+          "median_abs_ps": 747.5,
+          "optimistic_data_estimates": 28,
+          "p95_abs_ps": 1092.0,
+          "paths": 28
+        },
+        "fit": {
+          "max_abs_ps": 142,
+          "median_abs_ps": 33.0,
+          "optimistic_data_estimates": 15,
+          "p95_abs_ps": 140,
+          "paths": 28
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 943.0,
+          "median_abs_ps": 458.0,
+          "optimistic_data_estimates": 28,
+          "p95_abs_ps": 904.0,
+          "paths": 28
+        },
+        "fit": {
+          "max_abs_ps": 501,
+          "median_abs_ps": 81.0,
+          "optimistic_data_estimates": 17,
+          "p95_abs_ps": 459,
+          "paths": 28
+        }
+      }
+    },
+    "all": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 1175.0,
+          "median_abs_ps": 742.0,
+          "optimistic_data_estimates": 100,
+          "p95_abs_ps": 1092.0,
+          "paths": 100
+        },
+        "fit": {
+          "max_abs_ps": 211,
+          "median_abs_ps": 48.0,
+          "optimistic_data_estimates": 50,
+          "p95_abs_ps": 140,
+          "paths": 100
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 943.0,
+          "median_abs_ps": 447.5,
+          "optimistic_data_estimates": 100,
+          "p95_abs_ps": 872.0,
+          "paths": 100
+        },
+        "fit": {
+          "max_abs_ps": 501,
+          "median_abs_ps": 114.5,
+          "optimistic_data_estimates": 56,
+          "p95_abs_ps": 434,
+          "paths": 100
+        }
+      }
+    },
+    "cross_column": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 1175.0,
+          "median_abs_ps": 781.0,
+          "optimistic_data_estimates": 40,
+          "p95_abs_ps": 1114.0,
+          "paths": 40
+        },
+        "fit": {
+          "max_abs_ps": 211,
+          "median_abs_ps": 35.0,
+          "optimistic_data_estimates": 22,
+          "p95_abs_ps": 121,
+          "paths": 40
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 943.0,
+          "median_abs_ps": 428.0,
+          "optimistic_data_estimates": 40,
+          "p95_abs_ps": 619.0,
+          "paths": 40
+        },
+        "fit": {
+          "max_abs_ps": 501,
+          "median_abs_ps": 89.5,
+          "optimistic_data_estimates": 18,
+          "p95_abs_ps": 182,
+          "paths": 40
+        }
+      }
+    },
+    "within_column": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 1106.0,
+          "median_abs_ps": 703.0,
+          "optimistic_data_estimates": 60,
+          "p95_abs_ps": 1028.0,
+          "paths": 60
+        },
+        "fit": {
+          "max_abs_ps": 201,
+          "median_abs_ps": 53.0,
+          "optimistic_data_estimates": 28,
+          "p95_abs_ps": 140,
+          "paths": 60
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 942.0,
+          "median_abs_ps": 477.0,
+          "optimistic_data_estimates": 60,
+          "p95_abs_ps": 886.0,
+          "paths": 60
+        },
+        "fit": {
+          "max_abs_ps": 497,
+          "median_abs_ps": 144.0,
+          "optimistic_data_estimates": 38,
+          "p95_abs_ps": 441,
+          "paths": 60
+        }
+      }
+    }
+  },
+  "nextpnr": "\"nextpnr-xilinx\" -- Next Generation Place and Route (Version bc9b234)",
+  "nextpnr_seed": 186,
+  "part": "xc7a35tcpg236-1",
+  "paths": 100,
+  "paths_by_connection": {
+    "cross_column": 40,
+    "within_column": 60
+  },
+  "predictions_reproduced_byte_exact": true,
+  "reference_driver_sha256": "6bc32033c0d16b094d64d9c8991d509425c1d28368885d6142dca535254ca16b",
+  "replay_verification_sha256": "7201881fd2be1434bbc008676f1b7ef87d6e2e78ccbd89d4012c682d18cbf877",
+  "routed_sha256": "d0c7e43e825afc5412d9054e26b21a804842d6b481797546bc54c9d9a45fa187",
+  "scope": "Fixed-route CLB propagation delays on independent cross-column and within-column paths",
+  "setup_and_hold_measurements": 200,
+  "speed_grade": "-1",
+  "status": "held-out-data-delay-transfer",
+  "tile_types": [
+    "CLBLL_L",
+    "CLBLL_R",
+    "CLBLM_L",
+    "CLBLM_R"
+  ],
+  "timing_artifact_sha256": {
+    "connections.tsv": "84b81461601bba6708ddba10a1f5a590ad00cc632928b524dfe0655a757980bf",
+    "fast.sdf": "1730401724c7edab7239e7d4b7da4bd0641474af540ffef2d43f9bfc85f8ad34",
+    "open.sdf": "e44c7e83acbec83379c22c52efe57b892488c4794882f8f4f0121fb6f4f31b8a",
+    "paths-request.tsv": "89d08dd64c6caa57d2df237be352143962277ed61fbaec318d3d1e9c54b89656",
+    "paths.tsv": "c16b00124126e604696064a2e5d356f5ee7663f07acedddd156920c3867aa6de",
+    "predictions.json": "8da16170b02b400530e8518da6a19455c294c5652405e662af40d5d261bc97bd",
+    "route-status.rpt": "f9c8505a6d402dfc56937fc96aeba30d006aaa667a50a579f0347a3461388cd3",
+    "slow.sdf": "0ee52ccb11f1d23fb801ba61519b336191587f08df90b15875e4271fdc87f4ca",
+    "transfer-verification.json": "e34a6b2524b8938a8b52b7faf2f88a870937e6897631f3a40ff5725e8f8ac0e5"
+  },
+  "verifier_sha256": "ec5cb4f14fd63bf0883cce115b0752fd59579e3d5829763b195e516f00cf07fb",
+  "vivado_build": "6713330",
+  "vivado_version": "2026.2"
+}

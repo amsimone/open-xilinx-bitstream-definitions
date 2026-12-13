@@ -1,0 +1,146 @@
+{
+  "baseline_driver_sha256": "ad8e5e0ba8151a85f326d80b748125e9ca8bbc8a21899ceae2b648e4f1e88d94",
+  "bitstream_driver_sha256": "5c34e80ddff7aa38b244bf8e9cddf8a95d55253dcfbfe0439ff8f0d9683cb4db",
+  "cases": {
+    "round-01": {
+      "attempts": 2,
+      "baseline_mux_choices": [
+        {
+          "feature": "INT_L.CLK_L0.GCLK_L_B11_WEST",
+          "tile": "INT_L_X12Y100"
+        },
+        {
+          "feature": "INT_R.CLK1.GCLK_B10",
+          "tile": "INT_R_X13Y100"
+        }
+      ],
+      "bitstream_sha256": "784290591bf209817511be756ffdf41fa391a85b76eee5ac84ce08aa84932021",
+      "changed_positions": {
+        "00020600_000_21": 1,
+        "00020600_000_22": 0,
+        "00020601_000_21": 0,
+        "00020601_000_24": 0,
+        "00020680_000_27": 1,
+        "00020681_000_22": 0,
+        "00020681_000_25": 1,
+        "00020681_000_29": 1
+      },
+      "checkpoint_sha256": "b39a2e2bf10b5a8165a43dbc5eeb0da3779996d8590996188f2fc7be48963cbe",
+      "pips_sha256": "f96c94cb6924418653f23f608804c6f2877c1691b16d04f5048e1791a691e0f1",
+      "route_counts": {
+        "fully routed nets": 8,
+        "nets with fixed routing": 2,
+        "nets with routing errors": 0,
+        "routable nets": 8
+      },
+      "selected_mux_choices": [
+        {
+          "feature": "INT_R.CLK1.GCLK_B11",
+          "tile": "INT_R_X13Y100"
+        },
+        {
+          "feature": "INT_L.CLK_L0.GCLK_L_B10_WEST",
+          "tile": "INT_L_X12Y100"
+        }
+      ],
+      "selected_mux_positions": [
+        "00020600_000_21",
+        "00020600_000_22",
+        "00020601_000_21",
+        "00020601_000_24",
+        "00020680_000_27",
+        "00020681_000_22",
+        "00020681_000_25",
+        "00020681_000_29"
+      ],
+      "selections": 2
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00020600",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "00600000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020601",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "01200000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020680",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "08000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020681",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "22400000"
+      }
+    }
+  ],
+  "driver_sha256": "31bdb30a3a608cf71038cd67c94f11732b22ad00bcc5b684e0ebcf50694b4e11",
+  "native_clock_pips_sha256": "bfaa6684858e5f2f48649b5a10d5bc7786c240c60ee4cb7b15732eb406288275",
+  "native_clock_routes_sha256": "e21b32bd24e2e89916f7bdccae55bf7d5479f529381ceb029db0ae93fa4eed83",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 8,
+  "prediction_sha256": "b941d86169c17614b7c1d1b089a4178e9b94e00d7acd5b14821e4645a39f2cdd",
+  "prjxray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
+  "route_evidence_sha256": {
+    "attempts.tsv": "00e13c10536f15dc742f3121097bc9aabe35edda76fd84c0c6885d6fe1fd5bb0",
+    "baseline-pips.txt": "f2a28905406060f1f8c321c8c8c7000a751cca7a0762a6bd36c4c8ffbadc48e5",
+    "selected.tsv": "bd846f9da45e862b5f58ee3389bb21e4ef884a78bae06220774001998ca6d1f5"
+  },
+  "scope": "Complementary local HCLK leaf choices to fixed flip-flop clock pins through CLK_L0 and CLK1 in adjacent INT orientations",
+  "selected_mux_positions": [
+    "00020600_000_21",
+    "00020600_000_22",
+    "00020601_000_21",
+    "00020601_000_24",
+    "00020680_000_27",
+    "00020681_000_22",
+    "00020681_000_25",
+    "00020681_000_29"
+  ],
+  "source_driver_sha256": "ad8e5e0ba8151a85f326d80b748125e9ca8bbc8a21899ceae2b648e4f1e88d94",
+  "source_sha256": {
+    "baseline.bit": "3d46dfae1fbe68e4a0c62f7cdc3478d5890d4cabd96dbf330cc4d01e2790cf69",
+    "baseline.dcp": "a93388b90bf96f67415f94cdbad455f31900766302bd26d34de536875a2623e8",
+    "imux_bank.v": "f75d4ee8cd1178a1b0062d32a7ba16637a9a715a1bcf50f453c0e211dfdc2f7b",
+    "placements.tsv": "e21b32bd24e2e89916f7bdccae55bf7d5479f529381ceb029db0ae93fa4eed83",
+    "targets.tsv": "5debbd446be593bcad7aaf076ac7ba5498a8cadd9360606a9d0d043dba8da296"
+  },
+  "status": "controlled-routing-verified",
+  "targets": 2,
+  "targets_by_orientation_and_row": {
+    "L2": 1,
+    "R2": 1
+  },
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
