@@ -1,0 +1,86 @@
+{
+  "basis_sha256": {
+    "base": "775b338978f4efa56646ca175319469a252f327cec7dfed67e11020991d017d7",
+    "bufin": "599bc3b409da79f084f6c808cf3e783e822031e7af2532fe0d0c584e8816e724",
+    "external": "abe34146be98f321b5a54137188889d44df99f99afabda24b931f7af5b05570e",
+    "zhold": "c23dd78e8f0065b4bcb4307c3671948a95c47a50c8bcec7409d8bc7400ab5fc1"
+  },
+  "checkpoint_sha256": "11c1891efdc5c1a537d2633f6e16085864807d96c0be02e6c4fc20c1a2d2bdea",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "30": "00080000",
+        "31": "1a000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "30": "00480000"
+      }
+    }
+  ],
+  "driver_sha256": "592c07cc25ef55a7dcf9ec80331772cb95920d53cd8d20e21f978d802c9f998e",
+  "heldout_bitstreams_sha256": {
+    "base": "a8580f606d3c4ab9c5ab618b9aa72536b43b9131e88f3b124cc74b300452d6eb",
+    "bi_holdout": "96099010a87ad0cdf47c43943d9a4261310c4310c41c7d1c035b681e88566946",
+    "ex_holdout": "e7c5b8ad592d52f7d5e0aa8279c8203afd8af85250f97a031d4c1a17b108266e",
+    "zh_holdout": "b98aeec0abe21992fb6210998b50068caf2f60d785412091eb8d032b8dab0bd4"
+  },
+  "heldout_route_counts": {
+    "fully routed nets": 84,
+    "nets with routing errors": 0,
+    "routable nets": 84
+  },
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 6,
+  "prediction_sha256": "563a71f7978919152be971cc5186f8de0271bb2ba0ef5ae007166766ff9c60e9",
+  "reference_settings_sha256": "c3de15e4100646c1d7520681442fe6a4de3515bc8ab463c0dbbbb15493b8f8eb",
+  "rejected_controls": [
+    "auto",
+    "internal",
+    "zero_hold"
+  ],
+  "scope": "MMCME2_ADV_X1Y0 with BUFG in the feedback loop",
+  "status": "controlled-mmcm-compensation-verified",
+  "value_by_mode": {
+    "BUF_IN": 0,
+    "EXTERNAL": 0,
+    "ZHOLD": 1
+  },
+  "verification": "exact-decoded-frame-data-match",
+  "verified_coordinate": "0040151c_031_25",
+  "vivado": "2026.2",
+  "vivado_build": "6713330",
+  "whole_frame_changes": {
+    "bi_holdout": {
+      "0040151c_030_19": 1,
+      "0040151c_031_25": 0,
+      "0040151c_031_27": 0,
+      "0040151c_031_28": 1,
+      "0040151d_030_19": 1,
+      "0040151d_030_22": 0
+    },
+    "ex_holdout": {
+      "0040151c_030_19": 1,
+      "0040151c_031_25": 0,
+      "0040151c_031_27": 0,
+      "0040151c_031_28": 1,
+      "0040151d_030_19": 1,
+      "0040151d_030_22": 0
+    },
+    "zh_holdout": {}
+  }
+}

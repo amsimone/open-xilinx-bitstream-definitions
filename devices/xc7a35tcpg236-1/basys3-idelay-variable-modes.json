@@ -1,0 +1,143 @@
+{
+  "checkpoint_sha256": "695e6b22c3d7fc27e0b583727dff964a67f7215d1124dca52e984c54949277b3",
+  "control_bitstreams_sha256": {
+    "base": "c7574e5398c7e56cbdeb97655d3abfe2ef8e4992f590f89bbea0e33bf5a86b8d",
+    "clock_signal": "2f6ec0cbb3c79ec923fb0c12f41dba56fd727d578cc582cbb401495df6366c83",
+    "no_cinv": "ffab6dc5ff2186bfa2797b8092770df4686ec94a6af6370cff289a8b94d5adc5",
+    "ordinary_load": "11cf5ad3642986aac71aaa9da74caeb68f4f80f963cbab58cf0cee7ee6c045c1",
+    "performance": "c3d234e2cbe625bb9fdca9595b04e5ab9decea310ba91b98c0c45602a6bee9e9",
+    "variable": "9395573286078ddea3384608b5cbeeb1e22be721b07b8c7b4f81045c404a3496"
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00400020",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "25": "00002000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400021",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "22": "00040000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400022",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "22": "00004000",
+        "23": "00000040",
+        "25": "00000400"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400023",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "22": "00200000",
+        "24": "02000000",
+        "25": "00020000"
+      }
+    }
+  ],
+  "driver_sha256": "b9286ffac86b328fba43a2a9ab97e0f0f57398844ac931235e007ab7e300b77d",
+  "heldout_bitstreams_sha256": {
+    "cross_selector": "2030ec6f7934f9b30fb9fd159c4022c27cf331d1b3c7f41907f470fc149c4ede",
+    "mix_first": "efbe003f8cac7408ec020f12dc626a2dc958e2f49303f52cf85a79d3d2ec8ff2",
+    "mix_second": "c4b877bee7316b6647d904f3546b7307f504f7a5c69ba73984101036ab502a8f"
+  },
+  "heldout_frame_changes": {
+    "mix_first": {
+      "00400021_022_18": 1,
+      "00400022_025_10": 0,
+      "00400023_022_21": 0,
+      "00400023_024_25": 0,
+      "00400023_025_17": 0
+    },
+    "mix_second": {
+      "00400021_022_18": 1,
+      "00400022_022_14": 0,
+      "00400022_023_06": 0,
+      "00400022_025_10": 0,
+      "00400023_022_21": 0
+    }
+  },
+  "heldout_matrices_sha256": {
+    "alternate.tsv": "f117189049aa3bcfe58ac3125b50e58ed27b391c6572b697ce1b1e61c8d10ff5",
+    "heldouts.tsv": "3d46f86ef8d269605d24ae1be68de3d6decd830d7f6dbc176c0fc3c88b3279d1"
+  },
+  "one_factor_frame_changes": {
+    "clock_signal": {},
+    "no_cinv": {
+      "00400022_023_06": 0,
+      "00400023_024_25": 0
+    },
+    "ordinary_load": {
+      "00400022_025_10": 0,
+      "00400023_022_21": 0
+    },
+    "performance": {
+      "00400020_025_13": 1,
+      "00400021_022_18": 1
+    },
+    "variable": {
+      "00400022_022_14": 0,
+      "00400022_025_10": 0,
+      "00400023_022_21": 0,
+      "00400023_025_17": 0
+    }
+  },
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "pin_by_site": {
+    "IDELAY_X0Y11": "V17",
+    "IDELAY_X0Y12": "V16"
+  },
+  "pipeline_type_aliases": {
+    "LIOI3.IDELAY_Y0.IDELAY_TYPE_VAR_LOAD_PIPE": {
+      "equivalent_type_feature": "LIOI3.IDELAY_Y0.IDELAY_TYPE_VAR_LOAD",
+      "signed_type_bits": [
+        "35_113",
+        "35_119"
+      ]
+    },
+    "LIOI3.IDELAY_Y1.IDELAY_TYPE_VAR_LOAD_PIPE": {
+      "equivalent_type_feature": "LIOI3.IDELAY_Y1.IDELAY_TYPE_VAR_LOAD",
+      "signed_type_bits": [
+        "34_08",
+        "34_14"
+      ]
+    }
+  },
+  "positions": 8,
+  "prediction_sha256": "23b558b34a91039e3091d08c0d88a8c40c9b063d5b20655ff532e61342bfb4b6",
+  "scope": "Two fixed input-delay elements using the dedicated pad path with dynamic delay controls",
+  "selector_cross_check_frame_changes": {
+    "00400023_022_21": 0
+  },
+  "source_sha256": "c27e54c44cab3f9be7b09dde852916b27f528cb425c9fb4f5d732cbfb420b44f",
+  "status": "controlled-idelay-variable-modes-verified",
+  "sweep_driver_sha256": "5230830ca8df37639737812833a44126e77be281c5e333c4879b55b372dccec9",
+  "tile": "LIOI3_X0Y11",
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
