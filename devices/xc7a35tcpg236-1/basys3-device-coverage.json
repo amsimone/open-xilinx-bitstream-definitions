@@ -786,7 +786,7 @@
       "xray_candidate": 2764800
     },
     "CLB_IO_CLK": {
-      "controlled": 2326587,
+      "controlled": 2326730,
       "data_without_tile_window": 1547852,
       "essential_without_role": 5698,
       "frame_ecc": 56992,
@@ -794,11 +794,11 @@
       "open_assigned": 2430052,
       "open_set": 2195057,
       "positions": 14169088,
-      "positions_corroborated_or_controlled": 3918554,
+      "positions_corroborated_or_controlled": 3918693,
       "tile_window": 12564244,
       "unattributed_data_positions": 2254766,
       "unexplained": 0,
-      "unobserved_data_positions": 9439706,
+      "unobserved_data_positions": 9439582,
       "vivado_corroborated": 2415391,
       "vivado_set": 3462139,
       "xray_candidate": 11857330
@@ -810,6 +810,7 @@
     "basys3-config-center.json": "1c8b435ec9ca7776e28b17f4469886a04684b27d33df2508fe27bb63e52d9c7b",
     "basys3-default-imux-vcc-pilot.json": "b3d1129324e5ea98011206e29d426dfd1e741295deb41ac98b5a64719e96d2f7",
     "basys3-default-imux-vcc-transfer.json": "59613565d14e841623ab2469137a3ede56a72c80efe04ca5615367b2d74e5222",
+    "basys3-default-vcc-bypass-bank.json": "4165f2c97e2a2baac4cb76b0c70b1c90480c2298a8a279e069e7bb04d99e7223",
     "basys3-default-vcc-bypass-pilot.json": "9c804b9fae6c4cb5edaa3c899f9900818dd531d2f36dcf4448c86bbabcd8e98c",
     "basys3-directed-route-imux-pilot1.json": "3ed3f08611db32d56a6d4a66f1ccef85b1627dd9be2953d5eb6b93e0656188ee",
     "basys3-directed-route-imux-pilot2.json": "c2ec5c2039cbfa99c18482fddd884b1a097a9ccabe501608db9fe14797ebe635",
@@ -831,6 +832,7 @@
     "basys3-dsp-registers-x0y8.json": "7a4161c0f563932ce7cccf01b324c65982a027e8d6322e08e52a330a3a8ef22c",
     "basys3-fabric-reset-selector-pilot.json": "d60304035a536c7b3044e185a150874f8f28b03555bf159e64d5132649c07a8e",
     "basys3-fabric-reset-selector-transfer.json": "ebadf932ff15ef53b81b941fca6af2bb3e746727ad963eecd9ef16d45d054fa7",
+    "basys3-fan-alt5-constant-route.json": "f06502224b12aad206e6aeaf31131a80d8e49cbe6b9e442d73f8c5f8b5f5d4fe",
     "basys3-ff-init-bank-model.json": "6c423465832cbb6a2b33ea2789164254857556e7fdb98b40302971bb6a65c328",
     "basys3-ff-init-transfer-batch01.json": "580c5d2e8b0b6b7f62d28529c7a68c1a972435414dbef4e6b17b5894db5faf36",
     "basys3-ff-init-transfer-batch02.json": "f5e9e897642af03b03ced01c570373eb66f50cb978413fb835303e7784022c9b",
@@ -841,6 +843,7 @@
     "basys3-ff-reset-transfer-batch02.json": "5b2eeed7d70d4fbeff0cb5823ffba9a680b86864529a2dab85dc54c62b27c1df",
     "basys3-ff-reset-transfer-batch03.json": "4d6a538b8513a4399b2572a96999d0e265cff492e8e06d1f9370272ac1bcea0b",
     "basys3-ff-reset-transfer-batch04.json": "6b3a7c84a90140be1c303e21e716fe5b1ffa8fd5a4cf36a6aecc4e3495c297ca",
+    "basys3-final-named-interconnect-switch.json": "1fd9db25f4e15945c02aa2dad6e166927bc6b1ec3e834da6571852ce8e05b319",
     "basys3-gfan-bounce-switches-a.json": "2d34aab96758e50b4b461369710df688c6708d6fae95cb695e7c34aaeb8573f3",
     "basys3-gfan-bounce-switches-b.json": "7b4154e528ccbed7bcaf036434d6e6f9825ab3e499b57c2a2a4806f470ddc72a",
     "basys3-gfan-clock-bank-a.json": "bd9ed288e2719388ae7b637b1c6a0aefe3877d127ec321f7e425e2b960b171fe",
@@ -875,6 +878,7 @@
     "basys3-intermediate-fabric-switch-bank.json": "e44c86172e26b9dbde740f6f93fee1e9fb5eb9bcff94ff815ae4dc82c75736c2",
     "basys3-intermediate-fabric-switch-pilot.json": "68af5f057cdaa1ad9ba21a59c9c15c7a30d10542bd7b4d26f1b076efecd37fbe",
     "basys3-intermediate-fabric-switch-relocation.json": "543f113dbc3146b8e451ae322877f6e8d75312228bb12e8054fc16df0f246d06",
+    "basys3-intermediate-fabric-switch-terminal-transfer.json": "efc9103e6a156b5ea3c3f2e58c4cdba9e2d1287c736d6cba2c6d765aa79d5bfd",
     "basys3-io-buffer-disable-termination.json": "4c1d5f228213fd655de17e9298d022ed86f82b2897a8a6c091d74924c034c4c1",
     "basys3-io-controls-U16-V17.json": "19c092889beac860a0044ae958330c1f6dfd5060c5a4205464ce6e3b52bd9b7d",
     "basys3-io-differential-input.json": "4ea33f8367ec2101fe3962ab35a430f46a252fb767c069499999b4860ca120a0",
@@ -946,6 +950,8 @@
     "basys3-mmcm-clkout1-integer-divider.json": "0c78bd4e6abe6e7136a7b702f591880a9db50547149d1a1512a8bb64e0eed352",
     "basys3-mmcm-fractional-counter.json": "c4de564d184970a331e5786b1ce5748b846435203eb2222ab300f207f4ea53b1",
     "basys3-mmcm-fractional-power.json": "9b171d4641feb08818b664b673f5db8d947cc4d0f68241f36fbf9b4336abe4a9",
+    "basys3-mmcm-integer-waveform-lower.json": "27a016256b3e7b61907bba04f49c6153b07e1897e22d3fbbce742962de731889",
+    "basys3-mmcm-integer-waveform-upper.json": "148e967147b9b35f0dc5d5650c3d812be8c66c742bc665baa08fdb9fdef5c543",
     "basys3-mmcm-performance-clock-enables.json": "8278e9d13fb4372e6c8fb8f552a1bb2c6dc3089d916702cd7bd94c7cab2c6c5c",
     "basys3-mmcm-performance-clock-matrix-x1y0.json": "0dac2f855a1f55394f26a2752e03f31edc0ba06e9c0e8741b0bbf1750cf17960",
     "basys3-mmcm-performance-clock-matrix-x1y1.json": "950db98d752dbfb2f5f4c9e7c8c77572a702062e0f838f824aab8c39173e0735",
@@ -1011,36 +1017,36 @@
     "by_tile_type": {
       "INT_L": {
         "implicit": 108,
-        "implicit_controlled": 50,
+        "implicit_controlled": 60,
         "named": 3636,
-        "named_controlled": 459,
+        "named_controlled": 464,
         "named_replayed": 3389,
         "named_replayed_at_multiple_tiles": 3235,
         "named_replayed_in_multiple_clock_rows": 3038,
-        "named_verified": 3635
+        "named_verified": 3636
       },
       "INT_R": {
         "implicit": 108,
-        "implicit_controlled": 48,
+        "implicit_controlled": 61,
         "named": 3636,
-        "named_controlled": 443,
+        "named_controlled": 451,
         "named_replayed": 3379,
         "named_replayed_at_multiple_tiles": 3198,
         "named_replayed_in_multiple_clock_rows": 3023,
-        "named_verified": 3633
+        "named_verified": 3636
       }
     },
-    "template_table_sha256": "1c1afded81fcca22888bf2d9a56e4eaf40d43143abbdcc04427389f7997ec0b7"
+    "template_table_sha256": "6cda126616ba3068d0450de064675a51576b722d09bd9cf5f5f5dd12aef9c784"
   },
   "observations": {
     "set_positions": 3492674,
     "set_positions_without_candidate_or_independent_evidence": 0,
-    "set_positions_without_independent_evidence": 750244
+    "set_positions_without_independent_evidence": 750229
   },
   "part": "xc7a35tcpg236-1",
   "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
   "positions": {
-    "controlled": 5091387,
+    "controlled": 5091530,
     "data_without_tile_window": 1772108,
     "essential_without_role": 5698,
     "frame_ecc": 70304,
@@ -1048,11 +1054,11 @@
     "open_assigned": 2448465,
     "open_set": 2213470,
     "positions": 17478656,
-    "positions_corroborated_or_controlled": 6683354,
+    "positions_corroborated_or_controlled": 6683493,
     "tile_window": 15636244,
     "unattributed_data_positions": 2786222,
     "unexplained": 0,
-    "unobserved_data_positions": 9971162,
+    "unobserved_data_positions": 9971038,
     "vivado_corroborated": 2415391,
     "vivado_set": 3480552,
     "xray_candidate": 14622130
