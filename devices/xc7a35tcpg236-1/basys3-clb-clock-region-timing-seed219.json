@@ -1,0 +1,364 @@
+{
+  "clock_region_metrics": {
+    "1_clock_row_boundaries": {
+      "hold": {
+        "calibrated": {
+          "max_abs_ps": 309.31181126188767,
+          "median_abs_ps": 136.34244449223664,
+          "median_signed_ps": 136.34244449223664,
+          "p95_abs_ps": 281.17146786208525,
+          "paths": 24
+        },
+        "physical": {
+          "max_abs_ps": 152.0,
+          "median_abs_ps": 60.0,
+          "median_signed_ps": 55.5,
+          "p95_abs_ps": 129.7,
+          "paths": 24
+        }
+      },
+      "setup": {
+        "calibrated": {
+          "max_abs_ps": 576.3038672309062,
+          "median_abs_ps": 326.2964708636024,
+          "median_signed_ps": 326.2964708636024,
+          "p95_abs_ps": 506.17275240599974,
+          "paths": 24
+        },
+        "physical": {
+          "max_abs_ps": 153.0,
+          "median_abs_ps": 47.5,
+          "median_signed_ps": 28.5,
+          "p95_abs_ps": 103.25,
+          "paths": 24
+        }
+      }
+    },
+    "2_clock_row_boundaries": {
+      "hold": {
+        "calibrated": {
+          "max_abs_ps": 451.68170518597503,
+          "median_abs_ps": 231.8895112432184,
+          "median_signed_ps": 231.8895112432184,
+          "p95_abs_ps": 408.1299992652326,
+          "paths": 24
+        },
+        "physical": {
+          "max_abs_ps": 176.0,
+          "median_abs_ps": 43.0,
+          "median_signed_ps": 22.0,
+          "p95_abs_ps": 139.1,
+          "paths": 24
+        }
+      },
+      "setup": {
+        "calibrated": {
+          "max_abs_ps": 706.3070751971673,
+          "median_abs_ps": 341.7527891206869,
+          "median_signed_ps": 341.7527891206869,
+          "p95_abs_ps": 647.9901058538069,
+          "paths": 24
+        },
+        "physical": {
+          "max_abs_ps": 214.0,
+          "median_abs_ps": 85.5,
+          "median_signed_ps": -27.5,
+          "p95_abs_ps": 197.2,
+          "paths": 24
+        }
+      }
+    },
+    "within_clock_region": {
+      "hold": {
+        "calibrated": {
+          "max_abs_ps": 304.38175985631995,
+          "median_abs_ps": 64.14168427435123,
+          "median_signed_ps": -25.376041880069522,
+          "p95_abs_ps": 242.67602667152778,
+          "paths": 40
+        },
+        "physical": {
+          "max_abs_ps": 339.0,
+          "median_abs_ps": 91.5,
+          "median_signed_ps": -91.5,
+          "p95_abs_ps": 277.65,
+          "paths": 40
+        }
+      },
+      "setup": {
+        "calibrated": {
+          "max_abs_ps": 444.1948332576583,
+          "median_abs_ps": 178.40544089607613,
+          "median_signed_ps": -80.64446678405352,
+          "p95_abs_ps": 301.42821700775164,
+          "paths": 40
+        },
+        "physical": {
+          "max_abs_ps": 675.0,
+          "median_abs_ps": 331.5,
+          "median_signed_ps": -331.5,
+          "p95_abs_ps": 614.8,
+          "paths": 40
+        }
+      }
+    }
+  },
+  "fixture_replay_sha256": "f7aea2c3899933493fb83195f9c8eebb99a13fa5482961846f1222e62f6a30d1",
+  "metrics": {
+    "hold": {
+      "calibrated": {
+        "max_abs_ps": 451.68170518597503,
+        "median_abs_ps": 121.7252741455867,
+        "median_signed_ps": 105.48073805732787,
+        "p95_abs_ps": 319.0359635142735,
+        "paths": 88
+      },
+      "physical": {
+        "max_abs_ps": 339.0,
+        "median_abs_ps": 61.0,
+        "median_signed_ps": -4.5,
+        "p95_abs_ps": 179.9,
+        "paths": 88
+      }
+    },
+    "setup": {
+      "calibrated": {
+        "max_abs_ps": 706.3070751971673,
+        "median_abs_ps": 252.16990266234382,
+        "median_signed_ps": 222.5631428674733,
+        "p95_abs_ps": 575.4853603713445,
+        "paths": 88
+      },
+      "physical": {
+        "max_abs_ps": 675.0,
+        "median_abs_ps": 122.5,
+        "median_signed_ps": -116.0,
+        "p95_abs_ps": 554.45,
+        "paths": 88
+      }
+    }
+  },
+  "model_sha256": "2f491f5f18ce2710a7862751c089b83c5c82c332a56a6ee1118ef9e992c4adbd",
+  "native_paths_sha256": "bbd8e08f998074f457bdfef198a4933398fcbff4b9676c29cb4b3eb388b107b1",
+  "nextpnr": "bc9b234634cf80756b04ad4ea5f8e7a83293c425",
+  "part": "xc7a35tcpg236-1",
+  "physical_calibration_record_sha256": "cbf09b5fa45eae14dee017cb70294915882fe915a99db0fbab0653d2ba20a87e",
+  "predictions_sha256": "e0945c8e22907b0e0be2ab357ee117a17694823e1cf8848bc1c1b1eea61e074a",
+  "request_sha256": "7e9aed8703ca16632f939be2f961c3e6988480241d3d0b96e49c9fae3d71d869",
+  "routed_sha256": "2aef866c1595e53a45c846d46181bff33848f26422541f366086c839a920997b",
+  "routing_verifier_sha256": "b7283471d89c2b19e9ef26cb04a215d7825587e7b4e40dd3562fef34f0343038",
+  "sampling_driver_sha256": "2400c2887e1ef0f2a0bd423180339509e7fddf478b827eb073820f4601657394",
+  "scenario": "Far within a clock region, across one boundary and across two boundaries",
+  "scope": "Data-route propagation on 88 Basys 3 seed 219 paths with fixed placement and routing at both corners",
+  "sdf_sha256": "de0b3743e62ac82fd29cc99017f4ce69be632af911991ea828626634ad0590d8",
+  "seed": "219",
+  "status": "measured-fixed-route-clb-clock-region-timing",
+  "total_data_propagation_metrics": {
+    "SLICEL": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 2508.0,
+          "median_abs_ps": 1266.0,
+          "optimistic_data_estimates": 65,
+          "p95_abs_ps": 2465.0,
+          "paths": 65
+        },
+        "fit": {
+          "max_abs_ps": 411,
+          "median_abs_ps": 70,
+          "optimistic_data_estimates": 26,
+          "p95_abs_ps": 200,
+          "paths": 65
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 1153.0,
+          "median_abs_ps": 418.0,
+          "optimistic_data_estimates": 64,
+          "p95_abs_ps": 832.0,
+          "paths": 65
+        },
+        "fit": {
+          "max_abs_ps": 711,
+          "median_abs_ps": 127,
+          "optimistic_data_estimates": 29,
+          "p95_abs_ps": 471,
+          "paths": 65
+        }
+      }
+    },
+    "SLICEM": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 2348.0,
+          "median_abs_ps": 1060.0,
+          "optimistic_data_estimates": 23,
+          "p95_abs_ps": 2344.0,
+          "paths": 23
+        },
+        "fit": {
+          "max_abs_ps": 332,
+          "median_abs_ps": 52,
+          "optimistic_data_estimates": 15,
+          "p95_abs_ps": 185,
+          "paths": 23
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 967.0,
+          "median_abs_ps": 316.0,
+          "optimistic_data_estimates": 23,
+          "p95_abs_ps": 504.0,
+          "paths": 23
+        },
+        "fit": {
+          "max_abs_ps": 514,
+          "median_abs_ps": 147,
+          "optimistic_data_estimates": 7,
+          "p95_abs_ps": 322,
+          "paths": 23
+        }
+      }
+    },
+    "all": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 2508.0,
+          "median_abs_ps": 1194.0,
+          "optimistic_data_estimates": 88,
+          "p95_abs_ps": 2446.0,
+          "paths": 88
+        },
+        "fit": {
+          "max_abs_ps": 411,
+          "median_abs_ps": 69.0,
+          "optimistic_data_estimates": 41,
+          "p95_abs_ps": 200,
+          "paths": 88
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 1153.0,
+          "median_abs_ps": 393.0,
+          "optimistic_data_estimates": 87,
+          "p95_abs_ps": 832.0,
+          "paths": 88
+        },
+        "fit": {
+          "max_abs_ps": 711,
+          "median_abs_ps": 131.0,
+          "optimistic_data_estimates": 36,
+          "p95_abs_ps": 471,
+          "paths": 88
+        }
+      }
+    },
+    "cross_clock_region": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 2508.0,
+          "median_abs_ps": 1586.0,
+          "optimistic_data_estimates": 48,
+          "p95_abs_ps": 2469.0,
+          "paths": 48
+        },
+        "fit": {
+          "max_abs_ps": 185,
+          "median_abs_ps": 51.0,
+          "optimistic_data_estimates": 30,
+          "p95_abs_ps": 170,
+          "paths": 48
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 632.0,
+          "median_abs_ps": 362.5,
+          "optimistic_data_estimates": 48,
+          "p95_abs_ps": 598.0,
+          "paths": 48
+        },
+        "fit": {
+          "max_abs_ps": 241,
+          "median_abs_ps": 117.0,
+          "optimistic_data_estimates": 8,
+          "p95_abs_ps": 207,
+          "paths": 48
+        }
+      }
+    },
+    "cross_column": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 1252.0,
+          "median_abs_ps": 1024.0,
+          "optimistic_data_estimates": 20,
+          "p95_abs_ps": 1213.0,
+          "paths": 20
+        },
+        "fit": {
+          "max_abs_ps": 332,
+          "median_abs_ps": 76.0,
+          "optimistic_data_estimates": 6,
+          "p95_abs_ps": 184,
+          "paths": 20
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 967.0,
+          "median_abs_ps": 519.0,
+          "optimistic_data_estimates": 20,
+          "p95_abs_ps": 818.0,
+          "paths": 20
+        },
+        "fit": {
+          "max_abs_ps": 514,
+          "median_abs_ps": 154.0,
+          "optimistic_data_estimates": 14,
+          "p95_abs_ps": 362,
+          "paths": 20
+        }
+      }
+    },
+    "within_column": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 1523.0,
+          "median_abs_ps": 874.5,
+          "optimistic_data_estimates": 20,
+          "p95_abs_ps": 1266.0,
+          "paths": 20
+        },
+        "fit": {
+          "max_abs_ps": 411,
+          "median_abs_ps": 82.5,
+          "optimistic_data_estimates": 5,
+          "p95_abs_ps": 325,
+          "paths": 20
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 1153.0,
+          "median_abs_ps": 502.0,
+          "optimistic_data_estimates": 19,
+          "p95_abs_ps": 1055.0,
+          "paths": 20
+        },
+        "fit": {
+          "max_abs_ps": 711,
+          "median_abs_ps": 175.0,
+          "optimistic_data_estimates": 14,
+          "p95_abs_ps": 614,
+          "paths": 20
+        }
+      }
+    }
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
