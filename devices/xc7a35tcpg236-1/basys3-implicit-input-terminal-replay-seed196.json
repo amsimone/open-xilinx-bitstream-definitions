@@ -1,0 +1,536 @@
+{
+  "controlled_frame_masks": [],
+  "driver_sha256": "867d251d8828ffb3df0df11ac4474c28de7baa3de50ced3c6f112c999df027dc",
+  "implicit_mux_choices": [
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y20"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y21"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y21"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y21"
+    },
+    {
+      "feature": "INT_L.BYP_L0.BYP_ALT0",
+      "tile": "INT_L_X24Y22"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y22"
+    },
+    {
+      "feature": "INT_L.BYP_L2.BYP_ALT2",
+      "tile": "INT_L_X24Y22"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y22"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y22"
+    },
+    {
+      "feature": "INT_L.BYP_L7.BYP_ALT7",
+      "tile": "INT_L_X24Y22"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y23"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y23"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y23"
+    },
+    {
+      "feature": "INT_L.BYP_L0.BYP_ALT0",
+      "tile": "INT_L_X24Y24"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y24"
+    },
+    {
+      "feature": "INT_L.BYP_L2.BYP_ALT2",
+      "tile": "INT_L_X24Y24"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y24"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y24"
+    },
+    {
+      "feature": "INT_L.BYP_L5.BYP_ALT5",
+      "tile": "INT_L_X24Y24"
+    },
+    {
+      "feature": "INT_L.BYP_L6.BYP_ALT6",
+      "tile": "INT_L_X24Y24"
+    },
+    {
+      "feature": "INT_L.BYP_L0.BYP_ALT0",
+      "tile": "INT_L_X24Y25"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y25"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y25"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y25"
+    },
+    {
+      "feature": "INT_L.BYP_L0.BYP_ALT0",
+      "tile": "INT_L_X24Y26"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y26"
+    },
+    {
+      "feature": "INT_L.BYP_L2.BYP_ALT2",
+      "tile": "INT_L_X24Y26"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y26"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y26"
+    },
+    {
+      "feature": "INT_L.BYP_L5.BYP_ALT5",
+      "tile": "INT_L_X24Y26"
+    },
+    {
+      "feature": "INT_L.BYP_L0.BYP_ALT0",
+      "tile": "INT_L_X24Y27"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y27"
+    },
+    {
+      "feature": "INT_L.BYP_L2.BYP_ALT2",
+      "tile": "INT_L_X24Y27"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y27"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y27"
+    },
+    {
+      "feature": "INT_L.BYP_L5.BYP_ALT5",
+      "tile": "INT_L_X24Y27"
+    },
+    {
+      "feature": "INT_L.BYP_L6.BYP_ALT6",
+      "tile": "INT_L_X24Y27"
+    },
+    {
+      "feature": "INT_L.BYP_L0.BYP_ALT0",
+      "tile": "INT_L_X24Y28"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y28"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y28"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y28"
+    },
+    {
+      "feature": "INT_L.BYP_L5.BYP_ALT5",
+      "tile": "INT_L_X24Y28"
+    },
+    {
+      "feature": "INT_L.BYP_L6.BYP_ALT6",
+      "tile": "INT_L_X24Y28"
+    },
+    {
+      "feature": "INT_L.BYP_L0.BYP_ALT0",
+      "tile": "INT_L_X24Y29"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y29"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y29"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y29"
+    },
+    {
+      "feature": "INT_L.BYP_L5.BYP_ALT5",
+      "tile": "INT_L_X24Y29"
+    },
+    {
+      "feature": "INT_L.BYP_L6.BYP_ALT6",
+      "tile": "INT_L_X24Y29"
+    },
+    {
+      "feature": "INT_L.BYP_L7.BYP_ALT7",
+      "tile": "INT_L_X24Y29"
+    },
+    {
+      "feature": "INT_L.BYP_L0.BYP_ALT0",
+      "tile": "INT_L_X24Y30"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y30"
+    },
+    {
+      "feature": "INT_L.BYP_L2.BYP_ALT2",
+      "tile": "INT_L_X24Y30"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y30"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y30"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y31"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y31"
+    },
+    {
+      "feature": "INT_L.BYP_L7.BYP_ALT7",
+      "tile": "INT_L_X24Y31"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y32"
+    },
+    {
+      "feature": "INT_L.BYP_L2.BYP_ALT2",
+      "tile": "INT_L_X24Y32"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y32"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y32"
+    },
+    {
+      "feature": "INT_L.BYP_L5.BYP_ALT5",
+      "tile": "INT_L_X24Y32"
+    },
+    {
+      "feature": "INT_L.BYP_L6.BYP_ALT6",
+      "tile": "INT_L_X24Y32"
+    },
+    {
+      "feature": "INT_L.BYP_L0.BYP_ALT0",
+      "tile": "INT_L_X24Y33"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y33"
+    },
+    {
+      "feature": "INT_L.BYP_L2.BYP_ALT2",
+      "tile": "INT_L_X24Y33"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y33"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y33"
+    },
+    {
+      "feature": "INT_L.BYP_L5.BYP_ALT5",
+      "tile": "INT_L_X24Y33"
+    },
+    {
+      "feature": "INT_L.BYP_L0.BYP_ALT0",
+      "tile": "INT_L_X24Y34"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y34"
+    },
+    {
+      "feature": "INT_L.BYP_L2.BYP_ALT2",
+      "tile": "INT_L_X24Y34"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y34"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y34"
+    },
+    {
+      "feature": "INT_L.BYP_L5.BYP_ALT5",
+      "tile": "INT_L_X24Y34"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y35"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y35"
+    },
+    {
+      "feature": "INT_L.BYP_L5.BYP_ALT5",
+      "tile": "INT_L_X24Y35"
+    },
+    {
+      "feature": "INT_L.BYP_L7.BYP_ALT7",
+      "tile": "INT_L_X24Y35"
+    },
+    {
+      "feature": "INT_L.BYP_L0.BYP_ALT0",
+      "tile": "INT_L_X24Y36"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y36"
+    },
+    {
+      "feature": "INT_L.BYP_L2.BYP_ALT2",
+      "tile": "INT_L_X24Y36"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y36"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y36"
+    },
+    {
+      "feature": "INT_L.BYP_L5.BYP_ALT5",
+      "tile": "INT_L_X24Y36"
+    },
+    {
+      "feature": "INT_L.BYP_L6.BYP_ALT6",
+      "tile": "INT_L_X24Y36"
+    },
+    {
+      "feature": "INT_L.BYP_L7.BYP_ALT7",
+      "tile": "INT_L_X24Y36"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y37"
+    },
+    {
+      "feature": "INT_L.BYP_L2.BYP_ALT2",
+      "tile": "INT_L_X24Y37"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y37"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y37"
+    },
+    {
+      "feature": "INT_L.BYP_L5.BYP_ALT5",
+      "tile": "INT_L_X24Y37"
+    },
+    {
+      "feature": "INT_L.BYP_L6.BYP_ALT6",
+      "tile": "INT_L_X24Y37"
+    },
+    {
+      "feature": "INT_L.BYP_L7.BYP_ALT7",
+      "tile": "INT_L_X24Y37"
+    },
+    {
+      "feature": "INT_L.BYP_L0.BYP_ALT0",
+      "tile": "INT_L_X24Y38"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y38"
+    },
+    {
+      "feature": "INT_L.BYP_L2.BYP_ALT2",
+      "tile": "INT_L_X24Y38"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y38"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y38"
+    },
+    {
+      "feature": "INT_L.BYP_L5.BYP_ALT5",
+      "tile": "INT_L_X24Y38"
+    },
+    {
+      "feature": "INT_L.BYP_L6.BYP_ALT6",
+      "tile": "INT_L_X24Y38"
+    },
+    {
+      "feature": "INT_L.BYP_L7.BYP_ALT7",
+      "tile": "INT_L_X24Y38"
+    },
+    {
+      "feature": "INT_L.BYP_L0.BYP_ALT0",
+      "tile": "INT_L_X24Y39"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y39"
+    },
+    {
+      "feature": "INT_L.BYP_L2.BYP_ALT2",
+      "tile": "INT_L_X24Y39"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y39"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y39"
+    },
+    {
+      "feature": "INT_L.BYP_L5.BYP_ALT5",
+      "tile": "INT_L_X24Y39"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y40"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y40"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y40"
+    },
+    {
+      "feature": "INT_L.BYP_L7.BYP_ALT7",
+      "tile": "INT_L_X24Y40"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y42"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y43"
+    },
+    {
+      "feature": "INT_L.BYP_L0.BYP_ALT0",
+      "tile": "INT_L_X24Y44"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y44"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y44"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y45"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y45"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y45"
+    },
+    {
+      "feature": "INT_L.BYP_L0.BYP_ALT0",
+      "tile": "INT_L_X24Y46"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X24Y46"
+    },
+    {
+      "feature": "INT_L.BYP_L2.BYP_ALT2",
+      "tile": "INT_L_X24Y46"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X24Y46"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X24Y46"
+    },
+    {
+      "feature": "INT_L.BYP_L7.BYP_ALT7",
+      "tile": "INT_L_X24Y46"
+    }
+  ],
+  "native_bitstream_sha256": "ec6377afb9a169d26c91068735a5dbc7f1e68b1db5b5886b7aa03372920b20ab",
+  "native_pips_sha256": "a1829cf82831dbdd4d804f008eaa3ae97a20e0acc1f550a64c93b2fa72019dc1",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 0,
+  "replay_evidence_sha256": "cf969c8d4579693fc30e7e947bade68a6412136be144021d014a0520da3019ff",
+  "replay_verification_sha256": "debebab1db3a394a59745e0ac4b54fc8dfce8199a78a7e307ac490cc9491a75a",
+  "route_counts": {
+    "fully routed nets": 99,
+    "nets with fixed routing": 99,
+    "nets with routing errors": 0,
+    "routable nets": 99
+  },
+  "scope": "Implicit FAN and BYP terminal PIPs in a verified fixed-route replay",
+  "status": "controlled-routing-implicit-verified",
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
