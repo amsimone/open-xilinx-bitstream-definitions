@@ -1,0 +1,64 @@
+{
+  "cases": {
+    "detour": {
+      "bitstream_sha256": "83c0b0e490bd5b011ab7f6246b37a9b4bbb5fcddfe8ec831260eeda74194f4bb",
+      "changed_positions": {
+        "0002111a_100_19": 0
+      },
+      "route_counts": {
+        "control": {
+          "fully routed nets": 64,
+          "nets with routing errors": 0,
+          "routable nets": 64
+        },
+        "detour": {
+          "fully routed nets": 64,
+          "nets with routing errors": 0,
+          "routable nets": 64
+        }
+      },
+      "selected_mux_choices": [],
+      "selections": 0
+    }
+  },
+  "checkpoint_edit_driver_sha256": "1fb8f495f51f7f9c7cfeba817189932ceabd3f39766fbb117d28631f5dd3df94",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0002111a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "100": "00080000"
+      }
+    }
+  ],
+  "driver_sha256": "907af374d021307353b49db7864f738f0a790ba2d5ccecf5d9853c66186e07c4",
+  "dsp_site": "DSP48_X1Y59",
+  "implicit_mux_choices": [
+    {
+      "feature": "INT_L.FAN_L1.FAN_ALT1",
+      "tile": "INT_L_X34Y146"
+    }
+  ],
+  "native_control_bitstream_sha256": "c80af4f852d974f5d6c18a2242046d3786ff393caf94da08ec40e02d27387cb2",
+  "native_pips_sha256": {
+    "control": "b76803f2f5cf1a226f29d04b5e3cd4565add0baa02e15eb835e031bcd0468619",
+    "detour": "01787d756bd77f1e7bd5f0178c80fb95a8fbf7d8598f5dc90a8e9de0b53ccc03"
+  },
+  "original_bitstream_sha256": "9a608080d92f3ed2468360e7546eaac41ced1fa82fe140eb6e74d6f2bfdafc4f",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 1,
+  "prediction_sha256": "db7e25ef2daf3d0dab06091baf7a262b807e47d29fdc6e537b997c38c657702b",
+  "scope": "INT_L FAN1 carrying VCC to the upper DSP D21 pin",
+  "source_sha256": "0de9f87b46b8a462396980231f7fd5798c7b13ebe63fe3cbbea20470adc04806",
+  "status": "controlled-routing-implicit-verified",
+  "tested_continuation": "DSP_L_X34Y145/DSP_L.DSP_FAN1_1->DSP_1_D21",
+  "verification": "exact-decoded-frame-data-match",
+  "verifier_sha256": "faae31015fe3e502c227a8d25ddd66925403657040d15c355b12cf81948e94ce",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
