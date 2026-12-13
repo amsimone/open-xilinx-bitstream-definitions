@@ -1,0 +1,287 @@
+{
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00400026",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "23": "00000100",
+        "24": "04000000",
+        "40": "04000000",
+        "64": "00000100",
+        "65": "04000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400027",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "23": "00000020",
+        "24": "00800000",
+        "39": "00000020",
+        "64": "00000020",
+        "65": "00800000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a6",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "88": "00000100",
+        "89": "04000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a7",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "88": "00000020",
+        "89": "00800000"
+      }
+    }
+  ],
+  "feature_assignments": {
+    "LIOB33.DIFF.DQS_BIAS": [
+      "38_90",
+      "39_37"
+    ],
+    "LIOB33.IOB_Y1.TMDS_33.IN_DIFF": [
+      "!38_40",
+      "!38_42",
+      "39_41"
+    ],
+    "RIOB33.DIFF.DQS_BIAS": [
+      "38_90",
+      "39_37"
+    ],
+    "RIOB33.IOB_Y1.TMDS_33.IN_DIFF": [
+      "!38_40",
+      "!38_42",
+      "39_41"
+    ]
+  },
+  "hardware": "pending",
+  "measurements": {
+    "bias-non-dqs": {
+      "cases": {
+        "baseline": {
+          "bitstream_sha256": "1ce0cb24e21cbe6cbfc836eeeabe67a558fb1e96683d6704c04285d31cd444b5",
+          "signed_frame_delta": {}
+        },
+        "bias": {
+          "bitstream_sha256": "b0c066fd02664c424540bd3baa69185f40a3488d0cbb63ca0a7a8e07e4bacf1b",
+          "signed_frame_delta": {
+            "00400026_024_26": 1,
+            "00400027_023_05": 1
+          }
+        },
+        "bias_full_power": {
+          "bitstream_sha256": "913c37ac286d1a506d5b72559e6a341c46ab6a9cef576038e91bf023af2ea47e",
+          "signed_frame_delta": {
+            "00400026_023_12": 1,
+            "00400026_024_26": 1,
+            "00400027_023_05": 1,
+            "00400027_024_19": 1
+          }
+        },
+        "full_power": {
+          "bitstream_sha256": "e88260eb8ca9a1c40988b02229aac3aab5b432194e437a22fe936c0ec03156a2",
+          "signed_frame_delta": {
+            "00400026_023_12": 1,
+            "00400027_024_19": 1
+          }
+        }
+      },
+      "part": "xc7a35tcpg236-1",
+      "prediction_sha256": "48af7fa50c3ff223002fe729bd463ea4aef2b3de3dc3af701bd188a37579b84c",
+      "profile": "bias-non-dqs",
+      "settings_sha256": "fffa210d4ab714f4872a6fac4604e29aaf3baa93354fb76568c6f464bba1b32a",
+      "status": "exact-decoded-frame-data-match"
+    },
+    "bias-pilot": {
+      "cases": {
+        "baseline": {
+          "bitstream_sha256": "6ddcb5757b348df9dd49b2951e762e885776b2c21263b166d821184e8a324725",
+          "signed_frame_delta": {}
+        },
+        "bias": {
+          "bitstream_sha256": "2c8cba0360768c5a0f2661a953f61a904bcbc6a97f2a1c40ac278665b8662a84",
+          "signed_frame_delta": {
+            "00400026_040_26": 1,
+            "00400027_039_05": 1
+          }
+        },
+        "bias_full_power": {
+          "bitstream_sha256": "a240f75f97b427aca9c3a8509e0db41eeaa5c17e4e82c68c2001efa08cf25532",
+          "signed_frame_delta": {
+            "00400026_039_12": 1,
+            "00400026_040_26": 1,
+            "00400027_039_05": 1,
+            "00400027_040_19": 1
+          }
+        },
+        "full_power": {
+          "bitstream_sha256": "8579b2f02af816f63f1aeaffc6253aa57bd91f292faaf233e8487c15f0fb6ce4",
+          "signed_frame_delta": {
+            "00400026_039_12": 1,
+            "00400027_040_19": 1
+          }
+        }
+      },
+      "part": "xc7a35tcpg236-1",
+      "prediction_sha256": "25ee50601f5db01cd001ee859c94370ac88f8f2bdefaf1a354cc7f42fdb1dd84",
+      "profile": "bias-pilot",
+      "settings_sha256": "fffa210d4ab714f4872a6fac4604e29aaf3baa93354fb76568c6f464bba1b32a",
+      "status": "exact-decoded-frame-data-match"
+    },
+    "bias-transfer": {
+      "cases": {
+        "bank14": {
+          "bitstream_sha256": "f645be54c38274c7f4ba6a5be55038b1e4b5fd4970d9e9a7bbb2d3b6483ee2ad",
+          "signed_frame_delta": {
+            "00400026_065_26": 1,
+            "00400027_064_05": 1
+          }
+        },
+        "bank34": {
+          "bitstream_sha256": "23172551be923910618938537269a10a597a21ffb34002047f522d58d6f4b250",
+          "signed_frame_delta": {
+            "004015a6_089_26": 1,
+            "004015a7_088_05": 1
+          }
+        },
+        "baseline": {
+          "bitstream_sha256": "23f0aa1fc3e24cf75cc6fad67b19a526d695a152c3b1abb9cd38d55becc74d53",
+          "signed_frame_delta": {}
+        },
+        "both": {
+          "bitstream_sha256": "6664a63a89bc57b3b5e767b7be756dd8a1d0fd1f40b381ff0d33db6415586d40",
+          "signed_frame_delta": {
+            "00400026_065_26": 1,
+            "00400027_064_05": 1,
+            "004015a6_089_26": 1,
+            "004015a7_088_05": 1
+          }
+        },
+        "both_full_power_bank14": {
+          "bitstream_sha256": "a99e631a30a3823dec21d0f0e37f8e49d81d107099fcdf5e9a8eab06c26ffe86",
+          "signed_frame_delta": {
+            "00400026_064_12": 1,
+            "00400026_065_26": 1,
+            "00400027_064_05": 1,
+            "00400027_065_19": 1,
+            "004015a6_089_26": 1,
+            "004015a7_088_05": 1
+          }
+        }
+      },
+      "part": "xc7a35tcpg236-1",
+      "prediction_sha256": "2d642e1d3ebe968598ba802783e27ce6b0134473bcf8f919cb8f8fefc3b8122e",
+      "profile": "bias-transfer",
+      "settings_sha256": "efb09b7a94936d64144bd9fe7381a9ff9f91a32c46ad150c0bcb3648b8b089ba",
+      "status": "exact-decoded-frame-data-match"
+    },
+    "tmds-pilot": {
+      "cases": {
+        "baseline": {
+          "bitstream_sha256": "d9e2ffb7f68f7810b72edc870c65aaf3821536120a120c51325044b867da70f9",
+          "signed_frame_delta": {}
+        },
+        "tmds": {
+          "bitstream_sha256": "d847cc626048a2a5eafebaa9fbac59eba8cc55b3785376efffa12e52b6202303",
+          "signed_frame_delta": {
+            "00400026_023_08": 0,
+            "00400027_024_23": 0
+          }
+        }
+      },
+      "part": "xc7a35tcpg236-1",
+      "prediction_sha256": "1fb1d7c9318711214c07786f13ab1dbd1dfa0855e5aad608f3041a648f08cc2e",
+      "profile": "tmds-pilot",
+      "settings_sha256": "eaaa6ba7c62cfde6b2b386ef1c55ebe77bbbe338f804dcf105789851da85ff56",
+      "status": "exact-decoded-frame-data-match"
+    },
+    "tmds-transfer": {
+      "cases": {
+        "bank14": {
+          "bitstream_sha256": "0215b246414f519b9fc64417825f8d622976a992c36352da9da68f9af98021c9",
+          "signed_frame_delta": {
+            "00400026_064_08": 0,
+            "00400027_065_23": 0
+          }
+        },
+        "bank34": {
+          "bitstream_sha256": "2cd111d48bfcd575474b3ca64862630fb30c495d4f503b6cde3edae0d658f43d",
+          "signed_frame_delta": {
+            "004015a6_088_08": 0,
+            "004015a7_089_23": 0
+          }
+        },
+        "baseline": {
+          "bitstream_sha256": "9897103e6cda86193f2ddfe7a8ea99d30a4bb428f80387f9251daf961341b7a1",
+          "signed_frame_delta": {}
+        },
+        "both": {
+          "bitstream_sha256": "2155a611b4330ba4e19e83a6d26fb2a81722ada645ef22c2614a9665f65785fe",
+          "signed_frame_delta": {
+            "00400026_064_08": 0,
+            "00400027_065_23": 0,
+            "004015a6_088_08": 0,
+            "004015a7_089_23": 0
+          }
+        }
+      },
+      "part": "xc7a35tcpg236-1",
+      "prediction_sha256": "f12f1a63bfcc7ad9b5b34b9842de3c67313ee13c34452f07b7b7b7bd6fdb6757",
+      "profile": "tmds-transfer",
+      "settings_sha256": "cf1cd23abf6be83f2ff46f70d5af91c904072160668302c657a10b16049b1bef",
+      "status": "exact-decoded-frame-data-match"
+    }
+  },
+  "pair_tiles": {
+    "bias-non-dqs": [
+      "LIOB33_X0Y11"
+    ],
+    "bias-pilot": [
+      "LIOB33_X0Y19"
+    ],
+    "bias-transfer": [
+      "LIOB33_X0Y31",
+      "RIOB33_X43Y43"
+    ],
+    "tmds-pilot": [
+      "LIOB33_X0Y11"
+    ],
+    "tmds-transfer": [
+      "LIOB33_X0Y31",
+      "RIOB33_X43Y43"
+    ]
+  },
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 14,
+  "previously_pending_essential_positions": [
+    "00400027_039_05",
+    "004015a7_088_05"
+  ],
+  "prjxray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
+  "scope": "Fixed routes for high-range input-only IBUFDS with DIFF_TERM disabled. DQS_BIAS measured in DIFF_SSTL15; TMDS_33 input field compared with LVDS_25.",
+  "status": "controlled-io-differential-input-verified",
+  "vivado": "2026.2",
+  "vivado_build": 6713330
+}
