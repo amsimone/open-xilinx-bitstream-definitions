@@ -1,0 +1,270 @@
+{
+  "PHASER_REF": {
+    "bels": {
+      "PHASER_REF": {
+        "class": "BEL",
+        "pins": {
+          "CLKIN": {
+            "dir": "INPUT",
+            "wire": "CLKIN"
+          },
+          "CLKOUT": {
+            "dir": "OUTPUT",
+            "wire": "CLKOUT"
+          },
+          "LOCKED": {
+            "dir": "OUTPUT",
+            "wire": "LOCKED"
+          },
+          "PWRDWN": {
+            "dir": "INPUT",
+            "wire": "PWRDWNINV_OUT"
+          },
+          "RST": {
+            "dir": "INPUT",
+            "wire": "RSTINV_OUT"
+          },
+          "TESTIN0": {
+            "dir": "INPUT",
+            "wire": "TESTIN0"
+          },
+          "TESTIN1": {
+            "dir": "INPUT",
+            "wire": "TESTIN1"
+          },
+          "TESTIN2": {
+            "dir": "INPUT",
+            "wire": "TESTIN2"
+          },
+          "TESTIN3": {
+            "dir": "INPUT",
+            "wire": "TESTIN3"
+          },
+          "TESTIN4": {
+            "dir": "INPUT",
+            "wire": "TESTIN4"
+          },
+          "TESTIN5": {
+            "dir": "INPUT",
+            "wire": "TESTIN5"
+          },
+          "TESTIN6": {
+            "dir": "INPUT",
+            "wire": "TESTIN6"
+          },
+          "TESTIN7": {
+            "dir": "INPUT",
+            "wire": "TESTIN7"
+          },
+          "TESTOUT0": {
+            "dir": "OUTPUT",
+            "wire": "TESTOUT0"
+          },
+          "TESTOUT1": {
+            "dir": "OUTPUT",
+            "wire": "TESTOUT1"
+          },
+          "TESTOUT2": {
+            "dir": "OUTPUT",
+            "wire": "TESTOUT2"
+          },
+          "TESTOUT3": {
+            "dir": "OUTPUT",
+            "wire": "TESTOUT3"
+          },
+          "TESTOUT4": {
+            "dir": "OUTPUT",
+            "wire": "TESTOUT4"
+          },
+          "TESTOUT5": {
+            "dir": "OUTPUT",
+            "wire": "TESTOUT5"
+          },
+          "TESTOUT6": {
+            "dir": "OUTPUT",
+            "wire": "TESTOUT6"
+          },
+          "TESTOUT7": {
+            "dir": "OUTPUT",
+            "wire": "TESTOUT7"
+          },
+          "TMUXOUT": {
+            "dir": "OUTPUT",
+            "wire": "TMUXOUT"
+          }
+        },
+        "type": "PHASER_REF_PHASER_REF"
+      },
+      "PWRDWNINV": {
+        "class": "RBEL",
+        "pins": {
+          "OUT": {
+            "dir": "OUTPUT",
+            "wire": "PWRDWNINV_OUT"
+          },
+          "PWRDWN": {
+            "dir": "INPUT",
+            "wire": "PWRDWN"
+          },
+          "PWRDWN_B": {
+            "dir": "INPUT",
+            "wire": "PWRDWN"
+          }
+        },
+        "type": "PHASER_REF_PWRDWNINV"
+      },
+      "RSTINV": {
+        "class": "RBEL",
+        "pins": {
+          "OUT": {
+            "dir": "OUTPUT",
+            "wire": "RSTINV_OUT"
+          },
+          "RST": {
+            "dir": "INPUT",
+            "wire": "RST"
+          },
+          "RST_B": {
+            "dir": "INPUT",
+            "wire": "RST"
+          }
+        },
+        "type": "PHASER_REF_RSTINV"
+      }
+    },
+    "pins": {
+      "CLKIN": {
+        "dir": "INPUT",
+        "primary": "CLKIN",
+        "wire": "CLKIN"
+      },
+      "CLKOUT": {
+        "dir": "OUTPUT",
+        "primary": "CLKOUT",
+        "wire": "CLKOUT"
+      },
+      "LOCKED": {
+        "dir": "OUTPUT",
+        "primary": "LOCKED",
+        "wire": "LOCKED"
+      },
+      "PWRDWN": {
+        "dir": "INPUT",
+        "primary": "PWRDWN",
+        "wire": "PWRDWN"
+      },
+      "RST": {
+        "dir": "INPUT",
+        "primary": "RST",
+        "wire": "RST"
+      },
+      "TESTIN0": {
+        "dir": "INPUT",
+        "primary": "TESTIN0",
+        "wire": "TESTIN0"
+      },
+      "TESTIN1": {
+        "dir": "INPUT",
+        "primary": "TESTIN1",
+        "wire": "TESTIN1"
+      },
+      "TESTIN2": {
+        "dir": "INPUT",
+        "primary": "TESTIN2",
+        "wire": "TESTIN2"
+      },
+      "TESTIN3": {
+        "dir": "INPUT",
+        "primary": "TESTIN3",
+        "wire": "TESTIN3"
+      },
+      "TESTIN4": {
+        "dir": "INPUT",
+        "primary": "TESTIN4",
+        "wire": "TESTIN4"
+      },
+      "TESTIN5": {
+        "dir": "INPUT",
+        "primary": "TESTIN5",
+        "wire": "TESTIN5"
+      },
+      "TESTIN6": {
+        "dir": "INPUT",
+        "primary": "TESTIN6",
+        "wire": "TESTIN6"
+      },
+      "TESTIN7": {
+        "dir": "INPUT",
+        "primary": "TESTIN7",
+        "wire": "TESTIN7"
+      },
+      "TESTOUT0": {
+        "dir": "OUTPUT",
+        "primary": "TESTOUT0",
+        "wire": "TESTOUT0"
+      },
+      "TESTOUT1": {
+        "dir": "OUTPUT",
+        "primary": "TESTOUT1",
+        "wire": "TESTOUT1"
+      },
+      "TESTOUT2": {
+        "dir": "OUTPUT",
+        "primary": "TESTOUT2",
+        "wire": "TESTOUT2"
+      },
+      "TESTOUT3": {
+        "dir": "OUTPUT",
+        "primary": "TESTOUT3",
+        "wire": "TESTOUT3"
+      },
+      "TESTOUT4": {
+        "dir": "OUTPUT",
+        "primary": "TESTOUT4",
+        "wire": "TESTOUT4"
+      },
+      "TESTOUT5": {
+        "dir": "OUTPUT",
+        "primary": "TESTOUT5",
+        "wire": "TESTOUT5"
+      },
+      "TESTOUT6": {
+        "dir": "OUTPUT",
+        "primary": "TESTOUT6",
+        "wire": "TESTOUT6"
+      },
+      "TESTOUT7": {
+        "dir": "OUTPUT",
+        "primary": "TESTOUT7",
+        "wire": "TESTOUT7"
+      },
+      "TMUXOUT": {
+        "dir": "OUTPUT",
+        "primary": "TMUXOUT",
+        "wire": "TMUXOUT"
+      }
+    },
+    "pips": [
+      {
+        "bel": "PWRDWNINV",
+        "from_pin": "PWRDWN",
+        "to_pin": "OUT"
+      },
+      {
+        "bel": "PWRDWNINV",
+        "from_pin": "PWRDWN_B",
+        "to_pin": "OUT"
+      },
+      {
+        "bel": "RSTINV",
+        "from_pin": "RST",
+        "to_pin": "OUT"
+      },
+      {
+        "bel": "RSTINV",
+        "from_pin": "RST_B",
+        "to_pin": "OUT"
+      }
+    ]
+  }
+}

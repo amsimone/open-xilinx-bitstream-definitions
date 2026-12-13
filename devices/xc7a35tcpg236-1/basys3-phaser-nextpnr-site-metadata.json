@@ -1,0 +1,30 @@
+{
+  "generator_sha256": "385e36de35229b66d5fbc496aeb94ca2b6fd398498d614102cb2d2bf5e0ef012",
+  "native_topology_sha256": "fca15db998844ff1e8cf1ac556c4deaf49855ab1365a9c04c4741ed1bc209bcd",
+  "part": "xc7a35tcpg236-1",
+  "project_xray_database": "a90f27c1caefee5276f47440f4c730b50519a86f",
+  "rapidwright": "2026.2.0",
+  "sites": {
+    "PHASER_IN_PHY": {
+      "bels": 2,
+      "metadata_sha256": "eb1de1fd99cb757ab6ee5137e214dcdbd73c9abd32b6ff69800ff7dc90437c32",
+      "site_instances": [
+        "PHASER_IN_PHY_X1Y0",
+        "PHASER_IN_PHY_X1Y4"
+      ],
+      "site_pins": 92,
+      "site_pips": 2
+    },
+    "PHASER_REF": {
+      "bels": 3,
+      "metadata_sha256": "483b0ceba8bf74a76be6df7106f092e2c506eb152106103acdbd2e4984aeb814",
+      "site_instances": [
+        "PHASER_REF_X1Y0",
+        "PHASER_REF_X1Y1"
+      ],
+      "site_pins": 22,
+      "site_pips": 4
+    }
+  },
+  "status": "phaser-site-layouts-corroborated-across-regions"
+}

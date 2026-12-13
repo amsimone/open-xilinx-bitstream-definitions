@@ -1,0 +1,872 @@
+{
+  "PHASER_IN_PHY": {
+    "bels": {
+      "PHASER_IN_PHY": {
+        "class": "BEL",
+        "pins": {
+          "BURSTPENDING": {
+            "dir": "INPUT",
+            "wire": "BURSTPENDING"
+          },
+          "BURSTPENDINGPHY": {
+            "dir": "INPUT",
+            "wire": "BURSTPENDINGPHY"
+          },
+          "COUNTERLOADEN": {
+            "dir": "INPUT",
+            "wire": "COUNTERLOADEN"
+          },
+          "COUNTERLOADVAL0": {
+            "dir": "INPUT",
+            "wire": "COUNTERLOADVAL0"
+          },
+          "COUNTERLOADVAL1": {
+            "dir": "INPUT",
+            "wire": "COUNTERLOADVAL1"
+          },
+          "COUNTERLOADVAL2": {
+            "dir": "INPUT",
+            "wire": "COUNTERLOADVAL2"
+          },
+          "COUNTERLOADVAL3": {
+            "dir": "INPUT",
+            "wire": "COUNTERLOADVAL3"
+          },
+          "COUNTERLOADVAL4": {
+            "dir": "INPUT",
+            "wire": "COUNTERLOADVAL4"
+          },
+          "COUNTERLOADVAL5": {
+            "dir": "INPUT",
+            "wire": "COUNTERLOADVAL5"
+          },
+          "COUNTERREADEN": {
+            "dir": "INPUT",
+            "wire": "COUNTERREADEN"
+          },
+          "COUNTERREADVAL0": {
+            "dir": "OUTPUT",
+            "wire": "COUNTERREADVAL0"
+          },
+          "COUNTERREADVAL1": {
+            "dir": "OUTPUT",
+            "wire": "COUNTERREADVAL1"
+          },
+          "COUNTERREADVAL2": {
+            "dir": "OUTPUT",
+            "wire": "COUNTERREADVAL2"
+          },
+          "COUNTERREADVAL3": {
+            "dir": "OUTPUT",
+            "wire": "COUNTERREADVAL3"
+          },
+          "COUNTERREADVAL4": {
+            "dir": "OUTPUT",
+            "wire": "COUNTERREADVAL4"
+          },
+          "COUNTERREADVAL5": {
+            "dir": "OUTPUT",
+            "wire": "COUNTERREADVAL5"
+          },
+          "DIVIDERST": {
+            "dir": "INPUT",
+            "wire": "DIVIDERST"
+          },
+          "DQSFOUND": {
+            "dir": "OUTPUT",
+            "wire": "DQSFOUND"
+          },
+          "DQSOUTOFRANGE": {
+            "dir": "OUTPUT",
+            "wire": "DQSOUTOFRANGE"
+          },
+          "EDGEADV": {
+            "dir": "INPUT",
+            "wire": "EDGEADV"
+          },
+          "ENCALIB0": {
+            "dir": "INPUT",
+            "wire": "ENCALIB0"
+          },
+          "ENCALIB1": {
+            "dir": "INPUT",
+            "wire": "ENCALIB1"
+          },
+          "ENCALIBPHY0": {
+            "dir": "INPUT",
+            "wire": "ENCALIBPHY0"
+          },
+          "ENCALIBPHY1": {
+            "dir": "INPUT",
+            "wire": "ENCALIBPHY1"
+          },
+          "ENSTG1": {
+            "dir": "INPUT",
+            "wire": "ENSTG1"
+          },
+          "ENSTG1ADJUSTB": {
+            "dir": "INPUT",
+            "wire": "ENSTG1ADJUSTB"
+          },
+          "FINEENABLE": {
+            "dir": "INPUT",
+            "wire": "FINEENABLE"
+          },
+          "FINEINC": {
+            "dir": "INPUT",
+            "wire": "FINEINC"
+          },
+          "FINEOVERFLOW": {
+            "dir": "OUTPUT",
+            "wire": "FINEOVERFLOW"
+          },
+          "FREQREFCLK": {
+            "dir": "INPUT",
+            "wire": "FREQREFCLK"
+          },
+          "ICLK": {
+            "dir": "OUTPUT",
+            "wire": "ICLK"
+          },
+          "ICLKDIV": {
+            "dir": "OUTPUT",
+            "wire": "ICLKDIV"
+          },
+          "ISERDESRST": {
+            "dir": "OUTPUT",
+            "wire": "ISERDESRST"
+          },
+          "MEMREFCLK": {
+            "dir": "INPUT",
+            "wire": "MEMREFCLK"
+          },
+          "PHASELOCKED": {
+            "dir": "OUTPUT",
+            "wire": "PHASELOCKED"
+          },
+          "PHASEREFCLK": {
+            "dir": "INPUT",
+            "wire": "PHASEREFCLK"
+          },
+          "RANKSEL0": {
+            "dir": "INPUT",
+            "wire": "RANKSEL0"
+          },
+          "RANKSEL1": {
+            "dir": "INPUT",
+            "wire": "RANKSEL1"
+          },
+          "RANKSELPHY0": {
+            "dir": "INPUT",
+            "wire": "RANKSELPHY0"
+          },
+          "RANKSELPHY1": {
+            "dir": "INPUT",
+            "wire": "RANKSELPHY1"
+          },
+          "RCLK": {
+            "dir": "OUTPUT",
+            "wire": "RCLK"
+          },
+          "RST": {
+            "dir": "INPUT",
+            "wire": "RSTINV_OUT"
+          },
+          "RSTDQSFIND": {
+            "dir": "INPUT",
+            "wire": "RSTDQSFIND"
+          },
+          "SCANCLK": {
+            "dir": "INPUT",
+            "wire": "SCANCLK"
+          },
+          "SCANENB": {
+            "dir": "INPUT",
+            "wire": "SCANENB"
+          },
+          "SCANIN": {
+            "dir": "INPUT",
+            "wire": "SCANIN"
+          },
+          "SCANMODEB": {
+            "dir": "INPUT",
+            "wire": "SCANMODEB"
+          },
+          "SCANOUT": {
+            "dir": "OUTPUT",
+            "wire": "SCANOUT"
+          },
+          "SELCALORSTG1": {
+            "dir": "INPUT",
+            "wire": "SELCALORSTG1"
+          },
+          "STG1INCDEC": {
+            "dir": "INPUT",
+            "wire": "STG1INCDEC"
+          },
+          "STG1LOAD": {
+            "dir": "INPUT",
+            "wire": "STG1LOAD"
+          },
+          "STG1OVERFLOW": {
+            "dir": "OUTPUT",
+            "wire": "STG1OVERFLOW"
+          },
+          "STG1READ": {
+            "dir": "INPUT",
+            "wire": "STG1READ"
+          },
+          "STG1REGL0": {
+            "dir": "INPUT",
+            "wire": "STG1REGL0"
+          },
+          "STG1REGL1": {
+            "dir": "INPUT",
+            "wire": "STG1REGL1"
+          },
+          "STG1REGL2": {
+            "dir": "INPUT",
+            "wire": "STG1REGL2"
+          },
+          "STG1REGL3": {
+            "dir": "INPUT",
+            "wire": "STG1REGL3"
+          },
+          "STG1REGL4": {
+            "dir": "INPUT",
+            "wire": "STG1REGL4"
+          },
+          "STG1REGL5": {
+            "dir": "INPUT",
+            "wire": "STG1REGL5"
+          },
+          "STG1REGL6": {
+            "dir": "INPUT",
+            "wire": "STG1REGL6"
+          },
+          "STG1REGL7": {
+            "dir": "INPUT",
+            "wire": "STG1REGL7"
+          },
+          "STG1REGL8": {
+            "dir": "INPUT",
+            "wire": "STG1REGL8"
+          },
+          "STG1REGR0": {
+            "dir": "OUTPUT",
+            "wire": "STG1REGR0"
+          },
+          "STG1REGR1": {
+            "dir": "OUTPUT",
+            "wire": "STG1REGR1"
+          },
+          "STG1REGR2": {
+            "dir": "OUTPUT",
+            "wire": "STG1REGR2"
+          },
+          "STG1REGR3": {
+            "dir": "OUTPUT",
+            "wire": "STG1REGR3"
+          },
+          "STG1REGR4": {
+            "dir": "OUTPUT",
+            "wire": "STG1REGR4"
+          },
+          "STG1REGR5": {
+            "dir": "OUTPUT",
+            "wire": "STG1REGR5"
+          },
+          "STG1REGR6": {
+            "dir": "OUTPUT",
+            "wire": "STG1REGR6"
+          },
+          "STG1REGR7": {
+            "dir": "OUTPUT",
+            "wire": "STG1REGR7"
+          },
+          "STG1REGR8": {
+            "dir": "OUTPUT",
+            "wire": "STG1REGR8"
+          },
+          "SYNCIN": {
+            "dir": "INPUT",
+            "wire": "SYNCIN"
+          },
+          "SYSCLK": {
+            "dir": "INPUT",
+            "wire": "SYSCLK"
+          },
+          "TESTIN0": {
+            "dir": "INPUT",
+            "wire": "TESTIN0"
+          },
+          "TESTIN1": {
+            "dir": "INPUT",
+            "wire": "TESTIN1"
+          },
+          "TESTIN10": {
+            "dir": "INPUT",
+            "wire": "TESTIN10"
+          },
+          "TESTIN11": {
+            "dir": "INPUT",
+            "wire": "TESTIN11"
+          },
+          "TESTIN12": {
+            "dir": "INPUT",
+            "wire": "TESTIN12"
+          },
+          "TESTIN13": {
+            "dir": "INPUT",
+            "wire": "TESTIN13"
+          },
+          "TESTIN2": {
+            "dir": "INPUT",
+            "wire": "TESTIN2"
+          },
+          "TESTIN3": {
+            "dir": "INPUT",
+            "wire": "TESTIN3"
+          },
+          "TESTIN4": {
+            "dir": "INPUT",
+            "wire": "TESTIN4"
+          },
+          "TESTIN5": {
+            "dir": "INPUT",
+            "wire": "TESTIN5"
+          },
+          "TESTIN6": {
+            "dir": "INPUT",
+            "wire": "TESTIN6"
+          },
+          "TESTIN7": {
+            "dir": "INPUT",
+            "wire": "TESTIN7"
+          },
+          "TESTIN8": {
+            "dir": "INPUT",
+            "wire": "TESTIN8"
+          },
+          "TESTIN9": {
+            "dir": "INPUT",
+            "wire": "TESTIN9"
+          },
+          "TESTOUT0": {
+            "dir": "OUTPUT",
+            "wire": "TESTOUT0"
+          },
+          "TESTOUT1": {
+            "dir": "OUTPUT",
+            "wire": "TESTOUT1"
+          },
+          "TESTOUT2": {
+            "dir": "OUTPUT",
+            "wire": "TESTOUT2"
+          },
+          "TESTOUT3": {
+            "dir": "OUTPUT",
+            "wire": "TESTOUT3"
+          },
+          "WRENABLE": {
+            "dir": "OUTPUT",
+            "wire": "WRENABLE"
+          }
+        },
+        "type": "PHASER_IN_PHY_PHASER_IN_PHY"
+      },
+      "RSTINV": {
+        "class": "RBEL",
+        "pins": {
+          "OUT": {
+            "dir": "OUTPUT",
+            "wire": "RSTINV_OUT"
+          },
+          "RST": {
+            "dir": "INPUT",
+            "wire": "RST"
+          },
+          "RST_B": {
+            "dir": "INPUT",
+            "wire": "RST"
+          }
+        },
+        "type": "PHASER_IN_PHY_RSTINV"
+      }
+    },
+    "pins": {
+      "BURSTPENDING": {
+        "dir": "INPUT",
+        "primary": "BURSTPENDING",
+        "wire": "BURSTPENDING"
+      },
+      "BURSTPENDINGPHY": {
+        "dir": "INPUT",
+        "primary": "BURSTPENDINGPHY",
+        "wire": "BURSTPENDINGPHY"
+      },
+      "COUNTERLOADEN": {
+        "dir": "INPUT",
+        "primary": "COUNTERLOADEN",
+        "wire": "COUNTERLOADEN"
+      },
+      "COUNTERLOADVAL0": {
+        "dir": "INPUT",
+        "primary": "COUNTERLOADVAL0",
+        "wire": "COUNTERLOADVAL0"
+      },
+      "COUNTERLOADVAL1": {
+        "dir": "INPUT",
+        "primary": "COUNTERLOADVAL1",
+        "wire": "COUNTERLOADVAL1"
+      },
+      "COUNTERLOADVAL2": {
+        "dir": "INPUT",
+        "primary": "COUNTERLOADVAL2",
+        "wire": "COUNTERLOADVAL2"
+      },
+      "COUNTERLOADVAL3": {
+        "dir": "INPUT",
+        "primary": "COUNTERLOADVAL3",
+        "wire": "COUNTERLOADVAL3"
+      },
+      "COUNTERLOADVAL4": {
+        "dir": "INPUT",
+        "primary": "COUNTERLOADVAL4",
+        "wire": "COUNTERLOADVAL4"
+      },
+      "COUNTERLOADVAL5": {
+        "dir": "INPUT",
+        "primary": "COUNTERLOADVAL5",
+        "wire": "COUNTERLOADVAL5"
+      },
+      "COUNTERREADEN": {
+        "dir": "INPUT",
+        "primary": "COUNTERREADEN",
+        "wire": "COUNTERREADEN"
+      },
+      "COUNTERREADVAL0": {
+        "dir": "OUTPUT",
+        "primary": "COUNTERREADVAL0",
+        "wire": "COUNTERREADVAL0"
+      },
+      "COUNTERREADVAL1": {
+        "dir": "OUTPUT",
+        "primary": "COUNTERREADVAL1",
+        "wire": "COUNTERREADVAL1"
+      },
+      "COUNTERREADVAL2": {
+        "dir": "OUTPUT",
+        "primary": "COUNTERREADVAL2",
+        "wire": "COUNTERREADVAL2"
+      },
+      "COUNTERREADVAL3": {
+        "dir": "OUTPUT",
+        "primary": "COUNTERREADVAL3",
+        "wire": "COUNTERREADVAL3"
+      },
+      "COUNTERREADVAL4": {
+        "dir": "OUTPUT",
+        "primary": "COUNTERREADVAL4",
+        "wire": "COUNTERREADVAL4"
+      },
+      "COUNTERREADVAL5": {
+        "dir": "OUTPUT",
+        "primary": "COUNTERREADVAL5",
+        "wire": "COUNTERREADVAL5"
+      },
+      "DIVIDERST": {
+        "dir": "INPUT",
+        "primary": "DIVIDERST",
+        "wire": "DIVIDERST"
+      },
+      "DQSFOUND": {
+        "dir": "OUTPUT",
+        "primary": "DQSFOUND",
+        "wire": "DQSFOUND"
+      },
+      "DQSOUTOFRANGE": {
+        "dir": "OUTPUT",
+        "primary": "DQSOUTOFRANGE",
+        "wire": "DQSOUTOFRANGE"
+      },
+      "EDGEADV": {
+        "dir": "INPUT",
+        "primary": "EDGEADV",
+        "wire": "EDGEADV"
+      },
+      "ENCALIB0": {
+        "dir": "INPUT",
+        "primary": "ENCALIB0",
+        "wire": "ENCALIB0"
+      },
+      "ENCALIB1": {
+        "dir": "INPUT",
+        "primary": "ENCALIB1",
+        "wire": "ENCALIB1"
+      },
+      "ENCALIBPHY0": {
+        "dir": "INPUT",
+        "primary": "ENCALIBPHY0",
+        "wire": "ENCALIBPHY0"
+      },
+      "ENCALIBPHY1": {
+        "dir": "INPUT",
+        "primary": "ENCALIBPHY1",
+        "wire": "ENCALIBPHY1"
+      },
+      "ENSTG1": {
+        "dir": "INPUT",
+        "primary": "ENSTG1",
+        "wire": "ENSTG1"
+      },
+      "ENSTG1ADJUSTB": {
+        "dir": "INPUT",
+        "primary": "ENSTG1ADJUSTB",
+        "wire": "ENSTG1ADJUSTB"
+      },
+      "FINEENABLE": {
+        "dir": "INPUT",
+        "primary": "FINEENABLE",
+        "wire": "FINEENABLE"
+      },
+      "FINEINC": {
+        "dir": "INPUT",
+        "primary": "FINEINC",
+        "wire": "FINEINC"
+      },
+      "FINEOVERFLOW": {
+        "dir": "OUTPUT",
+        "primary": "FINEOVERFLOW",
+        "wire": "FINEOVERFLOW"
+      },
+      "FREQREFCLK": {
+        "dir": "INPUT",
+        "primary": "FREQREFCLK",
+        "wire": "FREQREFCLK"
+      },
+      "ICLK": {
+        "dir": "OUTPUT",
+        "primary": "ICLK",
+        "wire": "ICLK"
+      },
+      "ICLKDIV": {
+        "dir": "OUTPUT",
+        "primary": "ICLKDIV",
+        "wire": "ICLKDIV"
+      },
+      "ISERDESRST": {
+        "dir": "OUTPUT",
+        "primary": "ISERDESRST",
+        "wire": "ISERDESRST"
+      },
+      "MEMREFCLK": {
+        "dir": "INPUT",
+        "primary": "MEMREFCLK",
+        "wire": "MEMREFCLK"
+      },
+      "PHASELOCKED": {
+        "dir": "OUTPUT",
+        "primary": "PHASELOCKED",
+        "wire": "PHASELOCKED"
+      },
+      "PHASEREFCLK": {
+        "dir": "INPUT",
+        "primary": "PHASEREFCLK",
+        "wire": "PHASEREFCLK"
+      },
+      "RANKSEL0": {
+        "dir": "INPUT",
+        "primary": "RANKSEL0",
+        "wire": "RANKSEL0"
+      },
+      "RANKSEL1": {
+        "dir": "INPUT",
+        "primary": "RANKSEL1",
+        "wire": "RANKSEL1"
+      },
+      "RANKSELPHY0": {
+        "dir": "INPUT",
+        "primary": "RANKSELPHY0",
+        "wire": "RANKSELPHY0"
+      },
+      "RANKSELPHY1": {
+        "dir": "INPUT",
+        "primary": "RANKSELPHY1",
+        "wire": "RANKSELPHY1"
+      },
+      "RCLK": {
+        "dir": "OUTPUT",
+        "primary": "RCLK",
+        "wire": "RCLK"
+      },
+      "RST": {
+        "dir": "INPUT",
+        "primary": "RST",
+        "wire": "RST"
+      },
+      "RSTDQSFIND": {
+        "dir": "INPUT",
+        "primary": "RSTDQSFIND",
+        "wire": "RSTDQSFIND"
+      },
+      "SCANCLK": {
+        "dir": "INPUT",
+        "primary": "SCANCLK",
+        "wire": "SCANCLK"
+      },
+      "SCANENB": {
+        "dir": "INPUT",
+        "primary": "SCANENB",
+        "wire": "SCANENB"
+      },
+      "SCANIN": {
+        "dir": "INPUT",
+        "primary": "SCANIN",
+        "wire": "SCANIN"
+      },
+      "SCANMODEB": {
+        "dir": "INPUT",
+        "primary": "SCANMODEB",
+        "wire": "SCANMODEB"
+      },
+      "SCANOUT": {
+        "dir": "OUTPUT",
+        "primary": "SCANOUT",
+        "wire": "SCANOUT"
+      },
+      "SELCALORSTG1": {
+        "dir": "INPUT",
+        "primary": "SELCALORSTG1",
+        "wire": "SELCALORSTG1"
+      },
+      "STG1INCDEC": {
+        "dir": "INPUT",
+        "primary": "STG1INCDEC",
+        "wire": "STG1INCDEC"
+      },
+      "STG1LOAD": {
+        "dir": "INPUT",
+        "primary": "STG1LOAD",
+        "wire": "STG1LOAD"
+      },
+      "STG1OVERFLOW": {
+        "dir": "OUTPUT",
+        "primary": "STG1OVERFLOW",
+        "wire": "STG1OVERFLOW"
+      },
+      "STG1READ": {
+        "dir": "INPUT",
+        "primary": "STG1READ",
+        "wire": "STG1READ"
+      },
+      "STG1REGL0": {
+        "dir": "INPUT",
+        "primary": "STG1REGL0",
+        "wire": "STG1REGL0"
+      },
+      "STG1REGL1": {
+        "dir": "INPUT",
+        "primary": "STG1REGL1",
+        "wire": "STG1REGL1"
+      },
+      "STG1REGL2": {
+        "dir": "INPUT",
+        "primary": "STG1REGL2",
+        "wire": "STG1REGL2"
+      },
+      "STG1REGL3": {
+        "dir": "INPUT",
+        "primary": "STG1REGL3",
+        "wire": "STG1REGL3"
+      },
+      "STG1REGL4": {
+        "dir": "INPUT",
+        "primary": "STG1REGL4",
+        "wire": "STG1REGL4"
+      },
+      "STG1REGL5": {
+        "dir": "INPUT",
+        "primary": "STG1REGL5",
+        "wire": "STG1REGL5"
+      },
+      "STG1REGL6": {
+        "dir": "INPUT",
+        "primary": "STG1REGL6",
+        "wire": "STG1REGL6"
+      },
+      "STG1REGL7": {
+        "dir": "INPUT",
+        "primary": "STG1REGL7",
+        "wire": "STG1REGL7"
+      },
+      "STG1REGL8": {
+        "dir": "INPUT",
+        "primary": "STG1REGL8",
+        "wire": "STG1REGL8"
+      },
+      "STG1REGR0": {
+        "dir": "OUTPUT",
+        "primary": "STG1REGR0",
+        "wire": "STG1REGR0"
+      },
+      "STG1REGR1": {
+        "dir": "OUTPUT",
+        "primary": "STG1REGR1",
+        "wire": "STG1REGR1"
+      },
+      "STG1REGR2": {
+        "dir": "OUTPUT",
+        "primary": "STG1REGR2",
+        "wire": "STG1REGR2"
+      },
+      "STG1REGR3": {
+        "dir": "OUTPUT",
+        "primary": "STG1REGR3",
+        "wire": "STG1REGR3"
+      },
+      "STG1REGR4": {
+        "dir": "OUTPUT",
+        "primary": "STG1REGR4",
+        "wire": "STG1REGR4"
+      },
+      "STG1REGR5": {
+        "dir": "OUTPUT",
+        "primary": "STG1REGR5",
+        "wire": "STG1REGR5"
+      },
+      "STG1REGR6": {
+        "dir": "OUTPUT",
+        "primary": "STG1REGR6",
+        "wire": "STG1REGR6"
+      },
+      "STG1REGR7": {
+        "dir": "OUTPUT",
+        "primary": "STG1REGR7",
+        "wire": "STG1REGR7"
+      },
+      "STG1REGR8": {
+        "dir": "OUTPUT",
+        "primary": "STG1REGR8",
+        "wire": "STG1REGR8"
+      },
+      "SYNCIN": {
+        "dir": "INPUT",
+        "primary": "SYNCIN",
+        "wire": "SYNCIN"
+      },
+      "SYSCLK": {
+        "dir": "INPUT",
+        "primary": "SYSCLK",
+        "wire": "SYSCLK"
+      },
+      "TESTIN0": {
+        "dir": "INPUT",
+        "primary": "TESTIN0",
+        "wire": "TESTIN0"
+      },
+      "TESTIN1": {
+        "dir": "INPUT",
+        "primary": "TESTIN1",
+        "wire": "TESTIN1"
+      },
+      "TESTIN10": {
+        "dir": "INPUT",
+        "primary": "TESTIN10",
+        "wire": "TESTIN10"
+      },
+      "TESTIN11": {
+        "dir": "INPUT",
+        "primary": "TESTIN11",
+        "wire": "TESTIN11"
+      },
+      "TESTIN12": {
+        "dir": "INPUT",
+        "primary": "TESTIN12",
+        "wire": "TESTIN12"
+      },
+      "TESTIN13": {
+        "dir": "INPUT",
+        "primary": "TESTIN13",
+        "wire": "TESTIN13"
+      },
+      "TESTIN2": {
+        "dir": "INPUT",
+        "primary": "TESTIN2",
+        "wire": "TESTIN2"
+      },
+      "TESTIN3": {
+        "dir": "INPUT",
+        "primary": "TESTIN3",
+        "wire": "TESTIN3"
+      },
+      "TESTIN4": {
+        "dir": "INPUT",
+        "primary": "TESTIN4",
+        "wire": "TESTIN4"
+      },
+      "TESTIN5": {
+        "dir": "INPUT",
+        "primary": "TESTIN5",
+        "wire": "TESTIN5"
+      },
+      "TESTIN6": {
+        "dir": "INPUT",
+        "primary": "TESTIN6",
+        "wire": "TESTIN6"
+      },
+      "TESTIN7": {
+        "dir": "INPUT",
+        "primary": "TESTIN7",
+        "wire": "TESTIN7"
+      },
+      "TESTIN8": {
+        "dir": "INPUT",
+        "primary": "TESTIN8",
+        "wire": "TESTIN8"
+      },
+      "TESTIN9": {
+        "dir": "INPUT",
+        "primary": "TESTIN9",
+        "wire": "TESTIN9"
+      },
+      "TESTOUT0": {
+        "dir": "OUTPUT",
+        "primary": "TESTOUT0",
+        "wire": "TESTOUT0"
+      },
+      "TESTOUT1": {
+        "dir": "OUTPUT",
+        "primary": "TESTOUT1",
+        "wire": "TESTOUT1"
+      },
+      "TESTOUT2": {
+        "dir": "OUTPUT",
+        "primary": "TESTOUT2",
+        "wire": "TESTOUT2"
+      },
+      "TESTOUT3": {
+        "dir": "OUTPUT",
+        "primary": "TESTOUT3",
+        "wire": "TESTOUT3"
+      },
+      "WRENABLE": {
+        "dir": "OUTPUT",
+        "primary": "WRENABLE",
+        "wire": "WRENABLE"
+      }
+    },
+    "pips": [
+      {
+        "bel": "RSTINV",
+        "from_pin": "RST",
+        "to_pin": "OUT"
+      },
+      {
+        "bel": "RSTINV",
+        "from_pin": "RST_B",
+        "to_pin": "OUT"
+      }
+    ]
+  }
+}
