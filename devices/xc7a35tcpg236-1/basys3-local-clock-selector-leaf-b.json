@@ -1,0 +1,218 @@
+{
+  "baseline_driver_sha256": "bf9134b00ae4c58a899574fe103a9c7bc5494837e2e233a563bdb98b61e81a96",
+  "bitstream_driver_sha256": "5c34e80ddff7aa38b244bf8e9cddf8a95d55253dcfbfe0439ff8f0d9683cb4db",
+  "cases": {
+    "round-01": {
+      "attempts": 2,
+      "bitstream_sha256": "1932ddc2df319dbb307964e927596839ba10ff74a46b07200f560ef022911dce",
+      "changed_positions": {
+        "00020600_004_23": 1,
+        "00020600_004_27": 0,
+        "00020600_050_15": 1,
+        "00020601_004_25": 0,
+        "00020601_004_29": 0,
+        "00020601_050_20": 0,
+        "00020602_050_15": 1,
+        "00020603_050_15": 1,
+        "00020604_050_21": 0,
+        "00020605_050_16": 1,
+        "00020605_050_21": 0,
+        "00020605_050_22": 0,
+        "00020681_004_21": 1,
+        "00020681_004_24": 1
+      },
+      "checkpoint_sha256": "9c5ea4b10c2596842b19502c98f013db337099563083de92ef74c7af54e844df",
+      "pips_sha256": "abc316106060611f92d7ae290fb2df5092d3901d1e4e9a166bc747e052202852",
+      "route_counts": {
+        "fully routed nets": 30,
+        "nets with fixed routing": 2,
+        "nets with routing errors": 0,
+        "routable nets": 30
+      },
+      "selected_mux_choices": [
+        {
+          "feature": "INT_L.CLK_L1.GCLK_L_B6_WEST",
+          "tile": "INT_L_X12Y102"
+        },
+        {
+          "feature": "INT_R.CLK0.GCLK_B7",
+          "tile": "INT_R_X13Y102"
+        }
+      ],
+      "selected_mux_positions": [
+        "00020600_004_23",
+        "00020600_004_27",
+        "00020601_004_25",
+        "00020601_004_29",
+        "00020681_004_21",
+        "00020681_004_24"
+      ],
+      "selections": 2
+    },
+    "round-02": {
+      "attempts": 2,
+      "bitstream_sha256": "442b01896bdbe6d89b8cc019177d47e73748e4fa045cf5f5ce5fe1531d93af3a",
+      "changed_positions": {
+        "00020600_050_15": 1,
+        "00020601_004_22": 1,
+        "00020601_004_25": 0,
+        "00020601_050_20": 0,
+        "00020604_050_15": 1,
+        "00020604_050_21": 0,
+        "00020605_050_15": 1,
+        "00020605_050_16": 1,
+        "00020605_050_21": 0,
+        "00020605_050_22": 0,
+        "00020680_004_21": 0,
+        "00020681_004_28": 1
+      },
+      "checkpoint_sha256": "67b6e087b14213a9048092eb8b3e90ada2804a519edb09e9810e416c912266de",
+      "pips_sha256": "c4e7767a65796bad68ceafb1a37a345f257be5f7473ce629a8a5676a5377edc9",
+      "route_counts": {
+        "fully routed nets": 30,
+        "nets with fixed routing": 2,
+        "nets with routing errors": 0,
+        "routable nets": 30
+      },
+      "selected_mux_choices": [
+        {
+          "feature": "INT_L.CLK_L1.GCLK_L_B7_WEST",
+          "tile": "INT_L_X12Y102"
+        },
+        {
+          "feature": "INT_R.CLK0.GCLK_B6",
+          "tile": "INT_R_X13Y102"
+        }
+      ],
+      "selected_mux_positions": [
+        "00020601_004_22",
+        "00020601_004_25",
+        "00020680_004_21",
+        "00020681_004_28"
+      ],
+      "selections": 2
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00020600",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "4": "08800000",
+        "50": "00008000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020601",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "4": "22400000",
+        "50": "00100000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020602",
+          "frames": 2
+        }
+      ],
+      "word_masks": {
+        "50": "00008000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020604",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "00208000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020605",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "00618000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020680",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "4": "00200000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020681",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "4": "11200000"
+      }
+    }
+  ],
+  "driver_sha256": "86bdb687dc25528e60131ff29f9fab05d6c604aeb20c566045d9ee0fca9daae7",
+  "native_clock_routes_sha256": "a50294c3345e2fdb4e79b9549a16e0c45e5737f0f263a8aaa8635e457b25b2b8",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 19,
+  "prediction_sha256": "00f1421d6d2c0cd3c51e7334159e484554327872a5d5879223038a42dd969f59",
+  "prjxray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
+  "route_evidence_sha256": {
+    "attempts.tsv": "da87e0d49d9fbc628054b9fdef9e2a39fbc6dcceb83d7d08dfc11cb7f87e6a17",
+    "baseline-pips.txt": "dd7782911c362595059ff201027a40410d6cbe4607b185916235898bcaaa8e51",
+    "selected.tsv": "1c8359108153e25ef5fa814621c941c09f31779e3787c2759c5ddb32a8c1d81a"
+  },
+  "scope": "Local HCLK leaves B6 and B7 on CLK_L1 and CLK0 between fixed buffer and flip-flop pins",
+  "selected_mux_positions": [
+    "00020600_004_23",
+    "00020600_004_27",
+    "00020601_004_22",
+    "00020601_004_25",
+    "00020601_004_29",
+    "00020680_004_21",
+    "00020681_004_21",
+    "00020681_004_24",
+    "00020681_004_28"
+  ],
+  "source_driver_sha256": "bf9134b00ae4c58a899574fe103a9c7bc5494837e2e233a563bdb98b61e81a96",
+  "source_sha256": {
+    "baseline.bit": "14134b256f3de4e1b743fadbbd04be0e7ea7853fee6958a5806fd8ac57b410fd",
+    "baseline.dcp": "7d425304c9ded811f3b33b2dcdb8906e55a7fba67c48fe2f3c023f8692b26611",
+    "imux_bank.v": "de4098731061688b077319ff2b010dec8ae77832d032c12f5ed6a0e12b878054",
+    "placements.tsv": "18a520f667dd6b1f17fc8a855df33a230bedf6e685b1dc0ff61b2864e2e0d782",
+    "targets.tsv": "bc87f24cda9d97222d6a1b4524d7a042ace1c4aaaf9fa8f94933212b706f0b22"
+  },
+  "status": "controlled-routing-verified",
+  "targets": 2,
+  "targets_by_orientation_and_row": {
+    "L2": 1,
+    "R2": 1
+  },
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
