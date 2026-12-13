@@ -1,6 +1,6 @@
 {
   "audit_sha256": "48b28622ac632935aa4266d7df32ecb2ba51de5b12925898b53572ed5a4c783f",
-  "exporter_sha256": "b066d45521b4c8d287c5fb7073228cb06d0d295c2b822638d18ad919dff84838",
+  "exporter_sha256": "71ff4338c55068b3c2a83344c98b667c8c394392acadb03b0c045e9d325ed960",
   "fixtures": {
     "dsp": {
       "cells": {
@@ -6966,6 +6966,7 @@
     }
   },
   "part": "xc7a35tcpg236-1",
+  "prjxray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
   "scope": "Primitive cell measurements for four registered DSP48E1 settings and one registered RAMB36E1 setting",
   "status": "native-hardblock-cell-timing-observations",
   "tuple_fields": {
@@ -6991,5 +6992,112 @@
   },
   "units": "ps",
   "vivado": "2026.2",
-  "vivado_build": "6713330"
+  "vivado_build": "6713330",
+  "xray_registered_dsp_comparison": {
+    "registered_ab_checks": [
+      {
+        "cell": "lane0.kernel",
+        "port": "A",
+        "slow_hold_upper_ps": 139,
+        "slow_setup_range_ps": [
+          -139,
+          362
+        ],
+        "source_slow_hold_lower_ps": -362,
+        "source_variant": "DSP48E1_AREG_1_A_INPUT_DIRECT",
+        "vivado_slow_hold_lower_ps": 139.0
+      },
+      {
+        "cell": "lane0.kernel",
+        "port": "B",
+        "slow_hold_upper_ps": 178,
+        "slow_setup_range_ps": [
+          -178,
+          450
+        ],
+        "source_slow_hold_lower_ps": -450,
+        "source_variant": "DSP48E1_BREG_2_B_INPUT_DIRECT",
+        "vivado_slow_hold_lower_ps": 178.0
+      },
+      {
+        "cell": "lane1.kernel",
+        "port": "A",
+        "slow_hold_upper_ps": 139,
+        "slow_setup_range_ps": [
+          -139,
+          362
+        ],
+        "source_slow_hold_lower_ps": -362,
+        "source_variant": "DSP48E1_AREG_2_A_INPUT_DIRECT",
+        "vivado_slow_hold_lower_ps": 139.0
+      },
+      {
+        "cell": "lane1.kernel",
+        "port": "B",
+        "slow_hold_upper_ps": 178,
+        "slow_setup_range_ps": [
+          -178,
+          450
+        ],
+        "source_slow_hold_lower_ps": -450,
+        "source_variant": "DSP48E1_BREG_1_B_INPUT_DIRECT",
+        "vivado_slow_hold_lower_ps": 178.0
+      },
+      {
+        "cell": "lane2.kernel",
+        "port": "A",
+        "slow_hold_upper_ps": 139,
+        "slow_setup_range_ps": [
+          -139,
+          362
+        ],
+        "source_slow_hold_lower_ps": -362,
+        "source_variant": "DSP48E1_AREG_2_A_INPUT_DIRECT",
+        "vivado_slow_hold_lower_ps": 139.0
+      },
+      {
+        "cell": "lane3.kernel",
+        "port": "B",
+        "slow_hold_upper_ps": 178,
+        "slow_setup_range_ps": [
+          -178,
+          450
+        ],
+        "source_slow_hold_lower_ps": -450,
+        "source_variant": "DSP48E1_BREG_2_B_INPUT_DIRECT",
+        "vivado_slow_hold_lower_ps": 178.0
+      }
+    ],
+    "registered_p_delays": [
+      {
+        "cell": "lane1.kernel",
+        "clock_to_p_range_ps": {
+          "fast": [
+            126,
+            192
+          ],
+          "slow": [
+            304,
+            434
+          ]
+        },
+        "source_variant": "DSP48E1_PREG_1"
+      },
+      {
+        "cell": "lane2.kernel",
+        "clock_to_p_range_ps": {
+          "fast": [
+            126,
+            192
+          ],
+          "slow": [
+            304,
+            434
+          ]
+        },
+        "source_variant": "DSP48E1_PREG_1"
+      }
+    ],
+    "source_sdf_sha256": "3f9923d175379d32f859a8d3e07992c0174cabe3b260c14b69394009fa1d0569"
+  }
 }
