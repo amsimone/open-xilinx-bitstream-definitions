@@ -1,0 +1,102 @@
+{
+  "build_seed": 186,
+  "calibration_sha256": "d00fb0c940740f354299826c27b449f68997d958c802cb35dfb38f7a5851faef",
+  "checks": {
+    "hold": {
+      "actual_open_sdf_skew_range_ps": [
+        0.0,
+        0.0
+      ],
+      "constraint_ps": 575,
+      "metrics": {
+        "calibrated_data": {
+          "false_failures": 4,
+          "false_passes": 23,
+          "max_abs_ps": 200.0,
+          "median_abs_ps": 55.0,
+          "p95_abs_ps": 152.0
+        },
+        "raw": {
+          "false_failures": 0,
+          "false_passes": 54,
+          "max_abs_ps": 1201.0,
+          "median_abs_ps": 785.5,
+          "p95_abs_ps": 1138.0
+        }
+      },
+      "paths": 100,
+      "paths_sha256": "faac3c2167a3538bef9677530e270434c4d96fe17bd92c4c568ef3e8a5b33eaf",
+      "predictions_sha256": "4038536aa99008f973ce87d6908a517c63349f25612548c7122d6a2075d25542",
+      "reference_artifacts_sha256": {
+        "connections.tsv": "84b81461601bba6708ddba10a1f5a590ad00cc632928b524dfe0655a757980bf",
+        "open.sdf": "e44c7e83acbec83379c22c52efe57b892488c4794882f8f4f0121fb6f4f31b8a",
+        "paths-request.tsv": "89d08dd64c6caa57d2df237be352143962277ed61fbaec318d3d1e9c54b89656",
+        "paths.tsv": "c16b00124126e604696064a2e5d356f5ee7663f07acedddd156920c3867aa6de",
+        "predictions.json": "8da16170b02b400530e8518da6a19455c294c5652405e662af40d5d261bc97bd",
+        "route-status.rpt": "f9c8505a6d402dfc56937fc96aeba30d006aaa667a50a579f0347a3461388cd3",
+        "transfer-verification.json": "e34a6b2524b8938a8b52b7faf2f88a870937e6897631f3a40ff5725e8f8ac0e5"
+      },
+      "reference_failures": 54,
+      "reference_skew_range_ps": [
+        4,
+        48
+      ],
+      "verification_sha256": "70757120cdfdf59a4e7000b9e8c90c496c9f272fd1d57de07a6fa18b617225c4"
+    },
+    "setup": {
+      "actual_open_sdf_skew_range_ps": [
+        0.0,
+        0.0
+      ],
+      "constraint_ps": 1850,
+      "metrics": {
+        "calibrated_data": {
+          "false_failures": 20,
+          "false_passes": 4,
+          "max_abs_ps": 459.0,
+          "median_abs_ps": 148.0,
+          "p95_abs_ps": 361.0
+        },
+        "raw": {
+          "false_failures": 0,
+          "false_passes": 25,
+          "max_abs_ps": 838.0,
+          "median_abs_ps": 334.5,
+          "p95_abs_ps": 747.0
+        }
+      },
+      "paths": 100,
+      "paths_sha256": "c2194d2eaf7c4d0a1917820c11e9ca8fc07e4e5fb5d7849b3418d989a0b403f8",
+      "predictions_sha256": "a78b9606e1aea1301e8bb342417a71d8f43b4f5e4d6ae6e1f32818275ffc7d22",
+      "reference_artifacts_sha256": {
+        "connections.tsv": "84b81461601bba6708ddba10a1f5a590ad00cc632928b524dfe0655a757980bf",
+        "open.sdf": "e44c7e83acbec83379c22c52efe57b892488c4794882f8f4f0121fb6f4f31b8a",
+        "paths-request.tsv": "89d08dd64c6caa57d2df237be352143962277ed61fbaec318d3d1e9c54b89656",
+        "paths.tsv": "c16b00124126e604696064a2e5d356f5ee7663f07acedddd156920c3867aa6de",
+        "predictions.json": "8da16170b02b400530e8518da6a19455c294c5652405e662af40d5d261bc97bd",
+        "route-status.rpt": "f9c8505a6d402dfc56937fc96aeba30d006aaa667a50a579f0347a3461388cd3",
+        "transfer-verification.json": "e34a6b2524b8938a8b52b7faf2f88a870937e6897631f3a40ff5725e8f8ac0e5"
+      },
+      "reference_failures": 53,
+      "reference_skew_range_ps": [
+        -56,
+        -12
+      ],
+      "verification_sha256": "262811d11d83b5859ac2c6cc7a2601f0c7037cf649c8e0b4df658e9f9e862377"
+    }
+  },
+  "comparison_scope": "Same fixed routes, endpoints and independent stressed Vivado constraints on 100 paths",
+  "driver_sha256": {
+    "openxc7/compare-clb-slack.py": "d98b93d0554aeab10e5cf4924da30f6a5c1ffe178bebfa82b02c6aba40014b9d",
+    "vivado/timing_right_clb_bank.tcl": "6bc32033c0d16b094d64d9c8991d509425c1d28368885d6142dca535254ca16b"
+  },
+  "hardware": "pending",
+  "nextpnr_commit": "bc9b234",
+  "part": "xc7a35tcpg236-1",
+  "reference_checkpoint_sha256": "b383be8fe9a9a5648f961f77ab934546d4038f30e160ea69d186d59d9665f0ae",
+  "reference_timing_transfer_sha256": "6a5cfe0d73c8f627c3c71e859c3c369160ee6915b0ed95b0a1822cb490dee439",
+  "scope": "Offline open SDF slack estimates, with the 10 ns fixture clock uncertainty carried over to the stressed setup comparison",
+  "status": "independent-fixed-route-sdf-slack-benchmark",
+  "vivado_build": "6713330",
+  "vivado_version": "2026.2"
+}
