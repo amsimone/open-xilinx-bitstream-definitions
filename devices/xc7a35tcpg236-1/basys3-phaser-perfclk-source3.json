@@ -1,0 +1,335 @@
+{
+  "absolute_fields": {
+    "round-01": {
+      "0040151a_050_18": 1,
+      "0040151a_050_20": 1,
+      "0040151b_050_18": 0,
+      "0040151b_050_20": 0,
+      "0040151c_049_03": 1,
+      "0040151c_050_18": 0,
+      "0040151c_050_20": 0,
+      "0040151d_050_18": 0,
+      "0040151d_050_20": 0,
+      "004015a0_050_20": 1,
+      "004015a2_050_15": 0,
+      "004015a2_050_16": 0,
+      "004015a4_050_14": 0,
+      "004015a4_050_17": 0,
+      "004015a4_050_20": 0,
+      "004015a4_050_24": 1,
+      "004015a4_050_25": 0,
+      "004015a4_050_28": 1,
+      "004015a4_050_29": 1,
+      "004015a5_050_14": 0,
+      "004015a5_050_17": 0,
+      "004015a5_050_21": 0
+    },
+    "round-02": {
+      "0040151a_050_18": 0,
+      "0040151a_050_20": 0,
+      "0040151b_050_18": 1,
+      "0040151b_050_20": 1,
+      "0040151c_049_03": 1,
+      "0040151c_050_18": 0,
+      "0040151c_050_20": 0,
+      "0040151d_050_18": 0,
+      "0040151d_050_20": 0,
+      "004015a0_050_20": 1,
+      "004015a2_050_15": 0,
+      "004015a2_050_16": 0,
+      "004015a4_050_14": 0,
+      "004015a4_050_17": 0,
+      "004015a4_050_20": 1,
+      "004015a4_050_24": 0,
+      "004015a4_050_25": 1,
+      "004015a4_050_28": 0,
+      "004015a4_050_29": 0,
+      "004015a5_050_14": 0,
+      "004015a5_050_17": 0,
+      "004015a5_050_21": 1
+    },
+    "round-03": {
+      "0040151a_050_18": 0,
+      "0040151a_050_20": 0,
+      "0040151b_050_18": 0,
+      "0040151b_050_20": 0,
+      "0040151c_049_03": 1,
+      "0040151c_050_18": 1,
+      "0040151c_050_20": 1,
+      "0040151d_050_18": 0,
+      "0040151d_050_20": 0,
+      "004015a0_050_20": 1,
+      "004015a2_050_15": 1,
+      "004015a2_050_16": 0,
+      "004015a4_050_14": 1,
+      "004015a4_050_17": 1,
+      "004015a4_050_20": 0,
+      "004015a4_050_24": 0,
+      "004015a4_050_25": 0,
+      "004015a4_050_28": 0,
+      "004015a4_050_29": 0,
+      "004015a5_050_14": 0,
+      "004015a5_050_17": 0,
+      "004015a5_050_21": 0
+    },
+    "round-04": {
+      "0040151a_050_18": 0,
+      "0040151a_050_20": 0,
+      "0040151b_050_18": 0,
+      "0040151b_050_20": 0,
+      "0040151c_049_03": 1,
+      "0040151c_050_18": 0,
+      "0040151c_050_20": 0,
+      "0040151d_050_18": 1,
+      "0040151d_050_20": 1,
+      "004015a0_050_20": 1,
+      "004015a2_050_15": 0,
+      "004015a2_050_16": 1,
+      "004015a4_050_14": 0,
+      "004015a4_050_17": 0,
+      "004015a4_050_20": 0,
+      "004015a4_050_24": 0,
+      "004015a4_050_25": 0,
+      "004015a4_050_28": 0,
+      "004015a4_050_29": 0,
+      "004015a5_050_14": 1,
+      "004015a5_050_17": 1,
+      "004015a5_050_21": 0
+    }
+  },
+  "baseline_bitstream_sha256": "800a5f6dabc7868e6186e4e63b0d1fe055c2e26ad83463cd214c8c42a3436475",
+  "baseline_case": "round-04",
+  "baseline_checkpoint_sha256": "d56e670e657191067db908fe4097ae9d62d6af8ce598f1466902b6c82d8fb714",
+  "cases": {
+    "round-01": {
+      "bitstream_sha256": "c95c9f40fbca0f17c5fb90648b24755fdcb8a0b2c593ec515a63f46296f2f5a0",
+      "checkpoint_sha256": "06194ab731a3fb1876229af03c2df957d66ac80a843026d888f9e75f12fb29cb",
+      "complete_signed_delta": {
+        "0040151a_050_18": 1,
+        "0040151a_050_20": 1,
+        "0040151d_050_18": 0,
+        "0040151d_050_20": 0,
+        "004015a2_050_16": 0,
+        "004015a4_050_24": 1,
+        "004015a4_050_28": 1,
+        "004015a4_050_29": 1,
+        "004015a5_050_14": 0,
+        "004015a5_050_17": 0
+      },
+      "pips_sha256": "fafe42f5449da760ef06b12b727c0bf299c84556ccfdac092a27752fc3c63929",
+      "route_counts": {
+        "fully routed nets": 13,
+        "nets with fixed routing": 1,
+        "nets with routing errors": 0,
+        "routable nets": 13
+      }
+    },
+    "round-02": {
+      "bitstream_sha256": "408b3fcf2ba45e91ff9a8174a77f8b869049c0bb0bc9a11f4fe0b3096a7aa694",
+      "checkpoint_sha256": "a04b8387a09b30b059d9d22c1fee6f19eb89577cde4d5e732e1ef32bf7cec688",
+      "complete_signed_delta": {
+        "0040151b_050_18": 1,
+        "0040151b_050_20": 1,
+        "0040151d_050_18": 0,
+        "0040151d_050_20": 0,
+        "004015a2_050_16": 0,
+        "004015a4_050_20": 1,
+        "004015a4_050_25": 1,
+        "004015a5_050_14": 0,
+        "004015a5_050_17": 0,
+        "004015a5_050_21": 1
+      },
+      "pips_sha256": "b7d9f5e4666d85edd5d5abe44e54f21f52900f6049820b98520f03b4f4e784c7",
+      "route_counts": {
+        "fully routed nets": 13,
+        "nets with fixed routing": 1,
+        "nets with routing errors": 0,
+        "routable nets": 13
+      }
+    },
+    "round-03": {
+      "bitstream_sha256": "78ec9f81fb0f2981a97f19e704563c4cbef0943cd8a9fe20131ab65ae3d433b5",
+      "checkpoint_sha256": "1eb3c192bafa44715f5811b334ef90c2c44890365cc9926ba060074df37d9dbc",
+      "complete_signed_delta": {
+        "0040151c_050_18": 1,
+        "0040151c_050_20": 1,
+        "0040151d_050_18": 0,
+        "0040151d_050_20": 0,
+        "004015a2_050_15": 1,
+        "004015a2_050_16": 0,
+        "004015a4_050_14": 1,
+        "004015a4_050_17": 1,
+        "004015a5_050_14": 0,
+        "004015a5_050_17": 0
+      },
+      "pips_sha256": "1e22fb60ddef494c93f7791cfa36ace70507f13d98023c5525a0474eade67633",
+      "route_counts": {
+        "fully routed nets": 13,
+        "nets with fixed routing": 1,
+        "nets with routing errors": 0,
+        "routable nets": 13
+      }
+    },
+    "round-04": {
+      "bitstream_sha256": "d12176e593592ad9fdd78ffb7e528f95afdba27c25bce955a0b9104639bb9567",
+      "checkpoint_sha256": "786793ea8789f0f55a377b284628ae3b15f273832568d00333738c46ed7eca42",
+      "complete_signed_delta": {},
+      "pips_sha256": "bed535badc2b6249709d092f57ed7f4fc76d671382446a026516ed1f4542780f",
+      "route_counts": {
+        "fully routed nets": 13,
+        "nets with routing errors": 0,
+        "routable nets": 13
+      }
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151a",
+          "frames": 4
+        }
+      ],
+      "word_masks": {
+        "50": "00140000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a2",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "00018000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a4",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "33124000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a5",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "00224000"
+      }
+    }
+  ],
+  "ioi_revision": "a90f27c1caefee5276f47440f4c730b50519a86f",
+  "native_route_driver_sha256": "ad8777dc7501799518aff0a124d48498d04dd9508741170d2597e721937109b0",
+  "part": "xc7a35tcpg236-1",
+  "predictions_sha256": "fdb724ec1b43c0db093221aa058715bed9a41c04a9fe56dfc63fb4d11356abea",
+  "routes": {
+    "round-01": [
+      "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_PHASER_IN_DB_RCLK->CMT_PHASER_IN_D_RCLK3",
+      "HCLK_CMT_L_X106Y26/HCLK_CMT_L.HCLK_CMT_PHASERIN_RCLK3->>HCLK_CMT_MUX_PHSR_PERFCLK0",
+      "HCLK_IOI3_X113Y26/HCLK_IOI3.HCLK_IOI_IOCLK_PLL0->>HCLK_IOI_IO_PLL_CLK0_DMUX",
+      "HCLK_IOI3_X113Y26/HCLK_IOI3.HCLK_IOI_IO_PLL_CLK0_DMUX->>HCLK_IOI_RCLK0",
+      "HCLK_IOI3_X113Y26/HCLK_IOI3.HCLK_IOI_RCLK0->>HCLK_IOI_RCLK_BEFORE_DIV2"
+    ],
+    "round-02": [
+      "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_PHASER_IN_DB_RCLK->CMT_PHASER_IN_D_RCLK3",
+      "HCLK_CMT_L_X106Y26/HCLK_CMT_L.HCLK_CMT_PHASERIN_RCLK3->>HCLK_CMT_MUX_PHSR_PERFCLK1",
+      "HCLK_IOI3_X113Y26/HCLK_IOI3.HCLK_IOI_IOCLK_PLL1->>HCLK_IOI_IO_PLL_CLK1_DMUX",
+      "HCLK_IOI3_X113Y26/HCLK_IOI3.HCLK_IOI_IO_PLL_CLK1_DMUX->>HCLK_IOI_RCLK1",
+      "HCLK_IOI3_X113Y26/HCLK_IOI3.HCLK_IOI_RCLK1->>HCLK_IOI_RCLK_BEFORE_DIV2"
+    ],
+    "round-03": [
+      "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_PHASER_IN_DB_RCLK->CMT_PHASER_IN_D_RCLK3",
+      "HCLK_CMT_L_X106Y26/HCLK_CMT_L.HCLK_CMT_PHASERIN_RCLK3->>HCLK_CMT_MUX_PHSR_PERFCLK2",
+      "HCLK_IOI3_X113Y26/HCLK_IOI3.HCLK_IOI_IOCLK_PLL2->>HCLK_IOI_IO_PLL_CLK2_DMUX",
+      "HCLK_IOI3_X113Y26/HCLK_IOI3.HCLK_IOI_IO_PLL_CLK2_DMUX->>HCLK_IOI_RCLK2",
+      "HCLK_IOI3_X113Y26/HCLK_IOI3.HCLK_IOI_RCLK2->>HCLK_IOI_RCLK_BEFORE_DIV2"
+    ],
+    "round-04": [
+      "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_PHASER_IN_DB_RCLK->CMT_PHASER_IN_D_RCLK3",
+      "HCLK_CMT_L_X106Y26/HCLK_CMT_L.HCLK_CMT_PHASERIN_RCLK3->>HCLK_CMT_MUX_PHSR_PERFCLK3",
+      "HCLK_IOI3_X113Y26/HCLK_IOI3.HCLK_IOI_IOCLK_PLL3->>HCLK_IOI_IO_PLL_CLK3_DMUX",
+      "HCLK_IOI3_X113Y26/HCLK_IOI3.HCLK_IOI_IO_PLL_CLK3_DMUX->>HCLK_IOI_RCLK3",
+      "HCLK_IOI3_X113Y26/HCLK_IOI3.HCLK_IOI_RCLK3->>HCLK_IOI_RCLK_BEFORE_DIV2"
+    ]
+  },
+  "scope": "One PHASER source and one fixed regional load across all four performance clock channels",
+  "signed_delta": {
+    "round-01": {
+      "0040151a_050_18": 1,
+      "0040151a_050_20": 1,
+      "0040151d_050_18": 0,
+      "0040151d_050_20": 0,
+      "004015a2_050_16": 0,
+      "004015a4_050_24": 1,
+      "004015a4_050_28": 1,
+      "004015a4_050_29": 1,
+      "004015a5_050_14": 0,
+      "004015a5_050_17": 0
+    },
+    "round-02": {
+      "0040151b_050_18": 1,
+      "0040151b_050_20": 1,
+      "0040151d_050_18": 0,
+      "0040151d_050_20": 0,
+      "004015a2_050_16": 0,
+      "004015a4_050_20": 1,
+      "004015a4_050_25": 1,
+      "004015a5_050_14": 0,
+      "004015a5_050_17": 0,
+      "004015a5_050_21": 1
+    },
+    "round-03": {
+      "0040151c_050_18": 1,
+      "0040151c_050_20": 1,
+      "0040151d_050_18": 0,
+      "0040151d_050_20": 0,
+      "004015a2_050_15": 1,
+      "004015a2_050_16": 0,
+      "004015a4_050_14": 1,
+      "004015a4_050_17": 1,
+      "004015a5_050_14": 0,
+      "004015a5_050_17": 0
+    },
+    "round-04": {}
+  },
+  "source_features": {
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK0.HCLK_CMT_PHASERIN_RCLK3": [
+      "26_178",
+      "26_180",
+      "28_131"
+    ],
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK1.HCLK_CMT_PHASERIN_RCLK3": [
+      "27_178",
+      "27_180",
+      "28_131"
+    ],
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK2.HCLK_CMT_PHASERIN_RCLK3": [
+      "28_131",
+      "28_178",
+      "28_180"
+    ],
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK3.HCLK_CMT_PHASERIN_RCLK3": [
+      "28_131",
+      "29_178",
+      "29_180"
+    ]
+  },
+  "source_index": 3,
+  "source_sha256": "58bcd29dcdfb2a51532b276e4f952fcd9fad601072450c56821fc88f5593ea70",
+  "status": "controlled-phaser-performance-clock-verified",
+  "tile": "HCLK_CMT_L_X106Y26",
+  "upstream_revision": "8a0a5e656e49d292fd845bceab11401158aa2559",
+  "verifier_sha256": "23500f2db9bfe1aba11b3dd68961b71f208e83f706bb1f8f95badcc902c5b625",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
