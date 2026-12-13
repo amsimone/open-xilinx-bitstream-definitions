@@ -632,6 +632,14 @@
       "replay_feature_evidence_sha256": "e23f216e6ee21ec98ab1bb8dbb3fbd0220dd9312d7c236ede3378f560e081b19",
       "seed": 172,
       "top": "mixed_clb_probe"
+    },
+    {
+      "bitstream_sha256": "94ecb73f5c25b7b6e719e82cbfa1ce00fd16aa12e4a4c3e1d6e8b2a6047b241b",
+      "feature_ledger_sha256": "aed0865af1186a6f277707b8bfac28bcd74c61a532336837b074e926fa1321fc",
+      "frames_sha256": "f437dbc28d7e066465de99f055ae6beb69ddbd1455a11a089146e9066b4fbade",
+      "replay_feature_evidence_sha256": "59291f20d55b6f7a43be1fe94523230fae8a14463206c3530b680f0af4683cb7",
+      "seed": 179,
+      "top": "mixed_clb_probe"
     }
   ],
   "by_block": {
@@ -659,16 +667,16 @@
       "essential_without_role": 5701,
       "frame_ecc": 56992,
       "observed_set_without_xray": 220,
-      "open_assigned": 1427917,
-      "open_set": 1285534,
+      "open_assigned": 1506186,
+      "open_set": 1357528,
       "positions": 14169088,
-      "positions_corroborated_or_controlled": 3231437,
+      "positions_corroborated_or_controlled": 3279229,
       "tile_window": 12564244,
       "unattributed_data_positions": 2254766,
       "unexplained": 0,
-      "unobserved_data_positions": 10002527,
-      "vivado_corroborated": 1412703,
-      "vivado_set": 2738558,
+      "unobserved_data_positions": 9966208,
+      "vivado_corroborated": 1490978,
+      "vivado_set": 2790427,
       "xray_candidate": 11857330
     }
   },
@@ -813,27 +821,27 @@
         "implicit": 108,
         "named": 3636,
         "named_controlled": 49,
-        "named_replayed": 3190,
-        "named_replayed_at_multiple_tiles": 3062,
-        "named_replayed_in_multiple_clock_rows": 2804,
-        "named_verified": 3199
+        "named_replayed": 3209,
+        "named_replayed_at_multiple_tiles": 3081,
+        "named_replayed_in_multiple_clock_rows": 2836,
+        "named_verified": 3216
       },
       "INT_R": {
         "implicit": 108,
         "named": 3636,
         "named_controlled": 42,
-        "named_replayed": 3213,
-        "named_replayed_at_multiple_tiles": 3032,
-        "named_replayed_in_multiple_clock_rows": 2808,
-        "named_verified": 3221
+        "named_replayed": 3227,
+        "named_replayed_at_multiple_tiles": 3053,
+        "named_replayed_in_multiple_clock_rows": 2827,
+        "named_verified": 3235
       }
     },
-    "template_table_sha256": "c1bb9fe6bb31970b425aebe90cba652c69ff8ee7ee5f0d5e346eadd7ffdadd39"
+    "template_table_sha256": "a728e247874d6f11e111c6a86b07b74371c9115d9cc90d33031368cd9346f80c"
   },
   "observations": {
-    "set_positions": 2769345,
+    "set_positions": 2821209,
     "set_positions_without_candidate_or_independent_evidence": 0,
-    "set_positions_without_independent_evidence": 874460
+    "set_positions_without_independent_evidence": 862987
   },
   "part": "xc7a35tcpg236-1",
   "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
@@ -843,16 +851,16 @@
     "essential_without_role": 5701,
     "frame_ecc": 70304,
     "observed_set_without_xray": 220,
-    "open_assigned": 1446330,
-    "open_set": 1303947,
+    "open_assigned": 1524599,
+    "open_set": 1375941,
     "positions": 17478656,
-    "positions_corroborated_or_controlled": 5996237,
+    "positions_corroborated_or_controlled": 6044029,
     "tile_window": 15636244,
     "unattributed_data_positions": 2786222,
     "unexplained": 0,
-    "unobserved_data_positions": 10533983,
-    "vivado_corroborated": 1412703,
-    "vivado_set": 2756971,
+    "unobserved_data_positions": 10497664,
+    "vivado_corroborated": 1490978,
+    "vivado_set": 2808840,
     "xray_candidate": 14622130
   },
   "prjxray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
@@ -1197,6 +1205,7 @@
     "87f0405d4b01aaf4655450ba8a32dd80c604b4e8832f22769487978b9bc670dc": 311,
     "885414a966dda64049b0a4d7705290263ed1e3d789b7117b52fd2310600514ab": 560,
     "894d2d98fa0ac7a100c3ed4900d1fa0c38dccb2ea475357b1de691fd0420d33a": 393,
+    "8b1b30280fd19f850384092bbd30973bb4cdc3ca0b9633cbd648e040e913d7f3": 195710,
     "8b63f83a1fdac606ff30fd09536e890e8c4ea4da4cf990ac935ef070a11feaf9": 18014,
     "8bb1653d3ecebe27a602dbfc945a7869c91b70c9ad44b97830ac079bdf2c38dc": 63686,
     "8c2f6bf293302b628d35be20e3d6a947a061113fcb96e0e00801ef94a6aad3c5": 73346,
