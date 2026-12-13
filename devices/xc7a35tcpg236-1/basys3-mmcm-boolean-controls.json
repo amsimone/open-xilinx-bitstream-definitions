@@ -1,0 +1,94 @@
+{
+  "baseline_bitstream_sha256": "dae880f8b0ae3a4f43e1ec9b43980c1f8c452e11b0eb7d00048862577e067502",
+  "checkpoint_sha256": "1e971b2091b187f6e989ce0c61f6c181fe1003506d08e7c1ff0ab9289552ca8a",
+  "control_bitstreams_sha256": {
+    "cascade": "50e3841de9a720f4679d90fb6f699e440b829001a874a8d6b5107c78b3104fc4",
+    "divider1_25": "a9cdb61228200f6f0f6d89e8f93697d79326934faa63103f0c6a5459709e4ab9",
+    "fine0": "3dc2481779db546f9979ef17f13d58d57023a6da8a2716a116eb801b932169e5",
+    "startup": "3a7208f8253f3114b27fb2b9aac3171316c4ce79bd43aecf098f0b10d7619898"
+  },
+  "control_deltas": {
+    "cascade": {
+      "0040151c_027_19": 1
+    },
+    "divider1_25": {
+      "0040151c_029_04": 1,
+      "0040151c_029_12": 0,
+      "0040151c_029_15": 0,
+      "0040151d_029_11": 1,
+      "0040151d_029_14": 1,
+      "0040151d_029_15": 1
+    },
+    "fine0": {
+      "0040151d_021_31": 1,
+      "0040151d_029_19": 1
+    },
+    "startup": {
+      "0040151d_002_30": 1
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "27": "00080000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "2": "40000000",
+        "21": "80000000",
+        "29": "00080000"
+      }
+    }
+  ],
+  "effective_settings_sha256": "276009a35f7a1e468a66aedd7f2ec7925ccafc19ce2e178c400b04b5703339d9",
+  "heldout_bitstreams_sha256": {
+    "cascade_fine": "e61601d739746b8308b9ed22e119b204eb4b790ed87d5a38fb7ab1452c5145a5",
+    "cascade_wait": "fb3982c8eb0b916bbc865bafa14c7d88ef47b1465c2d94ee7d2425580fba7f80",
+    "fine_wait_25": "0c5ac38738aed62fad931c06ed169bdb5e4955fdc350821d001d9b4a2d025ec7"
+  },
+  "heldout_frame_deltas": {
+    "cascade_fine": {
+      "0040151c_027_19": 1,
+      "0040151d_021_31": 1,
+      "0040151d_029_19": 1
+    },
+    "cascade_wait": {
+      "0040151c_027_19": 1,
+      "0040151d_002_30": 1
+    },
+    "fine_wait_25": {
+      "0040151c_029_04": 1,
+      "0040151c_029_12": 0,
+      "0040151c_029_15": 0,
+      "0040151d_002_30": 1,
+      "0040151d_021_31": 1,
+      "0040151d_029_11": 1,
+      "0040151d_029_14": 1,
+      "0040151d_029_15": 1,
+      "0040151d_029_19": 1
+    }
+  },
+  "heldout_settings_sha256": "8ab03397bee20f8ea8f8ef9ab3e110111cfe2494c68025336fe40e617e1c467b",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 4,
+  "prediction_sha256": "6ab13dabe70b0c2fd2389b57279ddde67935cad16b2649ceb2a4a1ab0d0d6cf7",
+  "scope": "MMCM cascade, fine phase and startup attributes at MMCME2_ADV_X1Y0",
+  "status": "controlled-mmcm-boolean-verified",
+  "tcl_driver_sha256": "592c07cc25ef55a7dcf9ec80331772cb95920d53cd8d20e21f978d802c9f998e",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
