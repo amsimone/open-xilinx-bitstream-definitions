@@ -1,0 +1,74 @@
+{
+  "checkpoint_sha256": "0ffda927ee37b8aa83fb1c28616462d821829cfbc4864d4eb31887dc87852065",
+  "control_bitstreams_sha256": {
+    "ecc_read": "9b06ce3fd91d7b6f43365195e14ae43b23646e08d06f14dcafe33fcb57ef8e76",
+    "ecc_write": "b41b5e07f83cfb78eee934b1e832a25843d85f71818d1a3fabe739200b6dc57e",
+    "no_ecc": "cc1129cd95c44104fd37b9de36277573a52ff20ef6d827d490c49fbd81b718d9"
+  },
+  "control_matrix_sha256": "68e977280103036d3e3d303ac6d1e8c1a9670d2fb774573475575de400a5176d",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040031b",
+          "frames": 1
+        },
+        {
+          "first": "0040129b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "5": "00008004"
+      }
+    }
+  ],
+  "driver_sha256": "d35ecd62515349dc432727ec20f051963c2cdf763ebb125cb60b920fb1040b9e",
+  "effective_heldout_matrix_sha256": "5d058063891b1b19948a74e04f086028c73aea7b0f418ab9dffde7603d8bb39a",
+  "held_out_bitstreams_sha256": {
+    "both_left": "6f5c26b1e814fac8d7a2a81b9f101dc3771dd74ab3469e2e617cf2fbd378ebf6",
+    "both_right": "57e10d2fd7047218230e7cabaf414dc847aae093998d0425cf66267c4098a92b"
+  },
+  "held_out_changes": {
+    "both_left": {
+      "0040031b_005_02": 1,
+      "0040031b_005_15": 1,
+      "0040129b_005_02": 1
+    },
+    "both_right": {
+      "0040031b_005_15": 1,
+      "0040129b_005_02": 1,
+      "0040129b_005_15": 1
+    }
+  },
+  "heldout_matrix_sha256": "5d058063891b1b19948a74e04f086028c73aea7b0f418ab9dffde7603d8bb39a",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 4,
+  "prediction_sha256": "1c891b6e2f27f88dae5c72cb3d41ae3c1e8d4beeb33b8774ab01fdc824b26780",
+  "route_counts": {
+    "fully routed nets": 171,
+    "nets with routing errors": 0,
+    "routable nets": 171
+  },
+  "scope": "RAMB36E1 read and write ECC with registered outputs disabled in 72-bit SDP",
+  "site_inventory_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d",
+  "site_types": {
+    "RAMB36_X0Y0": "BRAM_L",
+    "RAMB36_X2Y0": "BRAM_R"
+  },
+  "source_sha256": "0fabd3b80f4ba5a8f34e7ee43f02b1bb8d6c97ac7a2c6528f857f8eaf6ba1d1d",
+  "status": "controlled-ram36-sdp-ecc-verified",
+  "vivado": "2026.2",
+  "vivado_build": "6713330",
+  "xray_field_positions": {
+    "RAMB36_X0Y0": {
+      "EN_ECC_READ": "0040031b_005_15",
+      "EN_ECC_WRITE": "0040031b_005_02"
+    },
+    "RAMB36_X2Y0": {
+      "EN_ECC_READ": "0040129b_005_15",
+      "EN_ECC_WRITE": "0040129b_005_02"
+    }
+  }
+}
