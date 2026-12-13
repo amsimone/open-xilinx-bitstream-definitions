@@ -1,0 +1,352 @@
+{
+  "cases": {
+    "both_fractional_short_duty": {
+      "bitstream_sha256": "aca206993a23e18718e12bf9c251b441674eab57449c1834d817a110244b0c59",
+      "signed_frame_delta": {
+        "0040151c_021_24": 1,
+        "0040151c_021_26": 1,
+        "0040151c_026_18": 1,
+        "0040151c_029_11": 0,
+        "0040151c_029_12": 0,
+        "0040151c_029_14": 0,
+        "0040151c_029_18": 1,
+        "0040151c_029_20": 1,
+        "0040151c_030_01": 1,
+        "0040151d_021_25": 1,
+        "0040151d_026_16": 1,
+        "0040151d_026_17": 1,
+        "0040151d_026_18": 1,
+        "0040151d_026_28": 0,
+        "0040151d_026_31": 0,
+        "0040151d_027_01": 1,
+        "0040151d_027_02": 1,
+        "0040151d_029_12": 1,
+        "0040151d_029_13": 1,
+        "0040151d_029_15": 1,
+        "0040151d_029_16": 1,
+        "0040151d_030_01": 1
+      },
+      "sources": [
+        {
+          "baseline_bit_sha256": "64bf1fc18df3522b902ccc955a8c9ffe49eff462c1e78b28a530f5541658dd53",
+          "case": "both",
+          "variant_bit_sha256": "3cfc50c396724155335d51cbfa12abf5e47794742fe5c9be81b4a31e08eac834"
+        },
+        {
+          "baseline_bit_sha256": "18df806da05aec629a7a94b0c7a16030d2652205e68c4e01d9178e2a2d2eee09",
+          "case": "duty1_short",
+          "variant_bit_sha256": "dbc6285212037774602eed4d4f3771a648c8bea05a3876ead38eb3f89ea00f95"
+        }
+      ]
+    },
+    "cascade_duty_mixed": {
+      "bitstream_sha256": "472ca631e149227da84d8f00d3bfba7b0d6f59808f574e2c0001bfcb9bfc0a2b",
+      "signed_frame_delta": {
+        "0040151c_027_19": 1,
+        "0040151c_028_04": 1,
+        "0040151c_028_11": 1,
+        "0040151c_028_12": 1,
+        "0040151c_028_14": 1,
+        "0040151c_028_15": 1,
+        "0040151c_028_28": 1,
+        "0040151c_028_31": 1,
+        "0040151c_029_11": 0,
+        "0040151c_029_15": 0,
+        "0040151d_028_10": 0,
+        "0040151d_028_14": 0,
+        "0040151d_028_27": 0,
+        "0040151d_029_11": 1,
+        "0040151d_029_12": 1,
+        "0040151d_029_14": 1,
+        "0040151d_029_15": 1
+      },
+      "sources": [
+        {
+          "baseline_bit_sha256": "dae880f8b0ae3a4f43e1ec9b43980c1f8c452e11b0eb7d00048862577e067502",
+          "case": "cascade",
+          "variant_bit_sha256": "50e3841de9a720f4679d90fb6f699e440b829001a874a8d6b5107c78b3104fc4"
+        },
+        {
+          "baseline_bit_sha256": "18df806da05aec629a7a94b0c7a16030d2652205e68c4e01d9178e2a2d2eee09",
+          "case": "duty_mixed",
+          "variant_bit_sha256": "18811f8f8aa6df3c40ca17b758d277781bc6c140d3f2787992505a7dc9d0bc5e"
+        }
+      ]
+    },
+    "fine_duty_mixed": {
+      "bitstream_sha256": "0143db7cbf8b12b0a50d61afea647cbc4a45e155d4de8cd1a4ad0b17820291ec",
+      "signed_frame_delta": {
+        "0040151c_028_04": 1,
+        "0040151c_028_11": 1,
+        "0040151c_028_12": 1,
+        "0040151c_028_14": 1,
+        "0040151c_028_15": 1,
+        "0040151c_028_28": 1,
+        "0040151c_028_31": 1,
+        "0040151c_029_11": 0,
+        "0040151c_029_15": 0,
+        "0040151d_021_31": 1,
+        "0040151d_028_10": 0,
+        "0040151d_028_14": 0,
+        "0040151d_028_27": 0,
+        "0040151d_029_11": 1,
+        "0040151d_029_12": 1,
+        "0040151d_029_14": 1,
+        "0040151d_029_15": 1,
+        "0040151d_029_19": 1
+      },
+      "sources": [
+        {
+          "baseline_bit_sha256": "dae880f8b0ae3a4f43e1ec9b43980c1f8c452e11b0eb7d00048862577e067502",
+          "case": "fine0",
+          "variant_bit_sha256": "3dc2481779db546f9979ef17f13d58d57023a6da8a2716a116eb801b932169e5"
+        },
+        {
+          "baseline_bit_sha256": "18df806da05aec629a7a94b0c7a16030d2652205e68c4e01d9178e2a2d2eee09",
+          "case": "duty_mixed",
+          "variant_bit_sha256": "18811f8f8aa6df3c40ca17b758d277781bc6c140d3f2787992505a7dc9d0bc5e"
+        }
+      ]
+    },
+    "fine_phase_mixed": {
+      "bitstream_sha256": "b46517535aab57ef7c0bbba5b4eb6ca45088853cd1d28b29234c6f1dffa1bbd5",
+      "signed_frame_delta": {
+        "0040151c_021_24": 1,
+        "0040151c_021_26": 1,
+        "0040151c_028_05": 1,
+        "0040151c_028_08": 1,
+        "0040151c_028_23": 1,
+        "0040151c_028_25": 1,
+        "0040151c_029_08": 1,
+        "0040151d_021_25": 1,
+        "0040151d_021_31": 1,
+        "0040151d_028_06": 1,
+        "0040151d_028_07": 1,
+        "0040151d_028_23": 1,
+        "0040151d_029_05": 1,
+        "0040151d_029_07": 1,
+        "0040151d_029_19": 1
+      },
+      "sources": [
+        {
+          "baseline_bit_sha256": "dae880f8b0ae3a4f43e1ec9b43980c1f8c452e11b0eb7d00048862577e067502",
+          "case": "fine0",
+          "variant_bit_sha256": "3dc2481779db546f9979ef17f13d58d57023a6da8a2716a116eb801b932169e5"
+        },
+        {
+          "baseline_bit_sha256": "18df806da05aec629a7a94b0c7a16030d2652205e68c4e01d9178e2a2d2eee09",
+          "case": "phase_mixed",
+          "variant_bit_sha256": "aa4eb76c0da1221a7e4f9904746d58c30b09a95dab3339f0eb67acd66f56946e"
+        }
+      ]
+    },
+    "frac0_duty_mixed": {
+      "bitstream_sha256": "aff7f57617a02c37fd76e1ef5590f4507c7eacb6d0796b847177b3b9de6c5b87",
+      "signed_frame_delta": {
+        "0040151c_021_24": 1,
+        "0040151c_021_26": 1,
+        "0040151c_028_04": 1,
+        "0040151c_028_11": 1,
+        "0040151c_028_12": 1,
+        "0040151c_028_14": 1,
+        "0040151c_028_15": 1,
+        "0040151c_028_28": 1,
+        "0040151c_028_31": 1,
+        "0040151c_029_11": 0,
+        "0040151c_029_15": 0,
+        "0040151c_029_17": 1,
+        "0040151c_029_18": 1,
+        "0040151c_029_20": 1,
+        "0040151c_030_01": 1,
+        "0040151c_030_02": 1,
+        "0040151d_021_25": 1,
+        "0040151d_028_10": 0,
+        "0040151d_028_14": 0,
+        "0040151d_028_27": 0,
+        "0040151d_029_11": 1,
+        "0040151d_029_12": 1,
+        "0040151d_029_14": 1,
+        "0040151d_029_15": 1,
+        "0040151d_029_17": 1
+      },
+      "sources": [
+        {
+          "baseline_bit_sha256": "64bf1fc18df3522b902ccc955a8c9ffe49eff462c1e78b28a530f5541658dd53",
+          "case": "out375",
+          "variant_bit_sha256": "13ad901d4cf7bdc2e0d6cd03f6a7e78e953b913ef1021249af1d3eac7075234f"
+        },
+        {
+          "baseline_bit_sha256": "18df806da05aec629a7a94b0c7a16030d2652205e68c4e01d9178e2a2d2eee09",
+          "case": "duty_mixed",
+          "variant_bit_sha256": "18811f8f8aa6df3c40ca17b758d277781bc6c140d3f2787992505a7dc9d0bc5e"
+        }
+      ]
+    },
+    "frac0_phase_mixed": {
+      "bitstream_sha256": "8c67bca9d2b6bcbd3ea5bd42baea56c3e5231e43ec2e76ca52c796f5f8283584",
+      "signed_frame_delta": {
+        "0040151c_021_24": 1,
+        "0040151c_021_26": 1,
+        "0040151c_028_05": 1,
+        "0040151c_028_08": 1,
+        "0040151c_028_23": 1,
+        "0040151c_028_25": 1,
+        "0040151c_029_08": 1,
+        "0040151c_029_18": 1,
+        "0040151d_021_25": 1,
+        "0040151d_028_06": 1,
+        "0040151d_028_07": 1,
+        "0040151d_028_23": 1,
+        "0040151d_029_05": 1,
+        "0040151d_029_07": 1,
+        "0040151d_029_17": 1,
+        "0040151d_029_18": 1,
+        "0040151d_029_28": 0,
+        "0040151d_029_31": 0
+      },
+      "sources": [
+        {
+          "baseline_bit_sha256": "64bf1fc18df3522b902ccc955a8c9ffe49eff462c1e78b28a530f5541658dd53",
+          "case": "out125",
+          "variant_bit_sha256": "62e991ce4d8f7b67800671d16dbbb163183e3410c7b63bfe110d00d7935964f4"
+        },
+        {
+          "baseline_bit_sha256": "18df806da05aec629a7a94b0c7a16030d2652205e68c4e01d9178e2a2d2eee09",
+          "case": "phase_mixed",
+          "variant_bit_sha256": "aa4eb76c0da1221a7e4f9904746d58c30b09a95dab3339f0eb67acd66f56946e"
+        }
+      ]
+    },
+    "fractional_feedback_negative_phase": {
+      "bitstream_sha256": "3216cd9843a6505488d82ef02263c819b9f81c111b9e9c47e6d723384d3e6207",
+      "signed_frame_delta": {
+        "0040151c_021_24": 1,
+        "0040151c_021_26": 1,
+        "0040151c_026_18": 1,
+        "0040151c_028_06": 1,
+        "0040151c_028_07": 1,
+        "0040151d_021_25": 1,
+        "0040151d_026_17": 1,
+        "0040151d_026_18": 1,
+        "0040151d_026_28": 0,
+        "0040151d_026_31": 0,
+        "0040151d_028_05": 1,
+        "0040151d_028_06": 1
+      },
+      "sources": [
+        {
+          "baseline_bit_sha256": "64bf1fc18df3522b902ccc955a8c9ffe49eff462c1e78b28a530f5541658dd53",
+          "case": "fb125",
+          "variant_bit_sha256": "1086e46d1fe4f3b6894e4d5652095a67cdc01af33dece7b4c08693f42d39565a"
+        },
+        {
+          "baseline_bit_sha256": "18df806da05aec629a7a94b0c7a16030d2652205e68c4e01d9178e2a2d2eee09",
+          "case": "phase3_neg_quarter",
+          "variant_bit_sha256": "d4968cd5eb8e0c2d5e58bf95e605c9b8a9becd94fb13770d50bad7a846d4d0ff"
+        }
+      ]
+    },
+    "fractional_feedback_output0_phase": {
+      "bitstream_sha256": "82e3251e309c32d435b12f37fc6983c7c9936f6ba8cca948e7b7515fa515d476",
+      "signed_frame_delta": {
+        "0040151c_021_24": 1,
+        "0040151c_021_26": 1,
+        "0040151c_026_18": 1,
+        "0040151c_029_25": 1,
+        "0040151c_030_02": 1,
+        "0040151d_021_25": 1,
+        "0040151d_026_16": 1,
+        "0040151d_026_17": 1,
+        "0040151d_026_18": 1,
+        "0040151d_026_28": 0,
+        "0040151d_026_31": 0,
+        "0040151d_027_01": 1,
+        "0040151d_027_02": 1
+      },
+      "sources": [
+        {
+          "baseline_bit_sha256": "64bf1fc18df3522b902ccc955a8c9ffe49eff462c1e78b28a530f5541658dd53",
+          "case": "fb625",
+          "variant_bit_sha256": "eb985100bfee5109b9fb33a28a38034504e3ab2a68c24edffced98a20a8b9c48"
+        },
+        {
+          "baseline_bit_sha256": "18df806da05aec629a7a94b0c7a16030d2652205e68c4e01d9178e2a2d2eee09",
+          "case": "output0_one",
+          "variant_bit_sha256": "d0c54c54e52319cdb65148b7c85891fde84c016a0ec605d6fa672eb44b4fb69e"
+        }
+      ]
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "21": "05000000",
+        "26": "00040000",
+        "27": "00080000",
+        "28": "9280d9f0",
+        "29": "0216d900",
+        "30": "00000006"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "21": "82000000",
+        "26": "90070000",
+        "27": "00000006",
+        "28": "088044e0",
+        "29": "900ff8a0",
+        "30": "00000002"
+      }
+    }
+  ],
+  "driver_sha256": "4f7dc0a121b354c2e95633800e572c3bc62fd691fc0d7d86ffbd53a0725a01a9",
+  "native_baseline_sha256": "acae3fe266d16e7ba987b80c139fb55db12784d4ca251c12777c70087256e896",
+  "open_cmt_comparisons": {
+    "both_fractional_short_duty": {
+      "changes_outside_cmt": 0,
+      "open_bitstream_sha256": "d80470a59c1909fcb82befa7a7f550f97862f457b4c7121c272cdcd612197e13",
+      "rust_payload_sha256": "9c1b69be66cd07e5820ba1807a0db242312b51f95b7b15a2d8acdc77648ad434"
+    },
+    "frac0_duty_mixed": {
+      "changes_outside_cmt": 360,
+      "open_bitstream_sha256": "4ad92ce795661117747769419a880ab29ee2c08d047d75e787103f39bfc9ecfd",
+      "rust_payload_sha256": "bfe563e108cf6bc273fa67e550e38d1b0e6fa165d272421bd6a60ca41680a96c"
+    },
+    "frac0_phase_mixed": {
+      "changes_outside_cmt": 360,
+      "open_bitstream_sha256": "4e80ec82799ed67ebe97dd0a305eb28df39d2c331ed04336236df33915921528",
+      "rust_payload_sha256": "7472b63166bded5bad0be85f0d1f3c579699052a8633f079eb638575dd177f51"
+    },
+    "fractional_feedback_negative_phase": {
+      "changes_outside_cmt": 0,
+      "open_bitstream_sha256": "e4c8e3ee071b09359247d978dcd06ff8d29f17ea05af85caaa808ae91c8179b9",
+      "rust_payload_sha256": "497056f9768443b32ace41359bbf7a3c01891f00fd4a9745843122bf78134230"
+    },
+    "fractional_feedback_output0_phase": {
+      "changes_outside_cmt": 0,
+      "open_bitstream_sha256": "03fa754c4d5a52f0d75a71af44c347f405e0e5fb3b3a99280c41bc76f57ccb94",
+      "rust_payload_sha256": "25ec3b2913c30d83f43fdb6d2b4c5ec3be675b5e96642ff1cd74856fd6d84ed3"
+    }
+  },
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 58,
+  "prediction_sha256": "87de5e69d78af54f17b5956205e60a1ae41b18da00596a44c4ec71c377b3b10a",
+  "status": "controlled-mmcm-mixed-settings-verified",
+  "tile": "CMT_TOP_L_LOWER_B_X106Y9",
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
