@@ -261,6 +261,14 @@
       "replay_feature_evidence_sha256": "95ec68e9252d7f2f6536b2d7ae2886a54c01a6f70b427436e829533a3d80feeb",
       "seed": 67,
       "top": "routing_probe"
+    },
+    {
+      "bitstream_sha256": "471e7716fe0e9f4fa24260cbb1f0e61e9cc11cafe3166124aea1a58845e31488",
+      "feature_ledger_sha256": "d0aa9296b5616c62d36e64ffda450c6177219d80d9a793b64e68d55a33025546",
+      "frames_sha256": "abfff6be940057b168fbc9ac3f7170a80dba6ca61adf8a2aa61da7c4ba1a0def",
+      "replay_feature_evidence_sha256": "ba2fb7976402aaedbf30240e1e2d9444317c9cba6d397b70e9522e1c6a065194",
+      "seed": 71,
+      "top": "routing_probe"
     }
   ],
   "by_block": {
@@ -288,16 +296,16 @@
       "essential_without_role": 2812,
       "frame_ecc": 56992,
       "observed_set_without_xray": 177,
-      "open_assigned": 590886,
-      "open_set": 549201,
+      "open_assigned": 619273,
+      "open_set": 578336,
       "positions": 14169088,
-      "positions_corroborated_or_controlled": 2703014,
+      "positions_corroborated_or_controlled": 2723917,
       "tile_window": 12564244,
       "unattributed_data_positions": 2254766,
       "unexplained": 0,
-      "unobserved_data_positions": 10432703,
-      "vivado_corroborated": 580880,
-      "vivado_set": 2169452,
+      "unobserved_data_positions": 10415331,
+      "vivado_corroborated": 609458,
+      "vivado_set": 2192613,
       "xray_candidate": 11857330
     }
   },
@@ -416,24 +424,24 @@
       "INT_L": {
         "implicit": 108,
         "named": 3636,
-        "named_replayed": 2960,
-        "named_replayed_at_multiple_tiles": 2839,
-        "named_replayed_in_multiple_clock_rows": 2423
+        "named_replayed": 2978,
+        "named_replayed_at_multiple_tiles": 2864,
+        "named_replayed_in_multiple_clock_rows": 2424
       },
       "INT_R": {
         "implicit": 108,
         "named": 3636,
-        "named_replayed": 2935,
-        "named_replayed_at_multiple_tiles": 2772,
-        "named_replayed_in_multiple_clock_rows": 2362
+        "named_replayed": 2958,
+        "named_replayed_at_multiple_tiles": 2806,
+        "named_replayed_in_multiple_clock_rows": 2370
       }
     },
-    "template_table_sha256": "74e250d9a30605763e325aa7cc9377344184eb0db656b693a9c4554f983ab0e5"
+    "template_table_sha256": "477a2097dd4f573d8a944911244e6f1fe9d802e591e6517c89ffdf8f32c64477"
   },
   "observations": {
-    "set_positions": 2198037,
+    "set_positions": 2221054,
     "set_positions_without_candidate_or_independent_evidence": 0,
-    "set_positions_without_independent_evidence": 973428
+    "set_positions_without_independent_evidence": 969900
   },
   "part": "xc7a35tcpg236-1",
   "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
@@ -443,16 +451,16 @@
     "essential_without_role": 2812,
     "frame_ecc": 70304,
     "observed_set_without_xray": 177,
-    "open_assigned": 609299,
-    "open_set": 567614,
+    "open_assigned": 637686,
+    "open_set": 596749,
     "positions": 17478656,
-    "positions_corroborated_or_controlled": 5467814,
+    "positions_corroborated_or_controlled": 5488717,
     "tile_window": 15636244,
     "unattributed_data_positions": 2786222,
     "unexplained": 0,
-    "unobserved_data_positions": 10964159,
-    "vivado_corroborated": 580880,
-    "vivado_set": 2187865,
+    "unobserved_data_positions": 10946787,
+    "vivado_corroborated": 609458,
+    "vivado_set": 2211026,
     "xray_candidate": 14622130
   },
   "prjxray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
@@ -761,6 +769,7 @@
     "ab2e62229a0b002b43d54c0406dea15da91e2e9cb1c20199106141626f4c84df": 21004,
     "ac451e8e80c682be65972e374d5355432bb64f2bd21e9898d1e9966dade6b609": 554,
     "ac732070b773b4261d32faaea67dbc92d5dd12c7b33ae623f2f7470890730fb3": 613,
+    "ad543be69cc56040f5e6b16206825929c3e7cc61206993df68dd8469ae0b7e5c": 136360,
     "b0304d48bae6ab3c8d713583aafcb83782fa9a21a55412cdbb47970e6c609cae": 152657,
     "b09b5f4efd2dc7debfe5053e36001d1a810274899a392f4781842e0070f96094": 77575,
     "b1cb055870c9fa598e286dd521318aa4de8cedd8867bb9495ad06d587358ef26": 1417,
