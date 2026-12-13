@@ -66,6 +66,54 @@
         "00400405_099_04": 1
       }
     },
+    "CONVSTCLK": {
+      "active_pips_sha256": "2c91719cd50557ce880e3e9a99bba19513763bbf75cedf054e3049193b39280e",
+      "active_site": "XADC_X0Y0",
+      "base_pips_sha256": "52bcf9df3cede9c42a227e34f6607b0ee620f57c7031338efbaee603e02020df",
+      "base_sha256": "7881b9012a9aa8aa460d42ae8ecd3154c7d58e1d58d028fa09e6a71e310d3dd2",
+      "bitstream_sha256": "d61e23aa768b5e592de1a9167080f80092c2c1a9c3ea0e8b045f4e5b55d766ed",
+      "checkpoint_sha256": "c06129fff975a8c0d7231f82045ed2683f524fe4b9bffa67fd10617eb2ae1c00",
+      "complete_signed_delta": {
+        "00000913_054_09": 1,
+        "00000918_054_08": 1,
+        "0000091a_060_08": 1,
+        "00000980_002_07": 1,
+        "00000980_002_09": 1,
+        "00000984_039_23": 1,
+        "00000985_039_21": 1,
+        "00000989_052_16": 1,
+        "0000098d_052_16": 1,
+        "00400382_083_05": 1,
+        "00400384_083_06": 1,
+        "00400484_091_09": 1,
+        "00400485_091_08": 1,
+        "00400984_091_07": 1,
+        "00400985_091_06": 1
+      },
+      "placed_cells_sha256": "7397549604758d63fa6991a3dc5adcb2325741fa829edd210b49bf1f6dc0c22c",
+      "route_counts": {
+        "fully routed nets": 7,
+        "nets with routing errors": 0,
+        "routable nets": 7
+      },
+      "source_sha256": "b237c91dd9f0a288bed8d05e2d0015c08f6116ed91b02df30f9fd0df3d30c775",
+      "surrounding_delta": {
+        "00000913_054_09": 1,
+        "00000918_054_08": 1,
+        "00000980_002_07": 1,
+        "00000980_002_09": 1,
+        "00000984_039_23": 1,
+        "00000985_039_21": 1,
+        "00000989_052_16": 1,
+        "0000098d_052_16": 1,
+        "00400382_083_05": 1,
+        "00400384_083_06": 1,
+        "00400484_091_09": 1,
+        "00400485_091_08": 1,
+        "00400984_091_07": 1,
+        "00400985_091_06": 1
+      }
+    },
     "DCLK": {
       "active_pips_sha256": "c7b72545d2279e47aa020887619632566972ac2914a5aaeee5aa2f2cfad31c54",
       "active_site": "XADC_X0Y0",
@@ -319,6 +367,7 @@
       }
     }
   ],
+  "convstclk_polarity_evidence_sha256": "a908d82e0603b0867f019be0d8be396011582788608facaaa2f422a4cc507c5a",
   "dclk_only_added_site_pip": "MONITOR_BOT_X46Y79/MONITOR_BOT.MONITOR_CLK1_0->MONITOR_DCLK",
   "fixed_site_pips": [
     "MONITOR_BOT_X46Y79/MONITOR_BOT.MONITOR_CLK1_1->MONITOR_CONVSTCLK",
@@ -392,10 +441,10 @@
   "part": "xc7a35tcpg236-1",
   "predictions_sha256": "383afa79b65996355a5d669eb83c3a077e38f9d8b83f0abf9dce0676ff8f6f69",
   "presence_evidence_sha256": "ea584b38b43f392f3e64ac7be14667e8b1ddc4e9c74899540638ea9a73543348",
-  "scope": "Idle XADC, four independently driven controls, and a DCLK-only negative control at XADC_X0Y0",
+  "scope": "Idle XADC, four independently driven controls, and two clock-only controls at XADC_X0Y0",
   "status": "controlled-xadc-input-profile-verified",
   "tile": "MONITOR_BOT_X46Y79",
-  "verifier_sha256": "a3d1ab845f99abd033a41cd547b7fa6abf63824b445c2f45d710533b5b8dc6a8",
+  "verifier_sha256": "23882c6dc0ca510740fbe95a1aa968f212fa4b93c8160625fc0a3080c84c2c4a",
   "vivado": "2026.2",
   "vivado_build": "6713330"
 }
