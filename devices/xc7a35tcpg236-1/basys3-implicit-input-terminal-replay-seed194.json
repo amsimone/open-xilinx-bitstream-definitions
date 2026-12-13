@@ -1,0 +1,40 @@
+{
+  "controlled_frame_masks": [],
+  "driver_sha256": "867d251d8828ffb3df0df11ac4474c28de7baa3de50ced3c6f112c999df027dc",
+  "implicit_mux_choices": [
+    {
+      "feature": "INT_L.FAN_L7.FAN_ALT7",
+      "tile": "INT_L_X26Y88"
+    },
+    {
+      "feature": "INT_L.FAN_L6.FAN_ALT6",
+      "tile": "INT_L_X4Y65"
+    },
+    {
+      "feature": "INT_R.FAN6.FAN_ALT6",
+      "tile": "INT_R_X33Y43"
+    },
+    {
+      "feature": "INT_R.FAN7.FAN_ALT7",
+      "tile": "INT_R_X7Y120"
+    }
+  ],
+  "native_bitstream_sha256": "4339017554ef9563e2804f789be1c13571461083fc47448108d99e3ab2688abd",
+  "native_pips_sha256": "646997937718164311e3d882bf1d85123c66b23274c2c89fdc959b1863ef114c",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 0,
+  "replay_evidence_sha256": "12856033b5bdde8f27149a74db6ed551525fe22c7ae851d1ec89d7d4e71977b4",
+  "replay_verification_sha256": "a7abf1f5a3e18cc17f8a126118ec9176718549480e631bd16fb775222a9a4c5b",
+  "route_counts": {
+    "fully routed nets": 1015,
+    "nets with fixed routing": 1015,
+    "nets with routing errors": 0,
+    "routable nets": 1015
+  },
+  "scope": "Implicit FAN and BYP terminal PIPs in a verified fixed-route replay",
+  "status": "controlled-routing-implicit-verified",
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
