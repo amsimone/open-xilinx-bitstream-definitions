@@ -1,0 +1,52 @@
+{
+  "baseline_bitstream_sha256": "081b82808e5fa8d115be722cb8d65afac3e4bdf9629c63e21a5829d667b37af7",
+  "candidate_revision": "8a0a5e656e49d292fd845bceab11401158aa2559",
+  "cases": {
+    "base": {
+      "bitstream_sha256": "3624c19ac1c152d9344da5f30086946c604dec66455cff398eed16e70471d336",
+      "complete_signed_delta": {}
+    },
+    "inverted": {
+      "bitstream_sha256": "cbd803d03f30006dca6dacaac12a52e43d0c9da4a1811944bae965966bdb3ea2",
+      "complete_signed_delta": {
+        "0000091b_060_08": 0
+      }
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0000091b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "60": "00000100"
+      }
+    }
+  ],
+  "controls_sha256": "e94130faadf873ab5fe55d6575647efdbffffb70ce1d1104d33fdad268f2e7b9",
+  "feature": "MONITOR_BOT.XADC.ZINV_DCLK",
+  "feature_token": "27_1928",
+  "native_route_driver_sha256": "d00b760955a03cd63a7504f4c7ca0aa4d89fdaac856fa04a2088b6f16dac4c59",
+  "part": "xc7a35tcpg236-1",
+  "predictions_sha256": "31cbc22e34faf65a00f44bc90b234d363b23969ce10a7ff3cf3a000cdba773c5",
+  "reference_checkpoint_sha256": "14814c13ee7f6eae9a5997a63e44b9c6febaa6a249d2b2dec68d9f449bf18b14",
+  "route_counts": {
+    "fully routed nets": 29,
+    "nets with routing errors": 0,
+    "routable nets": 29
+  },
+  "scope": "XADC clock inversion with constant placement, internal routing, and port connections",
+  "signed_delta": {
+    "base": {},
+    "inverted": {
+      "0000091b_060_08": 0
+    }
+  },
+  "status": "controlled-xadc-clock-inversion-verified",
+  "verifier_sha256": "789d00e1d8adb246b7f29a401f5cec688eba026a9a594bb56bc1a3a397649e28",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
