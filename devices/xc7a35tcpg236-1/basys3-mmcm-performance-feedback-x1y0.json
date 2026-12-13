@@ -1,0 +1,199 @@
+{
+  "absolute_positions": 33,
+  "cases": {
+    "0": {
+      "bit_sha256": "ae871dd488993f4199ecb8003a42e6fcfe7bd7a12163b76f22220aec3b8d128f",
+      "checkpoint_sha256": "bf6438c8542506c9e9886db5e51ce674e085b89a6561a0b78ae5a35a0baee3c5",
+      "complete_signed_delta": {
+        "0040151a_050_16": 1,
+        "0040151a_050_20": 1,
+        "0040151c_031_00": 0,
+        "0040151c_031_30": 0,
+        "0040151c_049_05": 0,
+        "0040151d_031_04": 1,
+        "0040151d_031_31": 1,
+        "0040151d_049_06": 1,
+        "0040151d_050_17": 0,
+        "0040151d_050_20": 0,
+        "004015a2_050_16": 0,
+        "004015a4_050_24": 1,
+        "004015a4_050_28": 1,
+        "004015a4_050_29": 1,
+        "004015a5_050_14": 0,
+        "004015a5_050_17": 0
+      },
+      "pips_sha256": "20ed543854ba15f740f987b106c72b4f80d9e96b1c55f15b81120f54fddb95ea"
+    },
+    "1": {
+      "bit_sha256": "ea5625d34faf073af78634cc413bb653286f06217ba6df60fb74452540c90c50",
+      "checkpoint_sha256": "f0aee890c488cba37f3b18052deea6610aaed630d8c8884408e1686a69f9ae12",
+      "complete_signed_delta": {
+        "0040151b_050_17": 1,
+        "0040151b_050_20": 1,
+        "0040151c_031_00": 0,
+        "0040151c_031_03": 1,
+        "0040151c_031_30": 0,
+        "0040151c_031_31": 1,
+        "0040151c_049_05": 0,
+        "0040151c_049_06": 1,
+        "0040151d_050_17": 0,
+        "0040151d_050_20": 0,
+        "004015a2_050_16": 0,
+        "004015a4_050_20": 1,
+        "004015a4_050_25": 1,
+        "004015a5_050_14": 0,
+        "004015a5_050_17": 0,
+        "004015a5_050_21": 1
+      },
+      "pips_sha256": "a05dadc983d455c1c8b523f759be010255460f9684d81f77f40da543969f709a"
+    },
+    "2": {
+      "bit_sha256": "e0008a5603918c72c9d746ccb0b5c63912eda7281186e2f7442d602b0d0b9e92",
+      "checkpoint_sha256": "a698ec4deb999b9baee5391c70dca9a5c104b6cee08c1c66c83e490d146c9bdf",
+      "complete_signed_delta": {
+        "0040151c_031_00": 0,
+        "0040151c_031_30": 0,
+        "0040151c_049_05": 0,
+        "0040151c_050_16": 1,
+        "0040151c_050_20": 1,
+        "0040151d_031_01": 1,
+        "0040151d_031_30": 1,
+        "0040151d_049_05": 1,
+        "0040151d_050_17": 0,
+        "0040151d_050_20": 0,
+        "004015a2_050_15": 1,
+        "004015a2_050_16": 0,
+        "004015a4_050_14": 1,
+        "004015a4_050_17": 1,
+        "004015a5_050_14": 0,
+        "004015a5_050_17": 0
+      },
+      "pips_sha256": "8e13a763bc2a7e54f62cadeb0a7fd579ca9750214c20a25cf27c24f2aeec2e62"
+    },
+    "3": {
+      "bit_sha256": "aa2a58c6d2f66d987d0a66300f0561eb18eb6c38c5d25cecdda0641ab96119aa",
+      "checkpoint_sha256": "bff9f695de5d64328f5bd5b155672a2e6d697eba60c14d5746a7bb23d6fadb11",
+      "complete_signed_delta": {},
+      "pips_sha256": "b3ce48a27b86f10d79b4b4e2751b518f72dda273f277e8ef4b936c31e9c540ec"
+    },
+    "base": {
+      "bit_sha256": "26260acf10992be26c93d0af36631ae1830f9a3d15413003207aeade8f53ca1c",
+      "checkpoint_sha256": "05ebee6aec46d4c00f1fb921dff3604f53abb98da7e491d28b216624ec0889e9",
+      "complete_signed_delta": {},
+      "pips_sha256": "b3ce48a27b86f10d79b4b4e2751b518f72dda273f277e8ef4b936c31e9c540ec"
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "00110000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "00120000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "31": "c0000009",
+        "49": "00000060",
+        "50": "00110000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "31": "c0000012",
+        "49": "00000060",
+        "50": "00120000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a2",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "00018000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a4",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "33124000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a5",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "00224000"
+      }
+    }
+  ],
+  "part": "xc7a35tcpg236-1",
+  "predictions_sha256": "7bcf99f7f9b5982538ff513c9d81ca9752b68c597c7ed431966f99212c631a0a",
+  "scope": "Dedicated MMCM feedback with a fixed regional clock load in each of the four performance channels",
+  "site": "MMCME2_ADV_X1Y0",
+  "source_features": {
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF0.CMT_LR_LOWER_B_MMCM_CLKFBOUT": [
+      "29_996",
+      "29_1023"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF1.CMT_LR_LOWER_B_MMCM_CLKFBOUT": [
+      "28_995",
+      "28_1023"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF2.CMT_LR_LOWER_B_MMCM_CLKFBOUT": [
+      "29_993",
+      "29_1022"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF3.CMT_LR_LOWER_B_MMCM_CLKFBOUT": [
+      "28_992",
+      "28_1022"
+    ]
+  },
+  "status": "controlled-mmcm-performance-clock-verified",
+  "tiles": {
+    "CMT_TOP_L_LOWER_B": "CMT_TOP_L_LOWER_B_X106Y9",
+    "HCLK_CMT_L": "HCLK_CMT_L_X106Y26"
+  },
+  "upstream_revision": "8a0a5e656e49d292fd845bceab11401158aa2559",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
