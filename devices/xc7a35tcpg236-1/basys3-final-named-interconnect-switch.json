@@ -1,0 +1,91 @@
+{
+  "artifacts_sha256": {
+    "control-target-pips.tsv": "cbb1829b7d62fa1ae00068f19c62bc70d9eb120f8ecf3cdf4d485d78cdb53881",
+    "control.bit": "ffd67160942a9d44288b65b8e7cde9c9d4de5d7bdc1aabad77657905af638137",
+    "original-target-pips.tsv": "cbb1829b7d62fa1ae00068f19c62bc70d9eb120f8ecf3cdf4d485d78cdb53881",
+    "updated-target-pips.tsv": "0d9156a5308563cc2cf1bc37a334cf28c14076f1cf22d9b55231301e4169bd1e"
+  },
+  "cases": {
+    "replacement": {
+      "baseline_mux_choices": [
+        {
+          "feature": "INT_L.NW6BEG0.NW6END0",
+          "tile": "INT_L_X14Y100"
+        }
+      ],
+      "bitstream_sha256": "37fa46db94531848041d2bb29269dd24f1a8d7f0fb41d0671acb168d431f0a39",
+      "changed_positions": {
+        "00020702_000_02": 0,
+        "00020704_000_00": 1,
+        "00020704_000_03": 1,
+        "00020707_000_03": 0
+      },
+      "route_counts": {
+        "fully routed nets": 25,
+        "nets with fixed routing": 1,
+        "nets with routing errors": 0,
+        "routable nets": 25
+      },
+      "selected_mux_choices": [
+        {
+          "feature": "INT_L.NW6BEG0.SW6END_N0_3",
+          "tile": "INT_L_X14Y100"
+        }
+      ],
+      "selections": 1
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00020702",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "00000004"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020704",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "00000009"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020707",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "00000008"
+      }
+    }
+  ],
+  "driver_sha256": "2e43e82b23944a02253fc208ee8f541539339959a0d2db206242e1d6ee847a4d",
+  "edits": [
+    {
+      "added_pip": "INT_L_X14Y100/INT_L.SW6END_N0_3->>NW6BEG0",
+      "net": "clock0",
+      "removed_pip": "INT_L_X14Y100/INT_L.NW6END0->>NW6BEG0"
+    }
+  ],
+  "original_bitstream_sha256": "d701ac7b802f00df7bab1328fe26596cf81dd317ad799fc1f34bb7ac1008b6d9",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 4,
+  "prediction_sha256": "2470f807f2b5c2dfbcb1995b1c02edb57944ce01a3460603df6263d9aa36f170",
+  "scope": "Explicit physical switches between the same routed nodes",
+  "status": "controlled-routing-verified",
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

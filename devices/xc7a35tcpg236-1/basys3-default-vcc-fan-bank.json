@@ -1,0 +1,313 @@
+{
+  "cases": {
+    "detour": {
+      "bitstream_sha256": "58d5c06ed4d573235572a5af1e8a0493fc9538259d16debb198d7db6770e0fcd",
+      "changed_positions": {
+        "00400c14_083_02": 1,
+        "00400c14_083_10": 1,
+        "00400c15_083_01": 1,
+        "00400c15_083_09": 1,
+        "00400c15_083_17": 1,
+        "00400c15_083_25": 1,
+        "00400c16_083_09": 1,
+        "00400c16_083_10": 1,
+        "00400c16_083_17": 1,
+        "00400c16_083_25": 1,
+        "00400c17_083_01": 1,
+        "00400c17_083_02": 1,
+        "00400c18_083_01": 1,
+        "00400c18_083_02": 1,
+        "00400c18_083_09": 1,
+        "00400c18_083_10": 1,
+        "00400c18_083_17": 1,
+        "00400c18_083_25": 1,
+        "00400c19_083_01": 1,
+        "00400c19_083_02": 1,
+        "00400c19_083_09": 1,
+        "00400c19_083_10": 1,
+        "00400c19_083_17": 1,
+        "00400c19_083_25": 1,
+        "00400f94_083_02": 1,
+        "00400f94_083_10": 1,
+        "00400f95_083_01": 1,
+        "00400f95_083_09": 1,
+        "00400f95_083_17": 1,
+        "00400f95_083_25": 1,
+        "00400f96_083_09": 1,
+        "00400f96_083_10": 1,
+        "00400f96_083_17": 1,
+        "00400f96_083_25": 1,
+        "00400f97_083_01": 1,
+        "00400f97_083_02": 1,
+        "00400f98_083_01": 1,
+        "00400f98_083_02": 1,
+        "00400f98_083_09": 1,
+        "00400f98_083_10": 1,
+        "00400f98_083_17": 1,
+        "00400f98_083_25": 1,
+        "00400f99_083_01": 1,
+        "00400f99_083_02": 1,
+        "00400f99_083_09": 1,
+        "00400f99_083_10": 1,
+        "00400f99_083_17": 1,
+        "00400f99_083_25": 1
+      },
+      "route_counts": {
+        "control": {
+          "fully routed nets": 10,
+          "nets with fixed routing": 10,
+          "nets with routing errors": 0,
+          "routable nets": 10
+        },
+        "detour": {
+          "fully routed nets": 10,
+          "nets with fixed routing": 10,
+          "nets with routing errors": 0,
+          "routable nets": 10
+        }
+      },
+      "selected_mux_choices": [
+        {
+          "feature": "INT_L.IMUX_L2.FAN_BOUNCE1",
+          "tile": "INT_L_X24Y41"
+        },
+        {
+          "feature": "INT_L.IMUX_L0.FAN_BOUNCE2",
+          "tile": "INT_L_X24Y41"
+        },
+        {
+          "feature": "INT_L.IMUX_L3.FAN_BOUNCE3",
+          "tile": "INT_L_X24Y41"
+        },
+        {
+          "feature": "INT_L.IMUX_L1.FAN_BOUNCE5",
+          "tile": "INT_L_X24Y41"
+        },
+        {
+          "feature": "INT_L.IMUX_L9.FAN_BOUNCE6",
+          "tile": "INT_L_X24Y41"
+        },
+        {
+          "feature": "INT_L.IMUX_L8.FAN_BOUNCE7",
+          "tile": "INT_L_X24Y41"
+        },
+        {
+          "feature": "INT_R.IMUX2.FAN_BOUNCE1",
+          "tile": "INT_R_X31Y41"
+        },
+        {
+          "feature": "INT_R.IMUX0.FAN_BOUNCE2",
+          "tile": "INT_R_X31Y41"
+        },
+        {
+          "feature": "INT_R.IMUX3.FAN_BOUNCE3",
+          "tile": "INT_R_X31Y41"
+        },
+        {
+          "feature": "INT_R.IMUX1.FAN_BOUNCE5",
+          "tile": "INT_R_X31Y41"
+        },
+        {
+          "feature": "INT_R.IMUX9.FAN_BOUNCE6",
+          "tile": "INT_R_X31Y41"
+        },
+        {
+          "feature": "INT_R.IMUX8.FAN_BOUNCE7",
+          "tile": "INT_R_X31Y41"
+        }
+      ],
+      "selections": 12
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00400c14",
+          "frames": 1
+        },
+        {
+          "first": "00400f94",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "83": "00000404"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400c15",
+          "frames": 1
+        },
+        {
+          "first": "00400f95",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "83": "02020202"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400c16",
+          "frames": 1
+        },
+        {
+          "first": "00400f96",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "83": "02020600"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400c17",
+          "frames": 1
+        },
+        {
+          "first": "00400f97",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "83": "00000006"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400c18",
+          "frames": 2
+        },
+        {
+          "first": "00400f98",
+          "frames": 2
+        }
+      ],
+      "word_masks": {
+        "83": "02020606"
+      }
+    }
+  ],
+  "driver_sha256": "907af374d021307353b49db7864f738f0a790ba2d5ccecf5d9853c66186e07c4",
+  "implicit_mux_choices": [
+    {
+      "feature": "INT_L.FAN_BOUNCE1.FAN_ALT1",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.FAN_BOUNCE2.FAN_ALT2",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.FAN_BOUNCE3.FAN_ALT3",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.FAN_BOUNCE5.FAN_ALT5",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.FAN_BOUNCE6.FAN_ALT6",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.FAN_BOUNCE7.FAN_ALT7",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.FAN_ALT1.VCC_WIRE",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.FAN_ALT2.VCC_WIRE",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.FAN_ALT3.VCC_WIRE",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.FAN_ALT5.VCC_WIRE",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.FAN_ALT6.VCC_WIRE",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.FAN_ALT7.VCC_WIRE",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_R.FAN_BOUNCE1.FAN_ALT1",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.FAN_BOUNCE2.FAN_ALT2",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.FAN_BOUNCE3.FAN_ALT3",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.FAN_BOUNCE5.FAN_ALT5",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.FAN_BOUNCE6.FAN_ALT6",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.FAN_BOUNCE7.FAN_ALT7",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.FAN_ALT1.VCC_WIRE",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.FAN_ALT2.VCC_WIRE",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.FAN_ALT3.VCC_WIRE",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.FAN_ALT5.VCC_WIRE",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.FAN_ALT6.VCC_WIRE",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.FAN_ALT7.VCC_WIRE",
+      "tile": "INT_R_X31Y41"
+    }
+  ],
+  "native_control_bitstream_sha256": "a5a06230dc3810aad945d62659113bb5d9699a692395f30de1b139e15174cffc",
+  "native_pips_sha256": {
+    "control": "1548c4cc98b3e0269e370ce6d5262b19ae9dbf0a05800adbcb2c4e68a81f3eeb",
+    "detour": "2f8b7a583ddba443e84ef6eb25e726e19c211b9d414b2a3dc0ac8412eaa2ba3f"
+  },
+  "original_bitstream_sha256": "346730e79670040939313dd02e03c509db9e87eabf3b9727aafe2b7adbcb411a",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 48,
+  "prediction_sha256": "4deb782eebc8586c3cbc910c9945e94a52b07a058fc959e088ad8fbcc4c8852b",
+  "scope": "Physical constant routes and complete signed frame differences",
+  "status": "controlled-routing-verified",
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
