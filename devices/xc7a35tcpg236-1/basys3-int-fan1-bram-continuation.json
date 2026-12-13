@@ -1,0 +1,121 @@
+{
+  "cases": {
+    "detour": {
+      "bitstream_sha256": "a6dfbec7f5e027c058f8abff04822f8900173b34d08e6e09d1b031ca66ee1ccc",
+      "changed_positions": {
+        "00400313_024_22": 1,
+        "00400314_025_16": 1,
+        "00400315_025_17": 1,
+        "00400318_025_17": 1,
+        "00400319_024_23": 1,
+        "00400319_025_16": 1
+      },
+      "route_counts": {
+        "control": {
+          "fully routed nets": 105,
+          "nets with routing errors": 0,
+          "routable nets": 105
+        },
+        "detour": {
+          "fully routed nets": 105,
+          "nets with routing errors": 0,
+          "routable nets": 105
+        }
+      },
+      "selected_mux_choices": [
+        {
+          "feature": "INT_L.FAN_ALT1.BYP_BOUNCE4",
+          "tile": "INT_L_X6Y12"
+        },
+        {
+          "feature": "INT_L.IMUX_L6.BYP_BOUNCE4",
+          "tile": "INT_L_X6Y12"
+        },
+        {
+          "feature": "INT_L.BYP_ALT4.NE2END1",
+          "tile": "INT_L_X6Y12"
+        }
+      ],
+      "selections": 3
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00400313",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "24": "00400000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400314",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "25": "00010000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400315",
+          "frames": 1
+        },
+        {
+          "first": "00400318",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "25": "00020000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400319",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "24": "00800000",
+        "25": "00010000"
+      }
+    }
+  ],
+  "driver_sha256": "2eae8c0f05366a4671b9ffd690768c39d132e6e8936291d5dc94f80e4a108cfb",
+  "dynamic_net_pips_sha256": "2bb478fb9b31fce2497212b89a0442c5a0a0a2fb330841bec304e17b0b976d33",
+  "implicit_mux_choices": [
+    {
+      "feature": "INT_L.BYP_BOUNCE4.BYP_ALT4",
+      "tile": "INT_L_X6Y12"
+    }
+  ],
+  "native_control_bitstream_sha256": "bbacb7ee8c1789b296bb4f19345396003b2c60999bc50483da45b57383116717",
+  "native_pips_sha256": {
+    "control": "ceadda7126fc777c04b9ead5c942d4274d75621339ffbf42cf8a6ee243e9a3e9",
+    "detour": "39f3434116cbfd8e2a9a7f3f1210241dd98559127422a19df2975a712171ac26"
+  },
+  "native_route_driver_sha256": "eefb72762e4bf0eee638bbd1fcb00808e49919172e24213fd04948d7536b6234",
+  "original_bitstream_sha256": "48e5125c87483eb53b694db076851197022551586ceb48a4bf763ed945c37575",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 6,
+  "prediction_sha256": "0effea1432717c6de5015b6aef4908f98712692976f486a35badf8c4110f2539",
+  "scope": "Dynamic control of RAMB36E1 WEBWE[4] using the same left FAN1 continuation as the VCC baseline",
+  "shared_terminal_pips": [
+    "BRAM_L_X6Y10/BRAM_L.BRAM_FAN1_2->BRAM_FIFO36_WEBWEU4",
+    "INT_L_X6Y12/INT_L.FAN_ALT1->>FAN_L1"
+  ],
+  "status": "controlled-routing-verified",
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
