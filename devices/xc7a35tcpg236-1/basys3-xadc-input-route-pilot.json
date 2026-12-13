@@ -1,0 +1,102 @@
+{
+  "baseline_bitstream_sha256": "081b82808e5fa8d115be722cb8d65afac3e4bdf9629c63e21a5829d667b37af7",
+  "cases": {
+    "round-01": {
+      "bitstream_sha256": "2728e7430ef18f1a580a79edd9f64878e329318e1c5b1fb190f5ae982ec16cea",
+      "case": "round-01",
+      "complete_signed_delta": {
+        "00000915_052_04": 0,
+        "00000919_052_04": 0
+      },
+      "monitor_input": "DI[0]",
+      "net": "<const0>",
+      "pips_sha256": "25904de7a5e22f1e3fcedc40ccce9705282b65fca397a389508a8b8d280c7b64",
+      "removed_feature": "MONITOR_BOT.MONITOR_DI0.MONITOR_IMUX28_0",
+      "route_counts": {
+        "fully routed nets": 29,
+        "nets with routing errors": 0,
+        "routable nets": 29
+      }
+    },
+    "round-02": {
+      "bitstream_sha256": "9c043d2559a8edd9e03bb15c9b9e39370fd293e2e4ede10969945cc917a3e72b",
+      "case": "round-02",
+      "complete_signed_delta": {
+        "00000914_053_21": 0,
+        "00000918_053_21": 0
+      },
+      "monitor_input": "DADDR[0]",
+      "net": "<const0>",
+      "pips_sha256": "1ab57a231fea44ff9879a06a607bb1bbfc4f5ee9e7695eae204672fee295705b",
+      "removed_feature": "MONITOR_BOT.MONITOR_DADDR0.MONITOR_IMUX34_1",
+      "route_counts": {
+        "fully routed nets": 29,
+        "nets with routing errors": 0,
+        "routable nets": 29
+      }
+    },
+    "round-03": {
+      "bitstream_sha256": "56c47f4f78e6dd5271264c2373ab935b6e69e8d822df9f97d1caa85328b9e970",
+      "case": "round-03",
+      "complete_signed_delta": {},
+      "monitor_input": "CONVST",
+      "net": "<const0>",
+      "pips_sha256": "c1f56171ebb318eccf473ec1e9a3e3f22003cabd61efe7c894b5fc6e6c96e75f",
+      "removed_feature": null,
+      "route_counts": {
+        "fully routed nets": 29,
+        "nets with routing errors": 0,
+        "routable nets": 29
+      }
+    },
+    "round-04": {
+      "bitstream_sha256": "4fe0965bc46141630dd1c061d233cfb9e976aaaa3fa10f753c9795cb08f6bcd9",
+      "case": "round-04",
+      "complete_signed_delta": {},
+      "monitor_input": "DWE",
+      "net": "<const0>",
+      "pips_sha256": "c1f56171ebb318eccf473ec1e9a3e3f22003cabd61efe7c894b5fc6e6c96e75f",
+      "removed_feature": null,
+      "route_counts": {
+        "fully routed nets": 29,
+        "nets with routing errors": 0,
+        "routable nets": 29
+      }
+    },
+    "round-07": {
+      "bitstream_sha256": "30a80a1d85364db3418170b3d290e508417617e3808297da16d26f29073d7e38",
+      "case": "round-07",
+      "complete_signed_delta": {},
+      "monitor_input": "CONVSTCLK",
+      "net": "<const0>",
+      "pips_sha256": "c1f56171ebb318eccf473ec1e9a3e3f22003cabd61efe7c894b5fc6e6c96e75f",
+      "removed_feature": null,
+      "route_counts": {
+        "fully routed nets": 29,
+        "nets with routing errors": 0,
+        "routable nets": 29
+      }
+    }
+  },
+  "native_route_driver_sha256": "1afc7c04e186b4656e58235ff5dfd0bf1952abf423b21c5f1b6dbf698ebc1f8a",
+  "no_direct_bits_in_scope": [
+    "MONITOR_BOT.MONITOR_DADDR0.MONITOR_IMUX34_1",
+    "MONITOR_BOT.MONITOR_DI0.MONITOR_IMUX28_0"
+  ],
+  "part": "xc7a35tcpg236-1",
+  "pending_outside_connections": {
+    "round-05": {
+      "input": "DEN",
+      "missing": "'LIOI3.IOI_ILOGIC1_O.LIOI_ILOGIC1_D'"
+    },
+    "round-06": {
+      "input": "RESET",
+      "missing": "'LIOI3.IOI_ILOGIC0_O.LIOI_ILOGIC0_D'"
+    }
+  },
+  "predictions_sha256": "de6b43afbeefbf13c61bb59d0958174ae83b99c6479548b3a6bbd23ad068f8d1",
+  "scope": "Single input route removals and controls with preserved physical default routes at XADC_X0Y0",
+  "status": "controlled-xadc-input-routes-verified",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
