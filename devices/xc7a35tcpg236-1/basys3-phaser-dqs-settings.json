@@ -1,0 +1,146 @@
+{
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0000151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "37": "00020000",
+        "38": "00c00000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0000151d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "38": "00400000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "44": "00020000",
+        "45": "00c00000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "45": "00400000"
+      }
+    }
+  ],
+  "controls_sha256": "48a42f996190213910be9764fecf99e393643423b2ad01f9f0253cd4372e78d1",
+  "expected_signed_deltas": {
+    "mixed_0": {
+      "0000151c_037_17": 0,
+      "0000151c_038_22": 0
+    },
+    "mixed_5": {
+      "0000151c_037_17": 0,
+      "0000151c_038_23": 1
+    },
+    "mixed_7": {
+      "0000151c_037_17": 0,
+      "0000151c_038_23": 1,
+      "0000151d_038_22": 1
+    },
+    "pattern_0": {
+      "0000151c_038_22": 0
+    },
+    "pattern_1": {},
+    "pattern_2": {
+      "0000151c_038_22": 0,
+      "0000151d_038_22": 1
+    },
+    "pattern_3": {
+      "0000151d_038_22": 1
+    },
+    "pattern_4": {
+      "0000151c_038_22": 0,
+      "0000151c_038_23": 1
+    },
+    "pattern_5": {
+      "0000151c_038_23": 1
+    },
+    "pattern_6": {
+      "0000151c_038_22": 0,
+      "0000151c_038_23": 1,
+      "0000151d_038_22": 1
+    },
+    "pattern_7": {
+      "0000151c_038_23": 1,
+      "0000151d_038_22": 1
+    },
+    "recal_off": {
+      "0000151c_037_17": 0
+    }
+  },
+  "frame_delta": "-0x00400000",
+  "heldout_source": "PHASER_IN_PHY_X1Y4",
+  "native_driver_sha256": "966c18cb63b51a10d870cdab33f6a16e95eb0d4b14a850a1b11dcd081e61f6c7",
+  "native_pilot_pattern_bitstreams_sha256": {
+    "0": "95b947977f8ec2c0c93f599621150faab73597c8842d263f2d4b7210063711c0",
+    "1": "093ccd28a1934adffa67138fac238997700842433318c799f7291715ec24bf0e",
+    "2": "808c10a9a5b75d5df13a6154e89bb392f5789a2538a0a774a75b9d9898f73635",
+    "3": "32ef6da754c46fe62bc12f76faa6076bfa0c2d320bbdb6f37ca87c57dcf4374b",
+    "4": "a232447f456a039f7f726a68faa09ea8f0116888fcf924bea4adc11710591e6c",
+    "5": "849adbc85f524fd6c1c736f9736ef12302196abfe5c6f22f5dcf30321f5ca99e",
+    "6": "2a7fac90ad2f92de178c9302d717402821c48e802dabc105884fd448b2ef0db2",
+    "7": "e0bd87a5ce61c0a30c6ca41842de641fd373cb84f5dbe682bed7b43c62550dee"
+  },
+  "native_reference_sha256": "cd70e301b4175c10d16487856c783ca025a675ce424072979c62dfebdb21b416",
+  "native_upper_bitstreams_sha256": {
+    "mixed_0": "0d56865d999d3afb8945ed78f151f74ae3b56aadb65a198ba9d26181bcc4d8dd",
+    "mixed_5": "fe9383713346015209b1a94305a456f99eb3ec6918e97ae2d15811a01f0bc65d",
+    "mixed_7": "c4126516c0854dd6d3a7d556276c762451fccf7b712194c4e87b60863e4c61a9",
+    "pattern_0": "cb74f5db28d081141f9b9720aa44f1451f0fc87ae9d297221194bc6ed251460d",
+    "pattern_1": "5a91052ec67af8af9089db855700faeacd542d2fe06f9f1d5669b46fc43e6e20",
+    "pattern_2": "2dc3962ffd968653af672000c47d6113ec00c68732f54f7d45baa141585f77ba",
+    "pattern_3": "7bb929fc1a9942229dc763a9f913535d8686614be582ed8744bb2901f02135d4",
+    "pattern_4": "9a67a7bf76d753c66b45f8df20131455484f288bbc1c83c2486b93dbff3e4b45",
+    "pattern_5": "ab19ea38d57b0dfc7ba8e9ff69a809e1fabdce0b0f3bb1f8a77c1686e77a4856",
+    "pattern_6": "49cd3f1a0eaaa6b8213a5e6ffa851709e3ba5ce9819a83f7f89e8892c9c27bc7",
+    "pattern_7": "5c13e3c1f39042d02eea2b9c8d38619a9b2f0f0ac7556238d3875d3ccf24540e",
+    "recal_off": "af65d011325cdd5edfa972979baf031f81e87fd5f6d8e781c4a83e314c6677da"
+  },
+  "part": "xc7a35tcpg236-1",
+  "pilot_inputs_sha256": {
+    "base": "093ccd28a1934adffa67138fac238997700842433318c799f7291715ec24bf0e",
+    "pattern_0": "95b947977f8ec2c0c93f599621150faab73597c8842d263f2d4b7210063711c0",
+    "pattern_3": "32ef6da754c46fe62bc12f76faa6076bfa0c2d320bbdb6f37ca87c57dcf4374b",
+    "pattern_4": "a232447f456a039f7f726a68faa09ea8f0116888fcf924bea4adc11710591e6c",
+    "recal_off": "d841dff60ed6f8a1b77106300b3ffedd0cb745f389ca888f76cc27eca622f186"
+  },
+  "pilot_pattern_lsbit_first": [
+    "0040151c_045_22",
+    "0040151d_045_22",
+    "0040151c_045_23"
+  ],
+  "pilot_recal_position": "0040151c_044_17",
+  "pilot_source": "PHASER_IN_PHY_X1Y1",
+  "positions": 8,
+  "predictions_sha256": "9dab0f8f2af88821f78636fc5fddd3db39b1cd1bb7b6bf8d243fd73b8a3cf9c3",
+  "scope": "All DQS find patterns and both auto recalibration settings with three combinations",
+  "status": "controlled-phaser-dqs-fields-transferred",
+  "vivado": "2026.2",
+  "vivado_build": "6713330",
+  "word_delta": -7
+}
