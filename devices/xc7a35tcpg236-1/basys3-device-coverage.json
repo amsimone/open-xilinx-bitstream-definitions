@@ -418,6 +418,22 @@
       "replay_feature_evidence_sha256": "d72b3e11c9ecf418a36ddfc9a6bbabce055e8e30d5b01fe8da6d4e69fcdbc99d",
       "seed": 101,
       "top": "right_clb_probe"
+    },
+    {
+      "bitstream_sha256": "fd1d9b089f7bf1f1f096231f4dea1e231909e7b61c7de6ce172f26235b0def27",
+      "feature_ledger_sha256": "4f42b7e91055598e9a8c24b92723b7e0c1e73689ade1396607d6e6d3002c2273",
+      "frames_sha256": "3ba34bac8eccd30fbcb35c9019b959ea4da8f9687af7df250e6ca7b22a7dd744",
+      "replay_feature_evidence_sha256": "942c6b642f03dca4a4b4008ae215199b96182ff48e928f51257ddc3fd3f98a8b",
+      "seed": 109,
+      "top": "right_clb_probe"
+    },
+    {
+      "bitstream_sha256": "e24357bd257dbc0f1f44db049d0ce5ab898c9e19f8d7f5229d260923896db2ec",
+      "feature_ledger_sha256": "f65d4fc71543c27cb95e82286611bbe7b2c083dbe8e6601e8e7cee7896684d37",
+      "frames_sha256": "719d547de7a63986e91c668c3a0436862ff3a96d71c39b0c1e21f50c4e22e421",
+      "replay_feature_evidence_sha256": "7a1a598a70e9305fbedaaaace7ae69c7cbe02a441079480af05cf5d1a06535c4",
+      "seed": 111,
+      "top": "right_clb_probe"
     }
   ],
   "by_block": {
@@ -445,16 +461,16 @@
       "essential_without_role": 3161,
       "frame_ecc": 56992,
       "observed_set_without_xray": 178,
-      "open_assigned": 779973,
-      "open_set": 722638,
+      "open_assigned": 865583,
+      "open_set": 797030,
       "positions": 14169088,
-      "positions_corroborated_or_controlled": 2835154,
+      "positions_corroborated_or_controlled": 2885549,
       "tile_window": 12564244,
       "unattributed_data_positions": 2254766,
       "unexplained": 0,
-      "unobserved_data_positions": 10310807,
-      "vivado_corroborated": 767236,
-      "vivado_set": 2324811,
+      "unobserved_data_positions": 10262736,
+      "vivado_corroborated": 852921,
+      "vivado_set": 2395143,
       "xray_candidate": 11857330
     }
   },
@@ -586,27 +602,27 @@
         "implicit": 108,
         "named": 3636,
         "named_controlled": 49,
-        "named_replayed": 3016,
-        "named_replayed_at_multiple_tiles": 2908,
-        "named_replayed_in_multiple_clock_rows": 2463,
-        "named_verified": 3027
+        "named_replayed": 3021,
+        "named_replayed_at_multiple_tiles": 2911,
+        "named_replayed_in_multiple_clock_rows": 2472,
+        "named_verified": 3032
       },
       "INT_R": {
         "implicit": 108,
         "named": 3636,
         "named_controlled": 42,
-        "named_replayed": 3070,
-        "named_replayed_at_multiple_tiles": 2911,
-        "named_replayed_in_multiple_clock_rows": 2590,
-        "named_verified": 3083
+        "named_replayed": 3086,
+        "named_replayed_at_multiple_tiles": 2926,
+        "named_replayed_in_multiple_clock_rows": 2622,
+        "named_verified": 3098
       }
     },
-    "template_table_sha256": "0da42ca5ca002f09d4cb2a286fd4c55f0a81cca88dd9500d0216d1ebbcb1d7c5"
+    "template_table_sha256": "913af2bff3e2252db893bc45e8412b27d014f32049246fc882bc5c806a1d3754"
   },
   "observations": {
-    "set_positions": 2354677,
+    "set_positions": 2424953,
     "set_positions_without_candidate_or_independent_evidence": 0,
-    "set_positions_without_independent_evidence": 962814
+    "set_positions_without_independent_evidence": 960498
   },
   "part": "xc7a35tcpg236-1",
   "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
@@ -616,16 +632,16 @@
     "essential_without_role": 3161,
     "frame_ecc": 70304,
     "observed_set_without_xray": 178,
-    "open_assigned": 798386,
-    "open_set": 741051,
+    "open_assigned": 883996,
+    "open_set": 815443,
     "positions": 17478656,
-    "positions_corroborated_or_controlled": 5599954,
+    "positions_corroborated_or_controlled": 5650349,
     "tile_window": 15636244,
     "unattributed_data_positions": 2786222,
     "unexplained": 0,
-    "unobserved_data_positions": 10842263,
-    "vivado_corroborated": 767236,
-    "vivado_set": 2343224,
+    "unobserved_data_positions": 10794192,
+    "vivado_corroborated": 852921,
+    "vivado_set": 2413556,
     "xray_candidate": 14622130
   },
   "prjxray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
@@ -839,6 +855,7 @@
     "13ad901d4cf7bdc2e0d6cd03f6a7e78e953b913ef1021249af1d3eac7075234f": 1005,
     "148dba345a694bd622199963330f319f418870e8289434554e4533309d07d0b6": 163937,
     "15ec576bee25ecf879d2ef5c4e025dcfde466f8350a877c485211ef436eb719f": 303,
+    "15f91c39328e77ebc3222a8d2318aa61fd49250ff83fd5972175d85bfabde78b": 50126,
     "1b66f479967940e981498646f7f0dad74eff242dba561c879102dd890bc26f69": 65503,
     "1ce7df6c1cd44e43ce222a25066b9085b347b7e465346aae9e4e781bde0416bc": 20944,
     "1ce8e62775adaa210381951eb8c469730c117d71dc6905f9e97c62f8504bbe75": 206399,
@@ -1020,6 +1037,7 @@
     "f1dc8d8f3396cdf5351c48dc9224ab2fc26ab7796a7bb8e4c3f8ae1838986385": 20957,
     "f2d74cca708c45f8ba6eb7dc7b9178314eadb7a7b357fbf0c80e3de741c59ce0": 21124,
     "f5de693adeb4f986a711794db9e3576336551f81101d5fbf65acda4d4adfa059": 1340,
+    "f5e0fadffd8d1e8700e56b501af9892e2469710865042bd8b978969ec80a9537": 50243,
     "f6492ef2f8f9cf4b7847107cfe355f25894b53c547ef4b9324c8489ef69a3185": 995,
     "f7f281a3a08b97e15dde7a7f34146066eaeb9a4e5d75d416ac25e93fec24a135": 2404,
     "f8ec989cd53d8800bac32a2098133c630dd003984491db2ba8e835889b11d824": 67926,
