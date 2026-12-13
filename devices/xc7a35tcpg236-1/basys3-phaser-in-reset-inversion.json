@@ -1,0 +1,232 @@
+{
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0000151c",
+          "frames": 1
+        },
+        {
+          "first": "0040151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "37": "08000000"
+      }
+    }
+  ],
+  "fine_delay_evidence_sha256": "b4a2dc805f81a6c8c5413218d330047f9175d73306025f300407942cec03573a",
+  "lower": {
+    "base": {
+      "bitstream_sha256": "0a2b01a830a62e25643c512cd8621a6f77c0864823c0e73a8097ec58919e1804",
+      "complete_signed_delta": {},
+      "settings": {
+        "FINE_DELAY": "0",
+        "IS_RST_INVERTED": "1'b0",
+        "case": "base",
+        "site": "PHASER_IN_PHY_X1Y0"
+      }
+    },
+    "fine17": {
+      "bitstream_sha256": "934f71fca2fc5f7799f22ef715bebb5936c425ba72dfeae005fe8464b341da96",
+      "complete_signed_delta": {
+        "0040151c_039_19": 1,
+        "0040151c_039_21": 1
+      },
+      "settings": {
+        "FINE_DELAY": "17",
+        "IS_RST_INVERTED": "1'b0",
+        "case": "fine17",
+        "site": "PHASER_IN_PHY_X1Y0"
+      }
+    },
+    "fine42": {
+      "bitstream_sha256": "e97df69937076e47e873386583f9a3aa9e48e08cba0bb6f561d0a04084f5b6be",
+      "complete_signed_delta": {
+        "0040151d_039_19": 1,
+        "0040151d_039_20": 1,
+        "0040151d_039_21": 1
+      },
+      "settings": {
+        "FINE_DELAY": "42",
+        "IS_RST_INVERTED": "1'b0",
+        "case": "fine42",
+        "site": "PHASER_IN_PHY_X1Y0"
+      }
+    },
+    "fine57": {
+      "bitstream_sha256": "b13e07890f87f748443788b271aa09d36fc03adad1040a5e1894196fa056cabb",
+      "complete_signed_delta": {
+        "0040151c_039_19": 1,
+        "0040151c_039_21": 1,
+        "0040151d_039_20": 1,
+        "0040151d_039_21": 1
+      },
+      "settings": {
+        "FINE_DELAY": "57",
+        "IS_RST_INVERTED": "1'b0",
+        "case": "fine57",
+        "site": "PHASER_IN_PHY_X1Y0"
+      }
+    },
+    "mixed23": {
+      "bitstream_sha256": "8c6c0495103a5ffe5c93fae0aa9329a22a946855c1d954192ede0b56ab76feda",
+      "complete_signed_delta": {
+        "0040151c_037_27": 1,
+        "0040151c_039_19": 1,
+        "0040151c_039_20": 1,
+        "0040151c_039_21": 1,
+        "0040151d_039_19": 1
+      },
+      "settings": {
+        "FINE_DELAY": "23",
+        "IS_RST_INVERTED": "1'b1",
+        "case": "mixed23",
+        "site": "PHASER_IN_PHY_X1Y0"
+      }
+    },
+    "reset": {
+      "bitstream_sha256": "7cc6ee8b0b42f172a37ed416b47bd4656ad4d80e3ca7af75bf07a3b65e7aa17f",
+      "complete_signed_delta": {
+        "0040151c_037_27": 1
+      },
+      "settings": {
+        "FINE_DELAY": "0",
+        "IS_RST_INVERTED": "1'b1",
+        "case": "reset",
+        "site": "PHASER_IN_PHY_X1Y0"
+      }
+    }
+  },
+  "lower_checkpoint_sha256": "6ed518ad9196281dcfe9dc6508f2ee49968ca96e9d3b28b15d0d13fd3a8b63a3",
+  "lower_controlled_reset_position": "0040151c_037_27",
+  "lower_route_counts": {
+    "fully routed nets": 13,
+    "nets with routing errors": 0,
+    "routable nets": 13
+  },
+  "part": "xc7a35tcpg236-1",
+  "predicted_upper_signed_delta": {
+    "base": {},
+    "fine17": {
+      "0000151c_039_19": 1,
+      "0000151c_039_21": 1
+    },
+    "fine42": {
+      "0000151d_039_19": 1,
+      "0000151d_039_20": 1,
+      "0000151d_039_21": 1
+    },
+    "fine57": {
+      "0000151c_039_19": 1,
+      "0000151c_039_21": 1,
+      "0000151d_039_20": 1,
+      "0000151d_039_21": 1
+    },
+    "mixed23": {
+      "0000151c_037_27": 1,
+      "0000151c_039_19": 1,
+      "0000151c_039_20": 1,
+      "0000151c_039_21": 1,
+      "0000151d_039_19": 1
+    },
+    "reset": {
+      "0000151c_037_27": 1
+    }
+  },
+  "predictions_sha256": "0f09d883b0b0de6564b29bd90d1178931064f5dc1c2ae301eb5ea12ec90346e4",
+  "status": "controlled-phaser-in-reset-inversion-transferred",
+  "upper": {
+    "base": {
+      "bitstream_sha256": "4f4d4fcd976a92e312a090471a48d7a8ab9eabae01d337d6da2fa339ad1074ab",
+      "complete_signed_delta": {},
+      "settings": {
+        "FINE_DELAY": "0",
+        "IS_RST_INVERTED": "1'b0",
+        "case": "base",
+        "site": "PHASER_IN_PHY_X1Y4"
+      }
+    },
+    "fine17": {
+      "bitstream_sha256": "d75d80b02403123d064cd2279cb1a3d4571e5a51b112ad7c13e0683ff0482744",
+      "complete_signed_delta": {
+        "0000151c_039_19": 1,
+        "0000151c_039_21": 1
+      },
+      "settings": {
+        "FINE_DELAY": "17",
+        "IS_RST_INVERTED": "1'b0",
+        "case": "fine17",
+        "site": "PHASER_IN_PHY_X1Y4"
+      }
+    },
+    "fine42": {
+      "bitstream_sha256": "438cae2ac79ffae34aa07774f5f8b0b727ce9a80c53e4bc5b8e16de000f31e7c",
+      "complete_signed_delta": {
+        "0000151d_039_19": 1,
+        "0000151d_039_20": 1,
+        "0000151d_039_21": 1
+      },
+      "settings": {
+        "FINE_DELAY": "42",
+        "IS_RST_INVERTED": "1'b0",
+        "case": "fine42",
+        "site": "PHASER_IN_PHY_X1Y4"
+      }
+    },
+    "fine57": {
+      "bitstream_sha256": "2ec48d8a3fa25a324185a97721aa0c57f158344f870eba4a415019d908edd3c7",
+      "complete_signed_delta": {
+        "0000151c_039_19": 1,
+        "0000151c_039_21": 1,
+        "0000151d_039_20": 1,
+        "0000151d_039_21": 1
+      },
+      "settings": {
+        "FINE_DELAY": "57",
+        "IS_RST_INVERTED": "1'b0",
+        "case": "fine57",
+        "site": "PHASER_IN_PHY_X1Y4"
+      }
+    },
+    "mixed23": {
+      "bitstream_sha256": "234b413fbb6b04daebdf1652f65363110cc7785c23a55ab9a4f43e7388d78f7e",
+      "complete_signed_delta": {
+        "0000151c_037_27": 1,
+        "0000151c_039_19": 1,
+        "0000151c_039_20": 1,
+        "0000151c_039_21": 1,
+        "0000151d_039_19": 1
+      },
+      "settings": {
+        "FINE_DELAY": "23",
+        "IS_RST_INVERTED": "1'b1",
+        "case": "mixed23",
+        "site": "PHASER_IN_PHY_X1Y4"
+      }
+    },
+    "reset": {
+      "bitstream_sha256": "24980d10417da1ca76fc8f5efb56675c636c2f76c1da4dc344c03dede50adfd3",
+      "complete_signed_delta": {
+        "0000151c_037_27": 1
+      },
+      "settings": {
+        "FINE_DELAY": "0",
+        "IS_RST_INVERTED": "1'b1",
+        "case": "reset",
+        "site": "PHASER_IN_PHY_X1Y4"
+      }
+    }
+  },
+  "upper_checkpoint_sha256": "72e7379b2d7dab1190ceb05b9592deb580fea83884deef856ec791ba8e461502",
+  "upper_controlled_reset_position": "0000151c_037_27",
+  "upper_controls_sha256": "2fc64b6d0286d1d5266b3fc5e3dd638f7d66231a7e90aaa8c3df94c8080c8a34",
+  "upper_route_counts": {
+    "fully routed nets": 13,
+    "nets with routing errors": 0,
+    "routable nets": 13
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
