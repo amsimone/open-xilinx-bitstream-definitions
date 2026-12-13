@@ -1,0 +1,272 @@
+{
+  "baseline_driver_sha256": "23aa817b571a784291384671021f6d59d7b839dd65f5a01adf7816340c6468c7",
+  "bitstream_driver_sha256": "5c34e80ddff7aa38b244bf8e9cddf8a95d55253dcfbfe0439ff8f0d9683cb4db",
+  "cases": {
+    "round-01": {
+      "attempts": 2,
+      "bitstream_sha256": "8cc9c97175bdb0f6cbff1a772de7ff2aac0c700395f9440be9ca29b234fe668a",
+      "changed_positions": {
+        "00020608_001_23": 0,
+        "0002060a_000_01": 0,
+        "0002060b_000_10": 1,
+        "0002060c_000_10": 1,
+        "0002060d_000_01": 0,
+        "0002060d_001_23": 0,
+        "00020610_003_25": 0,
+        "00020613_003_24": 1,
+        "00020617_003_25": 0,
+        "00020619_003_25": 0,
+        "0040130b_000_31": 1,
+        "0040130d_000_31": 1,
+        "00401311_000_17": 1,
+        "00401312_000_16": 0,
+        "00401388_000_19": 1,
+        "0040138b_000_29": 0,
+        "0040138d_000_29": 0,
+        "0040138f_000_19": 1,
+        "0040140a_001_13": 0,
+        "0040140b_001_12": 1,
+        "0040140c_001_12": 1,
+        "0040140d_001_13": 0
+      },
+      "checkpoint_sha256": "72f90be6dd2869984e9eada493ce40a6ac303dd76d054e406dcb12a410f4446f",
+      "pips_sha256": "51613d75eafa51d44a687b9a7b3e9f89185caaf81aa13eadb8abe119e6984ab6",
+      "route_counts": {
+        "fully routed nets": 13,
+        "nets with fixed routing": 2,
+        "nets with routing errors": 0,
+        "routable nets": 13
+      },
+      "selected_mux_choices": [
+        {
+          "feature": "INT_L.SS2BEG0.LOGIC_OUTS_L12",
+          "tile": "INT_L_X12Y100"
+        },
+        {
+          "feature": "INT_L.SW2BEG2.LOGIC_OUTS_L14",
+          "tile": "INT_L_X40Y0"
+        }
+      ],
+      "selected_mux_positions": [
+        "0002060a_000_01",
+        "0002060b_000_10",
+        "0002060c_000_10",
+        "0002060d_000_01",
+        "0040140a_001_13",
+        "0040140b_001_12",
+        "0040140c_001_12",
+        "0040140d_001_13"
+      ],
+      "selections": 2
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00020608",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "1": "00800000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0002060a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "00000002"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0002060b",
+          "frames": 2
+        }
+      ],
+      "word_masks": {
+        "0": "00000400"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0002060d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "00000002",
+        "1": "00800000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020610",
+          "frames": 1
+        },
+        {
+          "first": "00020617",
+          "frames": 1
+        },
+        {
+          "first": "00020619",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "3": "02000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020613",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "3": "01000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040130b",
+          "frames": 1
+        },
+        {
+          "first": "0040130d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "80000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00401311",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "00020000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00401312",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "00010000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00401388",
+          "frames": 1
+        },
+        {
+          "first": "0040138f",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "00080000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040138b",
+          "frames": 1
+        },
+        {
+          "first": "0040138d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "20000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040140a",
+          "frames": 1
+        },
+        {
+          "first": "0040140d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "1": "00002000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040140b",
+          "frames": 2
+        }
+      ],
+      "word_masks": {
+        "1": "00001000"
+      }
+    }
+  ],
+  "driver_sha256": "4cff7e233e51fc8febe821aff1ea1b8444a0ac47fc11fbbd0f0355736e168ea9",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 22,
+  "prediction_sha256": "620ef386783aba6956658fee47d9a0295c69d450877aff4309320eb6b16591ef",
+  "prjxray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
+  "route_evidence_sha256": {
+    "attempts.tsv": "8a74fc161bb7d8e21cb58bfd7d703c6e3b8c9530259c9ad6865fa31e78c04a87",
+    "baseline-pips.txt": "726a3f7c73d52d6f5cd8e9cb5ab9662cef31a10d8141ec261686e5a049b9a299",
+    "selected.tsv": "47a2ac0e46d967db9a55afcf13fce2a8fcf1e233a3322d65fb5dfd5440152ad2"
+  },
+  "scope": "Point-to-point fabric routes to fixed IMUX endpoints",
+  "selected_mux_positions": [
+    "0002060a_000_01",
+    "0002060b_000_10",
+    "0002060c_000_10",
+    "0002060d_000_01",
+    "0040140a_001_13",
+    "0040140b_001_12",
+    "0040140c_001_12",
+    "0040140d_001_13"
+  ],
+  "source_driver_sha256": "23aa817b571a784291384671021f6d59d7b839dd65f5a01adf7816340c6468c7",
+  "source_sha256": {
+    "baseline.bit": "1a0da3aed6e0cdabbf03bad9a38b983c2ffad3f2d7abe4ef05a851c2f099ff2e",
+    "baseline.dcp": "93951dde10557cfa0fd885c9465c40f2628363af959a24718125f97ef224e79b",
+    "imux_bank.v": "1008b53758fa8797555fd7d87489b0202ce5153e682a68986d40d18421815c31",
+    "placements.tsv": "71a397667c2e2b224429a44bbd87c7088d4f97c2d1d7677666926846400afcf5",
+    "targets.tsv": "25a7ba9aea0d339a5ec1727986252514c9414a58ca68a6f15477e5917c06f91e"
+  },
+  "status": "controlled-routing-verified",
+  "targets": 2,
+  "targets_by_orientation_and_row": {
+    "L0": 1,
+    "L2": 1
+  },
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

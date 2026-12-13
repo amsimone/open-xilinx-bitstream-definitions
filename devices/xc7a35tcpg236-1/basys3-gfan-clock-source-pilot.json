@@ -1,0 +1,121 @@
+{
+  "baseline_driver_sha256": "314bcb916bd421d49f9804fc11572306db8cdead411b59cf1e40c942957ebf64",
+  "bitstream_driver_sha256": "5c34e80ddff7aa38b244bf8e9cddf8a95d55253dcfbfe0439ff8f0d9683cb4db",
+  "cases": {
+    "round-01": {
+      "attempts": 2,
+      "baseline_mux_choices": [
+        {
+          "feature": "INT_L.GFAN0.GCLK_L_B0",
+          "tile": "INT_L_X12Y100"
+        },
+        {
+          "feature": "INT_R.GFAN1.GCLK_B1_EAST",
+          "tile": "INT_R_X13Y100"
+        }
+      ],
+      "bitstream_sha256": "27fc2ef9cfbf3167fcbf5290e61249447dbf4f74e42856133219a546618d5448",
+      "changed_positions": {
+        "00020600_000_10": 0,
+        "00020601_000_09": 1,
+        "00020680_000_18": 1,
+        "00020680_000_19": 0
+      },
+      "checkpoint_sha256": "4ea201139a25b890fa43ba94173d984ccd2a78070ae2398626b95070ce109bd9",
+      "pips_sha256": "ae6fe4291ca12de0a84efeb46ad54108a45587ea3f0b7b6ad2929d0dab9d3d46",
+      "route_counts": {
+        "fully routed nets": 8,
+        "nets with fixed routing": 2,
+        "nets with routing errors": 0,
+        "routable nets": 8
+      },
+      "selected_mux_choices": [
+        {
+          "feature": "INT_R.GFAN1.GCLK_B0_EAST",
+          "tile": "INT_R_X13Y100"
+        },
+        {
+          "feature": "INT_L.GFAN0.GCLK_L_B1",
+          "tile": "INT_L_X12Y100"
+        }
+      ],
+      "selected_mux_positions": [
+        "00020600_000_10",
+        "00020601_000_09",
+        "00020680_000_18",
+        "00020680_000_19"
+      ],
+      "selections": 2
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00020600",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "00000400"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020601",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "00000200"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020680",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "000c0000"
+      }
+    }
+  ],
+  "driver_sha256": "314bcb916bd421d49f9804fc11572306db8cdead411b59cf1e40c942957ebf64",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 4,
+  "prediction_sha256": "9b12201e5c771e6eee3407d66063f4ea8e8c16dad1fb365ddb1e53770061349b",
+  "prjxray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
+  "route_evidence_sha256": {
+    "attempts.tsv": "fb84af6d45558d5984e8d9178d697d1c56e72c65936738ddcc4d2c56ad8a012c",
+    "baseline-pips.txt": "dcefa1fa4b879151e44d8b057370a731fb955ab999799099c4e5a07d1573b84a",
+    "selected.tsv": "5c7089ee513f8e4595dcef9e9dd25816b8098f59ca2a27500dc494dc6522eb16"
+  },
+  "scope": "Point-to-point fabric routes to fixed IMUX endpoints",
+  "selected_mux_positions": [
+    "00020600_000_10",
+    "00020601_000_09",
+    "00020680_000_18",
+    "00020680_000_19"
+  ],
+  "source_driver_sha256": "314bcb916bd421d49f9804fc11572306db8cdead411b59cf1e40c942957ebf64",
+  "source_sha256": {
+    "baseline.bit": "9346be914da27ebf7b18d132ec018e30f5ccbfb58b15ba4269c19bdca90041f1",
+    "baseline.dcp": "3da6a3e603620010665cdb7677ff0e8639a085f9b8d27f983f894a22be9fadd8",
+    "imux_bank.v": "17c62af597a0783fe96e70aa79d6ec519784628104116792a140200b0e22f3f0",
+    "placements.tsv": "b29041d8d4912535e7a887d55241afa6cfa3ea74b8184b189308bc3f3a39a9dd",
+    "targets.tsv": "b8adce298df8b48a225a2b38caa3c878378e00ba2e0766c9ccb9da03d10647ec"
+  },
+  "status": "controlled-routing-verified",
+  "targets": 2,
+  "targets_by_orientation_and_row": {
+    "L2": 1,
+    "R2": 1
+  },
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

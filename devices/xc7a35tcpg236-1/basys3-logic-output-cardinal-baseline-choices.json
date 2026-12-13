@@ -1,0 +1,685 @@
+{
+  "baseline_driver_sha256": "23aa817b571a784291384671021f6d59d7b839dd65f5a01adf7816340c6468c7",
+  "bitstream_driver_sha256": "5c34e80ddff7aa38b244bf8e9cddf8a95d55253dcfbfe0439ff8f0d9683cb4db",
+  "cases": {
+    "round-01": {
+      "attempts": 4,
+      "baseline_mux_choices": [
+        {
+          "feature": "INT_L.NN2BEG1.LOGIC_OUTS_L13",
+          "tile": "INT_L_X28Y145"
+        },
+        {
+          "feature": "INT_R.NN2BEG1.LOGIC_OUTS13",
+          "tile": "INT_R_X19Y45"
+        },
+        {
+          "feature": "INT_R.NN2BEG1.LOGIC_OUTS9",
+          "tile": "INT_R_X31Y80"
+        },
+        {
+          "feature": "INT_R.SS2BEG0.LOGIC_OUTS12",
+          "tile": "INT_R_X13Y123"
+        }
+      ],
+      "bitstream_sha256": "ce4d8f353ee59c324f3dc90115ed578ddee6aa3067c09dfe1be7fb8a1c6f3e5d",
+      "changed_positions": {
+        "00000f87_065_16": 0,
+        "00000f87_067_16": 1,
+        "00000f88_067_07": 0,
+        "00000f89_063_19": 1,
+        "00000f8a_061_23": 1,
+        "00000f8b_061_18": 0,
+        "00000f8c_061_18": 0,
+        "00000f8c_063_18": 1,
+        "00000f8d_061_23": 1,
+        "00000f8d_067_07": 0,
+        "00000f8f_065_17": 0,
+        "00000f8f_067_17": 1,
+        "00000f90_069_02": 1,
+        "00000f93_069_03": 0,
+        "00000f96_069_02": 0,
+        "00000f97_069_02": 1,
+        "00020688_039_14": 0,
+        "00020688_040_30": 0,
+        "00020688_042_14": 0,
+        "00020689_044_09": 1,
+        "0002068a_046_09": 1,
+        "0002068b_046_10": 0,
+        "0002068c_044_08": 1,
+        "0002068c_046_10": 0,
+        "0002068d_039_15": 0,
+        "0002068d_040_31": 0,
+        "0002068d_046_09": 1,
+        "0002068f_042_15": 0,
+        "00020691_037_25": 0,
+        "00020693_037_24": 1,
+        "00020696_037_25": 1,
+        "00020697_037_25": 0,
+        "00020706_042_11": 1,
+        "00020708_038_13": 1,
+        "0002070e_042_10": 1,
+        "0002070f_038_13": 1,
+        "00020d08_095_17": 0,
+        "00020d0f_095_17": 0,
+        "00020d10_097_02": 0,
+        "00020d11_097_02": 1,
+        "00020d8b_097_13": 1,
+        "00020d8f_097_13": 1,
+        "00020e06_095_17": 1,
+        "00020e08_093_22": 1,
+        "00020e09_095_15": 0,
+        "00020e0a_091_23": 1,
+        "00020e0b_091_18": 0,
+        "00020e0c_095_16": 1,
+        "00020e0d_093_23": 1,
+        "00020e0e_091_23": 1,
+        "00020e0e_095_14": 0,
+        "00020e0f_091_18": 0,
+        "00400988_097_22": 1,
+        "00400989_093_19": 1,
+        "0040098a_091_23": 1,
+        "0040098b_091_18": 0,
+        "0040098b_095_18": 0,
+        "0040098c_093_18": 1,
+        "0040098e_091_23": 1,
+        "0040098e_095_18": 0,
+        "0040098f_091_18": 0,
+        "0040098f_097_23": 1,
+        "00400990_099_26": 0,
+        "00400993_099_27": 1,
+        "00400996_099_26": 1,
+        "00400998_099_26": 1
+      },
+      "checkpoint_sha256": "c6020a4289fa2bc3b2999e1e3c43efbc1561d31061676e07997b8b25904d674f",
+      "pips_sha256": "e87d9f361d6e7267622acc1a8516bb4776663d0ff62bf4eeea0c284f226a11b2",
+      "route_counts": {
+        "fully routed nets": 80,
+        "nets with fixed routing": 4,
+        "nets with routing errors": 0,
+        "routable nets": 80
+      },
+      "selected_mux_choices": [
+        {
+          "feature": "INT_L.NR1BEG1.LOGIC_OUTS_L13",
+          "tile": "INT_L_X28Y145"
+        },
+        {
+          "feature": "INT_R.NR1BEG1.LOGIC_OUTS13",
+          "tile": "INT_R_X19Y45"
+        },
+        {
+          "feature": "INT_R.NR1BEG1.LOGIC_OUTS9",
+          "tile": "INT_R_X31Y80"
+        },
+        {
+          "feature": "INT_R.SL1BEG0.LOGIC_OUTS12",
+          "tile": "INT_R_X13Y123"
+        }
+      ],
+      "selected_mux_positions": [
+        "00000f8a_061_23",
+        "00000f8b_061_18",
+        "00000f8c_061_18",
+        "00000f8d_061_23",
+        "0002068a_046_09",
+        "0002068b_046_10",
+        "0002068c_046_10",
+        "0002068d_046_09",
+        "00020e0a_091_23",
+        "00020e0b_091_18",
+        "00020e0e_091_23",
+        "00020e0f_091_18",
+        "0040098a_091_23",
+        "0040098b_091_18",
+        "0040098e_091_23",
+        "0040098f_091_18"
+      ],
+      "selections": 4
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00000f87",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "65": "00010000",
+        "67": "00010000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00000f88",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "67": "00000080"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00000f89",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "63": "00080000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00000f8a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "61": "00800000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00000f8b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "61": "00040000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00000f8c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "61": "00040000",
+        "63": "00040000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00000f8d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "61": "00800000",
+        "67": "00000080"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00000f8f",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "65": "00020000",
+        "67": "00020000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00000f90",
+          "frames": 1
+        },
+        {
+          "first": "00000f96",
+          "frames": 2
+        }
+      ],
+      "word_masks": {
+        "69": "00000004"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00000f93",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "69": "00000008"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020688",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "39": "00004000",
+        "40": "40000000",
+        "42": "00004000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020689",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "44": "00000200"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0002068a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "46": "00000200"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0002068b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "46": "00000400"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0002068c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "44": "00000100",
+        "46": "00000400"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0002068d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "39": "00008000",
+        "40": "80000000",
+        "46": "00000200"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0002068f",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "42": "00008000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020691",
+          "frames": 1
+        },
+        {
+          "first": "00020696",
+          "frames": 2
+        }
+      ],
+      "word_masks": {
+        "37": "02000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020693",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "37": "01000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020706",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "42": "00000800"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020708",
+          "frames": 1
+        },
+        {
+          "first": "0002070f",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "38": "00002000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0002070e",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "42": "00000400"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020d08",
+          "frames": 1
+        },
+        {
+          "first": "00020d0f",
+          "frames": 1
+        },
+        {
+          "first": "00020e06",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "95": "00020000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020d10",
+          "frames": 2
+        }
+      ],
+      "word_masks": {
+        "97": "00000004"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020d8b",
+          "frames": 1
+        },
+        {
+          "first": "00020d8f",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "97": "00002000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020e08",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "93": "00400000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020e09",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "95": "00008000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020e0a",
+          "frames": 1
+        },
+        {
+          "first": "0040098a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "91": "00800000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020e0b",
+          "frames": 1
+        },
+        {
+          "first": "00020e0f",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "91": "00040000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020e0c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "95": "00010000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020e0d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "93": "00800000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020e0e",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "91": "00800000",
+        "95": "00004000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400988",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "97": "00400000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400989",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "93": "00080000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040098b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "91": "00040000",
+        "95": "00040000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040098c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "93": "00040000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040098e",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "91": "00800000",
+        "95": "00040000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040098f",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "91": "00040000",
+        "97": "00800000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400990",
+          "frames": 1
+        },
+        {
+          "first": "00400996",
+          "frames": 1
+        },
+        {
+          "first": "00400998",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "99": "04000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400993",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "99": "08000000"
+      }
+    }
+  ],
+  "driver_sha256": "4cff7e233e51fc8febe821aff1ea1b8444a0ac47fc11fbbd0f0355736e168ea9",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 66,
+  "prediction_sha256": "1774c8d45f2baf931848c5d6f6ec5fd74b74eccfd6faf48ebc8b9ed4ab51c213",
+  "prjxray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
+  "route_evidence_sha256": {
+    "attempts.tsv": "9d614bae38ed2208db76107509a115f45cd7dc3618d5da186ab87dc22faec30b",
+    "baseline-pips.txt": "d86148ddd00ca09a5c5a692c00d6a90b57ecef12dca1f62dd4b9eafbdf1d40aa",
+    "selected.tsv": "e670f1394014a9fb62dc5726178b291b43025df789c2e5f3a5e13f3a082e7a46"
+  },
+  "scope": "Point-to-point fabric routes to fixed IMUX endpoints",
+  "selected_mux_positions": [
+    "00000f8a_061_23",
+    "00000f8b_061_18",
+    "00000f8c_061_18",
+    "00000f8d_061_23",
+    "0002068a_046_09",
+    "0002068b_046_10",
+    "0002068c_046_10",
+    "0002068d_046_09",
+    "00020e0a_091_23",
+    "00020e0b_091_18",
+    "00020e0e_091_23",
+    "00020e0f_091_18",
+    "0040098a_091_23",
+    "0040098b_091_18",
+    "0040098e_091_23",
+    "0040098f_091_18"
+  ],
+  "source_driver_sha256": "23aa817b571a784291384671021f6d59d7b839dd65f5a01adf7816340c6468c7",
+  "source_sha256": {
+    "baseline.bit": "4d446e45ac170857866ac6a98945466f68fb4f0b38d2f644e4e9612aebe15a0a",
+    "baseline.dcp": "71b639fcd042bdcbe9400adf101df83c69c646e7067ccc043c44148ab6fd4d11",
+    "imux_bank.v": "039c40aa21ce564ac693ebdfcf63b9247411d10924349596323470127e41bd59",
+    "placements.tsv": "290f67bcdf77c3442c4463737562bc028008b552b925dad891f91f026ed1ffed",
+    "targets.tsv": "e5295d7ae7923caa21474ca79d01108b98714a09dc687a4e7ee48c2ca830d1a9"
+  },
+  "status": "controlled-routing-verified",
+  "targets": 4,
+  "targets_by_orientation_and_row": {
+    "L2": 1,
+    "R0": 1,
+    "R1": 1,
+    "R2": 1
+  },
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
