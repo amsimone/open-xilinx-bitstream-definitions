@@ -1,0 +1,180 @@
+{
+  "controlled_frame_masks": [],
+  "driver_sha256": "7e68382cd7dbd9ade8ea75b15b7abe98ddab80036558cfdc74e948a19e4ab197",
+  "implicit_mux_choices": [
+    {
+      "feature": "INT_R.BYP0.BYP_ALT0",
+      "tile": "INT_R_X3Y23"
+    },
+    {
+      "feature": "INT_R.BYP1.BYP_ALT1",
+      "tile": "INT_R_X3Y23"
+    },
+    {
+      "feature": "INT_R.BYP2.BYP_ALT2",
+      "tile": "INT_R_X3Y23"
+    },
+    {
+      "feature": "INT_R.BYP3.BYP_ALT3",
+      "tile": "INT_R_X3Y23"
+    },
+    {
+      "feature": "INT_R.BYP4.BYP_ALT4",
+      "tile": "INT_R_X3Y23"
+    },
+    {
+      "feature": "INT_R.BYP2.BYP_ALT2",
+      "tile": "INT_R_X3Y24"
+    },
+    {
+      "feature": "INT_R.BYP1.BYP_ALT1",
+      "tile": "INT_R_X3Y26"
+    },
+    {
+      "feature": "INT_R.BYP3.BYP_ALT3",
+      "tile": "INT_R_X3Y26"
+    },
+    {
+      "feature": "INT_R.BYP4.BYP_ALT4",
+      "tile": "INT_R_X3Y26"
+    },
+    {
+      "feature": "INT_R.BYP5.BYP_ALT5",
+      "tile": "INT_R_X3Y26"
+    },
+    {
+      "feature": "INT_R.BYP6.BYP_ALT6",
+      "tile": "INT_R_X3Y26"
+    },
+    {
+      "feature": "INT_R.BYP7.BYP_ALT7",
+      "tile": "INT_R_X3Y26"
+    },
+    {
+      "feature": "INT_R.BYP1.BYP_ALT1",
+      "tile": "INT_R_X3Y27"
+    },
+    {
+      "feature": "INT_R.BYP2.BYP_ALT2",
+      "tile": "INT_R_X3Y27"
+    },
+    {
+      "feature": "INT_R.BYP3.BYP_ALT3",
+      "tile": "INT_R_X3Y27"
+    },
+    {
+      "feature": "INT_R.BYP7.BYP_ALT7",
+      "tile": "INT_R_X3Y27"
+    },
+    {
+      "feature": "INT_R.BYP1.BYP_ALT1",
+      "tile": "INT_R_X3Y28"
+    },
+    {
+      "feature": "INT_R.BYP6.BYP_ALT6",
+      "tile": "INT_R_X3Y28"
+    },
+    {
+      "feature": "INT_R.BYP0.BYP_ALT0",
+      "tile": "INT_R_X3Y29"
+    },
+    {
+      "feature": "INT_R.BYP1.BYP_ALT1",
+      "tile": "INT_R_X3Y29"
+    },
+    {
+      "feature": "INT_R.BYP3.BYP_ALT3",
+      "tile": "INT_R_X3Y29"
+    },
+    {
+      "feature": "INT_R.BYP4.BYP_ALT4",
+      "tile": "INT_R_X3Y29"
+    },
+    {
+      "feature": "INT_R.BYP6.BYP_ALT6",
+      "tile": "INT_R_X3Y29"
+    },
+    {
+      "feature": "INT_R.BYP7.BYP_ALT7",
+      "tile": "INT_R_X3Y29"
+    },
+    {
+      "feature": "INT_R.BYP6.BYP_ALT6",
+      "tile": "INT_R_X3Y30"
+    },
+    {
+      "feature": "INT_R.BYP1.BYP_ALT1",
+      "tile": "INT_R_X5Y22"
+    },
+    {
+      "feature": "INT_R.BYP7.BYP_ALT7",
+      "tile": "INT_R_X5Y22"
+    },
+    {
+      "feature": "INT_R.BYP1.BYP_ALT1",
+      "tile": "INT_R_X5Y23"
+    },
+    {
+      "feature": "INT_R.BYP1.BYP_ALT1",
+      "tile": "INT_R_X5Y26"
+    },
+    {
+      "feature": "INT_R.BYP3.BYP_ALT3",
+      "tile": "INT_R_X5Y26"
+    },
+    {
+      "feature": "INT_R.BYP4.BYP_ALT4",
+      "tile": "INT_R_X5Y26"
+    },
+    {
+      "feature": "INT_R.BYP1.BYP_ALT1",
+      "tile": "INT_R_X5Y27"
+    },
+    {
+      "feature": "INT_R.BYP3.BYP_ALT3",
+      "tile": "INT_R_X5Y27"
+    },
+    {
+      "feature": "INT_R.BYP4.BYP_ALT4",
+      "tile": "INT_R_X5Y27"
+    },
+    {
+      "feature": "INT_R.BYP0.BYP_ALT0",
+      "tile": "INT_R_X5Y28"
+    },
+    {
+      "feature": "INT_R.BYP1.BYP_ALT1",
+      "tile": "INT_R_X5Y28"
+    },
+    {
+      "feature": "INT_R.BYP3.BYP_ALT3",
+      "tile": "INT_R_X5Y28"
+    },
+    {
+      "feature": "INT_R.BYP4.BYP_ALT4",
+      "tile": "INT_R_X5Y28"
+    },
+    {
+      "feature": "INT_R.BYP6.BYP_ALT6",
+      "tile": "INT_R_X5Y28"
+    }
+  ],
+  "native_bitstream_sha256": "930dcb9b8f5771385fbdbbcbfa58477a584a16d04c4ee3933a30cbe214329899",
+  "native_pips_sha256": "c918094736c076aec750a137434ef4d617084564088a48d4dc26df77639c3915",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 0,
+  "replay_evidence_sha256": "44fb8820e6d111f5927a036ef9079d1d4782b022493756178b61daad3caecdb3",
+  "replay_verification_sha256": "10e1b8cc45af7195138411e09bab03f318045b03decac43b56947d826b2baebc",
+  "route_counts": {
+    "fully routed nets": 100,
+    "nets with fixed routing": 100,
+    "nets with routing errors": 0,
+    "routable nets": 100
+  },
+  "scope": "Implicit FAN and BYP terminal PIPs in a verified fixed-route replay",
+  "status": "controlled-routing-implicit-verified",
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
