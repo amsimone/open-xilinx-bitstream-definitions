@@ -1,0 +1,158 @@
+{
+  "artifacts_sha256": {
+    "connections.tsv": "917a6336686cb3dcb8d18723c9ef269748f22fce1c55cc9d65459f8b59a8f224",
+    "fast.sdf": "aa35faf8f69e12ce9ea56c02236e7eaebc50cc49fc1ea443a3b2525e4fe7c494",
+    "open.sdf": "c4b623e2e96daad69bbd07e4bbb8093f93735cef364fc9e9883b4281027fd1e2",
+    "paths-request.tsv": "a9b69b8b8cfb4de43f77ab50436e16b5b50f6dac14685b2db38a7f9728e3c2e5",
+    "paths.tsv": "d9d0931382c4e14e68414289c6975982b505f4169568c43f33c6d518d603ebd4",
+    "route-status.rpt": "16918f92b0ed745b70f09491b32f9132285a3ac7df03a1412ebc19b7d6ccecb4",
+    "slow.sdf": "4b5d5bfd674c6dadace9f5d46a6865b76b43985c581945c8e6a4c09e71f2373c",
+    "timing-fit-evidence.json": "694126687d80b461cb8127cdd58da0d8e387c44075f8f301a1859e5427eb8cd5",
+    "timing-predictions.json": "4ed65c58be9e71a982a12f6426139f3b5ff3917be0dad443a9e988289b6d7bdc"
+  },
+  "build_top": "right_clb_probe",
+  "calibration_paths": 51,
+  "clock_period_ns": 10,
+  "false_passes_against_vivado": null,
+  "false_passes_missing_evidence": "Comparable nextpnr path slack and a violating reference path",
+  "fit_method": "Data propagation, per-corner clock-to-Q and LUT pin medians plus affine route-delay fits",
+  "hardware": "pending",
+  "heldout_paths": 51,
+  "holdout_slice_x_columns": [
+    18,
+    19,
+    48,
+    49
+  ],
+  "metrics": {
+    "calibration-hold": {
+      "baseline": {
+        "max_absolute_error_ps": 1565.0,
+        "median_absolute_error_ps": 694.0,
+        "median_signed_error_ps": 694.0,
+        "optimistic_setup_or_hold_data_estimates": 51,
+        "p95_absolute_error_ps": 1348.0,
+        "paths": 51
+      },
+      "fitted": {
+        "max_absolute_error_ps": 259,
+        "median_absolute_error_ps": 61,
+        "median_signed_error_ps": -10,
+        "optimistic_setup_or_hold_data_estimates": 22,
+        "p95_absolute_error_ps": 143,
+        "paths": 51
+      }
+    },
+    "calibration-setup": {
+      "baseline": {
+        "max_absolute_error_ps": 905.0,
+        "median_absolute_error_ps": 425.0,
+        "median_signed_error_ps": -425.0,
+        "optimistic_setup_or_hold_data_estimates": 50,
+        "p95_absolute_error_ps": 757.0,
+        "paths": 51
+      },
+      "fitted": {
+        "max_absolute_error_ps": 591,
+        "median_absolute_error_ps": 141,
+        "median_signed_error_ps": 30,
+        "optimistic_setup_or_hold_data_estimates": 24,
+        "p95_absolute_error_ps": 321,
+        "paths": 51
+      }
+    },
+    "heldout-hold": {
+      "baseline": {
+        "max_absolute_error_ps": 1426.0,
+        "median_absolute_error_ps": 683.0,
+        "median_signed_error_ps": 683.0,
+        "optimistic_setup_or_hold_data_estimates": 51,
+        "p95_absolute_error_ps": 1335.0,
+        "paths": 51
+      },
+      "fitted": {
+        "max_absolute_error_ps": 562,
+        "median_absolute_error_ps": 64,
+        "median_signed_error_ps": -7,
+        "optimistic_setup_or_hold_data_estimates": 25,
+        "p95_absolute_error_ps": 345,
+        "paths": 51
+      }
+    },
+    "heldout-setup": {
+      "baseline": {
+        "max_absolute_error_ps": 1565.0,
+        "median_absolute_error_ps": 372.0,
+        "median_signed_error_ps": -372.0,
+        "optimistic_setup_or_hold_data_estimates": 50,
+        "p95_absolute_error_ps": 1275.0,
+        "paths": 51
+      },
+      "fitted": {
+        "max_absolute_error_ps": 1110,
+        "median_absolute_error_ps": 179,
+        "median_signed_error_ps": 62,
+        "optimistic_setup_or_hold_data_estimates": 20,
+        "p95_absolute_error_ps": 850,
+        "paths": 51
+      }
+    }
+  },
+  "model": {
+    "hold": {
+      "clock_to_q_by_bel": {
+        "A": 141,
+        "B": 141.0,
+        "C": 141,
+        "D": 141
+      },
+      "lut_delay_by_input": {
+        "A1": 45,
+        "A2": 45,
+        "A3": 45,
+        "A4": 45,
+        "A5": 45,
+        "A6": 45.0
+      },
+      "route_intercept_ps": 5.186419524558573,
+      "route_slope": 0.4252761495728391
+    },
+    "setup": {
+      "clock_to_q_by_bel": {
+        "A": 456,
+        "B": 456.0,
+        "C": 456,
+        "D": 456
+      },
+      "lut_delay_by_input": {
+        "A1": 124,
+        "A2": 124,
+        "A3": 124,
+        "A4": 124,
+        "A5": 124,
+        "A6": 124.0
+      },
+      "route_intercept_ps": 58.112746270816615,
+      "route_slope": 1.0187911343870304
+    }
+  },
+  "nextpnr": "\"nextpnr-xilinx\" -- Next Generation Place and Route (Version bc9b234)",
+  "nextpnr_seed": 111,
+  "open_route_sha256": "836990d05ca1e12d1942e260168f31e6f557a763354090999c5fdf7953eaf7bf",
+  "part": "xc7a35tcpg236-1",
+  "path_table_and_predictions_reproduced_byte_exact": true,
+  "scope": "FDRE-to-LUT6-to-FDRE data propagation on a fully routed right-side CLB design",
+  "setup_and_hold_measurements": 204,
+  "source_sha256": {
+    "openxc7/calibrate-clb-timing.py": "144b0d96969241c252ebf356f658669612e5785597985414459ebec9f34780ee",
+    "openxc7/fixed_route_timing.py": "9dea9e4c4db74feb58118931b2357b1053954ac574bc900b02f390b133569ebf",
+    "vivado/timing_right_clb_bank.tcl": "dd6b0d9db530be79bf7c07e05ceb5f14849c060d4e8a3878405b2e9e5452729f"
+  },
+  "speed_grade": "-1",
+  "status": "held-out-data-delay-calibration",
+  "tile_type": "CLBLL_R",
+  "verified_replay_sha256": "f4a19903f8ec3fcf872ff3af09b52514edb8e0fd5d1262554db29d9ab48de4a8",
+  "vivado_build": 6713330,
+  "vivado_checkpoint_sha256": "b465028551a38d16dcd48c69fc80c5798a451f6c2d6f9c8696c65481dbf6f24d",
+  "vivado_version": "2026.2"
+}
