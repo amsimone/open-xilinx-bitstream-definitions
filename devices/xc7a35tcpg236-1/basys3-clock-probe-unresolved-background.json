@@ -1,5 +1,5 @@
 {
-  "coverage_snapshot_sha256": "29143669327dfa5aa3371cb8c5902eeac08f6fc03e80abb8b0f99a912fcd7c9d",
+  "coverage_snapshot_sha256": "d0a2d5b241ed019e98e709f670dc104ba05decd7894ae630924d7fbe871c12a0",
   "groups": {
     "phaser_lower_source_0": {
       "images_sha256": [
@@ -107,12 +107,10 @@
       "unresolved_positions": [
         "0040151c_031_19",
         "0040151c_033_04",
-        "0040151c_044_17",
         "0040151c_044_22",
         "0040151c_044_23",
         "0040151c_044_24",
         "0040151c_045_19",
-        "0040151c_045_22",
         "0040151c_045_24",
         "0040151c_049_04",
         "0040151c_053_03",
@@ -408,12 +406,10 @@
       "unresolved_positions": [
         "0000151c_031_19",
         "0000151c_033_04",
-        "0000151c_037_17",
         "0000151c_037_22",
         "0000151c_037_23",
         "0000151c_037_24",
         "0000151c_038_19",
-        "0000151c_038_22",
         "0000151c_038_24",
         "0000151c_053_03",
         "0000151c_053_04",
@@ -710,7 +706,7 @@
   },
   "part": "xc7a35tcpg236-1",
   "status": "observed-role-pending",
-  "unresolved_set_positions": 243,
+  "unresolved_set_positions": 239,
   "vivado": "2026.2",
   "vivado_build": "6713330"
 }
