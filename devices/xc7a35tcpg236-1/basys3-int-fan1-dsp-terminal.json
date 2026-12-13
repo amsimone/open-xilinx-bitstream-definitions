@@ -1,8 +1,27 @@
 {
-  "checkpoint_edit_driver_sha256": "d64a0ea2c49fe85e8fac39e152ee376436ed40d4065f52120a3b9467cad0d9c6",
-  "complete_signed_frame_delta": {
-    "0002049a_100_19": 0
+  "cases": {
+    "detour": {
+      "bitstream_sha256": "3a195859aae0a9710cce801960cfef97049e709f2b6e199cf5d7c5f9de872502",
+      "changed_positions": {
+        "0002049a_100_19": 0
+      },
+      "route_counts": {
+        "control": {
+          "fully routed nets": 64,
+          "nets with routing errors": 0,
+          "routable nets": 64
+        },
+        "detour": {
+          "fully routed nets": 64,
+          "nets with routing errors": 0,
+          "routable nets": 64
+        }
+      },
+      "selected_mux_choices": [],
+      "selections": 0
+    }
   },
+  "checkpoint_edit_driver_sha256": "21fcee23b0f7b4837256bcf19ec4148429d5760fee0118b466ef908c4566f303",
   "controlled_frame_masks": [
     {
       "frame_ranges": [
@@ -16,58 +35,29 @@
       }
     }
   ],
+  "driver_sha256": "907af374d021307353b49db7864f738f0a790ba2d5ccecf5d9853c66186e07c4",
   "implicit_mux_choices": [
     {
       "feature": "INT_R.FAN1.FAN_ALT1",
       "tile": "INT_R_X9Y146"
     }
   ],
-  "native_baseline_sha256": "63379c6b27244ad8050694eb3dce2335b7a19f937827ea767881c17c06ea9662",
-  "native_control_sha256": "a8c8d89d6ca111ad720e60ae2320ee4a84c4bfdbc185f33c858f9eabc9735773",
-  "native_detour_sha256": "3a195859aae0a9710cce801960cfef97049e709f2b6e199cf5d7c5f9de872502",
-  "native_pip_delta": {
-    "added_pips": [
-      "INT_R_X9Y146/INT_R.VCC_WIRE->>FAN_ALT1",
-      "INT_R_X9Y146/INT_R.FAN_ALT1->>FAN1",
-      "DSP_R_X9Y145/DSP_R.DSP_FAN1_1->>DSP_1_D21"
-    ],
-    "complete_signed_frame_delta": {
-      "0002049a_100_19": 0
-    },
-    "removed_pips": [
-      "DSP_R_X9Y145/DSP_R.DSP_VCC_R->>DSP_1_D21"
-    ]
-  },
+  "native_control_bitstream_sha256": "a8c8d89d6ca111ad720e60ae2320ee4a84c4bfdbc185f33c858f9eabc9735773",
   "native_pips_sha256": {
     "control": "3f61c3a2d3a767522d8d73be84b1e73340aa31d4a6bfc9a6469bda2fef5e160a",
     "detour": "cc460af3a0b29f57c6e5f46f68be718c18cec15df75632ad9b47366b25877a54"
   },
+  "original_bitstream_sha256": "63379c6b27244ad8050694eb3dce2335b7a19f937827ea767881c17c06ea9662",
   "part": "xc7a35tcpg236-1",
   "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
   "positions": 1,
-  "prediction_sha256": "1b4ba97a822c466d4f27ce7325e86280279e2965154ad42c27a50f9e58a9dadc",
-  "route_counts": {
-    "control": {
-      "fully routed nets": 64,
-      "nets with routing errors": 0,
-      "routable nets": 64
-    },
-    "detour": {
-      "fully routed nets": 64,
-      "nets with routing errors": 0,
-      "routable nets": 64
-    }
-  },
+  "prediction_sha256": "4106d6bca1d10c5f4e210adf7e6989d531fc3c3f03426a85c7fa9804430f385c",
   "scope": "INT_R FAN1 carrying VCC to the upper DSP D21 pin",
   "source_sha256": "0de9f87b46b8a462396980231f7fd5798c7b13ebe63fe3cbbea20470adc04806",
   "status": "controlled-routing-implicit-verified",
-  "tested_continuation": {
-    "dedicated_frame_delta_when_replacing_tested_local_supply": {},
-    "pin_wire": "DSP_1_D21",
-    "source_wire": "DSP_FAN1_1",
-    "tile": "DSP_R_X9Y145"
-  },
+  "tested_continuation": "DSP_R_X9Y145/DSP_R.DSP_FAN1_1->DSP_1_D21",
   "verification": "exact-decoded-frame-data-match",
+  "verifier_sha256": "85f1a1a59c3c55f42c361856ba0dc8a1d9302730f5feac8893104333ac507e75",
   "vivado": "2026.2",
   "vivado_build": "6713330"
 }
