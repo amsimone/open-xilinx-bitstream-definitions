@@ -1,0 +1,128 @@
+{
+  "activity_evidence_sha256": "6863b478a6fd9495aba7639fa49f8a10903ed6d8a1fce65f859f5a11de8bcbed",
+  "bare_addition_delta": {
+    "00000900_053_11": 1,
+    "00000900_053_27": 1,
+    "00000900_053_30": 1,
+    "00000900_055_11": 1,
+    "00000900_056_10": 1,
+    "00000901_053_14": 1,
+    "00000901_053_26": 1,
+    "00000901_053_29": 1,
+    "00000901_055_14": 1,
+    "00000901_056_00": 1,
+    "00000901_056_04": 1,
+    "00000901_056_09": 1,
+    "00000915_053_14": 1,
+    "00000915_053_22": 1,
+    "00000915_053_30": 1,
+    "00000919_053_14": 1,
+    "00000919_053_22": 1,
+    "00000919_053_30": 1,
+    "0000091a_059_00": 1,
+    "0000091b_060_08": 1
+  },
+  "complete_clocked_removal_delta": {
+    "00000900_053_11": 0,
+    "00000900_053_27": 0,
+    "00000900_053_30": 0,
+    "00000900_055_11": 0,
+    "00000900_056_10": 0,
+    "00000901_053_14": 0,
+    "00000901_053_26": 0,
+    "00000901_053_29": 0,
+    "00000901_055_14": 0,
+    "00000901_056_00": 0,
+    "00000901_056_04": 0,
+    "00000901_056_09": 0,
+    "00000915_053_14": 0,
+    "00000915_053_22": 0,
+    "00000915_053_30": 0,
+    "00000919_053_14": 0,
+    "00000919_053_22": 0,
+    "00000919_053_30": 0,
+    "0000091a_059_00": 0,
+    "0000091b_060_08": 0
+  },
+  "driven_clock_signed_delta": {
+    "00000913_054_09": 1,
+    "00000918_054_08": 1,
+    "0000091a_060_08": 1,
+    "00000980_002_07": 1,
+    "00000980_002_09": 1,
+    "00000984_039_23": 1,
+    "00000985_039_21": 1,
+    "00000989_052_16": 1,
+    "0000098d_052_16": 1,
+    "00400382_083_05": 1,
+    "00400384_083_06": 1,
+    "00400484_091_09": 1,
+    "00400485_091_08": 1,
+    "00400984_091_07": 1,
+    "00400985_091_06": 1
+  },
+  "explicit_ground_path": [
+    "INT_L_X18Y76/INT_L.FAN_ALT5->>FAN_BOUNCE5",
+    "INT_L_X18Y76/INT_L.FAN_BOUNCE5->>CLK_L1",
+    "INT_L_X18Y76/INT_L.VCC_WIRE->>FAN_ALT5"
+  ],
+  "monitored_clock_terminal": "MONITOR_BOT_X46Y79/MONITOR_BOT.MONITOR_CLK1_1->MONITOR_CONVSTCLK",
+  "native_references": {
+    "bare_absent": {
+      "placed_cells_sha256": "eaf8f754c4cba4b865354eae0bf52d0c869d70065801f6005b1edbcb298914ae",
+      "reference_bitstream_sha256": "fca562967ba6475fa2a7770dc9ce0d7ec81ef5251a7a6fc403ea032624e99858",
+      "route_counts": {
+        "fully routed nets": 3,
+        "nets with routing errors": 0,
+        "routable nets": 3
+      },
+      "routed_pips_sha256": "efc395e4ab4cacf380e4579371a2e3af5954f5e27feaeca0d88292ade1bde53a",
+      "source_sha256": "99f05b86db677150f4ded93058e65e6581110a4d867fdb310ce9a07019312c8b"
+    },
+    "bare_present": {
+      "placed_cells_sha256": "6be7d767f2f93f1e7b6e6eaef131199bb6d7140a7468a8a9d0cc3d371d5d6df3",
+      "reference_bitstream_sha256": "67f927a27c5310000964bf5c345e438fe7cf895f1741243c7f4134ed86762b4d",
+      "route_counts": {
+        "fully routed nets": 4,
+        "nets with routing errors": 0,
+        "routable nets": 4
+      },
+      "routed_pips_sha256": "df215808f306d9dac1ed7c208a95d838e91086aafe12d06efd851c0cab95dd82",
+      "source_sha256": "8812ed20fe67349c2897c6d6c40bdc64060e19535667ffeeb3e68508b61c9641"
+    },
+    "clocked_absent": {
+      "placed_cells_sha256": "511ed9af6cc9829b3d0b5fcebc09a973bf3d388fdf9043b2a2575b58c5ca2f19",
+      "reference_bitstream_sha256": "216254618284f0da70546f5e4d4b356d2b89356d1a57fd14173bfd529bd86029",
+      "route_counts": {
+        "fully routed nets": 5,
+        "nets with routing errors": 0,
+        "routable nets": 5
+      },
+      "routed_pips_sha256": "fa6eb92b9a3aa4dea04469bbac14d9efb2d2032e24e70042a4a6dfc5ca19e16b",
+      "source_sha256": "92a8ea018d4c8ca12c8f3e3839541f24c1208cfb98b4153ecab56afdba81df2a"
+    },
+    "clocked_present": {
+      "placed_cells_sha256": "7397549604758d63fa6991a3dc5adcb2325741fa829edd210b49bf1f6dc0c22c",
+      "reference_bitstream_sha256": "7881b9012a9aa8aa460d42ae8ecd3154c7d58e1d58d028fa09e6a71e310d3dd2",
+      "route_counts": {
+        "fully routed nets": 7,
+        "nets with routing errors": 0,
+        "routable nets": 7
+      },
+      "routed_pips_sha256": "52bcf9df3cede9c42a227e34f6607b0ee620f57c7031338efbaee603e02020df",
+      "source_sha256": "3031b7e9267ae6009e04d46c54927623e76a210eb9a9854c6665b909e0c647d7"
+    }
+  },
+  "no_direct_bits_in_scope": [
+    "MONITOR_BOT.MONITOR_CONVSTCLK.MONITOR_CLK1_1"
+  ],
+  "part": "xc7a35tcpg236-1",
+  "predictions_sha256": "6d5dbcb40b0910d13095a94799d4577ec8293e86978264c4c9c694fbfe54feb2",
+  "presence_evidence_sha256": "ea584b38b43f392f3e64ac7be14667e8b1ddc4e9c74899540638ea9a73543348",
+  "scope": "Fixed conversion clock terminal in the legal idle and driven XADC profiles",
+  "status": "controlled-xadc-input-routes-verified",
+  "tile": "MONITOR_BOT_X46Y79",
+  "verifier_sha256": "8991b3e3c496a98271873a4b4ca220878f7fceef0241107a7866c0ea223cbf37",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
