@@ -1,0 +1,78 @@
+{
+  "estimator_sha256": "798a7834830397ef07b5d65e301d93a2f948a65ba4d6fb5028b7cf39041f44d4",
+  "evaluation_seed_195": {
+    "hold": {
+      "calibrated": {
+        "max_abs_ps": 259.0818519419811,
+        "median_abs_ps": 52.786983535235265,
+        "median_signed_ps": 1.0668379175505152,
+        "p95_abs_ps": 120.14938982609188,
+        "paths": 108
+      },
+      "physical": {
+        "max_abs_ps": 345.0,
+        "median_abs_ps": 61.0,
+        "median_signed_ps": -50.5,
+        "p95_abs_ps": 172.2,
+        "paths": 108
+      }
+    },
+    "setup": {
+      "calibrated": {
+        "max_abs_ps": 404.6538711533999,
+        "median_abs_ps": 160.3040226002587,
+        "median_signed_ps": -5.8384772857474445,
+        "p95_abs_ps": 302.7424819934739,
+        "paths": 108
+      },
+      "physical": {
+        "max_abs_ps": 693.0,
+        "median_abs_ps": 282.0,
+        "median_signed_ps": -282.0,
+        "p95_abs_ps": 509.55,
+        "paths": 108
+      }
+    }
+  },
+  "features": [
+    "constant",
+    "physical_corner_delay_ps",
+    "route_pips",
+    "source_net_fanout"
+  ],
+  "model": {
+    "hold": [
+      93.61070269827692,
+      1.710795550718724,
+      -48.60352544947116,
+      6.005103693279793
+    ],
+    "setup": [
+      570.3015746903432,
+      1.4535207137955348,
+      -87.1315724140867,
+      5.4428217479769
+    ]
+  },
+  "nextpnr": "bc9b234634cf80756b04ad4ea5f8e7a83293c425",
+  "part": "xc7a35tcpg236-1",
+  "physical_route_patch_sha256": "d1f7c630b11f559cb0b97b668a6490164a8a44047fe0ceca21869421099ea230",
+  "scope": "Register-to-LUT-to-register data routing at the fast and slow Vivado corners on Basys 3",
+  "status": "advisory-clb-data-routing-corner-calibration",
+  "training": {
+    "188": {
+      "native_sha256": "f94b136dddd9bf60481b365c4a849434b32e0431337e36e688d51a3f5009134e",
+      "request_sha256": "7d15f5e028dc8a457e1be7453c3f55e6ae5b419a505df0f879a3838898af04a3",
+      "routed_sha256": "0b5d26ebbea599419773f8ddcfedbc580157eb91ccaec93595a10b5b10d4cd7d",
+      "sdf_sha256": "7d126058dc9ed77d539963b168231742c37047d01bdecd65a6891024be507fc2"
+    },
+    "194": {
+      "native_sha256": "4bfabb4e52c53c72d3dcd1acdb5fd99e3a3f22c862e876bbce908e625ad45fe8",
+      "request_sha256": "d47f1fd5c46873cd59a2e0d8f34dccd501d26943736b565b335df38a41a90bfb",
+      "routed_sha256": "877e40f81200a3a68cabfa420fb555b27a69eb76b1dce7b841a9eac206d9ae85",
+      "sdf_sha256": "d93aa3f15691fc6d405ecfced7370cdfe7d3761bfb339a715d999ab11bc1de05"
+    }
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
