@@ -1,0 +1,42 @@
+{
+  "by_orientation": {
+    "L": {
+      "downhill_pip_count_distribution": {
+        "0": 2650,
+        "1": 120,
+        "2": 55
+      },
+      "terminals": 2825,
+      "with_downhill_pips": 175,
+      "with_site_pins": 0
+    },
+    "R": {
+      "downhill_pip_count_distribution": {
+        "0": 2685,
+        "1": 120,
+        "2": 20
+      },
+      "terminals": 2825,
+      "with_downhill_pips": 140,
+      "with_site_pins": 0
+    }
+  },
+  "downstream_tile_families": {
+    "BRAM_L": 55,
+    "BRAM_R": 20,
+    "DSP_L": 120,
+    "DSP_R": 120
+  },
+  "part": "xc7a35tcpg236-1",
+  "rapidwright_continuations_sha256": "a1413ee7424959964379c460ed7bf63f36087a3dd56f09356378ea1c56bba36c",
+  "rapidwright_driver_sha256": "30fb32dbd527de601fbb81f94b9c0a66082671b805d590ad126fe0ff27218f54",
+  "rapidwright_topology_sha256": "7dcad8a45eca10856bc8271220d3daa6af80423ee5d606eba01d2b6ab3d35934",
+  "scope": "FAN1 terminal nodes and downhill PIPs across all physical INT tiles",
+  "status": "native-fan1-terminal-topology-verified",
+  "total": 5650,
+  "vivado": "2026.2",
+  "vivado_build": "6713330",
+  "vivado_driver_sha256": "175a9ea201cfa28fe8303d878074a77813340edbbd3f1151626310509cb30339",
+  "vivado_topology_sha256": "a4c51fd037d0f34b1ffb43fe45c1a916a322c753b48f749fccd2c59213dd816f",
+  "wire_destinations_with_downhill_pips": 315
+}
