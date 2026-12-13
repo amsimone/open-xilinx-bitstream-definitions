@@ -1,0 +1,144 @@
+{
+  "code_sha256": "51d4f47e1a3afd29acd7f3940cf53d9846706a77d0529421a00628c4f4a190a4",
+  "models": {
+    "bel_d_dsp48e1_a_clk_a_input_direct_areg_1_hold": {
+      "fast": [
+        -100,
+        66
+      ],
+      "slow": [
+        -362,
+        139
+      ]
+    },
+    "bel_d_dsp48e1_a_clk_a_input_direct_areg_1_setup": {
+      "fast": [
+        -66,
+        100
+      ],
+      "slow": [
+        -139,
+        362
+      ]
+    },
+    "bel_d_dsp48e1_a_clk_a_input_direct_areg_2_hold": {
+      "fast": [
+        -100,
+        66
+      ],
+      "slow": [
+        -362,
+        139
+      ]
+    },
+    "bel_d_dsp48e1_a_clk_a_input_direct_areg_2_setup": {
+      "fast": [
+        -66,
+        100
+      ],
+      "slow": [
+        -139,
+        362
+      ]
+    },
+    "bel_d_dsp48e1_b_clk_b_input_direct_breg_1_hold": {
+      "fast": [
+        -121,
+        82
+      ],
+      "slow": [
+        -450,
+        178
+      ]
+    },
+    "bel_d_dsp48e1_b_clk_b_input_direct_breg_1_setup": {
+      "fast": [
+        -82,
+        121
+      ],
+      "slow": [
+        -178,
+        450
+      ]
+    },
+    "bel_d_dsp48e1_b_clk_b_input_direct_breg_2_hold": {
+      "fast": [
+        -121,
+        82
+      ],
+      "slow": [
+        -450,
+        178
+      ]
+    },
+    "bel_d_dsp48e1_b_clk_b_input_direct_breg_2_setup": {
+      "fast": [
+        -82,
+        121
+      ],
+      "slow": [
+        -178,
+        450
+      ]
+    },
+    "bel_d_dsp48e1_clk_p_preg_1": {
+      "fast": [
+        126,
+        192
+      ],
+      "slow": [
+        304,
+        434
+      ]
+    }
+  },
+  "native_driver_sha256": "a3e5ed3557be6f716ae12bb78c2490c468fe68ab45698c5eb768d0c7aae47e9f",
+  "parser_sha256": "5fb74c330f26c6051042dc0b0ebf62ec489a6e03bcaf28b29a4fb5768fabc6dd",
+  "part": "xc7a35tcpg236-1",
+  "reference_sha256": "2815958aa205ac1cb39ad910ad444878bf03568d6a1666a99663f14d6c7c9218",
+  "registered_input_checks": [
+    {
+      "cell": "lane0.kernel",
+      "port": "A",
+      "stages": 1
+    },
+    {
+      "cell": "lane0.kernel",
+      "port": "B",
+      "stages": 2
+    },
+    {
+      "cell": "lane1.kernel",
+      "port": "A",
+      "stages": 2
+    },
+    {
+      "cell": "lane1.kernel",
+      "port": "B",
+      "stages": 1
+    },
+    {
+      "cell": "lane2.kernel",
+      "port": "A",
+      "stages": 2
+    },
+    {
+      "cell": "lane3.kernel",
+      "port": "B",
+      "stages": 2
+    }
+  ],
+  "registered_p_delays": [
+    "lane1.kernel",
+    "lane2.kernel"
+  ],
+  "sample_checkpoint_sha256": "81eb7d5c8dfbe61fac852865787a5cbf480497010bbb23c3a81e3e29b4fac9ee",
+  "sample_tile": "DSP_L_X34Y0",
+  "status": "native-registered-dsp-speed-models-crosschecked",
+  "tile_type": "DSP_L",
+  "timing_dump_sha256": "ea9ea3146986a9334d8ab1ccfab21a740bf53830b3455a3b7bb0579ff5b6be5c",
+  "units": "ps",
+  "upstream_fuzzer_sha256": "298a66c511fbc1e844c1bd8f088244ab92b337e874d00fd91077d5677db012e6",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
