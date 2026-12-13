@@ -1,0 +1,198 @@
+{
+  "build": 6713330,
+  "cases": {
+    "lower": {
+      "base": {
+        "predicted_cor0": "02003fe5",
+        "properties": {},
+        "xor_vs_default": "00000000"
+      },
+      "clock_source": {
+        "predicted_cor0": "02013fe5",
+        "properties": {
+          "BITSTREAM.STARTUP.STARTUPCLK": "JtagClk"
+        },
+        "xor_vs_default": "00010000"
+      },
+      "done_cycle": {
+        "predicted_cor0": "02001fe5",
+        "properties": {
+          "BITSTREAM.STARTUP.DONE_CYCLE": "2"
+        },
+        "xor_vs_default": "00002000"
+      },
+      "done_pipe": {
+        "predicted_cor0": "00003fe5",
+        "properties": {
+          "BITSTREAM.STARTUP.DONEPIPE": "No"
+        },
+        "xor_vs_default": "02000000"
+      },
+      "gts_cycle": {
+        "predicted_cor0": "02003fd5",
+        "properties": {
+          "BITSTREAM.STARTUP.GTS_CYCLE": "3"
+        },
+        "xor_vs_default": "00000030"
+      },
+      "gwe_cycle": {
+        "predicted_cor0": "02003fe3",
+        "properties": {
+          "BITSTREAM.STARTUP.GWE_CYCLE": "4"
+        },
+        "xor_vs_default": "00000006"
+      },
+      "lock_cycle": {
+        "predicted_cor0": "02003ea5",
+        "properties": {
+          "BITSTREAM.STARTUP.LCK_CYCLE": "2"
+        },
+        "xor_vs_default": "00000140"
+      },
+      "match_cycle": {
+        "predicted_cor0": "020039e5",
+        "properties": {
+          "BITSTREAM.STARTUP.MATCH_CYCLE": "4"
+        },
+        "xor_vs_default": "00000600"
+      }
+    },
+    "upper": {
+      "base": {
+        "predicted_cor0": "02003fe5",
+        "properties": {},
+        "xor_vs_default": "00000000"
+      },
+      "mixed": {
+        "predicted_cor0": "0001271e",
+        "properties": {
+          "BITSTREAM.STARTUP.DONEPIPE": "No",
+          "BITSTREAM.STARTUP.DONE_CYCLE": "3",
+          "BITSTREAM.STARTUP.GTS_CYCLE": "4",
+          "BITSTREAM.STARTUP.GWE_CYCLE": "Done",
+          "BITSTREAM.STARTUP.LCK_CYCLE": "4",
+          "BITSTREAM.STARTUP.MATCH_CYCLE": "3",
+          "BITSTREAM.STARTUP.STARTUPCLK": "JtagClk"
+        },
+        "xor_vs_default": "020118fb"
+      },
+      "mixed2": {
+        "predicted_cor0": "02004af4",
+        "properties": {
+          "BITSTREAM.STARTUP.DONE_CYCLE": "5",
+          "BITSTREAM.STARTUP.GTS_CYCLE": "Done",
+          "BITSTREAM.STARTUP.GWE_CYCLE": "5",
+          "BITSTREAM.STARTUP.LCK_CYCLE": "3",
+          "BITSTREAM.STARTUP.MATCH_CYCLE": "5"
+        },
+        "xor_vs_default": "00007511"
+      }
+    }
+  },
+  "cor0_positions_changed": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    25
+  ],
+  "cor0_register": 9,
+  "default_cor0": "02003fe5",
+  "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "official_source": "https://docs.amd.com/api/khub/documents/FOs3lXmlcWxBhTIFxVKyGA/content#page=108",
+  "part": "xc7a35tcpg236-1",
+  "part_layout_sha256": "7e953b7bd75321afca03966923b47941f5a96ebf62406b0ebe473d51f18a484e",
+  "predictions_sha256": "3075550d8f768d7abafea71f016ed3df662eb2de36fa010c6ab00c97f67a50f3",
+  "scope": "Whole raw payloads from the two fixed-route Basys 3 startup profiles",
+  "status": "configuration-startup-payload-verified",
+  "verification": {
+    "lower": {
+      "cases_sha256": "e9f735bee7db295d3dfef0d1b96571acfb49d686656d4dd61bc858fbfc703f77",
+      "checkpoint_sha256": "ba843b3035caa3da8d21597ee86035752142c460b72df0aeb1ced5e7c11c1985",
+      "frame_ledger_sha256": "b53df2364e9815bbed7aa442525428fa1a95047dff96531ec5952e5d428da23e",
+      "payloads": {
+        "base": {
+          "bitstream_sha256": "061a7f18ed40556f6b40a2204e8f6fa47bb327b125cb9b77b0ee6277e97ffb43",
+          "cor0": "02003fe5",
+          "raw_payload_sha256": "965b72af2d671eb21409a6d85c07101958f000480d4e5663cd62ddc3d2a6548a"
+        },
+        "clock_source": {
+          "bitstream_sha256": "e3f42494ce80cd5d30df5df691058145cc444b6531aad410c81d570904e1776f",
+          "cor0": "02013fe5",
+          "raw_payload_sha256": "576a38a91b24ab3c3b64205265712267c03d6f35ffbcd637c679b3db3614ffa1"
+        },
+        "done_cycle": {
+          "bitstream_sha256": "8c3eb8eb774af645e76d0c1cca897a3770855551d0b559941c74f86823c21558",
+          "cor0": "02001fe5",
+          "raw_payload_sha256": "6eed1dbde81c598341a4e7979c87ef0bb2f37458fe0ddd5b37f88f8b69255c7c"
+        },
+        "done_pipe": {
+          "bitstream_sha256": "7684b2eae43ec55c503ecbac7d99b89302bd9e7ee87daffebd915df375ce083f",
+          "cor0": "00003fe5",
+          "raw_payload_sha256": "c531f92d87327545fae84d35cbd383240fb604f0865e57a8157450c22c820751"
+        },
+        "gts_cycle": {
+          "bitstream_sha256": "956cf74a74036a6a855823e56760404eea184b4e9bdac5b36f5d11e7847bbc49",
+          "cor0": "02003fd5",
+          "raw_payload_sha256": "097f16ffc723b7a875fad91aad1fd1c3b6be2a07864efcc7439e9574bd472b25"
+        },
+        "gwe_cycle": {
+          "bitstream_sha256": "3e0c0895df107477c070b26425f39c6cbcbde6e9b331db4bd69661134514ab2e",
+          "cor0": "02003fe3",
+          "raw_payload_sha256": "62912bf11fbc77660744eccc50f7485ae3e1099c395e7475da4143a2fd58fcf7"
+        },
+        "lock_cycle": {
+          "bitstream_sha256": "56a469135e30734701907d3f1be0b17e119f3fa779aad9728fbb3b6c9eede953",
+          "cor0": "02003ea5",
+          "raw_payload_sha256": "2f0051ac44c398c473b2bfc155bad7efc3b2c126f92d57adc29e45b0ec1be74f"
+        },
+        "match_cycle": {
+          "bitstream_sha256": "9241635d46a81d19f0410ab048a80e3569deba5c6cc971a87bac66a9e98175dc",
+          "cor0": "020039e5",
+          "raw_payload_sha256": "51289c5caac0745a35dda8c108d8ff89ef8b9ffcb3db59d43461c0ee998327ec"
+        }
+      }
+    },
+    "upper": {
+      "cases_sha256": "bd00d7152f85b62ef73ff937b059137f09640935fd13b3252a51f2b29a2e3025",
+      "checkpoint_sha256": "45615cb22be2d375a8a770e336731f53624e787e90b2f0cdd2e49b45007a765f",
+      "frame_ledger_sha256": "1491b1bf6fe9678d0e408f7fb6295b6b06e3b48e7ae0ecf968d6e99f5f634844",
+      "payloads": {
+        "base": {
+          "bitstream_sha256": "38ed04edeeee9c943aa24d1a3e7171fb458004dc118c9ac5da18a22f5156965c",
+          "cor0": "02003fe5",
+          "raw_payload_sha256": "905440d1bc52790506f8403fef9db47ca97bbd630e1910e3cf97650fb7654b7f"
+        },
+        "mixed": {
+          "bitstream_sha256": "b4f6dafc08730b9b85954d8b2ff9aa09e10c381f530cfadc4b0036b1d991919c",
+          "cor0": "0001271e",
+          "raw_payload_sha256": "36a0a80b437275f201a7aef5c80dcd931905f5ea2bd574053a20af9f2c328524"
+        },
+        "mixed-crc": {
+          "bitstream_sha256": "f64f274484014562b749aec84ce68733ce43c8abfcfaca155fe12b0b4dec98df",
+          "configuration_crc_checks": 2,
+          "cor0": "0001271e",
+          "raw_payload_sha256": "c1b73ca556f4b9e62a358f736a31b723cae8644cf66370ab997f51f4a560d92d"
+        },
+        "mixed2": {
+          "bitstream_sha256": "e2fbe88e87484728b33dca0c3abdad2d98b7bccd9b5b20e3158b9136d58c6be2",
+          "cor0": "02004af4",
+          "raw_payload_sha256": "29175e3d9debd08ad4529e7da3aa22af89fc9f9ede09740002304df69ac1ae6e"
+        }
+      }
+    }
+  },
+  "vivado": "2026.2"
+}

@@ -5,7 +5,7 @@ use std::io::{self, Write};
 
 mod assemble;
 mod configuration_crc;
-pub use assemble::{assemble_basys3, assemble_basys3_with_crc};
+pub use assemble::{assemble_basys3, assemble_basys3_with_crc, assemble_basys3_with_startup};
 pub use configuration_crc::ConfigurationCrcCheck;
 
 const BIT_PREFIX: &[u8] = &[

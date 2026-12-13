@@ -7,7 +7,7 @@ use std::process::ExitCode;
 
 use xc7_bitstream::{Bitstream, CRC, FAR, FDRI, IDCODE};
 
-const USAGE: &str = "Usage: xc7-bitstream <inspect|verify-crc|roundtrip|payload|fdri> <input.bit|input.bin> [new-output-file]\n       xc7-bitstream assemble-basys3 [--crc] <part-layout> <feature-ledger.tsv> <new-output.bin>";
+const USAGE: &str = "Usage: xc7-bitstream <inspect|verify-crc|roundtrip|payload|fdri> <input.bit|input.bin> [new-output-file]\n       xc7-bitstream assemble-basys3 [--crc] [--startup-cor0 HEX] <part-layout> <feature-ledger.tsv> <new-output.bin>";
 
 fn main() -> ExitCode {
     match run(std::env::args_os().skip(1).collect()) {
@@ -22,12 +22,19 @@ fn main() -> ExitCode {
 fn run(args: Vec<OsString>) -> Result<(), Box<dyn Error>> {
     if let [command, options @ ..] = args.as_slice() {
         if command == "assemble-basys3" {
-            let (layout, ledger, output, crc) = match options {
-                [layout, ledger, output] => (layout, ledger, output, false),
-                [flag, layout, ledger, output] if flag == "--crc" => (layout, ledger, output, true),
+            let [flags @ .., layout, ledger, output] = options else {
+                return Err(USAGE.into());
+            };
+            let (crc, startup) = match flags {
+                [] => (false, None),
+                [flag] if flag == "--crc" => (true, None),
+                [flag, word] if flag == "--startup-cor0" => (false, Some(cor0_word(word)?)),
+                [check, flag, word] if check == "--crc" && flag == "--startup-cor0" => {
+                    (true, Some(cor0_word(word)?))
+                }
                 _ => return Err(USAGE.into()),
             };
-            return assemble(layout, ledger, output, crc);
+            return assemble(layout, ledger, output, crc, startup);
         }
     }
     let command = match args.as_slice() {
@@ -93,16 +100,25 @@ fn run(args: Vec<OsString>) -> Result<(), Box<dyn Error>> {
     Ok(())
 }
 
+fn cor0_word(word: &OsString) -> Result<u32, Box<dyn Error>> {
+    let text = word.to_str().ok_or("expected a hexadecimal COR0 word")?;
+    let digits = text.strip_prefix("0x").unwrap_or(text);
+    Ok(u32::from_str_radix(digits, 16)?)
+}
+
 fn assemble(
     layout: &OsString,
     ledger: &OsString,
     output: &OsString,
     crc: bool,
+    startup_cor0: Option<u32>,
 ) -> Result<(), Box<dyn Error>> {
     let layout = fs::read_to_string(layout)?;
     let ledger = fs::read_to_string(ledger)?;
     let mut bytes = Vec::new();
-    if crc {
+    if let Some(cor0) = startup_cor0 {
+        xc7_bitstream::assemble_basys3_with_startup(&layout, &ledger, &mut bytes, cor0, crc)?;
+    } else if crc {
         xc7_bitstream::assemble_basys3_with_crc(&layout, &ledger, &mut bytes)?;
     } else {
         xc7_bitstream::assemble_basys3(&layout, &ledger, &mut bytes)?;

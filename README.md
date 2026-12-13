@@ -29,6 +29,8 @@ The companion harness exports the frame layout and resolves feature assignments 
 
 The [configuration CRC validation](devices/xc7a35tcpg236-1/basys3-configuration-crc.json) reproduced both raw payloads in each of three Vivado reference pairs. The assembler received the frame positions measured in the CRC-disabled references and computed frame ECC and the two configuration CRC words.
 
+Use `assemble-basys3 --startup-cor0 HEX` to supply the startup settings in COR0, with `--crc` before that option to include configuration CRC checks. Use the complete COR0 word and keep the other COR0 fields at their Basys 3 defaults. The [startup validation](devices/xc7a35tcpg236-1/basys3-configuration-startup.json) matches 12 full Vivado payloads, including two mixed startup settings and a mixed case with CRC. [AMD configuration register definitions](https://docs.amd.com/api/khub/documents/FOs3lXmlcWxBhTIFxVKyGA/content#page=108)
+
 ## First device mapping
 
 The [Basys 3 LUT2 INIT mapping](devices/xc7a35tcpg236-1/basys3-lut2-init.json) covers `SLICE_X0Y11`, `SLICEL.A6LUT`, and the input routing of the LUT probe. The harness flipped each of the four truth-table entries separately, then used those changes to predict the independently generated `INIT=4'hB` raw bitstream byte for byte. Project X-Ray supplied the frame addresses for the observed changes. The mapping records the Vivado version and evidence hashes for this placement.

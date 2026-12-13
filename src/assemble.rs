@@ -235,7 +235,7 @@ impl<W: Write> PacketWriter<W> {
         }
     }
 
-    fn open_basys3_profile(&mut self, frame_data: &[u32]) -> io::Result<()> {
+    fn open_basys3_profile(&mut self, frame_data: &[u32], startup_cor0: u32) -> io::Result<()> {
         self.output.write_all(&[0xff; 32])?;
         self.word(0x0000_00bb)?;
         self.word(0x1122_0044)?;
@@ -249,7 +249,7 @@ impl<W: Write> PacketWriter<W> {
         self.cmd(RCRC)?;
         self.nops(2)?;
         self.write_register(19, 0)?; // RBCRC_SW
-        self.write_register(9, 0x0200_3fe5)?; // COR0
+        self.write_register(9, startup_cor0)?; // COR0
         self.write_register(14, 0)?; // COR1
         self.write_register(IDCODE, BASYS3_IDCODE)?;
         self.cmd(9)?; // SWITCH
@@ -281,11 +281,14 @@ impl<W: Write> PacketWriter<W> {
     }
 }
 
+const DEFAULT_STARTUP_COR0: u32 = 0x0200_3fe5;
+const COR0_STARTUP_FIELDS: u32 = 0x0201_ffff;
+
 /// Assemble a full raw Basys 3 stream with the OpenXC7 CRC-off programming
 /// profile. The feature lookup and part layout are caller-supplied. No
 /// programming stream or frame-data template is read by this operation.
 pub fn assemble_basys3(layout: &str, feature_ledger: &str, output: impl Write) -> io::Result<()> {
-    assemble(layout, feature_ledger, output, None)
+    assemble_basys3_with_startup(layout, feature_ledger, output, DEFAULT_STARTUP_COR0, false)
 }
 
 /// Assemble the same full Basys 3 profile with configuration CRC checks.
@@ -294,16 +297,29 @@ pub fn assemble_basys3_with_crc(
     feature_ledger: &str,
     output: impl Write,
 ) -> io::Result<()> {
-    assemble(layout, feature_ledger, output, Some(0))
+    assemble_basys3_with_startup(layout, feature_ledger, output, DEFAULT_STARTUP_COR0, true)
 }
 
-fn assemble(
+/// Assemble a full Basys 3 stream with explicit COR0 startup fields.
+/// Supply the complete COR0 word, keeping its other fields at the Basys 3 defaults.
+pub fn assemble_basys3_with_startup(
     layout: &str,
     feature_ledger: &str,
     output: impl Write,
-    crc: Option<u32>,
+    startup_cor0: u32,
+    crc: bool,
 ) -> io::Result<()> {
+    if (startup_cor0 ^ DEFAULT_STARTUP_COR0) & !COR0_STARTUP_FIELDS != 0 {
+        return Err(io::Error::new(
+            io::ErrorKind::InvalidInput,
+            "the COR0 word changes fields outside the Basys 3 startup profile",
+        ));
+    }
     let mut frames = read_layout(layout)?;
     read_assignments(feature_ledger, &mut frames)?;
-    PacketWriter { output, crc }.open_basys3_profile(&frame_payload(frames))
+    PacketWriter {
+        output,
+        crc: crc.then_some(0),
+    }
+    .open_basys3_profile(&frame_payload(frames), startup_cor0)
 }
