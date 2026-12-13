@@ -1,0 +1,86 @@
+{
+  "constraints_sha256": "904baba78ea0be5ed47822cfb63ea74bdab31edd9aadcf034925a22ce47a99ef",
+  "controlled_frame_masks": [],
+  "driver_sha256": "867d251d8828ffb3df0df11ac4474c28de7baa3de50ced3c6f112c999df027dc",
+  "fixture_sha256": "a441f9a29908635fcb03bb1ed6b7d9c68ad865a03ebe3d1e189ff234b4567590",
+  "implicit_mux_choices": [
+    {
+      "feature": "INT_L.BYP_L2.BYP_ALT2",
+      "tile": "INT_L_X4Y14"
+    },
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X4Y15"
+    },
+    {
+      "feature": "INT_R.BYP5.BYP_ALT5",
+      "tile": "INT_R_X3Y14"
+    },
+    {
+      "feature": "INT_R.BYP6.BYP_ALT6",
+      "tile": "INT_R_X3Y14"
+    },
+    {
+      "feature": "INT_R.BYP1.BYP_ALT1",
+      "tile": "INT_R_X3Y15"
+    },
+    {
+      "feature": "INT_R.BYP3.BYP_ALT3",
+      "tile": "INT_R_X3Y15"
+    },
+    {
+      "feature": "INT_R.BYP4.BYP_ALT4",
+      "tile": "INT_R_X3Y15"
+    },
+    {
+      "feature": "INT_R.BYP6.BYP_ALT6",
+      "tile": "INT_R_X3Y15"
+    },
+    {
+      "feature": "INT_R.FAN0.FAN_ALT0",
+      "tile": "INT_R_X3Y15"
+    },
+    {
+      "feature": "INT_R.FAN2.FAN_ALT2",
+      "tile": "INT_R_X3Y15"
+    },
+    {
+      "feature": "INT_R.FAN3.FAN_ALT3",
+      "tile": "INT_R_X3Y15"
+    },
+    {
+      "feature": "INT_R.FAN4.FAN_ALT4",
+      "tile": "INT_R_X3Y15"
+    },
+    {
+      "feature": "INT_R.FAN5.FAN_ALT5",
+      "tile": "INT_R_X3Y15"
+    },
+    {
+      "feature": "INT_R.FAN7.FAN_ALT7",
+      "tile": "INT_R_X3Y15"
+    }
+  ],
+  "native_bitstream_sha256": "aff7710bc372acb966f22d2deed5b5f8f61981cca9d823bd762b09af643e6bea",
+  "native_pips_sha256": "c5f31d7d2c4923b280663859368870dd357b484e6b725b9ad109f1115a69378a",
+  "nextpnr_seed": 200,
+  "open_ledger_sha256": "43e9d7c003b81c1202b6e4f9e8b48a7e0e29fd7524f48291e0bf2dda35ed444e",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "placed_slice": "SLICE_X2Y15",
+  "positions": 0,
+  "replay_evidence_sha256": "59d524d3690a6f68a37ef66126f5efc9a1cec599972e9151605e28954a244adf",
+  "replay_verification_sha256": "d050334e4bc2695325fc610d23ad104db997e0e2cbdf18eaf767671ce95ad838",
+  "route_counts": {
+    "fully routed nets": 22,
+    "nets with fixed routing": 22,
+    "nets with routing errors": 0,
+    "routable nets": 22
+  },
+  "rust_payload_sha256": "fabb458419e6a988f1439c4cbb3930268cc0cd4636cf6fd0c213163fdc4f2bd8",
+  "scope": "Right SLICEM data and dedicated RAM32M write-enable terminals in a whole-frame replay",
+  "status": "controlled-routing-implicit-verified",
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
