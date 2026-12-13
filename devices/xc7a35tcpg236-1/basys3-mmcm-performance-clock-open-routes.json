@@ -1,0 +1,304 @@
+{
+  "absolute_positions_checked_per_case": 50,
+  "changed_positions": 21,
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151a",
+          "frames": 2
+        }
+      ],
+      "word_masks": {
+        "50": "00030000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "31": "00000036"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "31": "0000002d"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040159f",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "00100000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a2",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "00808000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a3",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "03080000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a4",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "07000000"
+      }
+    }
+  ],
+  "part": "xc7a35tcpg236-1",
+  "predictions_sha256": "d1ca971ebadc1ef486a75d706e316b6daf1662ba40e58db18b14ee0cb5823763",
+  "reproduction_drivers_sha256": {
+    "bitstreams": "8815e806ba77bf6fc8ccf34ec0300a25a2574954ff8df8cf570ca28bc66cfffd",
+    "route": "f02b32db44419518e2893fd24c09269c1765818f37c72090dcba78a7ca21d185",
+    "swap": "2759717db06e6e6d904fa457413698ac56ef6a40473acd2ee9f46f3d4145b876"
+  },
+  "scope": "Independent performance-channel swaps with the same MMCM and regional clock loads",
+  "site": "MMCME2_ADV_X1Y0",
+  "source_features": {
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF0.CMT_LR_LOWER_B_MMCM_CLKOUT0": [
+      "!28_997",
+      "!29_996",
+      "!29_997",
+      "29_1023"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF0.CMT_LR_LOWER_B_MMCM_CLKOUT2": [
+      "28_997",
+      "!29_997",
+      "29_1023"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF0.CMT_LR_LOWER_B_MMCM_CLKOUT3": [
+      "28_997",
+      "29_997",
+      "29_1023"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF1.CMT_LR_LOWER_B_MMCM_CLKOUT0": [
+      "!28_995",
+      "!28_996",
+      "28_1023",
+      "!29_995"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF1.CMT_LR_LOWER_B_MMCM_CLKOUT2": [
+      "!28_996",
+      "28_1023",
+      "29_995"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF1.CMT_LR_LOWER_B_MMCM_CLKOUT3": [
+      "28_996",
+      "28_1023",
+      "29_995"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF2.CMT_LR_LOWER_B_MMCM_CLKOUT0": [
+      "!28_994",
+      "!29_993",
+      "!29_994",
+      "29_1022"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF2.CMT_LR_LOWER_B_MMCM_CLKOUT1": [
+      "!28_994",
+      "29_994",
+      "29_1022"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF2.CMT_LR_LOWER_B_MMCM_CLKOUT3": [
+      "28_994",
+      "29_994",
+      "29_1022"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF3.CMT_LR_LOWER_B_MMCM_CLKOUT1": [
+      "28_993",
+      "28_1022",
+      "!29_992"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF3.CMT_LR_LOWER_B_MMCM_CLKOUT2": [
+      "!28_993",
+      "28_1022",
+      "29_992"
+    ],
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK0.HCLK_CMT_MUX_MMCM_MUXED0": [
+      "26_176",
+      "26_180",
+      "29_134"
+    ],
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK0.HCLK_CMT_MUX_MMCM_MUXED1": [
+      "26_177",
+      "26_180",
+      "28_134"
+    ],
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK1.HCLK_CMT_MUX_MMCM_MUXED0": [
+      "27_176",
+      "27_180",
+      "29_134"
+    ],
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK1.HCLK_CMT_MUX_MMCM_MUXED1": [
+      "27_177",
+      "27_180",
+      "28_134"
+    ],
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK2.HCLK_CMT_MUX_MMCM_MUXED2": [
+      "28_176",
+      "28_180",
+      "29_133"
+    ],
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK3.HCLK_CMT_MUX_MMCM_MUXED3": [
+      "28_133",
+      "29_177",
+      "29_180"
+    ],
+    "HCLK_IOI3.HCLK_IOI_IO_PLL_CLK0_DMUX.HCLK_IOI_IOCLK_PLL0": [
+      "36_28",
+      "36_29"
+    ],
+    "HCLK_IOI3.HCLK_IOI_IO_PLL_CLK1_DMUX.HCLK_IOI_IOCLK_PLL1": [
+      "36_20",
+      "37_21"
+    ],
+    "HCLK_IOI3.HCLK_IOI_IO_PLL_CLK2_DMUX.HCLK_IOI_IOCLK_PLL2": [
+      "36_14",
+      "36_17"
+    ],
+    "HCLK_IOI3.HCLK_IOI_IO_PLL_CLK3_DMUX.HCLK_IOI_IOCLK_PLL3": [
+      "37_14",
+      "37_17"
+    ],
+    "HCLK_IOI3.HCLK_IOI_RCLK0.HCLK_IOI_IO_PLL_CLK0_DMUX": [],
+    "HCLK_IOI3.HCLK_IOI_RCLK1.HCLK_IOI_IO_PLL_CLK1_DMUX": [],
+    "HCLK_IOI3.HCLK_IOI_RCLK2.HCLK_IOI_IO_PLL_CLK2_DMUX": [],
+    "HCLK_IOI3.HCLK_IOI_RCLK3.HCLK_IOI_IO_PLL_CLK3_DMUX": [],
+    "HCLK_IOI3.HCLK_IOI_RCLK_BEFORE_DIV0.HCLK_IOI_RCLK1": [
+      "32_30",
+      "35_24"
+    ],
+    "HCLK_IOI3.HCLK_IOI_RCLK_BEFORE_DIV0.HCLK_IOI_RCLK3": [
+      "32_30",
+      "35_25"
+    ],
+    "HCLK_IOI3.HCLK_IOI_RCLK_BEFORE_DIV1.HCLK_IOI_RCLK0": [
+      "32_26",
+      "36_26"
+    ],
+    "HCLK_IOI3.HCLK_IOI_RCLK_BEFORE_DIV1.HCLK_IOI_RCLK2": [
+      "32_26",
+      "34_23"
+    ],
+    "HCLK_IOI3.HCLK_IOI_RCLK_BEFORE_DIV2.HCLK_IOI_RCLK0": [
+      "32_20",
+      "36_24"
+    ],
+    "HCLK_IOI3.HCLK_IOI_RCLK_BEFORE_DIV2.HCLK_IOI_RCLK1": [
+      "32_20",
+      "36_25"
+    ],
+    "HCLK_IOI3.HCLK_IOI_RCLK_BEFORE_DIV2.HCLK_IOI_RCLK2": [
+      "32_20",
+      "34_15"
+    ],
+    "HCLK_IOI3.HCLK_IOI_RCLK_BEFORE_DIV3.HCLK_IOI_RCLK2": [
+      "31_20",
+      "32_19"
+    ],
+    "HCLK_IOI3.HCLK_IOI_RCLK_BEFORE_DIV3.HCLK_IOI_RCLK3": [
+      "32_19",
+      "35_19"
+    ]
+  },
+  "source_sha256": "9c522dcf1c2915455b39ff9395aabec3cbe02f586b7a77518bd59d51765954b2",
+  "status": "controlled-mmcm-performance-clock-verified",
+  "tiles": {
+    "CMT_TOP_L_LOWER_B": "CMT_TOP_L_LOWER_B_X106Y9",
+    "HCLK_CMT_L": "HCLK_CMT_L_X106Y26"
+  },
+  "upstream_repository": "https://github.com/openXC7/prjxray-db",
+  "upstream_revision": "8a0a5e656e49d292fd845bceab11401158aa2559",
+  "verification": {
+    "base": {
+      "bitstream_sha256": "50c37c8667f906d5f32a9c7341b64fedf446b0de4d1c1937e5291589d96ddf06",
+      "checkpoint_sha256": "ba843b3035caa3da8d21597ee86035752142c460b72df0aeb1ced5e7c11c1985",
+      "complete_signed_frame_delta": {},
+      "fixed_routes": 0,
+      "physical_pips_sha256": "10c273dce90f2e6d4d5a8bc043f1fc8423d28f709e2bff59200c6097ce382536",
+      "route_status_sha256": "cec608bf89b79c196a82e3a87753f9f4062767d58e8ca3a8427e7085f7f2881d"
+    },
+    "open": {
+      "bitstream_sha256": "d4ffba9a5fd0724ad65ca464a2ade41f857598b4023c7632ab7b43bd7b2a9407",
+      "checkpoint_sha256": "3ce0eeeed9ac66b5a6615e4fd4844fd42afdd5862ad75da08da284703fa3fcb1",
+      "complete_signed_frame_delta": {
+        "0040151a_050_16": 1,
+        "0040151a_050_17": 0,
+        "0040151b_050_16": 0,
+        "0040151b_050_17": 1,
+        "0040151c_031_02": 1,
+        "0040151c_031_04": 0,
+        "0040151c_031_05": 0,
+        "0040151d_031_02": 1,
+        "004015a2_050_15": 0,
+        "004015a2_050_23": 1,
+        "004015a4_050_24": 1,
+        "004015a4_050_26": 0
+      },
+      "fixed_routes": 3,
+      "physical_pips_sha256": "e3de34cb04088c94ae7b444ea97a44bc2e7a3259542b5c8e13d52f0faa1aaca3",
+      "route_status_sha256": "c5788c690fbd8cc97d4815693d63e98de96c005d4a19680a0be77ac9b59decae"
+    },
+    "rotated": {
+      "bitstream_sha256": "bf893bbd77878404bb9c72b9cf2cd373f9d850ad15ba16a8e0d66d1ed6638c72",
+      "checkpoint_sha256": "590357496b789f10ddece7fb5d4c553cc0cee0e0c9d298fe5d63f9e5c4b45362",
+      "complete_signed_frame_delta": {
+        "0040151a_050_16": 1,
+        "0040151a_050_17": 0,
+        "0040151b_050_16": 0,
+        "0040151b_050_17": 1,
+        "0040151c_031_01": 0,
+        "0040151c_031_04": 0,
+        "0040151d_031_00": 1,
+        "0040151d_031_02": 1,
+        "0040151d_031_03": 0,
+        "0040151d_031_05": 1,
+        "0040159f_050_20": 1,
+        "004015a2_050_15": 0,
+        "004015a3_050_19": 0,
+        "004015a3_050_24": 0,
+        "004015a3_050_25": 1,
+        "004015a4_050_25": 1
+      },
+      "fixed_routes": 4,
+      "physical_pips_sha256": "482c0cca56b1131c4ab3f710194a4739cdf05233befb2821da0999aafb79515c",
+      "route_status_sha256": "677129a65cd9bde390fa8139ba8d3cfa3d6e006feec980e8b94e243472ef255e"
+    }
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

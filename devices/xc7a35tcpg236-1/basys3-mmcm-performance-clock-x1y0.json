@@ -1,0 +1,205 @@
+{
+  "absolute_positions_checked_per_case": 30,
+  "changed_positions": 12,
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151a",
+          "frames": 2
+        }
+      ],
+      "word_masks": {
+        "50": "00030000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "31": "00000012",
+        "50": "00030000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "31": "00000024",
+        "50": "00030000"
+      }
+    }
+  ],
+  "part": "xc7a35tcpg236-1",
+  "predictions_sha256": "3f9690691c3cb8a5f14c41c78ed9052d7ba4c3ed58ce5c5d689d008b58e85a9c",
+  "reproduction_drivers_sha256": {
+    "bitstreams": "8815e806ba77bf6fc8ccf34ec0300a25a2574954ff8df8cf570ca28bc66cfffd",
+    "route": "f02b32db44419518e2893fd24c09269c1765818f37c72090dcba78a7ca21d185",
+    "swap": "2759717db06e6e6d904fa457413698ac56ef6a40473acd2ee9f46f3d4145b876"
+  },
+  "scope": "Independent performance-channel swaps with the same MMCM and regional clock loads",
+  "site": "MMCME2_ADV_X1Y0",
+  "source_features": {
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF0.CMT_LR_LOWER_B_MMCM_CLKOUT2": [
+      "28_997",
+      "!29_997",
+      "29_1023"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF0.CMT_LR_LOWER_B_MMCM_CLKOUT3": [
+      "28_997",
+      "29_997",
+      "29_1023"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF1.CMT_LR_LOWER_B_MMCM_CLKOUT2": [
+      "!28_996",
+      "28_1023",
+      "29_995"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF1.CMT_LR_LOWER_B_MMCM_CLKOUT3": [
+      "28_996",
+      "28_1023",
+      "29_995"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF2.CMT_LR_LOWER_B_MMCM_CLKOUT0": [
+      "!28_994",
+      "!29_993",
+      "!29_994",
+      "29_1022"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF2.CMT_LR_LOWER_B_MMCM_CLKOUT1": [
+      "!28_994",
+      "29_994",
+      "29_1022"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF3.CMT_LR_LOWER_B_MMCM_CLKOUT0": [
+      "!28_992",
+      "!28_993",
+      "28_1022",
+      "!29_992"
+    ],
+    "CMT_TOP_L_LOWER_B.CMT_L_LOWER_B_CLK_PERF3.CMT_LR_LOWER_B_MMCM_CLKOUT1": [
+      "28_993",
+      "28_1022",
+      "!29_992"
+    ],
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK0.HCLK_CMT_MUX_MMCM_MUXED0": [
+      "26_176",
+      "26_180",
+      "29_134"
+    ],
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK0.HCLK_CMT_MUX_MMCM_MUXED1": [
+      "26_177",
+      "26_180",
+      "28_134"
+    ],
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK1.HCLK_CMT_MUX_MMCM_MUXED0": [
+      "27_176",
+      "27_180",
+      "29_134"
+    ],
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK1.HCLK_CMT_MUX_MMCM_MUXED1": [
+      "27_177",
+      "27_180",
+      "28_134"
+    ],
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK2.HCLK_CMT_MUX_MMCM_MUXED2": [
+      "28_176",
+      "28_180",
+      "29_133"
+    ],
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK2.HCLK_CMT_MUX_MMCM_MUXED3": [
+      "28_133",
+      "28_177",
+      "28_180"
+    ],
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK3.HCLK_CMT_MUX_MMCM_MUXED2": [
+      "29_133",
+      "29_176",
+      "29_180"
+    ],
+    "HCLK_CMT_L.HCLK_CMT_MUX_PHSR_PERFCLK3.HCLK_CMT_MUX_MMCM_MUXED3": [
+      "28_133",
+      "29_177",
+      "29_180"
+    ]
+  },
+  "source_sha256": "9c522dcf1c2915455b39ff9395aabec3cbe02f586b7a77518bd59d51765954b2",
+  "status": "controlled-mmcm-performance-clock-verified",
+  "tiles": {
+    "CMT_TOP_L_LOWER_B": "CMT_TOP_L_LOWER_B_X106Y9",
+    "HCLK_CMT_L": "HCLK_CMT_L_X106Y26"
+  },
+  "upstream_repository": "https://github.com/openXC7/prjxray-db",
+  "upstream_revision": "8a0a5e656e49d292fd845bceab11401158aa2559",
+  "verification": {
+    "base": {
+      "bitstream_sha256": "50c37c8667f906d5f32a9c7341b64fedf446b0de4d1c1937e5291589d96ddf06",
+      "checkpoint_sha256": "ba843b3035caa3da8d21597ee86035752142c460b72df0aeb1ced5e7c11c1985",
+      "complete_signed_frame_delta": {},
+      "fixed_routes": 0,
+      "physical_pips_sha256": "10c273dce90f2e6d4d5a8bc043f1fc8423d28f709e2bff59200c6097ce382536",
+      "route_status_sha256": "cec608bf89b79c196a82e3a87753f9f4062767d58e8ca3a8427e7085f7f2881d"
+    },
+    "combined": {
+      "bitstream_sha256": "a8d047e759c09375dd0bd9115890ee4de2acc693f299b6638b73b0a26aac1897",
+      "checkpoint_sha256": "f5c3af109f83ae93885fcfbe71ebba6d4275bc5f045bc2c0f820afb0fa9f8380",
+      "complete_signed_frame_delta": {
+        "0040151a_050_16": 1,
+        "0040151a_050_17": 0,
+        "0040151b_050_16": 0,
+        "0040151b_050_17": 1,
+        "0040151c_031_01": 0,
+        "0040151c_031_04": 0,
+        "0040151c_050_16": 0,
+        "0040151c_050_17": 1,
+        "0040151d_031_02": 1,
+        "0040151d_031_05": 1,
+        "0040151d_050_16": 1,
+        "0040151d_050_17": 0
+      },
+      "fixed_routes": 4,
+      "physical_pips_sha256": "3e874f12e269c4d2a1ad8e69aeba1f2a9bd6a8aa38d7026bd8883b7b90b3b205",
+      "route_status_sha256": "677129a65cd9bde390fa8139ba8d3cfa3d6e006feec980e8b94e243472ef255e"
+    },
+    "hi": {
+      "bitstream_sha256": "de2055e3bd7e9f449e974449220bc2125a55d5c9d7fcb35cdc64fa116e6c9996",
+      "checkpoint_sha256": "e976b14ca82904368785151100101e5de53e5cf298050229a60598ace94cc206",
+      "complete_signed_frame_delta": {
+        "0040151c_031_01": 0,
+        "0040151c_050_16": 0,
+        "0040151c_050_17": 1,
+        "0040151d_031_02": 1,
+        "0040151d_050_16": 1,
+        "0040151d_050_17": 0
+      },
+      "fixed_routes": 2,
+      "physical_pips_sha256": "520d4211d98734d8e378ded5d4a6ec73863cfa1f28128bd1a041fc38ed02752d",
+      "route_status_sha256": "bbc47c6dc1d4f609f6a60b86c778e52abac7828ad77758adea57e9d532a86ec0"
+    },
+    "lo": {
+      "bitstream_sha256": "e63aa6945acbf89896c4b1a25fb79d8e5016f2b8ede55a00d92523993d5dc34a",
+      "checkpoint_sha256": "6491038b72afcb3a931d3f309b073add6b13f329a857826c1e0fe1fdc310b104",
+      "complete_signed_frame_delta": {
+        "0040151a_050_16": 1,
+        "0040151a_050_17": 0,
+        "0040151b_050_16": 0,
+        "0040151b_050_17": 1,
+        "0040151c_031_04": 0,
+        "0040151d_031_05": 1
+      },
+      "fixed_routes": 2,
+      "physical_pips_sha256": "593537736680d75be2aa3fbca2b04550f234371bcc26a353f1dfbaa5847cb557",
+      "route_status_sha256": "bbc47c6dc1d4f609f6a60b86c778e52abac7828ad77758adea57e9d532a86ec0"
+    }
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

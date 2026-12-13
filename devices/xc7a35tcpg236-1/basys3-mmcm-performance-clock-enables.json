@@ -1,0 +1,144 @@
+{
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0000151a",
+          "frames": 2
+        },
+        {
+          "first": "0040151a",
+          "frames": 2
+        }
+      ],
+      "word_masks": {
+        "50": "00100000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0000151c",
+          "frames": 1
+        },
+        {
+          "first": "0040151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "31": "c0000020",
+        "49": "00000060",
+        "50": "00100000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0000151d",
+          "frames": 1
+        },
+        {
+          "first": "0040151d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "31": "c0000008",
+        "49": "00000060",
+        "50": "00100000"
+      }
+    }
+  ],
+  "part": "xc7a35tcpg236-1",
+  "positions_checked": 28,
+  "predictions_sha256": "a61145bf830cfe8269bbac5b1f34266139ca854de40189c68a14227dfb54d18b",
+  "scope": "Absolute performance-clock enable fields with active, mixed, and disabled regional clock loads",
+  "sites": {
+    "region0": {
+      "common_fields": [
+        "0040151a_050_20",
+        "0040151b_050_20",
+        "0040151c_031_05",
+        "0040151c_031_30",
+        "0040151c_031_31",
+        "0040151c_049_05",
+        "0040151c_049_06",
+        "0040151c_050_20",
+        "0040151d_031_03",
+        "0040151d_031_30",
+        "0040151d_031_31",
+        "0040151d_049_05",
+        "0040151d_049_06",
+        "0040151d_050_20"
+      ],
+      "common_mixed_positive": [
+        "0040151c_031_30",
+        "0040151c_049_05",
+        "0040151c_050_20",
+        "0040151d_031_30",
+        "0040151d_049_05",
+        "0040151d_050_20"
+      ],
+      "controls": {
+        "first": {
+          "bitstream_sha256": "c6859de59842f2a7e5c017816be0737e455a317d37c9b8363e25ad0d09cabbc4",
+          "positions_checked": 21
+        },
+        "none": {
+          "bitstream_sha256": "a2b67a241ab21b1d6577d0a9ac2a745f4e5ce5d47856809cb6bf63b67e364531",
+          "positions_checked": 14
+        },
+        "second": {
+          "bitstream_sha256": "3521856162727766383beed17c1cacca9c0de19f64d049c88a5f364c59766c07",
+          "positions_checked": 20
+        }
+      },
+      "positive_proof_sha256": "520d4e278b94d7d391c826c930247040b39b4783073ec98d31f7690f5fb70955"
+    },
+    "region1": {
+      "common_fields": [
+        "0000151a_050_20",
+        "0000151b_050_20",
+        "0000151c_031_05",
+        "0000151c_031_30",
+        "0000151c_031_31",
+        "0000151c_049_05",
+        "0000151c_049_06",
+        "0000151c_050_20",
+        "0000151d_031_03",
+        "0000151d_031_30",
+        "0000151d_031_31",
+        "0000151d_049_05",
+        "0000151d_049_06",
+        "0000151d_050_20"
+      ],
+      "common_mixed_positive": [
+        "0000151c_031_30",
+        "0000151c_049_05",
+        "0000151c_050_20",
+        "0000151d_031_30",
+        "0000151d_049_05",
+        "0000151d_050_20"
+      ],
+      "controls": {
+        "first": {
+          "bitstream_sha256": "090e152fe49672a39c30d605a11f11db42f9469d9f13cb933dae4e7b9e0900ff",
+          "positions_checked": 21
+        },
+        "none": {
+          "bitstream_sha256": "cf6d477abed750778ffcef41482a02592f75bb6f4b21a714565673070f1ccfec",
+          "positions_checked": 14
+        },
+        "second": {
+          "bitstream_sha256": "2098618f3e62ef7d2ecc324e1106d7b91e09c962c74500c6e19e02b57f9db1a4",
+          "positions_checked": 20
+        }
+      },
+      "positive_proof_sha256": "7dcd3b226be05a6fecb5baf981f044b235114f6741f184a346097659dd645f64"
+    }
+  },
+  "status": "controlled-mmcm-performance-clock-enables-verified",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
