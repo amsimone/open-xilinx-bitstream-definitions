@@ -1,0 +1,119 @@
+{
+  "gtp_channels": {
+    "GTPE2_CHANNEL_X0Y0": {
+      "package_pins": [
+        {
+          "function": "MGTPRXN0_216",
+          "pin": "A4"
+        },
+        {
+          "function": "MGTPRXP0_216",
+          "pin": "B4"
+        },
+        {
+          "function": "MGTPTXN0_216",
+          "pin": "D1"
+        },
+        {
+          "function": "MGTPTXP0_216",
+          "pin": "D2"
+        }
+      ],
+      "tile": "GTP_CHANNEL_0_X97Y110"
+    },
+    "GTPE2_CHANNEL_X0Y1": {
+      "package_pins": [
+        {
+          "function": "MGTPTXN1_216",
+          "pin": "A2"
+        },
+        {
+          "function": "MGTPRXN1_216",
+          "pin": "A6"
+        },
+        {
+          "function": "MGTPTXP1_216",
+          "pin": "B2"
+        },
+        {
+          "function": "MGTPRXP1_216",
+          "pin": "B6"
+        }
+      ],
+      "tile": "GTP_CHANNEL_1_X97Y121"
+    },
+    "GTPE2_CHANNEL_X0Y2": {
+      "package_pins": [],
+      "tile": "GTP_CHANNEL_2_X97Y139"
+    },
+    "GTPE2_CHANNEL_X0Y3": {
+      "package_pins": [],
+      "tile": "GTP_CHANNEL_3_X97Y150"
+    }
+  },
+  "gtp_common_package_pins": {
+    "GTP_COMMON_X97Y127": [
+      {
+        "function": "MGTREFCLK1N_216",
+        "pin": "A10"
+      },
+      {
+        "function": "MGTREFCLK0N_216",
+        "pin": "A8"
+      },
+      {
+        "function": "MGTREFCLK1P_216",
+        "pin": "B10"
+      },
+      {
+        "function": "MGTREFCLK0P_216",
+        "pin": "B8"
+      }
+    ]
+  },
+  "native_driver_sha256": "8dc3c0993fc17606e8ff6f309d9aabdc2be6b038bdbd7261059f3b6e414a5f0a",
+  "native_pin_table_sha256": "706771607f732ef7344d52ecfa3cef6bb8ffa62cfee5c4c49ff1300f9f33fc9c",
+  "native_pins": 238,
+  "native_site_table_sha256": "979c3c76650c6dab359763f8d19b77238f65144b2beda584f74ef21ee4d86c9d",
+  "part": "xc7a35tcpg236-1",
+  "pins_without_site_by_function": {
+    "CCLK_0": 1,
+    "CFGBVS_0": 1,
+    "DONE_0": 1,
+    "DXN_0": 1,
+    "DXP_0": 1,
+    "GND": 52,
+    "GNDADC_0": 1,
+    "INIT_B_0": 1,
+    "M0_0": 1,
+    "M1_0": 1,
+    "M2_0": 1,
+    "MGTAVCC": 5,
+    "MGTAVTT": 4,
+    "MGTRREF_216": 1,
+    "PROGRAM_B_0": 1,
+    "TCK_0": 1,
+    "TDI_0": 1,
+    "TDO_0": 1,
+    "TMS_0": 1,
+    "VCCADC_0": 1,
+    "VCCAUX": 2,
+    "VCCBATT_0": 1,
+    "VCCBRAM": 2,
+    "VCCINT": 6,
+    "VCCO_0": 2,
+    "VCCO_14": 9,
+    "VCCO_16": 4,
+    "VCCO_34": 6,
+    "VCCO_35": 6,
+    "VREFN_0": 1,
+    "VREFP_0": 1
+  },
+  "prjxray_pin_table_sha256": "89d8d472bad8232a422a5d52f6dec96215269aad78a16281ed7d2f9cc71e3a71",
+  "scope": "Vivado package connectivity and native GTP channel sites",
+  "site_connected_pins": 120,
+  "status": "package-pin-inventory-corroborated",
+  "verifier_sha256": "f17f5afea1ae8ed023c0d93f52044366fd9654c650cccc529295d1dfb8af5b3a",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
