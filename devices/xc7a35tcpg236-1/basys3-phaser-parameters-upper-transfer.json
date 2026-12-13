@@ -1,0 +1,99 @@
+{
+  "complete_signed_deltas": {
+    "base": {},
+    "heldout_a": {
+      "0000151c_037_21": 1,
+      "0000151c_038_21": 1,
+      "0000151c_039_19": 1,
+      "0000151c_039_20": 1,
+      "0000151c_039_25": 0,
+      "0000151d_037_20": 0,
+      "0000151d_037_28": 0,
+      "0000151d_038_25": 1,
+      "0000151d_038_26": 1,
+      "0000151d_039_20": 1,
+      "0000151d_039_21": 1,
+      "0000151d_039_25": 1
+    },
+    "heldout_b": {
+      "0000151c_039_21": 1,
+      "0000151d_037_17": 1,
+      "0000151d_039_19": 1
+    },
+    "heldout_c": {
+      "0000151c_037_21": 1,
+      "0000151c_039_19": 1,
+      "0000151c_039_20": 1,
+      "0000151c_039_21": 1,
+      "0000151c_039_25": 0,
+      "0000151d_037_17": 1,
+      "0000151d_037_20": 0,
+      "0000151d_037_28": 0,
+      "0000151d_038_25": 1,
+      "0000151d_039_19": 1,
+      "0000151d_039_20": 1,
+      "0000151d_039_21": 1,
+      "0000151d_039_25": 1
+    },
+    "heldout_flags": {
+      "0000151c_039_22": 1,
+      "0000151d_037_22": 1
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0000151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "37": "00200000",
+        "38": "00200000",
+        "39": "02780000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0000151d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "37": "10520000",
+        "38": "06000000",
+        "39": "02380000"
+      }
+    }
+  ],
+  "controls_sha256": "f1311ff5d7a06874f92ec0c75e345259dc73230008778c4ff55c47f29f7fbcc9",
+  "frame_address_addend": "-0x00400000",
+  "from": "PHASER_IN_PHY_X1Y0",
+  "lower_settings_definition_sha256": "b4a2dc805f81a6c8c5413218d330047f9175d73306025f300407942cec03573a",
+  "part": "xc7a35tcpg236-1",
+  "positions": 17,
+  "predictions_sha256": "e744803c446515eba4aef65a8bd0c265e5a2a81f65ed087a5893b28ba0e1a16f",
+  "route_counts": {
+    "fully routed nets": 13,
+    "nets with routing errors": 0,
+    "routable nets": 13
+  },
+  "route_driver_sha256": "f20e78b2859d701296edcceaf2d7af05089692e4e8ef43b1b7c517df238494e1",
+  "scope": "Five fixed-route register setting combinations at PHASER_IN_PHY_X1Y4",
+  "status": "controlled-phaser-parameters-transferred-to-upper-region",
+  "to": "PHASER_IN_PHY_X1Y4",
+  "upper_reference_bitstream_sha256": "cd70e301b4175c10d16487856c783ca025a675ce424072979c62dfebdb21b416",
+  "upper_reference_checkpoint_sha256": "72e7379b2d7dab1190ceb05b9592deb580fea83884deef856ec791ba8e461502",
+  "verified_images_sha256": {
+    "base": "0532b627c400441afa9cfa17b9e2c1049ae5b0b08efd66b0396546f94ad6a75b",
+    "heldout_a": "5b5d2ffadb4762af2aa425dd08a131fb3d5c5fe06e507374487cfc60631aea56",
+    "heldout_b": "381d17815843a6fe55ca3f3e32665cc8df57f7bc800d46447e4bf67b0ff787c6",
+    "heldout_c": "eea3d5736588e331427c59ba86c3c7abdda7581944d8ecf9602c3aecc8e3acdf",
+    "heldout_flags": "9a7cf7d818c77cf61466681d0a02aba5c462d9dc445eabb299a0ae17f16b8d1a"
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330",
+  "word_offset": 0
+}
