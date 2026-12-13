@@ -1,0 +1,71 @@
+{
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0000151c",
+          "frames": 1
+        },
+        {
+          "first": "0040151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "53": "01000000"
+      }
+    }
+  ],
+  "lower": {
+    "baseline_sha256": "202b94f4b5a8c74c4d024c8869a0218158b200ccf75ed69b155191cf2fdf25ff",
+    "complete_signed_delta": {
+      "0040151c_053_24": 1
+    },
+    "inverted_sha256": "cba13377f412f4061121a2da22d4d105bebed7047f7bfc77b649ab9dd6a53876",
+    "live_powerdown_port": "switch0",
+    "part": "xc7a35tcpg236-1",
+    "site": "PHASER_REF_X1Y0"
+  },
+  "lower_inputs": {
+    "checkpoint_sha256": "d59e6078c008d63a85759ed11531db903db446edb36ab8eb60cce6baeee4acda",
+    "native_settings_sha256": "4a5005c98d48b1917bbd797df10a4017f599b02e4dab1126827fa9272ada6cf2",
+    "route_counts": {
+      "fully routed nets": 13,
+      "nets with routing errors": 0,
+      "routable nets": 13
+    },
+    "source_sha256": "cbc42d963cbbd93c679bd46c086e636a745c3714830c60b85503dc76f6e1a469"
+  },
+  "native_driver_sha256": "966c18cb63b51a10d870cdab33f6a16e95eb0d4b14a850a1b11dcd081e61f6c7",
+  "part": "xc7a35tcpg236-1",
+  "predicted_upper_signed_delta": {
+    "0000151c_053_24": 1
+  },
+  "predictions_sha256": "bbee596dc430356cfb2e9f4229d31554223aca5573e3fc09e8dab96b4941d9bb",
+  "region_frame_addend": "-0x00400000",
+  "scope": "PHASER_REF powerdown driven by a live input, with routed nets and cell placements fixed",
+  "status": "controlled-phaser-ref-live-powerdown-verified",
+  "upper": {
+    "baseline_sha256": "301c6757d7692c1dc093249f13e21368d7e59bf531501814d826dac15e0e7ea2",
+    "complete_signed_delta": {
+      "0000151c_053_24": 1
+    },
+    "inverted_sha256": "218c1c3b08ae9bb8fa40b49ce16cabf6f502a769b4460d5c04f8137ec74c19c8",
+    "live_powerdown_port": "switch0",
+    "part": "xc7a35tcpg236-1",
+    "site": "PHASER_REF_X1Y1"
+  },
+  "upper_inputs": {
+    "checkpoint_sha256": "4472643f08e0127f78c27ffb263e61b0f2179d781d2d53d86c2850deac90f7f3",
+    "native_settings_sha256": "b5bee1968c8153bcdaae8b5cc0a8bd83304937c48bfe325dc638c5a8631b36b2",
+    "route_counts": {
+      "fully routed nets": 13,
+      "nets with routing errors": 0,
+      "routable nets": 13
+    },
+    "source_sha256": "0f3e87024413006607603e3e7fb695a9f45c2e66c42edb9a922f36e8bb96e14f"
+  },
+  "verifier_sha256": "001656c24d51620959e267a8770bcbf89f525e22cda0c4ddf14fa1867a665f4f",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
