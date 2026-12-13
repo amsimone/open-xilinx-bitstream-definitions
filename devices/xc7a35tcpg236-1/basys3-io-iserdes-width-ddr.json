@@ -1,0 +1,157 @@
+{
+  "calibration": {
+    "bitstreams_sha256": {
+      "ddr4": "fe736526133e83c9bd6706fa80a16bdbed468d4fae8146adbfa0a31a6f296f1f",
+      "ddr6": "a72c464960f4021ee119ba35ff5db8f44000aee97b30d0c093f1577eab6d7658",
+      "ddr8": "e90978a9de28a63b023536e42a69ef034facd6ce5c92100dd62a21a9215e3436"
+    },
+    "checkpoint_sha256": "19665721671d6b3df74dd394fce7cf35aca374129f62b5ba9b312e06aa1f03c4",
+    "effective_settings_sha256": "ce9715e45c8a9f1a3f275ada307460cf7d36d1ce6e6dd75bb1d5cb2040ae8d10",
+    "reference_sha256": "5313f9150e6ef179f392a6db4250019c2fab6559413d8df0e61aa36f7b202fb6",
+    "route_counts": {
+      "fully routed nets": 15,
+      "nets with routing errors": 0,
+      "routable nets": 15
+    },
+    "sweep_driver_sha256": "5e6759be39837deec3e9a6c8f02c209bba8f35530b5615106f727b86cca2ee47"
+  },
+  "case_matrix_sha256": "80c971dd1e0d267e1d270e7f1d47c7dc79e3b95b1e7795c0ba57ac3c2bfab66b",
+  "clock_changes": {
+    "ddr4": {},
+    "ddr6": {
+      "0040151d_029_11": 1,
+      "0040151d_029_12": 1,
+      "0040151d_029_14": 1,
+      "0040151d_029_15": 1
+    },
+    "ddr8": {
+      "0040151c_029_11": 0,
+      "0040151c_029_12": 0,
+      "0040151c_029_14": 0,
+      "0040151c_029_15": 0,
+      "0040151d_029_10": 1,
+      "0040151d_029_11": 1,
+      "0040151d_029_13": 1,
+      "0040151d_029_14": 1
+    }
+  },
+  "clock_site": "MMCME2_ADV_X1Y0",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040001a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "22": "00020000",
+        "25": "0000a000",
+        "6": "00020000",
+        "9": "0000a000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040001b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "22": "00050000",
+        "25": "00004000",
+        "6": "00050000",
+        "9": "00004000"
+      }
+    }
+  ],
+  "data_rate": "DDR",
+  "held_out_complete_frame_changes": {
+    "ddr4": {},
+    "ddr6": {
+      "0040001a_009_15": 1,
+      "0040001b_006_16": 1,
+      "0040151d_029_11": 1,
+      "0040151d_029_12": 1,
+      "0040151d_029_14": 1,
+      "0040151d_029_15": 1
+    },
+    "ddr8": {
+      "0040001a_006_17": 0,
+      "0040001a_009_13": 1,
+      "0040001b_006_18": 1,
+      "0040001b_009_14": 0,
+      "0040151c_029_11": 0,
+      "0040151c_029_12": 0,
+      "0040151c_029_14": 0,
+      "0040151c_029_15": 0,
+      "0040151d_029_10": 1,
+      "0040151d_029_11": 1,
+      "0040151d_029_13": 1,
+      "0040151d_029_14": 1
+    }
+  },
+  "held_out_width_cases": 2,
+  "legal_single_site_widths": [
+    4,
+    6,
+    8
+  ],
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "pins_by_fixture": {
+    "calibration": [
+      "V16",
+      "V17"
+    ],
+    "transfer": [
+      "U15",
+      "U16"
+    ]
+  },
+  "pins_sha256": {
+    "calibration": "faac64605d56a7b9ab0573292cd61b7d55ebd88b05acbe6476edfed713f66489",
+    "transfer": "7c2e1a209c4a31992b2c021da3f7ac370747ec89ae512771f5222082884b1f76"
+  },
+  "positions": 12,
+  "prediction_sha256": "e68dffe8fb812cd611c184f6af31f6e594ff9bd1d72cae0026b7dbac68f819b8",
+  "relative_io_changes": {
+    "ddr4": {},
+    "ddr6": {
+      "26_111": 1,
+      "27_16": 1
+    },
+    "ddr8": {
+      "26_109": 1,
+      "26_17": 0,
+      "27_110": 0,
+      "27_18": 1
+    }
+  },
+  "scope": "Two-site transfer of single-site NETWORKING ISERDESE2 width in each ILOGIC half",
+  "source_sha256": "9a470d695ba0380812046c13d318656a0d2f34db0612bdd5ab171ffd8c09003f",
+  "status": "controlled-iserdes-width-transferred",
+  "tile_by_fixture": {
+    "calibration": "LIOI3_X0Y11",
+    "transfer": "LIOI3_X0Y3"
+  },
+  "verification": {
+    "bitstreams_sha256": {
+      "ddr4": "02537858ffc58ff79b7497163fcb842fecd40e15d1d8096cebefb7699cf3df4e",
+      "ddr6": "ac732070b773b4261d32faaea67dbc92d5dd12c7b33ae623f2f7470890730fb3",
+      "ddr8": "b41ceb3abb438241d1ae6dd71007efcf5122f26fb5b5915475a20d8ef0c217d3"
+    },
+    "checkpoint_sha256": "3d8b24d51fe710a4c6b57610b164d196c4007ae3cdd91e41a3673aac8c9a3212",
+    "effective_settings_sha256": "ce9715e45c8a9f1a3f275ada307460cf7d36d1ce6e6dd75bb1d5cb2040ae8d10",
+    "reference_sha256": "92b2321cecccab56cf5e0e8e372e361e259ad88e7557414c452c0b6f7abbd87d",
+    "route_counts": {
+      "fully routed nets": 15,
+      "nets with routing errors": 0,
+      "routable nets": 15
+    },
+    "sweep_driver_sha256": "5e4747b1d271914861ed2610e4760a098d84dfba7bb703203c788e8805438661"
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
