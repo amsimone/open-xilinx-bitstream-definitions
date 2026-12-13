@@ -1,0 +1,462 @@
+{
+  "checked_input_groups": [
+    {
+      "clock": "CLKARDCLK",
+      "model": "bel_d_rambfifo36e1_diadiu_clkardclku_en_ecc_read_false_en_ecc_write_false_ram_mode_ramb18tdp_u_write_mode_u_rf",
+      "pin": "DIADI[31:0]"
+    },
+    {
+      "clock": "CLKBWRCLK",
+      "model": "bel_d_rambfifo36e1_dibdiu_clkbwrclku_en_ecc_read_false_en_ecc_write_false_ram_mode_ramb18tdp_u_write_mode_u_nc",
+      "pin": "DIBDI[31:0]"
+    },
+    {
+      "clock": "CLKARDCLK",
+      "model": "bel_d_rambfifo36e1_dipadipu_clkardclku_en_ecc_read_false_en_ecc_write_false_ram_mode_ramb18tdp_u_write_mode_u_rf",
+      "pin": "DIPADIP[3:0]"
+    },
+    {
+      "clock": "CLKBWRCLK",
+      "model": "bel_d_rambfifo36e1_dipbdipu_clkbwrclku_en_ecc_read_false_en_ecc_write_false_ram_mode_ramb18tdp_u_write_mode_u_nc",
+      "pin": "DIPBDIP[3:0]"
+    },
+    {
+      "clock": "CLKARDCLK",
+      "model": "bel_d_rambfifo36e1_enardenu_clkardclku_isfifo_false",
+      "pin": "ENARDEN"
+    },
+    {
+      "clock": "CLKBWRCLK",
+      "model": "bel_d_rambfifo36e1_enbwrenu_clkbwrclku_isfifo_false",
+      "pin": "ENBWREN"
+    },
+    {
+      "clock": "CLKARDCLK",
+      "model": "bel_d_rambfifo36e1_regceal_clkardclkl_doa_reg_u_1",
+      "pin": "REGCEAREGCE"
+    },
+    {
+      "clock": "CLKBWRCLK",
+      "model": "bel_d_rambfifo36e1_regcebu_clkbwrclku_dob_reg_u_1",
+      "pin": "REGCEB"
+    },
+    {
+      "clock": "CLKARDCLK",
+      "model": "bel_d_rambfifo36e1_rstramau_clkardclku_isfifo_false",
+      "pin": "RSTRAMARSTRAM"
+    },
+    {
+      "clock": "CLKBWRCLK",
+      "model": "bel_d_rambfifo36e1_rstrambu_clkbwrclku_isfifo_false",
+      "pin": "RSTRAMB"
+    },
+    {
+      "clock": "CLKARDCLK",
+      "model": "bel_d_rambfifo36e1_rstregau_clkardclku_doa_reg_u_1",
+      "pin": "RSTREGARSTREG"
+    },
+    {
+      "clock": "CLKBWRCLK",
+      "model": "bel_d_rambfifo36e1_rstregbu_clkbwrclku_dob_reg_u_1",
+      "pin": "RSTREGB"
+    },
+    {
+      "clock": "CLKARDCLK",
+      "model": "bel_d_rambfifo36e1_weau_clkardclku",
+      "pin": "WEA[3:0]"
+    },
+    {
+      "clock": "CLKBWRCLK",
+      "model": "bel_d_rambfifo36e1_webu_clkbwrclku",
+      "pin": "WEBWE[7:0]"
+    }
+  ],
+  "checked_output_groups": [
+    {
+      "clock": "CLKARDCLK",
+      "model": "bel_d_rambfifo36e1_clkardclku_doadou_en_ecc_read_false_ram_mode_u_ramb18tdp_u_doa_reg_u_1",
+      "pin": "DOADO[31:0]"
+    },
+    {
+      "clock": "CLKARDCLK",
+      "model": "bel_d_rambfifo36e1_clkardclku_dopadopu_en_ecc_read_false_ram_mode_u_ramb18tdp_u_doa_reg_u_1",
+      "pin": "DOPADOP[3:0]"
+    },
+    {
+      "clock": "CLKBWRCLK",
+      "model": "bel_d_rambfifo36e1_clkbwrclku_dobdou_en_ecc_read_false_ram_mode_u_ramb18tdp_u_dob_reg_u_1",
+      "pin": "DOBDO[31:0]"
+    },
+    {
+      "clock": "CLKBWRCLK",
+      "model": "bel_d_rambfifo36e1_clkbwrclku_dopbdopu_en_ecc_read_false_ram_mode_u_ramb18tdp_u_dob_reg_u_1",
+      "pin": "DOPBDOP[3:0]"
+    }
+  ],
+  "models": {
+    "bel_d_rambfifo36e1_clkardclku_doadou_en_ecc_read_false_ram_mode_u_ramb18tdp_u_doa_reg_u_1": {
+      "fast": [
+        204,
+        327
+      ],
+      "slow": [
+        468,
+        882
+      ]
+    },
+    "bel_d_rambfifo36e1_clkardclku_dopadopu_en_ecc_read_false_ram_mode_u_ramb18tdp_u_doa_reg_u_1": {
+      "fast": [
+        204,
+        327
+      ],
+      "slow": [
+        468,
+        882
+      ]
+    },
+    "bel_d_rambfifo36e1_clkbwrclku_dobdou_en_ecc_read_false_ram_mode_u_ramb18tdp_u_dob_reg_u_1": {
+      "fast": [
+        204,
+        327
+      ],
+      "slow": [
+        468,
+        882
+      ]
+    },
+    "bel_d_rambfifo36e1_clkbwrclku_dopbdopu_en_ecc_read_false_ram_mode_u_ramb18tdp_u_dob_reg_u_1": {
+      "fast": [
+        204,
+        327
+      ],
+      "slow": [
+        468,
+        882
+      ]
+    },
+    "bel_d_rambfifo36e1_diadiu_clkardclku_en_ecc_read_false_en_ecc_write_false_ram_mode_ramb18tdp_u_write_mode_u_rf_hold": {
+      "fast": [
+        -139,
+        155
+      ],
+      "slow": [
+        -241,
+        405
+      ]
+    },
+    "bel_d_rambfifo36e1_diadiu_clkardclku_en_ecc_read_false_en_ecc_write_false_ram_mode_ramb18tdp_u_write_mode_u_rf_setup": {
+      "fast": [
+        -155,
+        139
+      ],
+      "slow": [
+        -405,
+        241
+      ]
+    },
+    "bel_d_rambfifo36e1_dibdiu_clkbwrclku_en_ecc_read_false_en_ecc_write_false_ram_mode_ramb18tdp_u_write_mode_u_nc_hold": {
+      "fast": [
+        -345,
+        296
+      ],
+      "slow": [
+        -737,
+        667
+      ]
+    },
+    "bel_d_rambfifo36e1_dibdiu_clkbwrclku_en_ecc_read_false_en_ecc_write_false_ram_mode_ramb18tdp_u_write_mode_u_nc_setup": {
+      "fast": [
+        -296,
+        345
+      ],
+      "slow": [
+        -667,
+        737
+      ]
+    },
+    "bel_d_rambfifo36e1_dipadipu_clkardclku_en_ecc_read_false_en_ecc_write_false_ram_mode_ramb18tdp_u_write_mode_u_rf_hold": {
+      "fast": [
+        -139,
+        155
+      ],
+      "slow": [
+        -241,
+        405
+      ]
+    },
+    "bel_d_rambfifo36e1_dipadipu_clkardclku_en_ecc_read_false_en_ecc_write_false_ram_mode_ramb18tdp_u_write_mode_u_rf_setup": {
+      "fast": [
+        -155,
+        139
+      ],
+      "slow": [
+        -405,
+        241
+      ]
+    },
+    "bel_d_rambfifo36e1_dipbdipu_clkbwrclku_en_ecc_read_false_en_ecc_write_false_ram_mode_ramb18tdp_u_write_mode_u_nc_hold": {
+      "fast": [
+        -345,
+        296
+      ],
+      "slow": [
+        -737,
+        667
+      ]
+    },
+    "bel_d_rambfifo36e1_dipbdipu_clkbwrclku_en_ecc_read_false_en_ecc_write_false_ram_mode_ramb18tdp_u_write_mode_u_nc_setup": {
+      "fast": [
+        -296,
+        345
+      ],
+      "slow": [
+        -667,
+        737
+      ]
+    },
+    "bel_d_rambfifo36e1_enardenu_clkardclku_isfifo_false_hold": {
+      "fast": [
+        -205,
+        96
+      ],
+      "slow": [
+        -443,
+        227
+      ]
+    },
+    "bel_d_rambfifo36e1_enardenu_clkardclku_isfifo_false_setup": {
+      "fast": [
+        -96,
+        205
+      ],
+      "slow": [
+        -227,
+        443
+      ]
+    },
+    "bel_d_rambfifo36e1_enbwrenu_clkbwrclku_isfifo_false_hold": {
+      "fast": [
+        -205,
+        96
+      ],
+      "slow": [
+        -443,
+        227
+      ]
+    },
+    "bel_d_rambfifo36e1_enbwrenu_clkbwrclku_isfifo_false_setup": {
+      "fast": [
+        -96,
+        205
+      ],
+      "slow": [
+        -227,
+        443
+      ]
+    },
+    "bel_d_rambfifo36e1_regceal_clkardclkl_doa_reg_u_1_hold": {
+      "fast": [
+        -160,
+        69
+      ],
+      "slow": [
+        -360,
+        155
+      ]
+    },
+    "bel_d_rambfifo36e1_regceal_clkardclkl_doa_reg_u_1_setup": {
+      "fast": [
+        -69,
+        160
+      ],
+      "slow": [
+        -155,
+        360
+      ]
+    },
+    "bel_d_rambfifo36e1_regcebu_clkbwrclku_dob_reg_u_1_hold": {
+      "fast": [
+        -160,
+        69
+      ],
+      "slow": [
+        -360,
+        155
+      ]
+    },
+    "bel_d_rambfifo36e1_regcebu_clkbwrclku_dob_reg_u_1_setup": {
+      "fast": [
+        -69,
+        160
+      ],
+      "slow": [
+        -155,
+        360
+      ]
+    },
+    "bel_d_rambfifo36e1_rstramau_clkardclku_isfifo_false_hold": {
+      "fast": [
+        -233,
+        189
+      ],
+      "slow": [
+        -359,
+        453
+      ]
+    },
+    "bel_d_rambfifo36e1_rstramau_clkardclku_isfifo_false_setup": {
+      "fast": [
+        -189,
+        233
+      ],
+      "slow": [
+        -453,
+        359
+      ]
+    },
+    "bel_d_rambfifo36e1_rstrambu_clkbwrclku_isfifo_false_hold": {
+      "fast": [
+        -233,
+        189
+      ],
+      "slow": [
+        -359,
+        453
+      ]
+    },
+    "bel_d_rambfifo36e1_rstrambu_clkbwrclku_isfifo_false_setup": {
+      "fast": [
+        -189,
+        233
+      ],
+      "slow": [
+        -453,
+        359
+      ]
+    },
+    "bel_d_rambfifo36e1_rstregau_clkardclku_doa_reg_u_1_hold": {
+      "fast": [
+        -194,
+        21
+      ],
+      "slow": [
+        -342,
+        67
+      ]
+    },
+    "bel_d_rambfifo36e1_rstregau_clkardclku_doa_reg_u_1_setup": {
+      "fast": [
+        -21,
+        194
+      ],
+      "slow": [
+        -67,
+        342
+      ]
+    },
+    "bel_d_rambfifo36e1_rstregbu_clkbwrclku_dob_reg_u_1_hold": {
+      "fast": [
+        -194,
+        21
+      ],
+      "slow": [
+        -342,
+        67
+      ]
+    },
+    "bel_d_rambfifo36e1_rstregbu_clkbwrclku_dob_reg_u_1_setup": {
+      "fast": [
+        -21,
+        194
+      ],
+      "slow": [
+        -67,
+        342
+      ]
+    },
+    "bel_d_rambfifo36e1_weau_clkardclku_hold": {
+      "fast": [
+        -291,
+        89
+      ],
+      "slow": [
+        -532,
+        197
+      ]
+    },
+    "bel_d_rambfifo36e1_weau_clkardclku_setup": {
+      "fast": [
+        -89,
+        291
+      ],
+      "slow": [
+        -197,
+        532
+      ]
+    },
+    "bel_d_rambfifo36e1_webu_clkbwrclku_hold": {
+      "fast": [
+        -291,
+        89
+      ],
+      "slow": [
+        -532,
+        197
+      ]
+    },
+    "bel_d_rambfifo36e1_webu_clkbwrclku_setup": {
+      "fast": [
+        -89,
+        291
+      ],
+      "slow": [
+        -197,
+        532
+      ]
+    }
+  },
+  "native_properties": {
+    "DOA_REG": "1",
+    "DOB_REG": "1",
+    "EN_ECC_READ": "0",
+    "EN_ECC_WRITE": "0",
+    "LOC": "RAMB36_X0Y3",
+    "RAM_MODE": "TDP",
+    "READ_WIDTH_A": "36",
+    "READ_WIDTH_B": "36",
+    "REF_NAME": "RAMB36E1",
+    "WRITE_MODE_A": "READ_FIRST",
+    "WRITE_MODE_B": "NO_CHANGE",
+    "WRITE_WIDTH_A": "36",
+    "WRITE_WIDTH_B": "36"
+  },
+  "native_properties_sha256": "f16219f5cbde6243ff3aea9c9acff43099880192ab40cdfc798455ebfb3b06cb",
+  "observations_sha256": "2815958aa205ac1cb39ad910ad444878bf03568d6a1666a99663f14d6c7c9218",
+  "parser_sha256": "5fb74c330f26c6051042dc0b0ebf62ec489a6e03bcaf28b29a4fb5768fabc6dd",
+  "part": "xc7a35tcpg236-1",
+  "pending_input_groups": [
+    {
+      "clock": "CLKARDCLK",
+      "pin": "ADDRARDADDR[15:0]"
+    },
+    {
+      "clock": "CLKBWRCLK",
+      "pin": "ADDRBWRADDR[15:0]"
+    },
+    {
+      "clock": "CLKBWRCLK",
+      "pin": "INJECTDBITERR"
+    },
+    {
+      "clock": "CLKBWRCLK",
+      "pin": "INJECTSBITERR"
+    }
+  ],
+  "status": "native-registered-ram36-speed-model-aliases-crosschecked",
+  "tile_type": "BRAM_L",
+  "timing_dump_sha256": "ea9ea3146986a9334d8ab1ccfab21a740bf53830b3455a3b7bb0579ff5b6be5c",
+  "units": "ps",
+  "verifier_sha256": "29e1a73d25a3887cc6a38b97d2bd1e90c8cd3dbb6a42bf077af5f40bca1848b0",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
