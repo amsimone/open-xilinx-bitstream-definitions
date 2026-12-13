@@ -1,0 +1,139 @@
+{
+  "build_top": "right_clblm_r_probe",
+  "calibration_model_sha256": "d00fb0c940740f354299826c27b449f68997d958c802cb35dfb38f7a5851faef",
+  "checkpoint_sha256": "8e5a09516bb6edc022a855db591301e49a6b65b4fbfcae9d7fd6df121a95e225",
+  "clock_period_ns": 10,
+  "false_passes_against_vivado": null,
+  "false_passes_missing_evidence": "Comparable nextpnr setup and hold slack for each path",
+  "hardware": "pending",
+  "metrics": {
+    "SLICEL": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 1441.0,
+          "median_abs_ps": 594.0,
+          "optimistic_data_estimates": 21,
+          "p95_abs_ps": 1211.0,
+          "paths": 21
+        },
+        "fit": {
+          "max_abs_ps": 278,
+          "median_abs_ps": 60,
+          "optimistic_data_estimates": 9,
+          "p95_abs_ps": 221,
+          "paths": 21
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 945.0,
+          "median_abs_ps": 483.0,
+          "optimistic_data_estimates": 21,
+          "p95_abs_ps": 809.0,
+          "paths": 21
+        },
+        "fit": {
+          "max_abs_ps": 514,
+          "median_abs_ps": 185,
+          "optimistic_data_estimates": 12,
+          "p95_abs_ps": 401,
+          "paths": 21
+        }
+      }
+    },
+    "SLICEM": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 1459.0,
+          "median_abs_ps": 764.5,
+          "optimistic_data_estimates": 30,
+          "p95_abs_ps": 1333.0,
+          "paths": 30
+        },
+        "fit": {
+          "max_abs_ps": 245,
+          "median_abs_ps": 53.5,
+          "optimistic_data_estimates": 15,
+          "p95_abs_ps": 212,
+          "paths": 30
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 1008.0,
+          "median_abs_ps": 429.5,
+          "optimistic_data_estimates": 30,
+          "p95_abs_ps": 952.0,
+          "paths": 30
+        },
+        "fit": {
+          "max_abs_ps": 551,
+          "median_abs_ps": 145.5,
+          "optimistic_data_estimates": 14,
+          "p95_abs_ps": 499,
+          "paths": 30
+        }
+      }
+    },
+    "all": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 1459.0,
+          "median_abs_ps": 685.0,
+          "optimistic_data_estimates": 51,
+          "p95_abs_ps": 1333.0,
+          "paths": 51
+        },
+        "fit": {
+          "max_abs_ps": 278,
+          "median_abs_ps": 56,
+          "optimistic_data_estimates": 24,
+          "p95_abs_ps": 221,
+          "paths": 51
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 1008.0,
+          "median_abs_ps": 444.0,
+          "optimistic_data_estimates": 51,
+          "p95_abs_ps": 945.0,
+          "paths": 51
+        },
+        "fit": {
+          "max_abs_ps": 551,
+          "median_abs_ps": 150,
+          "optimistic_data_estimates": 26,
+          "p95_abs_ps": 499,
+          "paths": 51
+        }
+      }
+    }
+  },
+  "nextpnr": "\"nextpnr-xilinx\" -- Next Generation Place and Route (Version bc9b234)",
+  "nextpnr_seed": 139,
+  "part": "xc7a35tcpg236-1",
+  "paths": 51,
+  "predictions_reproduced_byte_exact": true,
+  "replay_verification_sha256": "be9031f2e79c6a00bbef85b53ecbe726568c05f14f756ad70b232c76655ebb5e",
+  "routed_sha256": "43c5ae530db161c06b84a3790d2d7078393ed5a7055c506807f810854f3dc316",
+  "scope": "Unchanged CLBLL_R propagation-delay model applied to an independent fixed-route build",
+  "setup_and_hold_measurements": 102,
+  "speed_grade": "-1",
+  "status": "held-out-data-delay-transfer",
+  "tile_type": "CLBLM_R",
+  "timing_artifact_sha256": {
+    "connections.tsv": "ada44c088db93307a45256aaede44cf52f4964716473a954b566aad2639f0d82",
+    "fast.sdf": "a215688e3767fc444f6059069c21f07c992a3b009ed1ef14df0fa7271a2f1667",
+    "open.sdf": "9524685618ee0783adf26c61fc17f141836dcd319ef5aaa4b8df99daf7235def",
+    "paths-request.tsv": "8af9ba8e4fcd6b27e76c9e02fc0b082a6a9fdd61b5c2b0dac3abd7eff16140cc",
+    "paths.tsv": "14c5cdb455588ac255077e330d0933d3cc4bfda68198141dae2a11c6d23f693b",
+    "predictions.json": "49d3dea86fdf0e91af0cdc8258f33d7aabf659b8fbffea9c6eb48ee5d3050860",
+    "route-status.rpt": "a3eaa19e42d2639fb201bee9ea263095b2dfd0cb0cf8341946b8de4b6b84086e",
+    "slow.sdf": "b5d0760a30a614d3210ce4929465129c8804db4c2efcf49b6f96f74222d5a52e",
+    "transfer-verification.json": "fd07d126d3e09d3a2038d0ba426da815527537fa6dd4ae9d212fe4ee23ac5ae8"
+  },
+  "verifier_sha256": "ebadb1992a570329dbe6a4de26dcd2c70dcf7cce9d7186779a32d5a5ba2ec45d",
+  "vivado_build": 6713330,
+  "vivado_version": "2026.2"
+}
