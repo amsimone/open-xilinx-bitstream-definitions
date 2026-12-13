@@ -1,0 +1,97 @@
+{
+  "build": 6713330,
+  "cases": {
+    "connected": {
+      "base": {
+        "predicted_cor0": "0200bfe5",
+        "properties": {},
+        "xor_vs_default": "00008000"
+      },
+      "jtag": {
+        "predicted_cor0": "02013fe5",
+        "properties": {
+          "BITSTREAM.STARTUP.STARTUPCLK": "JtagClk"
+        },
+        "xor_vs_default": "00010000"
+      },
+      "user": {
+        "predicted_cor0": "0200bfe5",
+        "properties": {
+          "BITSTREAM.STARTUP.STARTUPCLK": "UserClk"
+        },
+        "xor_vs_default": "00008000"
+      }
+    },
+    "tied-low": {
+      "base": {
+        "predicted_cor0": "02003fe5",
+        "properties": {},
+        "xor_vs_default": "00000000"
+      },
+      "jtag": {
+        "predicted_cor0": "02013fe5",
+        "properties": {
+          "BITSTREAM.STARTUP.STARTUPCLK": "JtagClk"
+        },
+        "xor_vs_default": "00010000"
+      }
+    }
+  },
+  "cor0_positions_changed": [
+    15,
+    16
+  ],
+  "cor0_register": 9,
+  "default_cor0": "02003fe5",
+  "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "official_source": "https://docs.amd.com/api/khub/documents/FOs3lXmlcWxBhTIFxVKyGA/content#page=108",
+  "part": "xc7a35tcpg236-1",
+  "part_layout_sha256": "7e953b7bd75321afca03966923b47941f5a96ebf62406b0ebe473d51f18a484e",
+  "predictions_sha256": "14023a5eb62a9e62a36960d4a53793ce1f952e628fbbd63f0ca275dbbb881bf9",
+  "scope": "Explicit and inferred startup clocks with active and tied STARTUPE2 clock inputs",
+  "status": "configuration-startup-payload-verified",
+  "verification": {
+    "connected": {
+      "cases_sha256": "a6a704f08d0bf427c58b8c43b2d9c99f1ea0aec12ed58eb9e5144f01c03740e5",
+      "checkpoint_sha256": "55a71ce0d85f5d94af5b8bf18bdcf920dc36e6d294e90be2b8beef4d87d4e2b4",
+      "frame_ledger_sha256": "660141adbf88d4e99a05570395475af3a359625210e756109ff3621de44dd8c3",
+      "payloads": {
+        "base": {
+          "bitstream_sha256": "42874967a4e987f8296a0721f313fbb85493a37ed1ec1215edcc77aed4744d74",
+          "cor0": "0200bfe5",
+          "raw_payload_sha256": "1a0d6e18e50d1ce932d6a000c2c2dde7027e945038e82d4bd6df55c393b374ef"
+        },
+        "jtag": {
+          "bitstream_sha256": "b15d76c494b7f8a8cc1c8a3870d2364bf7bb896044b0d385a7096877a89e3b58",
+          "cor0": "02013fe5",
+          "raw_payload_sha256": "fa91be696ea13e258af957bc2f059753a635d582ec8329098465cbf7326480ec"
+        },
+        "user": {
+          "bitstream_sha256": "5d56edf275f2b945148a273e2891a18ac3f99105c16de6d86252c98736a0e58f",
+          "cor0": "0200bfe5",
+          "raw_payload_sha256": "1a0d6e18e50d1ce932d6a000c2c2dde7027e945038e82d4bd6df55c393b374ef"
+        }
+      },
+      "source_sha256": "17a5e1af1e3f1bd4472f4ed91c731c95e7492927373bf50f2d40ff72ce4bd2d3"
+    },
+    "tied-low": {
+      "cases_sha256": "a9ca30029e952de62f0b986ffdc5dc66ee6ab505f14098006b19ac9e2e131fcd",
+      "checkpoint_sha256": "e1bbd0567aa00af8abc27c64003e4ca08fa2b622ff1ebe59b27f6299ff941dc1",
+      "frame_ledger_sha256": "89f7e5d9cf04607465e61d82997596e695a7dd3b55965a10331b377fd186c7cb",
+      "payloads": {
+        "base": {
+          "bitstream_sha256": "42287a00baaa899b6a4a726bea6843f636aee33c99b401e68dbc17647f23197f",
+          "cor0": "02003fe5",
+          "raw_payload_sha256": "2c45dc82a1377be049ecee04415f4e5296b194985533acf3257bde07f32cb33f"
+        },
+        "jtag": {
+          "bitstream_sha256": "326d2470d84a1cf60c85439476990a14d7dca77ba57fac10217cc03199aacfb5",
+          "cor0": "02013fe5",
+          "raw_payload_sha256": "fe70569647580ca540373e49f8c75b9ca9776df123e07761e03bcb37fc5c5717"
+        }
+      },
+      "source_sha256": "bd073f82dbd6ca666fadf58299a36c0f98758de042be9a972b2b1e4b39860af7"
+    }
+  },
+  "vivado": "2026.2"
+}
