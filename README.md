@@ -103,6 +103,8 @@ The routing comparisons identified paths that Vivado implements by programming a
 
 The constant-ground fixture exercised the three remaining named `GND_WIRE` sources at GFAN selectors. The pilot and transfer matched all 108 signed frame changes each, including the fixed LUT input and INIT effects. The transfer used independent tiles in a different clock row. [Ground-to-GFAN evidence](devices/xc7a35tcpg236-1/basys3-gfan-ground-sources.json)
 
+The O6 diagonal routing fixture verified 16 requested choices across both interconnect orientations. Ten were introduced by directed routing and six were verified by switching away from the original routes. The two complete signed frame comparisons matched 160 and 88 positions. [Directed selections](devices/xc7a35tcpg236-1/basys3-logic-output-o6-diagonal-remaining.json) · [Original-route selections](devices/xc7a35tcpg236-1/basys3-logic-output-o6-diagonal-baseline-choices.json)
+
 The [flip-flop INIT model](devices/xc7a35tcpg236-1/basys3-ff-init-bank-model.json) covers the FDRE initialization bits and the shared slice clock polarity bit in four CLB tile types. The pilot recovered 216 positions across 24 slices and matched a held-out frame image. Project X-Ray geometry supplied the frame address translation. The feature assignments were compared after extraction. The model also matched every predicted INIT and clock polarity position in three OpenXC7 designs and their fixed-route Vivado replays.
 
 [Device-wide flip-flop coverage](devices/xc7a35tcpg236-1/basys3-ff-init-coverage.json) verifies INIT at 65,200 FDRE BELs and clock polarity at all 8,150 placeable slices. All 32 transfer frame images matched their predictions, including four held-out combinations.
