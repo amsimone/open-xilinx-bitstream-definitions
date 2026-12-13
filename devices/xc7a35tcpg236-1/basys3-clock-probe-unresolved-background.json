@@ -1,5 +1,5 @@
 {
-  "coverage_snapshot_sha256": "e415fbc123a94df28be9fccff25eedf9326f936eaf875cc9b1798a5b476a6cff",
+  "coverage_snapshot_sha256": "8de99dad5f8bd6492f9d34fdb230a8b55f0ec07638cc45b9aa45e6f23524a5e7",
   "groups": {
     "phaser_lower_source_0": {
       "images_sha256": [
@@ -506,14 +506,13 @@
       ],
       "scope": "Both conversion-clock polarity settings.",
       "unresolved_positions": [
-        "00000919_050_13",
-        "0000091a_059_00"
+        "00000919_050_13"
       ]
     }
   },
   "part": "xc7a35tcpg236-1",
   "status": "observed-role-pending",
-  "unresolved_set_positions": 219,
+  "unresolved_set_positions": 218,
   "vivado": "2026.2",
   "vivado_build": "6713330"
 }
