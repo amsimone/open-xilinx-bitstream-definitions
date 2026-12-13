@@ -1,0 +1,90 @@
+{
+  "bank14_lvds": {
+    "absolute_bank_fields_checked": 20,
+    "native_bitstream_sha256": [
+      "d9e2ffb7f68f7810b72edc870c65aaf3821536120a120c51325044b867da70f9"
+    ],
+    "owners": [
+      "HCLK_IOI3_X1Y26"
+    ],
+    "receiver_tiles": [
+      "LIOB33_X0Y11"
+    ]
+  },
+  "banks14_and34_tmds": {
+    "absolute_bank_fields_checked": 40,
+    "native_bitstream_sha256": [
+      "9897103e6cda86193f2ddfe7a8ea99d30a4bb428f80387f9251daf961341b7a1",
+      "2155a611b4330ba4e19e83a6d26fb2a81722ada645ef22c2614a9665f65785fe"
+    ],
+    "owners": [
+      "HCLK_IOI3_X113Y26",
+      "HCLK_IOI3_X1Y26"
+    ],
+    "receiver_tiles": [
+      "LIOB33_X0Y31",
+      "RIOB33_X43Y43"
+    ]
+  },
+  "banks16_and34_transfer": {
+    "cases": {
+      "bank14": {
+        "bitstream_sha256": "fdfe1c10d1126c983458f6b29882410d4547c2526b30eec8d93d71bee8d4326d",
+        "signed_frame_delta": {
+          "00020026_052_08": 0,
+          "00020027_053_23": 0
+        }
+      },
+      "bank34": {
+        "bitstream_sha256": "6cb5334669456becaf6621a830e6a1e90d580a0ff230a45f66ecff3c8c72e7f0",
+        "signed_frame_delta": {
+          "004015a6_088_08": 0,
+          "004015a7_089_23": 0
+        }
+      },
+      "baseline": {
+        "bitstream_sha256": "2017aeefbb86aab662257ec298e3a195a69886d148308754b6a5f932943d993d",
+        "signed_frame_delta": {}
+      },
+      "both": {
+        "bitstream_sha256": "a489e6c260eac622907a4af67006fea0185e45d3483ea316051134074bb44245",
+        "signed_frame_delta": {
+          "00020026_052_08": 0,
+          "00020027_053_23": 0,
+          "004015a6_088_08": 0,
+          "004015a7_089_23": 0
+        }
+      }
+    },
+    "owners": {
+      "LIOB33_X0Y125": "HCLK_IOI3_X1Y130",
+      "RIOB33_X43Y43": "HCLK_IOI3_X113Y26"
+    },
+    "physical_pairs": {
+      "16": [
+        "A16",
+        "A17"
+      ],
+      "34": [
+        "T1",
+        "U1"
+      ]
+    },
+    "positions_verified_clear": 40,
+    "route_status_sha256": "334cad600a746f1f4ff18c593bfdea823c4addc529129771205b281943fb5bd2",
+    "settings_sha256": "7f5f59ab367d846fb01517b8e7b76fce9f4715859f48158b865f9d8d4eec392e",
+    "status": "all-frame-deltas-and-absolute-bank-fields-match",
+    "vivado": "2026.2",
+    "vivado_build": 6713330
+  },
+  "basis_definition_sha256": "4ea33f8367ec2101fe3962ab35a430f46a252fb767c069499999b4860ca120a0",
+  "hardware": "pending",
+  "part": "xc7a35tcpg236-1",
+  "scope": "High-range differential transmitter fields remained clear with receiver-only LVDS_25 and TMDS_33",
+  "status": "controlled-io-differential-receiver-bank-verified",
+  "verified_input_only_bank_fields": {
+    "LVDS_25_IN_USE": 0,
+    "ONLY_DIFF_IN_USE": 0,
+    "TMDS_33_IN_USE": 0
+  }
+}
