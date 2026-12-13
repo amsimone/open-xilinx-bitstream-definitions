@@ -1,0 +1,261 @@
+{
+  "cases": {
+    "detour": {
+      "bitstream_sha256": "3ba88be7a6d56c4ec7a436a787ccd1b33041839339b723f6bb28f3e122b3af02",
+      "changed_positions": {
+        "00400c15_083_17": 1,
+        "00400c15_083_25": 1,
+        "00400c15_084_01": 1,
+        "00400c15_084_09": 1,
+        "00400c15_084_17": 1,
+        "00400c15_084_25": 1,
+        "00400c18_083_17": 1,
+        "00400c18_083_25": 1,
+        "00400c18_084_09": 1,
+        "00400c19_084_01": 1,
+        "00400c19_084_17": 1,
+        "00400c19_084_25": 1,
+        "00400f95_083_17": 1,
+        "00400f95_083_25": 1,
+        "00400f95_084_01": 1,
+        "00400f95_084_09": 1,
+        "00400f95_084_17": 1,
+        "00400f95_084_25": 1,
+        "00400f98_083_17": 1,
+        "00400f98_083_25": 1,
+        "00400f98_084_09": 1,
+        "00400f99_084_01": 1,
+        "00400f99_084_17": 1,
+        "00400f99_084_25": 1
+      },
+      "route_counts": {
+        "control": {
+          "fully routed nets": 10,
+          "nets with fixed routing": 10,
+          "nets with routing errors": 0,
+          "routable nets": 10
+        },
+        "detour": {
+          "fully routed nets": 10,
+          "nets with fixed routing": 10,
+          "nets with routing errors": 0,
+          "routable nets": 10
+        }
+      },
+      "selected_mux_choices": [
+        {
+          "feature": "INT_L.IMUX_L2.BYP_BOUNCE0",
+          "tile": "INT_L_X24Y41"
+        },
+        {
+          "feature": "INT_L.IMUX_L3.BYP_BOUNCE1",
+          "tile": "INT_L_X24Y41"
+        },
+        {
+          "feature": "INT_L.IMUX_L6.BYP_BOUNCE2",
+          "tile": "INT_L_X24Y41"
+        },
+        {
+          "feature": "INT_L.IMUX_L7.BYP_BOUNCE3",
+          "tile": "INT_L_X24Y41"
+        },
+        {
+          "feature": "INT_L.IMUX_L4.BYP_BOUNCE4",
+          "tile": "INT_L_X24Y41"
+        },
+        {
+          "feature": "INT_L.IMUX_L5.BYP_BOUNCE5",
+          "tile": "INT_L_X24Y41"
+        },
+        {
+          "feature": "INT_R.IMUX2.BYP_BOUNCE0",
+          "tile": "INT_R_X31Y41"
+        },
+        {
+          "feature": "INT_R.IMUX3.BYP_BOUNCE1",
+          "tile": "INT_R_X31Y41"
+        },
+        {
+          "feature": "INT_R.IMUX6.BYP_BOUNCE2",
+          "tile": "INT_R_X31Y41"
+        },
+        {
+          "feature": "INT_R.IMUX7.BYP_BOUNCE3",
+          "tile": "INT_R_X31Y41"
+        },
+        {
+          "feature": "INT_R.IMUX4.BYP_BOUNCE4",
+          "tile": "INT_R_X31Y41"
+        },
+        {
+          "feature": "INT_R.IMUX5.BYP_BOUNCE5",
+          "tile": "INT_R_X31Y41"
+        }
+      ],
+      "selections": 12
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00400c15",
+          "frames": 1
+        },
+        {
+          "first": "00400f95",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "83": "02020000",
+        "84": "02020202"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400c18",
+          "frames": 1
+        },
+        {
+          "first": "00400f98",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "83": "02020000",
+        "84": "00000200"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400c19",
+          "frames": 1
+        },
+        {
+          "first": "00400f99",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "84": "02020002"
+      }
+    }
+  ],
+  "driver_sha256": "907af374d021307353b49db7864f738f0a790ba2d5ccecf5d9853c66186e07c4",
+  "implicit_mux_choices": [
+    {
+      "feature": "INT_L.BYP_BOUNCE0.BYP_ALT0",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.BYP_BOUNCE1.BYP_ALT1",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.BYP_BOUNCE2.BYP_ALT2",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.BYP_BOUNCE3.BYP_ALT3",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.BYP_BOUNCE4.BYP_ALT4",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.BYP_BOUNCE5.BYP_ALT5",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.BYP_ALT0.VCC_WIRE",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.BYP_ALT1.VCC_WIRE",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.BYP_ALT2.VCC_WIRE",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.BYP_ALT3.VCC_WIRE",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.BYP_ALT4.VCC_WIRE",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.BYP_ALT5.VCC_WIRE",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_R.BYP_BOUNCE0.BYP_ALT0",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.BYP_BOUNCE1.BYP_ALT1",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.BYP_BOUNCE2.BYP_ALT2",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.BYP_BOUNCE3.BYP_ALT3",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.BYP_BOUNCE4.BYP_ALT4",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.BYP_BOUNCE5.BYP_ALT5",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.BYP_ALT0.VCC_WIRE",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.BYP_ALT1.VCC_WIRE",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.BYP_ALT2.VCC_WIRE",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.BYP_ALT3.VCC_WIRE",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.BYP_ALT4.VCC_WIRE",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.BYP_ALT5.VCC_WIRE",
+      "tile": "INT_R_X31Y41"
+    }
+  ],
+  "native_control_bitstream_sha256": "45fd315c8ba102c75ba626b4c67ee9e745634af387b8053f0febf21b1a2891de",
+  "native_pips_sha256": {
+    "control": "1548c4cc98b3e0269e370ce6d5262b19ae9dbf0a05800adbcb2c4e68a81f3eeb",
+    "detour": "896d2a83c542b88f77efe17a332eb3e7724f333f29fca17b1351819eb4fd2d04"
+  },
+  "original_bitstream_sha256": "346730e79670040939313dd02e03c509db9e87eabf3b9727aafe2b7adbcb411a",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 24,
+  "prediction_sha256": "12d379e73bede972d2fea1b350473abb469f913292bdcfe3ef2653b560e26fa0",
+  "scope": "Physical constant routes and complete signed frame differences",
+  "status": "controlled-routing-verified",
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

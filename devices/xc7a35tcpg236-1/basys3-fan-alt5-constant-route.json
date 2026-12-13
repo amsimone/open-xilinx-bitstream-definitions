@@ -1,0 +1,103 @@
+{
+  "cases": {
+    "detour": {
+      "bitstream_sha256": "7b3ba0418646b74150c710132fa96c527172511e2202b2a0ee1e952b12bbeaea",
+      "changed_positions": {
+        "00400f94_083_10": 1,
+        "00400f94_084_08": 1,
+        "00400f97_083_10": 1,
+        "00400f98_083_10": 1,
+        "00400f98_084_08": 1,
+        "00400f99_083_10": 1
+      },
+      "route_counts": {
+        "control": {
+          "fully routed nets": 10,
+          "nets with fixed routing": 10,
+          "nets with routing errors": 0,
+          "routable nets": 10
+        },
+        "detour": {
+          "fully routed nets": 10,
+          "nets with fixed routing": 10,
+          "nets with routing errors": 0,
+          "routable nets": 10
+        }
+      },
+      "selected_mux_choices": [
+        {
+          "feature": "INT_R.FAN_ALT5.BYP_BOUNCE1",
+          "tile": "INT_R_X31Y41"
+        },
+        {
+          "feature": "INT_R.IMUX9.FAN_BOUNCE5",
+          "tile": "INT_R_X31Y41"
+        }
+      ],
+      "selections": 2
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00400f94",
+          "frames": 1
+        },
+        {
+          "first": "00400f98",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "83": "00000400",
+        "84": "00000100"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400f97",
+          "frames": 1
+        },
+        {
+          "first": "00400f99",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "83": "00000400"
+      }
+    }
+  ],
+  "driver_sha256": "907af374d021307353b49db7864f738f0a790ba2d5ccecf5d9853c66186e07c4",
+  "implicit_mux_choices": [
+    {
+      "feature": "INT_R.BYP_BOUNCE1.BYP_ALT1",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.FAN_BOUNCE5.FAN_ALT5",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.BYP_ALT1.VCC_WIRE",
+      "tile": "INT_R_X31Y41"
+    }
+  ],
+  "native_control_bitstream_sha256": "979ac1fa8d1c07f4c5506ca8c48d451a1885cb11df2c6dfbbc9884449781d23b",
+  "native_pips_sha256": {
+    "control": "1548c4cc98b3e0269e370ce6d5262b19ae9dbf0a05800adbcb2c4e68a81f3eeb",
+    "detour": "ea203f156bb3db21efc395ce5a36bfc07c8788a3be1ccb59764878fa22a396ac"
+  },
+  "original_bitstream_sha256": "346730e79670040939313dd02e03c509db9e87eabf3b9727aafe2b7adbcb411a",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 6,
+  "prediction_sha256": "82916dc20312c804119cf3d8247c5247e9b6df33b31874074a7f625cf37d9328",
+  "scope": "Physical constant routes and complete signed frame differences",
+  "status": "controlled-routing-verified",
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
