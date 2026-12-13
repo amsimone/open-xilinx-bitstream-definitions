@@ -1,0 +1,338 @@
+{
+  "cases": {
+    "detour": {
+      "bitstream_sha256": "15d489a8702354d9ef15e15105bc5ba8c80cce40248a97cacf28f5e87853a1fc",
+      "changed_positions": {
+        "00400c14_085_00": 1,
+        "00400c14_085_08": 1,
+        "00400c15_082_07": 1,
+        "00400c15_082_15": 1,
+        "00400c15_083_01": 1,
+        "00400c15_083_09": 1,
+        "00400c15_084_01": 1,
+        "00400c15_084_09": 1,
+        "00400c17_082_07": 1,
+        "00400c17_082_15": 1,
+        "00400c17_084_01": 1,
+        "00400c17_084_09": 1,
+        "00400c18_082_07": 1,
+        "00400c18_082_15": 1,
+        "00400c18_083_09": 1,
+        "00400c18_084_01": 1,
+        "00400c18_084_09": 1,
+        "00400c18_085_08": 1,
+        "00400c19_082_07": 1,
+        "00400c19_082_15": 1,
+        "00400c19_083_01": 1,
+        "00400c19_084_01": 1,
+        "00400c19_084_09": 1,
+        "00400c19_085_00": 1,
+        "00400f94_085_00": 1,
+        "00400f94_085_08": 1,
+        "00400f95_082_07": 1,
+        "00400f95_082_15": 1,
+        "00400f95_083_01": 1,
+        "00400f95_083_09": 1,
+        "00400f95_084_01": 1,
+        "00400f95_084_09": 1,
+        "00400f97_082_07": 1,
+        "00400f97_082_15": 1,
+        "00400f97_084_01": 1,
+        "00400f97_084_09": 1,
+        "00400f98_082_07": 1,
+        "00400f98_082_15": 1,
+        "00400f98_083_09": 1,
+        "00400f98_084_01": 1,
+        "00400f98_084_09": 1,
+        "00400f98_085_08": 1,
+        "00400f99_082_07": 1,
+        "00400f99_082_15": 1,
+        "00400f99_083_01": 1,
+        "00400f99_084_01": 1,
+        "00400f99_084_09": 1,
+        "00400f99_085_00": 1
+      },
+      "route_counts": {
+        "control": {
+          "fully routed nets": 10,
+          "nets with fixed routing": 10,
+          "nets with routing errors": 0,
+          "routable nets": 10
+        },
+        "detour": {
+          "fully routed nets": 10,
+          "nets with fixed routing": 10,
+          "nets with routing errors": 0,
+          "routable nets": 10
+        }
+      },
+      "selected_mux_choices": [
+        {
+          "feature": "INT_L.BYP_ALT2.FAN_BOUNCE_S3_0",
+          "tile": "INT_L_X24Y40"
+        },
+        {
+          "feature": "INT_L.BYP_ALT3.FAN_BOUNCE_S3_4",
+          "tile": "INT_L_X24Y40"
+        },
+        {
+          "feature": "INT_L.IMUX_L0.BYP_BOUNCE_N3_2",
+          "tile": "INT_L_X24Y41"
+        },
+        {
+          "feature": "INT_L.IMUX_L1.BYP_BOUNCE_N3_3",
+          "tile": "INT_L_X24Y41"
+        },
+        {
+          "feature": "INT_L.IMUX_L4.FAN_BOUNCE_S3_0",
+          "tile": "INT_L_X24Y41"
+        },
+        {
+          "feature": "INT_L.IMUX_L5.FAN_BOUNCE_S3_4",
+          "tile": "INT_L_X24Y41"
+        },
+        {
+          "feature": "INT_L.FAN_ALT0.BYP_BOUNCE_N3_6",
+          "tile": "INT_L_X24Y42"
+        },
+        {
+          "feature": "INT_L.FAN_ALT4.BYP_BOUNCE_N3_7",
+          "tile": "INT_L_X24Y42"
+        },
+        {
+          "feature": "INT_R.BYP_ALT2.FAN_BOUNCE_S3_0",
+          "tile": "INT_R_X31Y40"
+        },
+        {
+          "feature": "INT_R.BYP_ALT3.FAN_BOUNCE_S3_4",
+          "tile": "INT_R_X31Y40"
+        },
+        {
+          "feature": "INT_R.IMUX0.BYP_BOUNCE_N3_2",
+          "tile": "INT_R_X31Y41"
+        },
+        {
+          "feature": "INT_R.IMUX1.BYP_BOUNCE_N3_3",
+          "tile": "INT_R_X31Y41"
+        },
+        {
+          "feature": "INT_R.IMUX4.FAN_BOUNCE_S3_0",
+          "tile": "INT_R_X31Y41"
+        },
+        {
+          "feature": "INT_R.IMUX5.FAN_BOUNCE_S3_4",
+          "tile": "INT_R_X31Y41"
+        },
+        {
+          "feature": "INT_R.FAN_ALT0.BYP_BOUNCE_N3_6",
+          "tile": "INT_R_X31Y42"
+        },
+        {
+          "feature": "INT_R.FAN_ALT4.BYP_BOUNCE_N3_7",
+          "tile": "INT_R_X31Y42"
+        }
+      ],
+      "selections": 16
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00400c14",
+          "frames": 1
+        },
+        {
+          "first": "00400f94",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "85": "00000101"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400c15",
+          "frames": 1
+        },
+        {
+          "first": "00400f95",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "82": "00008080",
+        "83": "00000202",
+        "84": "00000202"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400c17",
+          "frames": 1
+        },
+        {
+          "first": "00400f97",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "82": "00008080",
+        "84": "00000202"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400c18",
+          "frames": 1
+        },
+        {
+          "first": "00400f98",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "82": "00008080",
+        "83": "00000200",
+        "84": "00000202",
+        "85": "00000100"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400c19",
+          "frames": 1
+        },
+        {
+          "first": "00400f99",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "82": "00008080",
+        "83": "00000002",
+        "84": "00000202",
+        "85": "00000001"
+      }
+    }
+  ],
+  "driver_sha256": "907af374d021307353b49db7864f738f0a790ba2d5ccecf5d9853c66186e07c4",
+  "implicit_mux_choices": [
+    {
+      "feature": "INT_L.BYP_BOUNCE2.BYP_ALT2",
+      "tile": "INT_L_X24Y40"
+    },
+    {
+      "feature": "INT_L.BYP_BOUNCE3.BYP_ALT3",
+      "tile": "INT_L_X24Y40"
+    },
+    {
+      "feature": "INT_L.BYP_BOUNCE6.BYP_ALT6",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.BYP_BOUNCE7.BYP_ALT7",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.FAN_BOUNCE0.FAN_ALT0",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.FAN_BOUNCE4.FAN_ALT4",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.BYP_ALT6.VCC_WIRE",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.BYP_ALT7.VCC_WIRE",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.FAN_ALT0.VCC_WIRE",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.FAN_ALT4.VCC_WIRE",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.FAN_BOUNCE0.FAN_ALT0",
+      "tile": "INT_L_X24Y42"
+    },
+    {
+      "feature": "INT_L.FAN_BOUNCE4.FAN_ALT4",
+      "tile": "INT_L_X24Y42"
+    },
+    {
+      "feature": "INT_R.BYP_BOUNCE2.BYP_ALT2",
+      "tile": "INT_R_X31Y40"
+    },
+    {
+      "feature": "INT_R.BYP_BOUNCE3.BYP_ALT3",
+      "tile": "INT_R_X31Y40"
+    },
+    {
+      "feature": "INT_R.BYP_BOUNCE6.BYP_ALT6",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.BYP_BOUNCE7.BYP_ALT7",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.FAN_BOUNCE0.FAN_ALT0",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.FAN_BOUNCE4.FAN_ALT4",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.BYP_ALT6.VCC_WIRE",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.BYP_ALT7.VCC_WIRE",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.FAN_ALT0.VCC_WIRE",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.FAN_ALT4.VCC_WIRE",
+      "tile": "INT_R_X31Y41"
+    },
+    {
+      "feature": "INT_R.FAN_BOUNCE0.FAN_ALT0",
+      "tile": "INT_R_X31Y42"
+    },
+    {
+      "feature": "INT_R.FAN_BOUNCE4.FAN_ALT4",
+      "tile": "INT_R_X31Y42"
+    }
+  ],
+  "native_control_bitstream_sha256": "37bb49bd7d9384e4f1540b68b25a609af2005fffcd2cb8698e7df6169f11d014",
+  "native_pips_sha256": {
+    "control": "1548c4cc98b3e0269e370ce6d5262b19ae9dbf0a05800adbcb2c4e68a81f3eeb",
+    "detour": "249fd46e31df97fb3760d335dfa19bf7aaf44b41134c35be3b270baf31deb067"
+  },
+  "original_bitstream_sha256": "346730e79670040939313dd02e03c509db9e87eabf3b9727aafe2b7adbcb411a",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 48,
+  "prediction_sha256": "92d157e98fcc53be455d8e6e859898c71ac8385f71c83d709fe1d90a7b854f46",
+  "scope": "Physical constant routes and complete signed frame differences",
+  "status": "controlled-routing-verified",
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

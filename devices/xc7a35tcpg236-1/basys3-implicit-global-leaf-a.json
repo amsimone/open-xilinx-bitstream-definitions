@@ -1,0 +1,371 @@
+{
+  "baseline_driver_sha256": "57bb9c8517822dc5910f311b438144a0cd21529a5f9bf0ac8bdf594994cada03",
+  "bitstream_driver_sha256": "5c34e80ddff7aa38b244bf8e9cddf8a95d55253dcfbfe0439ff8f0d9683cb4db",
+  "cases": {
+    "round-01": {
+      "attempts": 4,
+      "baseline_mux_choices": [
+        {
+          "feature": "INT_L.GFAN0.GCLK_L_B8_WEST",
+          "tile": "INT_L_X12Y101"
+        },
+        {
+          "feature": "INT_R.GFAN1.GCLK_B9",
+          "tile": "INT_R_X13Y101"
+        },
+        {
+          "feature": "INT_L.GFAN0.GCLK_L_B2",
+          "tile": "INT_L_X12Y113"
+        },
+        {
+          "feature": "INT_R.GFAN1.GCLK_B3_EAST",
+          "tile": "INT_R_X13Y126"
+        }
+      ],
+      "bitstream_sha256": "f269876bec5067876beab0ea11dbd8358906aa89fc634ea9e14a598bc181a5ec",
+      "changed_positions": {
+        "00020600_002_10": 0,
+        "00020600_002_11": 0,
+        "00020600_026_10": 1,
+        "00020600_026_11": 1,
+        "00020600_050_17": 0,
+        "00020600_050_21": 1,
+        "00020601_026_12": 0,
+        "00020601_026_18": 1,
+        "00020604_050_18": 0,
+        "00020604_050_21": 1,
+        "00020604_050_22": 1,
+        "00020605_050_17": 0,
+        "00020605_050_18": 0,
+        "00020605_050_21": 1,
+        "00020680_002_14": 0,
+        "00020680_002_19": 0,
+        "00020680_053_13": 0,
+        "00020680_053_14": 1,
+        "00020680_053_15": 1,
+        "00020680_053_18": 1,
+        "00020681_050_17": 0,
+        "00020681_050_20": 1,
+        "00020681_050_25": 1,
+        "00020682_050_24": 1,
+        "00020683_050_28": 0,
+        "00020684_050_21": 1,
+        "00020685_050_18": 0,
+        "00020685_050_27": 0
+      },
+      "checkpoint_sha256": "29ed4cdcb26ac8dafaa0a1fca139d842c92bfd94ae9a2b17bdab9d19ecdb14de",
+      "pips_sha256": "ba3a5bda6bc99db428a040a692e2290f88dc39ab3e9ab182cda69988e8a48925",
+      "route_counts": {
+        "fully routed nets": 30,
+        "nets with fixed routing": 4,
+        "nets with routing errors": 0,
+        "routable nets": 30
+      },
+      "selected_mux_choices": [
+        {
+          "feature": "INT_L.GFAN0.GCLK_L_B10_WEST",
+          "tile": "INT_L_X12Y101"
+        },
+        {
+          "feature": "INT_R.GFAN1.GCLK_B11",
+          "tile": "INT_R_X13Y101"
+        },
+        {
+          "feature": "INT_L.GFAN0.GCLK_L_B4",
+          "tile": "INT_L_X12Y113"
+        },
+        {
+          "feature": "INT_R.GFAN1.GCLK_B4_EAST",
+          "tile": "INT_R_X13Y126"
+        }
+      ],
+      "selected_mux_positions": [
+        "00020600_002_10",
+        "00020600_002_11",
+        "00020600_026_10",
+        "00020600_026_11",
+        "00020601_026_12",
+        "00020601_026_18",
+        "00020680_002_14",
+        "00020680_002_19",
+        "00020680_053_13",
+        "00020680_053_14",
+        "00020680_053_15",
+        "00020680_053_18"
+      ],
+      "selections": 4
+    },
+    "round-02": {
+      "attempts": 4,
+      "baseline_mux_choices": [
+        {
+          "feature": "INT_L.GFAN0.GCLK_L_B8_WEST",
+          "tile": "INT_L_X12Y101"
+        },
+        {
+          "feature": "INT_R.GFAN1.GCLK_B9",
+          "tile": "INT_R_X13Y101"
+        }
+      ],
+      "bitstream_sha256": "d84e4a4a12f0caff7ae53f4a7348d4f24bfd6d048c15ad62f6406aa845a06da2",
+      "changed_positions": {
+        "00020600_002_10": 0,
+        "00020600_050_17": 0,
+        "00020600_050_21": 1,
+        "00020601_002_10": 0,
+        "00020602_050_21": 1,
+        "00020603_050_21": 1,
+        "00020604_050_18": 0,
+        "00020604_050_22": 1,
+        "00020605_050_17": 0,
+        "00020605_050_18": 0,
+        "00020680_002_19": 0,
+        "00020681_002_13": 0
+      },
+      "checkpoint_sha256": "43a536be65a4d2db9ebd52693aaf50d812559147766afc9713cd9a21cba144d1",
+      "pips_sha256": "cc7828ebb9dfc7f0067a22951cf0917aa85de0ee8f31e44add5202f4f36a0c03",
+      "route_counts": {
+        "fully routed nets": 30,
+        "nets with fixed routing": 2,
+        "nets with routing errors": 0,
+        "routable nets": 30
+      },
+      "selected_mux_choices": [
+        {
+          "feature": "INT_L.GFAN0.GCLK_L_B11_WEST",
+          "tile": "INT_L_X12Y101"
+        },
+        {
+          "feature": "INT_R.GFAN1.GCLK_B10",
+          "tile": "INT_R_X13Y101"
+        }
+      ],
+      "selected_mux_positions": [
+        "00020600_002_10",
+        "00020601_002_10",
+        "00020680_002_19",
+        "00020681_002_13"
+      ],
+      "selections": 2
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00020600",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "2": "00000c00",
+        "26": "00000c00",
+        "50": "00220000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020601",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "2": "00000400",
+        "26": "00041000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020602",
+          "frames": 2
+        },
+        {
+          "first": "00020684",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "00200000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020604",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "00640000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020605",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "00260000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020680",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "2": "00084000",
+        "53": "0004e000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020681",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "2": "00002000",
+        "50": "02120000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020682",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "01000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020683",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "10000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020685",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "08040000"
+      }
+    }
+  ],
+  "driver_sha256": "58f55bd25ca2f45b7060c1482a879d3cc8ccf768b343c3b1eff51158340d89df",
+  "implicit_mux_choices": [
+    {
+      "feature": "INT_L.GCLK_L_B10_EAST.GCLK_L_B10",
+      "tile": "INT_L_X12Y101"
+    },
+    {
+      "feature": "INT_L.GCLK_L_B10_WEST.GCLK_L_B10",
+      "tile": "INT_L_X12Y101"
+    },
+    {
+      "feature": "INT_L.GCLK_L_B11_EAST.GCLK_L_B11",
+      "tile": "INT_L_X12Y101"
+    },
+    {
+      "feature": "INT_L.GCLK_L_B11_WEST.GCLK_L_B11",
+      "tile": "INT_L_X12Y101"
+    },
+    {
+      "feature": "INT_L.GCLK_L_B8_WEST.GCLK_L_B8",
+      "tile": "INT_L_X12Y101"
+    },
+    {
+      "feature": "INT_L.GCLK_L_B9_EAST.GCLK_L_B9",
+      "tile": "INT_L_X12Y101"
+    },
+    {
+      "feature": "INT_R.GCLK_B2_WEST.GCLK_B2",
+      "tile": "INT_R_X13Y113"
+    },
+    {
+      "feature": "INT_R.GCLK_B4_WEST.GCLK_B4",
+      "tile": "INT_R_X13Y113"
+    },
+    {
+      "feature": "INT_R.GCLK_B3_EAST.GCLK_B3",
+      "tile": "INT_R_X13Y126"
+    },
+    {
+      "feature": "INT_R.GCLK_B4_EAST.GCLK_B4",
+      "tile": "INT_R_X13Y126"
+    }
+  ],
+  "native_pips_sha256": {
+    "baseline": {
+      "pips_sha256": "206858287ab0fbe2864e4679a1de34a1fee5e8093fef016cbe2263f67e88a44e"
+    },
+    "round-01": {
+      "pips_sha256": "ba3a5bda6bc99db428a040a692e2290f88dc39ab3e9ab182cda69988e8a48925"
+    },
+    "round-02": {
+      "pips_sha256": "cc7828ebb9dfc7f0067a22951cf0917aa85de0ee8f31e44add5202f4f36a0c03"
+    }
+  },
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 32,
+  "prediction_sha256": "7608280b07b8c80b8bc1eed266eb467cb22ae90fd50f66566a402e6bd6becc7f",
+  "prjxray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
+  "route_evidence_sha256": {
+    "attempts.tsv": "d6579518e3d9cd27e69c69302cf37310143ac87b7fda6406d25e6615f65d61be",
+    "baseline-pips.txt": "206858287ab0fbe2864e4679a1de34a1fee5e8093fef016cbe2263f67e88a44e",
+    "selected.tsv": "b42d2dd1ed3d8f714e497c73d43829c880d2cc4e8a37e3bc29ee641d4b58e65d"
+  },
+  "scope": "Point-to-point fabric routes to fixed IMUX endpoints",
+  "selected_mux_positions": [
+    "00020600_002_10",
+    "00020600_002_11",
+    "00020600_026_10",
+    "00020600_026_11",
+    "00020601_002_10",
+    "00020601_026_12",
+    "00020601_026_18",
+    "00020680_002_14",
+    "00020680_002_19",
+    "00020680_053_13",
+    "00020680_053_14",
+    "00020680_053_15",
+    "00020680_053_18",
+    "00020681_002_13"
+  ],
+  "source_driver_sha256": "57bb9c8517822dc5910f311b438144a0cd21529a5f9bf0ac8bdf594994cada03",
+  "source_sha256": {
+    "baseline.bit": "5ffaff6efb361c9331d045fb820c6dfcc582a7106dff712e399358e60c2bbf8a",
+    "baseline.dcp": "70106438d8c275bc456eac1cf57cffc3d6313e00250f354a4853981a827c01ba",
+    "imux_bank.v": "9b3b0a40d261f5062e7e2b351b7f3b14c0ada731988cde840aa6ee44d834944e",
+    "placements.tsv": "ae8bab5478b48dd16c2ff640ad6ea9f5b647577223bce4472f852feba1312f3c",
+    "targets.tsv": "ae4379dec5ddad1d5afe78a39810297c04907714c79200743c6907e1108954f0"
+  },
+  "status": "controlled-routing-verified",
+  "targets": 4,
+  "targets_by_orientation_and_row": {
+    "L2": 2,
+    "R2": 2
+  },
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
