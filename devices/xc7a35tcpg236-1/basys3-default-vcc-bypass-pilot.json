@@ -1,0 +1,62 @@
+{
+  "added_pips": [
+    "INT_L_X24Y41/INT_L.BYP_ALT0->>BYP_BOUNCE0",
+    "INT_L_X24Y41/INT_L.BYP_BOUNCE0->>IMUX_L2",
+    "INT_L_X24Y41/INT_L.VCC_WIRE->>BYP_ALT0"
+  ],
+  "complete_signed_delta": {
+    "00400c15_083_17": 1,
+    "00400c18_083_17": 1
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00400c15",
+          "frames": 1
+        },
+        {
+          "first": "00400c18",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "83": "00020000"
+      }
+    }
+  ],
+  "implicit_mux_choices": [
+    {
+      "feature": "INT_L.BYP_ALT0.VCC_WIRE",
+      "tile": "INT_L_X24Y41"
+    },
+    {
+      "feature": "INT_L.BYP_BOUNCE0.BYP_ALT0",
+      "tile": "INT_L_X24Y41"
+    }
+  ],
+  "native_bitstream_sha256": {
+    "control": "eb5785111d33c7256a3cae9fffd9af2edc31dceaf4a352c1e0050c7c4bd7b35d",
+    "detour": "7887cb74492e8b2339b36a3816aa4125511a9b8905bf648c352f5a14f48d04db"
+  },
+  "native_pips_sha256": "ed329a8ac49ac0045c0e286a6d4f80edef575882b721f11e9732146a8af131d5",
+  "original_bitstream_sha256": "346730e79670040939313dd02e03c509db9e87eabf3b9727aafe2b7adbcb411a",
+  "part": "xc7a35tcpg236-1",
+  "removed_pips": [
+    "INT_L_X24Y41/INT_L.VCC_WIRE->>IMUX_L2"
+  ],
+  "route_evidence_sha256": {
+    "control-pips.txt": "1548c4cc98b3e0269e370ce6d5262b19ae9dbf0a05800adbcb2c4e68a81f3eeb",
+    "detour-pips.txt": "ed329a8ac49ac0045c0e286a6d4f80edef575882b721f11e9732146a8af131d5"
+  },
+  "scope": "VCC to BYP_ALT0 to BYP_BOUNCE0 and a known downstream IMUX, at one left INT tile",
+  "status": "controlled-routing-implicit-verified",
+  "verification": "exact-decoded-frame-data-match",
+  "verified_active_pips": [
+    "INT_L_X24Y41/INT_L.BYP_ALT0->>BYP_BOUNCE0",
+    "INT_L_X24Y41/INT_L.BYP_BOUNCE0->>IMUX_L2",
+    "INT_L_X24Y41/INT_L.VCC_WIRE->>BYP_ALT0"
+  ],
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
