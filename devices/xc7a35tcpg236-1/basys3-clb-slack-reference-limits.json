@@ -1,0 +1,70 @@
+{
+  "controls": {
+    "hold": {
+      "conservative_slack_offset_ps": 98.0,
+      "number_of_prior_errors": 299,
+      "optimistic_slack_offset_ps": 233.0,
+      "per_build": {
+        "185": {
+          "paths": 101,
+          "worst_overestimate_ps": 98.0,
+          "worst_underestimate_ps": 233.0
+        },
+        "186": {
+          "paths": 100,
+          "worst_overestimate_ps": 94.0,
+          "worst_underestimate_ps": 199.0
+        },
+        "188": {
+          "paths": 98,
+          "worst_overestimate_ps": 90.0,
+          "worst_underestimate_ps": 207.0
+        }
+      }
+    },
+    "setup": {
+      "conservative_slack_offset_ps": 274.0,
+      "number_of_prior_errors": 299,
+      "optimistic_slack_offset_ps": 213.0,
+      "per_build": {
+        "185": {
+          "paths": 101,
+          "worst_overestimate_ps": 274.0,
+          "worst_underestimate_ps": 158.0
+        },
+        "186": {
+          "paths": 100,
+          "worst_overestimate_ps": 261.0,
+          "worst_underestimate_ps": 213.0
+        },
+        "188": {
+          "paths": 98,
+          "worst_overestimate_ps": 274.0,
+          "worst_underestimate_ps": 197.0
+        }
+      }
+    }
+  },
+  "part": "xc7a35tcpg236-1",
+  "scope": "Empirical signed limits for Basys 3 fixed-route CLB slack",
+  "sources": {
+    "185": {
+      "hold_benchmark_sha256": "d7d7538b3d57e0b500027c1440241b64c0486be79d57a2ba4bb7f6074a4f48c6",
+      "model_sha256": "24f21b0c107ae7ec54ee3d73341a57d4005f95a11e73616ad3e5dae4e946ef5b",
+      "predictions_sha256": "18951f1b126126cdc0ef2388afd0f7d92594f8980ffded07900be771492950b6",
+      "setup_benchmark_sha256": "9c32d819f639bda6c43a025152fd840e5d23c7f41af771692d61a7122f6af592"
+    },
+    "186": {
+      "hold_benchmark_sha256": "70757120cdfdf59a4e7000b9e8c90c496c9f272fd1d57de07a6fa18b617225c4",
+      "model_sha256": "1d9133dfa6815b5cb94c562c66995107aca7a75769ce5d5d8596374c98317bc8",
+      "predictions_sha256": "df8d44798656859c2f37720c7e3431948fba0d41416abc6ec2ab9b2121679c81",
+      "setup_benchmark_sha256": "262811d11d83b5859ac2c6cc7a2601f0c7037cf649c8e0b4df658e9f9e862377"
+    },
+    "188": {
+      "hold_benchmark_sha256": "2efac85864a2cdbce81f8bf1767d570d5b5d5786ea16cbce155d15baa7e0c824",
+      "model_sha256": "cdc2ca58cf3b0f03acba48f20fede52189c805ac1349aac72f2824ba49ebb163",
+      "predictions_sha256": "fba637f5c526f6a4aeaddf2c5d0aa002960393d48dc74dc3560d2a9ba7ca961d",
+      "setup_benchmark_sha256": "779914ae75949ace01838d65f670be8e6b5ea40ced3e6a215b099bb855289120"
+    }
+  }
+}
