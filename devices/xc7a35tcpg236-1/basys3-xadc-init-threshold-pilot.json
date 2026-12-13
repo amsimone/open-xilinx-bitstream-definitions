@@ -246,7 +246,7 @@
   "open_flow": {
     "failure": "No compatible XADC BEL for the monitor cell",
     "failure_stage": "placement",
-    "native_tool_log_sha256": "fc234bb6b0211ad372b372044dedc4207b8dd4535b3afe73a3504cbb464139db",
+    "placer_log_sha256": "fc234bb6b0211ad372b372044dedc4207b8dd4535b3afe73a3504cbb464139db",
     "nextpnr": "bc9b234634cf80756b04ad4ea5f8e7a83293c425"
   },
   "part": "xc7a35tcpg236-1",
