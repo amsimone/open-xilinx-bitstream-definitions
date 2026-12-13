@@ -1,0 +1,217 @@
+{
+  "clock_region_metrics": {
+    "1_clock_row_boundaries": {
+      "hold": {
+        "calibrated": {
+          "max_abs_ps": 284.1738483787053,
+          "median_abs_ps": 138.52414232071266,
+          "median_signed_ps": 138.52414232071266,
+          "p95_abs_ps": 246.31798172866996,
+          "paths": 24
+        },
+        "physical": {
+          "max_abs_ps": 141.0,
+          "median_abs_ps": 54.5,
+          "median_signed_ps": 53.5,
+          "p95_abs_ps": 112.1,
+          "paths": 24
+        },
+        "region_aware": {
+          "max_abs_ps": 141.0,
+          "median_abs_ps": 54.5,
+          "median_signed_ps": 53.5,
+          "p95_abs_ps": 112.1,
+          "paths": 24
+        }
+      },
+      "setup": {
+        "calibrated": {
+          "max_abs_ps": 519.8299648337115,
+          "median_abs_ps": 318.22235844775537,
+          "median_signed_ps": 318.22235844775537,
+          "p95_abs_ps": 496.0066698170348,
+          "paths": 24
+        },
+        "physical": {
+          "max_abs_ps": 124.0,
+          "median_abs_ps": 55.5,
+          "median_signed_ps": 39.5,
+          "p95_abs_ps": 112.65,
+          "paths": 24
+        },
+        "region_aware": {
+          "max_abs_ps": 124.0,
+          "median_abs_ps": 55.5,
+          "median_signed_ps": 39.5,
+          "p95_abs_ps": 112.65,
+          "paths": 24
+        }
+      }
+    },
+    "2_clock_row_boundaries": {
+      "hold": {
+        "calibrated": {
+          "max_abs_ps": 509.89787586990224,
+          "median_abs_ps": 163.18999795986804,
+          "median_signed_ps": 163.18999795986804,
+          "p95_abs_ps": 403.6382805556401,
+          "paths": 24
+        },
+        "physical": {
+          "max_abs_ps": 189.0,
+          "median_abs_ps": 65.5,
+          "median_signed_ps": -32.0,
+          "p95_abs_ps": 167.25,
+          "paths": 24
+        },
+        "region_aware": {
+          "max_abs_ps": 189.0,
+          "median_abs_ps": 65.5,
+          "median_signed_ps": -32.0,
+          "p95_abs_ps": 167.25,
+          "paths": 24
+        }
+      },
+      "setup": {
+        "calibrated": {
+          "max_abs_ps": 804.685622022479,
+          "median_abs_ps": 275.63566755164175,
+          "median_signed_ps": 275.63566755164175,
+          "p95_abs_ps": 632.1907776793865,
+          "paths": 24
+        },
+        "physical": {
+          "max_abs_ps": 228.0,
+          "median_abs_ps": 76.0,
+          "median_signed_ps": -61.5,
+          "p95_abs_ps": 187.0,
+          "paths": 24
+        },
+        "region_aware": {
+          "max_abs_ps": 228.0,
+          "median_abs_ps": 76.0,
+          "median_signed_ps": -61.5,
+          "p95_abs_ps": 187.0,
+          "paths": 24
+        }
+      }
+    },
+    "within_clock_region": {
+      "hold": {
+        "calibrated": {
+          "max_abs_ps": 150.63653836212154,
+          "median_abs_ps": 56.798277572979316,
+          "median_signed_ps": 6.4961079595872775,
+          "p95_abs_ps": 114.51841733421334,
+          "paths": 44
+        },
+        "physical": {
+          "max_abs_ps": 228.0,
+          "median_abs_ps": 63.5,
+          "median_signed_ps": -63.5,
+          "p95_abs_ps": 177.4,
+          "paths": 44
+        },
+        "region_aware": {
+          "max_abs_ps": 150.63653836212154,
+          "median_abs_ps": 56.798277572979316,
+          "median_signed_ps": 6.4961079595872775,
+          "p95_abs_ps": 114.51841733421334,
+          "paths": 44
+        }
+      },
+      "setup": {
+        "calibrated": {
+          "max_abs_ps": 305.2407517610809,
+          "median_abs_ps": 171.49616664646703,
+          "median_signed_ps": -27.001827338624366,
+          "p95_abs_ps": 260.93791941637994,
+          "paths": 44
+        },
+        "physical": {
+          "max_abs_ps": 570.0,
+          "median_abs_ps": 307.0,
+          "median_signed_ps": -307.0,
+          "p95_abs_ps": 520.5,
+          "paths": 44
+        },
+        "region_aware": {
+          "max_abs_ps": 305.2407517610809,
+          "median_abs_ps": 171.49616664646703,
+          "median_signed_ps": -27.001827338624366,
+          "p95_abs_ps": 260.93791941637994,
+          "paths": 44
+        }
+      }
+    }
+  },
+  "heldout_route_record_sha256": "b86f854bd50517638a96616fad48bdcf9c060044377c6a31eb0f302302fb66f0",
+  "heldout_seed": 220,
+  "metrics": {
+    "hold": {
+      "calibrated": {
+        "max_abs_ps": 509.89787586990224,
+        "median_abs_ps": 110.012859913272,
+        "median_signed_ps": 96.1211582340415,
+        "p95_abs_ps": 307.03672563808345,
+        "paths": 92
+      },
+      "physical": {
+        "max_abs_ps": 228.0,
+        "median_abs_ps": 61.5,
+        "median_signed_ps": -27.5,
+        "p95_abs_ps": 170.7,
+        "paths": 92
+      },
+      "region_aware": {
+        "max_abs_ps": 189.0,
+        "median_abs_ps": 59.0,
+        "median_signed_ps": 14.007948089323236,
+        "p95_abs_ps": 143.22526055777982,
+        "paths": 92
+      }
+    },
+    "setup": {
+      "calibrated": {
+        "max_abs_ps": 804.685622022479,
+        "median_abs_ps": 221.3394049919009,
+        "median_signed_ps": 209.03911348002293,
+        "p95_abs_ps": 523.7798272049291,
+        "paths": 92
+      },
+      "physical": {
+        "max_abs_ps": 570.0,
+        "median_abs_ps": 106.0,
+        "median_signed_ps": -90.5,
+        "p95_abs_ps": 494.0,
+        "paths": 92
+      },
+      "region_aware": {
+        "max_abs_ps": 305.2407517610809,
+        "median_abs_ps": 79.5,
+        "median_signed_ps": -19.922336809433773,
+        "p95_abs_ps": 240.5119245263267,
+        "paths": 92
+      }
+    }
+  },
+  "model_sha256": "2f491f5f18ce2710a7862751c089b83c5c82c332a56a6ee1118ef9e992c4adbd",
+  "native_paths_sha256": "5c620ac312957c528d1a90a452f1d3abf27cbf6ace0155f738fc8b18d52a60fa",
+  "nextpnr": "bc9b234634cf80756b04ad4ea5f8e7a83293c425",
+  "part": "xc7a35tcpg236-1",
+  "predictions_sha256": "1bbc6fec54a34b232667d255e400540a0baa9c6b3171c1fb28784caf22f3a8ab",
+  "region_aware": "Use the uncalibrated physical propagation delay across clock rows",
+  "request_sha256": "94cf6e1fefe43eb667cd1770f866c4c6ae99f2b1ad98b66a3bc5622fdc92784a",
+  "routed_sha256": "76b9d1f066850e2ffb35333fee551dbbfb0bb9f172f927b777ddc0937bf5f374",
+  "routing_verifier_sha256": "976ba68b88d2960a1a335cc4f40e22e223d0bd3cb7b5a1c940a1c3bae08c0ad8",
+  "rule_selected_on_seed": 219,
+  "scope": "Data-route propagation across 92 independently routed Basys 3 paths at the fast and slow corners",
+  "sdf_sha256": "31379f3a1e497df5cb0ae561daa648dfea024e466596f934764b925ea4743a7b",
+  "sealed_region_aware_predictions_sha256": "6b7e751ef0938a5351e00a8c829851e8481d4eee51cad96bcd9e610188d7da5a",
+  "seed": "220",
+  "signed_predictions_reproduced": 184,
+  "status": "heldout-clb-region-aware-routing-verified",
+  "training_record_sha256": "78fafc4f0f89192e1088f035df389ae6da3a32260284ca661f0ca19fa0a81c40",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
