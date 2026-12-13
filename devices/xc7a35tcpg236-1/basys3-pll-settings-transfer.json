@@ -1,0 +1,470 @@
+{
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0000151c",
+          "frames": 1
+        },
+        {
+          "first": "0040151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "77": "0001001b",
+        "80": "00000009",
+        "81": "0060600a",
+        "94": "40500000",
+        "97": "00050000",
+        "98": "00000002"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0000151d",
+          "frames": 1
+        },
+        {
+          "first": "0040151d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "77": "0809099b",
+        "80": "00000801",
+        "81": "00202006",
+        "94": "a0800000",
+        "97": "00010000"
+      }
+    }
+  ],
+  "lower": {
+    "cases": {
+      "bandwidth_high": {
+        "bitstream_sha256": "24dab191fd96a9a4efd5545d0031134a59b75eb6d1de5a4ce689ac664839b74b",
+        "complete_signed_delta": {},
+        "properties": "BANDWIDTH HIGH"
+      },
+      "bandwidth_low": {
+        "bitstream_sha256": "29ee964e7acbba36c9bdd9f2617cc24ac48e6903e23623e48c4b5348d9e403b3",
+        "complete_signed_delta": {
+          "0040151c_094_20": 0,
+          "0040151c_094_22": 0,
+          "0040151c_094_30": 0,
+          "0040151d_094_23": 0,
+          "0040151d_094_29": 0
+        },
+        "properties": "BANDWIDTH LOW"
+      },
+      "base": {
+        "bitstream_sha256": "e04b47d1732e28f34e22624e720f81abaa32c7764b00f7362af26fc1e0ca2248",
+        "complete_signed_delta": {},
+        "properties": ""
+      },
+      "clkout0_divide16": {
+        "bitstream_sha256": "3a55aac5fd03547987f8933f6be2f50b052db15406afb12c4b90e388b5251278",
+        "complete_signed_delta": {
+          "0040151c_077_00": 0,
+          "0040151c_077_01": 0,
+          "0040151c_077_03": 0,
+          "0040151c_077_04": 0,
+          "0040151d_077_01": 1,
+          "0040151d_077_04": 1
+        },
+        "properties": "CLKOUT0_DIVIDE 16"
+      },
+      "clkout0_divide7": {
+        "bitstream_sha256": "f25eeff98020f7a4236161594a4e495efe681d81637020627d39e786e10b28db",
+        "complete_signed_delta": {
+          "0040151c_077_00": 0,
+          "0040151c_077_04": 0,
+          "0040151d_077_03": 1,
+          "0040151d_077_11": 1
+        },
+        "properties": "CLKOUT0_DIVIDE 7"
+      },
+      "clkout0_duty30": {
+        "bitstream_sha256": "eef22df6cacaa6baeef6243c0ae3d933993cf80e611e85fa87cd4a37994c62f9",
+        "complete_signed_delta": {
+          "0040151c_077_04": 0,
+          "0040151d_077_00": 1,
+          "0040151d_077_03": 1
+        },
+        "properties": "CLKOUT0_DUTY_CYCLE 0.300"
+      },
+      "clkout0_phase90": {
+        "bitstream_sha256": "88f761a42dddd806a6f54b82d8334b186126196b3b9569f4d303484f9ebd3b1e",
+        "complete_signed_delta": {
+          "0040151d_077_07": 1,
+          "0040151d_077_08": 1
+        },
+        "properties": "CLKOUT0_PHASE 90.0"
+      },
+      "clkout1_divide17": {
+        "bitstream_sha256": "fa66451fdfb61ceacc3ba94ec2cdc4b11de45f004827938284a2ac2c7568e131",
+        "complete_signed_delta": {
+          "0040151c_077_16": 1,
+          "0040151d_077_16": 0,
+          "0040151d_077_19": 0,
+          "0040151d_077_27": 1
+        },
+        "properties": "CLKOUT1_DIVIDE 17"
+      },
+      "input_select_inv": {
+        "bitstream_sha256": "7d4544e35da37b608a84fdc1df66895dee177b45445ebd1628e7339cdc65d3f4",
+        "complete_signed_delta": {
+          "0040151c_097_18": 1
+        },
+        "properties": "IS_CLKINSEL_INVERTED 1'b1"
+      },
+      "mixed": {
+        "bitstream_sha256": "e84379ac6f1180d90bbb4ee83447e37e48b6df73d466b5e525ba103051d58773",
+        "complete_signed_delta": {
+          "0040151c_077_00": 0,
+          "0040151c_077_01": 0,
+          "0040151c_077_03": 0,
+          "0040151c_077_04": 0,
+          "0040151c_077_16": 1,
+          "0040151c_097_16": 1,
+          "0040151c_097_18": 1,
+          "0040151d_077_01": 1,
+          "0040151d_077_04": 1,
+          "0040151d_077_16": 0,
+          "0040151d_077_19": 0,
+          "0040151d_077_27": 1,
+          "0040151d_097_16": 1
+        },
+        "properties": "IS_RST_INVERTED 1'b1 IS_PWRDWN_INVERTED 1'b1 IS_CLKINSEL_INVERTED 1'b1 BANDWIDTH HIGH CLKOUT0_DIVIDE 16 CLKOUT1_DIVIDE 17"
+      },
+      "multiplier11": {
+        "bitstream_sha256": "0ecacd7fa762bd0d7d0a68daaeae37a061c45ce516f9cf7a6986e1b9680f25ab",
+        "complete_signed_delta": {
+          "0040151c_080_00": 0,
+          "0040151c_081_01": 1,
+          "0040151c_081_03": 0,
+          "0040151c_081_13": 1,
+          "0040151c_081_21": 1,
+          "0040151c_094_30": 0,
+          "0040151d_080_00": 1,
+          "0040151d_080_11": 1,
+          "0040151d_081_01": 0,
+          "0040151d_081_02": 0,
+          "0040151d_081_13": 1,
+          "0040151d_081_21": 1,
+          "0040151d_094_31": 1
+        },
+        "properties": "CLKFBOUT_MULT 11"
+      },
+      "multiplier9": {
+        "bitstream_sha256": "a33d193bebaa8308f4e4f00d265e60b4f4fa9130d7523a6b073e19d310d0f459",
+        "complete_signed_delta": {
+          "0040151c_080_03": 0,
+          "0040151c_081_13": 1,
+          "0040151c_081_14": 0,
+          "0040151c_081_21": 1,
+          "0040151c_081_22": 0,
+          "0040151d_080_11": 1,
+          "0040151d_094_29": 0,
+          "0040151d_094_31": 1
+        },
+        "properties": "CLKFBOUT_MULT 9"
+      },
+      "powerdown_inv": {
+        "bitstream_sha256": "84394ab29fc3a7010f68bf8c293c86fd88e7c674d5ba71a386d1213254270e70",
+        "complete_signed_delta": {
+          "0040151d_097_16": 1
+        },
+        "properties": "IS_PWRDWN_INVERTED 1'b1"
+      },
+      "rst_inv": {
+        "bitstream_sha256": "2130f88a29ed2c34bc288254ea54ced0a280eb5869d903f7929b17d7d5915f33",
+        "complete_signed_delta": {
+          "0040151c_097_16": 1
+        },
+        "properties": "IS_RST_INVERTED 1'b1"
+      },
+      "startup_wait": {
+        "bitstream_sha256": "cda2065f741b915cd86a1f5ec93490f70167ee0dc20d663cb1692692a8ae7ea6",
+        "complete_signed_delta": {
+          "0040151c_098_01": 1
+        },
+        "properties": "STARTUP_WAIT TRUE"
+      }
+    },
+    "checkpoint_sha256": "92607ba6bf23768031a2822a894a3ef844eb7f09e87964a18cdc65c98c6a992d",
+    "controls_sha256": "970d9a09569d2674a2733620a3d476e3ba8aa85c6774238585522c3937e49bc0",
+    "route_counts": {
+      "fully routed nets": 14,
+      "nets with routing errors": 0,
+      "routable nets": 14
+    },
+    "source_sha256": "d5ac87baf12a0ab43eede6827e1f976253c31ece00c64e408794c8e17de546d7"
+  },
+  "lower_tile": "CMT_TOP_L_UPPER_T_X106Y44",
+  "native_sweep_driver_sha256": "01448bf3f57fdf4691fb5b20e874653940b63f288fdb4a7d0ca6de5ec5d2d63c",
+  "part": "xc7a35tcpg236-1",
+  "positions": 78,
+  "predicted_upper_signed_deltas": {
+    "bandwidth_high": {},
+    "bandwidth_low": {
+      "0000151c_094_20": 0,
+      "0000151c_094_22": 0,
+      "0000151c_094_30": 0,
+      "0000151d_094_23": 0,
+      "0000151d_094_29": 0
+    },
+    "base": {},
+    "clkout0_divide16": {
+      "0000151c_077_00": 0,
+      "0000151c_077_01": 0,
+      "0000151c_077_03": 0,
+      "0000151c_077_04": 0,
+      "0000151d_077_01": 1,
+      "0000151d_077_04": 1
+    },
+    "clkout0_divide7": {
+      "0000151c_077_00": 0,
+      "0000151c_077_04": 0,
+      "0000151d_077_03": 1,
+      "0000151d_077_11": 1
+    },
+    "clkout0_duty30": {
+      "0000151c_077_04": 0,
+      "0000151d_077_00": 1,
+      "0000151d_077_03": 1
+    },
+    "clkout0_phase90": {
+      "0000151d_077_07": 1,
+      "0000151d_077_08": 1
+    },
+    "clkout1_divide17": {
+      "0000151c_077_16": 1,
+      "0000151d_077_16": 0,
+      "0000151d_077_19": 0,
+      "0000151d_077_27": 1
+    },
+    "input_select_inv": {
+      "0000151c_097_18": 1
+    },
+    "mixed": {
+      "0000151c_077_00": 0,
+      "0000151c_077_01": 0,
+      "0000151c_077_03": 0,
+      "0000151c_077_04": 0,
+      "0000151c_077_16": 1,
+      "0000151c_097_16": 1,
+      "0000151c_097_18": 1,
+      "0000151d_077_01": 1,
+      "0000151d_077_04": 1,
+      "0000151d_077_16": 0,
+      "0000151d_077_19": 0,
+      "0000151d_077_27": 1,
+      "0000151d_097_16": 1
+    },
+    "multiplier11": {
+      "0000151c_080_00": 0,
+      "0000151c_081_01": 1,
+      "0000151c_081_03": 0,
+      "0000151c_081_13": 1,
+      "0000151c_081_21": 1,
+      "0000151c_094_30": 0,
+      "0000151d_080_00": 1,
+      "0000151d_080_11": 1,
+      "0000151d_081_01": 0,
+      "0000151d_081_02": 0,
+      "0000151d_081_13": 1,
+      "0000151d_081_21": 1,
+      "0000151d_094_31": 1
+    },
+    "multiplier9": {
+      "0000151c_080_03": 0,
+      "0000151c_081_13": 1,
+      "0000151c_081_14": 0,
+      "0000151c_081_21": 1,
+      "0000151c_081_22": 0,
+      "0000151d_080_11": 1,
+      "0000151d_094_29": 0,
+      "0000151d_094_31": 1
+    },
+    "powerdown_inv": {
+      "0000151d_097_16": 1
+    },
+    "rst_inv": {
+      "0000151c_097_16": 1
+    },
+    "startup_wait": {
+      "0000151c_098_01": 1
+    }
+  },
+  "predictions_sha256": "a09995ff18a7e4df79f2a5cc36c59106a145965cfec1dc6e49e6d2d22d4cb503",
+  "scope": "Selected legal PLLE2_ADV values with fixed placement and routing within each region",
+  "status": "controlled-pll-settings-transferred",
+  "upper": {
+    "cases": {
+      "bandwidth_high": {
+        "bitstream_sha256": "49b7bb1fd7b078ddc8b38731fdc4295b37d5da89c9dbed478d831bd4143b401b",
+        "complete_signed_delta": {},
+        "properties": "BANDWIDTH HIGH"
+      },
+      "bandwidth_low": {
+        "bitstream_sha256": "321852f065956cce59aab15f3fc52099578413a85a07bd7fb1b8363fe4dba0ab",
+        "complete_signed_delta": {
+          "0000151c_094_20": 0,
+          "0000151c_094_22": 0,
+          "0000151c_094_30": 0,
+          "0000151d_094_23": 0,
+          "0000151d_094_29": 0
+        },
+        "properties": "BANDWIDTH LOW"
+      },
+      "base": {
+        "bitstream_sha256": "815d0d99d4e4b6de49456b3edbc05ad3c3b4082a4ade385fdbf812bc460a88fd",
+        "complete_signed_delta": {},
+        "properties": ""
+      },
+      "clkout0_divide16": {
+        "bitstream_sha256": "9b2428398772e0bf6c4d9ee7a343eee17f483dbb6879ce8f0f6c115e93b9f8a2",
+        "complete_signed_delta": {
+          "0000151c_077_00": 0,
+          "0000151c_077_01": 0,
+          "0000151c_077_03": 0,
+          "0000151c_077_04": 0,
+          "0000151d_077_01": 1,
+          "0000151d_077_04": 1
+        },
+        "properties": "CLKOUT0_DIVIDE 16"
+      },
+      "clkout0_divide7": {
+        "bitstream_sha256": "d5ddf2b6122b27a15d570dcf552f3786b00e17161a4a22ccbab82103cf37f616",
+        "complete_signed_delta": {
+          "0000151c_077_00": 0,
+          "0000151c_077_04": 0,
+          "0000151d_077_03": 1,
+          "0000151d_077_11": 1
+        },
+        "properties": "CLKOUT0_DIVIDE 7"
+      },
+      "clkout0_duty30": {
+        "bitstream_sha256": "b7da7d121e667e2f87924978dc9ab98d399dbb8ad4c0785bf961741d0dd0f098",
+        "complete_signed_delta": {
+          "0000151c_077_04": 0,
+          "0000151d_077_00": 1,
+          "0000151d_077_03": 1
+        },
+        "properties": "CLKOUT0_DUTY_CYCLE 0.300"
+      },
+      "clkout0_phase90": {
+        "bitstream_sha256": "c5172a6d635df27304c9bc958b0904f75b4cb99b0bbfac32302a56765d7941fd",
+        "complete_signed_delta": {
+          "0000151d_077_07": 1,
+          "0000151d_077_08": 1
+        },
+        "properties": "CLKOUT0_PHASE 90.0"
+      },
+      "clkout1_divide17": {
+        "bitstream_sha256": "738cca7f9183416014f7eae6c9f36f477226598e81aa2f0ba892258f78bd30b7",
+        "complete_signed_delta": {
+          "0000151c_077_16": 1,
+          "0000151d_077_16": 0,
+          "0000151d_077_19": 0,
+          "0000151d_077_27": 1
+        },
+        "properties": "CLKOUT1_DIVIDE 17"
+      },
+      "input_select_inv": {
+        "bitstream_sha256": "fe014a1de51d9b99815cf5f477a31461d49136214418939dc2951d97121ffe13",
+        "complete_signed_delta": {
+          "0000151c_097_18": 1
+        },
+        "properties": "IS_CLKINSEL_INVERTED 1'b1"
+      },
+      "mixed": {
+        "bitstream_sha256": "5833cfbaa0262522e56904d2dcb1ad8b1eb06257e3a7111ce68dce91fd20ba63",
+        "complete_signed_delta": {
+          "0000151c_077_00": 0,
+          "0000151c_077_01": 0,
+          "0000151c_077_03": 0,
+          "0000151c_077_04": 0,
+          "0000151c_077_16": 1,
+          "0000151c_097_16": 1,
+          "0000151c_097_18": 1,
+          "0000151d_077_01": 1,
+          "0000151d_077_04": 1,
+          "0000151d_077_16": 0,
+          "0000151d_077_19": 0,
+          "0000151d_077_27": 1,
+          "0000151d_097_16": 1
+        },
+        "properties": "IS_RST_INVERTED 1'b1 IS_PWRDWN_INVERTED 1'b1 IS_CLKINSEL_INVERTED 1'b1 BANDWIDTH HIGH CLKOUT0_DIVIDE 16 CLKOUT1_DIVIDE 17"
+      },
+      "multiplier11": {
+        "bitstream_sha256": "c0f84246b2164a110e45abe090cb365c92b4fa34f5f285ba7a1744fdcc78ad7e",
+        "complete_signed_delta": {
+          "0000151c_080_00": 0,
+          "0000151c_081_01": 1,
+          "0000151c_081_03": 0,
+          "0000151c_081_13": 1,
+          "0000151c_081_21": 1,
+          "0000151c_094_30": 0,
+          "0000151d_080_00": 1,
+          "0000151d_080_11": 1,
+          "0000151d_081_01": 0,
+          "0000151d_081_02": 0,
+          "0000151d_081_13": 1,
+          "0000151d_081_21": 1,
+          "0000151d_094_31": 1
+        },
+        "properties": "CLKFBOUT_MULT 11"
+      },
+      "multiplier9": {
+        "bitstream_sha256": "af116af3cb6b1c3805306f87c7d2ecccc7104c5e911a7444c2a9aecf473a9549",
+        "complete_signed_delta": {
+          "0000151c_080_03": 0,
+          "0000151c_081_13": 1,
+          "0000151c_081_14": 0,
+          "0000151c_081_21": 1,
+          "0000151c_081_22": 0,
+          "0000151d_080_11": 1,
+          "0000151d_094_29": 0,
+          "0000151d_094_31": 1
+        },
+        "properties": "CLKFBOUT_MULT 9"
+      },
+      "powerdown_inv": {
+        "bitstream_sha256": "083be504866b3f0edc116da616b949484033c5f070b3dcdc4edc215696cdf3be",
+        "complete_signed_delta": {
+          "0000151d_097_16": 1
+        },
+        "properties": "IS_PWRDWN_INVERTED 1'b1"
+      },
+      "rst_inv": {
+        "bitstream_sha256": "99bbd1875d7c1cce815066d8a4b04e723f3ccbe505250c5b39c1c5a80e3fcb94",
+        "complete_signed_delta": {
+          "0000151c_097_16": 1
+        },
+        "properties": "IS_RST_INVERTED 1'b1"
+      },
+      "startup_wait": {
+        "bitstream_sha256": "87ea32865a041c17ea7f598fd9cb22f56025a754a5497fb7342b6cf73e545d43",
+        "complete_signed_delta": {
+          "0000151c_098_01": 1
+        },
+        "properties": "STARTUP_WAIT TRUE"
+      }
+    },
+    "checkpoint_sha256": "d11c5adedae570ebc9828f8aa3e7b75b9d2f9b2f549db5739230850c9a40c7ec",
+    "controls_sha256": "970d9a09569d2674a2733620a3d476e3ba8aa85c6774238585522c3937e49bc0",
+    "route_counts": {
+      "fully routed nets": 16,
+      "nets with routing errors": 0,
+      "routable nets": 16
+    },
+    "source_sha256": "48935d5f34ca9c9ba768e68c42a32531d017b58a2726b93c52a2d9c3545e0a0c"
+  },
+  "upper_tile": "CMT_TOP_L_UPPER_T_X106Y96",
+  "verifier_sha256": "0c4ea1b002007561993a9281e50f98b6622e54d8c69da19d96bf4a885b2a1ca2",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
