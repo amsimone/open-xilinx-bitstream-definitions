@@ -1,0 +1,100 @@
+{
+  "calibration_bitstreams_sha256": {
+    "calibration/sdr2.bit": "a5196d36c69bbe1955fff183ba199457021a55ba82fe8e5dcca53c45638ffd26",
+    "calibration/sdr3.bit": "4a25241d68bb4c3aba9090c63624a62285a221c05b0b9e8c5a2b30f710816d87",
+    "calibration/sdr4.bit": "5405b1939ca87ebbcbb2e014a92545311ceebb59cba776e759f341f0895dde77",
+    "calibration/sdr5.bit": "b2cad04112f568271b5c93f33955939124eb2805fd89d8b28614e363103e4d89",
+    "calibration/sdr6.bit": "a6157135d672a3ad1d78a65645c909d3937c4fcf2ecfa241c8c0daeaa24691b5",
+    "calibration/sdr7.bit": "eac7eadaca13b17bdbd7eb27c877c72c17ef8e13c8f68d214716a59e5c36a706",
+    "calibration/sdr8.bit": "e39f6739875b5aa9e7212e558df9fe04eaf4fc4e18db3eb9f8e22c1ab5faf08d",
+    "transfer/sdr2.bit": "b5a5e5b180ddafb646803a72c03c84d62bceaf4b2f030d0f2a726fab3c3e30bc",
+    "transfer/sdr3.bit": "885414a966dda64049b0a4d7705290263ed1e3d789b7117b52fd2310600514ab",
+    "transfer/sdr4.bit": "ac451e8e80c682be65972e374d5355432bb64f2bd21e9898d1e9966dade6b609",
+    "transfer/sdr5.bit": "7407ffadb99899e8d73de82eecef7c331daab04ba3e5ba5255c110c4a8d23aa6",
+    "transfer/sdr6.bit": "3943a74b69e6c411aaabf256ced83ed577af157b5b9678d5d4ab2bba03149a1b",
+    "transfer/sdr7.bit": "4896ab31a3fc12690e1a05c39cbe9cd04cde2fc2cdaf3877b7722f996c85b60c",
+    "transfer/sdr8.bit": "d73dd173478c33b6e647ce68e391230b62ee3884f0ad635776bdd94305e4669d"
+  },
+  "case_matrix_sha256": "279a6095307a2535350e3715891b9c01d372ebd43cff2c79450cbb407ccb0be0",
+  "checkpoint_sha256": "1e971b2091b187f6e989ce0c61f6c181fe1003506d08e7c1ff0ab9289552ca8a",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "29": "0000fc10"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040151d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "29": "0000fc00"
+      }
+    }
+  ],
+  "driver_sha256": "de8ff3f45ead0e4f80b0b2984beb9d6f8638ca9452756efc28c7fe597bfa34f2",
+  "held_out_bitstreams_sha256": {
+    "divider1_25": "a9cdb61228200f6f0f6d89e8f93697d79326934faa63103f0c6a5459709e4ab9",
+    "divider1_3": "f6492ef2f8f9cf4b7847107cfe355f25894b53c547ef4b9324c8489ef69a3185",
+    "divider1_47": "ef0f7106ecf03d228a253ede55ba85a0daaf8a5d310d3aecaeeb317b83a1feeb",
+    "divider1_7": "31d3670ce149e48ed42762228f7fb01a20eebeae4b0b4ceaf318a880160fb042"
+  },
+  "model_source": "AMD XAPP888 v1.8 divider group and Project X-Ray frame placement",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 13,
+  "predicted_frame_deltas": {
+    "divider1_25": {
+      "0040151c_029_04": 1,
+      "0040151c_029_12": 0,
+      "0040151c_029_15": 0,
+      "0040151d_029_11": 1,
+      "0040151d_029_14": 1,
+      "0040151d_029_15": 1
+    },
+    "divider1_3": {
+      "0040151c_029_04": 1,
+      "0040151c_029_11": 0,
+      "0040151c_029_12": 0,
+      "0040151c_029_14": 0,
+      "0040151d_029_12": 1
+    },
+    "divider1_47": {
+      "0040151c_029_04": 1,
+      "0040151c_029_11": 0,
+      "0040151c_029_15": 0,
+      "0040151d_029_10": 1,
+      "0040151d_029_11": 1,
+      "0040151d_029_12": 1,
+      "0040151d_029_13": 1
+    },
+    "divider1_7": {
+      "0040151c_029_04": 1,
+      "0040151c_029_11": 0,
+      "0040151c_029_14": 0,
+      "0040151c_029_15": 0,
+      "0040151d_029_12": 1,
+      "0040151d_029_14": 1
+    }
+  },
+  "prediction_sha256": "6ecab75189e8a918a61797de04733d610ec563cf7884189bf8551ffbad8205cc",
+  "reference_bitstream_sha256": "bc6544eb28edb25e0dfe384ffa2c2e3b85255165055ba5ed30cde09d73972cef",
+  "route_counts": {
+    "fully routed nets": 30,
+    "nets with routing errors": 0,
+    "routable nets": 30
+  },
+  "scope": "MMCM CLKOUT1 integer division with 50 percent duty cycle at MMCME2_ADV_X1Y0",
+  "status": "controlled-mmcm-clock-divider-verified",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
