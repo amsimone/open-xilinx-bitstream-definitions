@@ -1,0 +1,216 @@
+{
+  "build_top": "mixed_clb_probe",
+  "calibration_model_sha256": "d00fb0c940740f354299826c27b449f68997d958c802cb35dfb38f7a5851faef",
+  "checkpoint_sha256": "b6694f859f3551d6a6d4a7f9c29d52195afd8cd056ec223f42ca6cbb2f878dbf",
+  "clock_period_ns": 10,
+  "false_passes_against_vivado": null,
+  "false_passes_missing_evidence": "Comparable nextpnr setup and hold slack for each path",
+  "hardware": "pending",
+  "metrics": {
+    "SLICEL": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 1307.0,
+          "median_abs_ps": 683.0,
+          "optimistic_data_estimates": 72,
+          "p95_abs_ps": 1200.0,
+          "paths": 72
+        },
+        "fit": {
+          "max_abs_ps": 227,
+          "median_abs_ps": 46.5,
+          "optimistic_data_estimates": 30,
+          "p95_abs_ps": 161,
+          "paths": 72
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 1162.0,
+          "median_abs_ps": 459.0,
+          "optimistic_data_estimates": 71,
+          "p95_abs_ps": 796.0,
+          "paths": 72
+        },
+        "fit": {
+          "max_abs_ps": 720,
+          "median_abs_ps": 132.0,
+          "optimistic_data_estimates": 39,
+          "p95_abs_ps": 408,
+          "paths": 72
+        }
+      }
+    },
+    "SLICEM": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 1365.0,
+          "median_abs_ps": 755.0,
+          "optimistic_data_estimates": 29,
+          "p95_abs_ps": 1180.0,
+          "paths": 29
+        },
+        "fit": {
+          "max_abs_ps": 240,
+          "median_abs_ps": 68,
+          "optimistic_data_estimates": 14,
+          "p95_abs_ps": 226,
+          "paths": 29
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 1109.0,
+          "median_abs_ps": 436.0,
+          "optimistic_data_estimates": 29,
+          "p95_abs_ps": 831.0,
+          "paths": 29
+        },
+        "fit": {
+          "max_abs_ps": 661,
+          "median_abs_ps": 152,
+          "optimistic_data_estimates": 15,
+          "p95_abs_ps": 383,
+          "paths": 29
+        }
+      }
+    },
+    "all": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 1365.0,
+          "median_abs_ps": 712.0,
+          "optimistic_data_estimates": 101,
+          "p95_abs_ps": 1180.0,
+          "paths": 101
+        },
+        "fit": {
+          "max_abs_ps": 240,
+          "median_abs_ps": 51,
+          "optimistic_data_estimates": 44,
+          "p95_abs_ps": 184,
+          "paths": 101
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 1162.0,
+          "median_abs_ps": 454.0,
+          "optimistic_data_estimates": 100,
+          "p95_abs_ps": 818.0,
+          "paths": 101
+        },
+        "fit": {
+          "max_abs_ps": 720,
+          "median_abs_ps": 133,
+          "optimistic_data_estimates": 54,
+          "p95_abs_ps": 404,
+          "paths": 101
+        }
+      }
+    },
+    "cross_column": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 1200.0,
+          "median_abs_ps": 726.0,
+          "optimistic_data_estimates": 41,
+          "p95_abs_ps": 1167.0,
+          "paths": 41
+        },
+        "fit": {
+          "max_abs_ps": 240,
+          "median_abs_ps": 37,
+          "optimistic_data_estimates": 14,
+          "p95_abs_ps": 184,
+          "paths": 41
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 1162.0,
+          "median_abs_ps": 453.0,
+          "optimistic_data_estimates": 41,
+          "p95_abs_ps": 796.0,
+          "paths": 41
+        },
+        "fit": {
+          "max_abs_ps": 720,
+          "median_abs_ps": 104,
+          "optimistic_data_estimates": 22,
+          "p95_abs_ps": 356,
+          "paths": 41
+        }
+      }
+    },
+    "within_column": {
+      "hold": {
+        "baseline": {
+          "max_abs_ps": 1365.0,
+          "median_abs_ps": 692.5,
+          "optimistic_data_estimates": 60,
+          "p95_abs_ps": 1222.0,
+          "paths": 60
+        },
+        "fit": {
+          "max_abs_ps": 227,
+          "median_abs_ps": 60.5,
+          "optimistic_data_estimates": 30,
+          "p95_abs_ps": 168,
+          "paths": 60
+        }
+      },
+      "setup": {
+        "baseline": {
+          "max_abs_ps": 1109.0,
+          "median_abs_ps": 467.0,
+          "optimistic_data_estimates": 59,
+          "p95_abs_ps": 830.0,
+          "paths": 60
+        },
+        "fit": {
+          "max_abs_ps": 661,
+          "median_abs_ps": 168.0,
+          "optimistic_data_estimates": 32,
+          "p95_abs_ps": 408,
+          "paths": 60
+        }
+      }
+    }
+  },
+  "nextpnr": "\"nextpnr-xilinx\" -- Next Generation Place and Route (Version bc9b234)",
+  "nextpnr_seed": 185,
+  "part": "xc7a35tcpg236-1",
+  "paths": 101,
+  "paths_by_connection": {
+    "cross_column": 41,
+    "within_column": 60
+  },
+  "predictions_reproduced_byte_exact": true,
+  "replay_verification_sha256": "eb895e739a0920af549b2e015648b5cafc66c7bcb1341bcc7c0766552c8a521e",
+  "routed_sha256": "6486da635207e7f304226746875d653505ccd62e36d671e39268d284eab5f43d",
+  "scope": "Fixed-route CLB propagation delays on independent cross-column and within-column paths",
+  "setup_and_hold_measurements": 202,
+  "speed_grade": "-1",
+  "status": "held-out-data-delay-transfer",
+  "tile_types": [
+    "CLBLL_L",
+    "CLBLL_R",
+    "CLBLM_L",
+    "CLBLM_R"
+  ],
+  "timing_artifact_sha256": {
+    "connections.tsv": "02881fef1e7f76a239a6cae6712e4821f1b60b71ce163fae6fa205f1e1c4ecbb",
+    "fast.sdf": "e37ef3793437891422b7cef2e5dfd284c183319c181ef00aa0057ba86ea310f1",
+    "open.sdf": "9b80ecf98aba545dccc0ae8406e4e468e155ab9f6e7e0a2c2cab103a2103340a",
+    "paths-request.tsv": "b52c11d83541028eb878715cea22044d36f75cd1caa0124838a15e43db1093e8",
+    "paths.tsv": "2456db5e9be683130a61ee5acc0f816b490d3d905318e7d68ef7736d6fac7de4",
+    "predictions.json": "1267e01678d0f6ae203dd328d931c3cd680474b7db049da7a3eb5accd1d0af8e",
+    "route-status.rpt": "25dff5c4dfbfd5c25d8b3919638e040549dad1fc502f16b53fc8268b4ffc2cda",
+    "slow.sdf": "57ef61e1fb8478e0bcd47d882ecb79da2a9f84ad96549f3de1f81ce19f287415",
+    "transfer-verification.json": "2c32190d758c023d9ea01b1f4dd4056854252a9312310e866b3ed8098970d981"
+  },
+  "verifier_sha256": "ec5cb4f14fd63bf0883cce115b0752fd59579e3d5829763b195e516f00cf07fb",
+  "vivado_build": "6713330",
+  "vivado_version": "2026.2"
+}

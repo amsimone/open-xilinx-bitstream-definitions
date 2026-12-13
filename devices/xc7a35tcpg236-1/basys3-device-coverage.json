@@ -648,6 +648,14 @@
       "replay_feature_evidence_sha256": "2ad50b6092711399f26964bebe3e132a0f1bf4d0821e9b258c32165a1ea52451",
       "seed": 183,
       "top": "mixed_clb_probe"
+    },
+    {
+      "bitstream_sha256": "0e65e8f1522df52358d5e5561102116ba87eac926adfe98e9538c3dd094d5df6",
+      "feature_ledger_sha256": "b4f05d226b829e0c0823cfbc58278932b0d3b3a30874eb4ba4711365e9151656",
+      "frames_sha256": "1876e2e90891d02dee4d1d13a7d26caa770df5dd9eab68d7ff4b972dcf1c80f0",
+      "replay_feature_evidence_sha256": "a2fbe9c0d4979e4597aacb3f7f0b941511e7afa7e4adfa0c5355539635990a14",
+      "seed": 185,
+      "top": "mixed_clb_probe"
     }
   ],
   "by_block": {
@@ -670,21 +678,21 @@
       "xray_candidate": 2764800
     },
     "CLB_IO_CLK": {
-      "controlled": 2320099,
+      "controlled": 2320341,
       "data_without_tile_window": 1547852,
       "essential_without_role": 5701,
       "frame_ecc": 56992,
       "observed_set_without_xray": 220,
-      "open_assigned": 1632895,
-      "open_set": 1470354,
+      "open_assigned": 1729384,
+      "open_set": 1560980,
       "positions": 14169088,
-      "positions_corroborated_or_controlled": 3364521,
+      "positions_corroborated_or_controlled": 3428332,
       "tile_window": 12564244,
       "unattributed_data_positions": 2254766,
       "unexplained": 0,
-      "unobserved_data_positions": 9895480,
-      "vivado_corroborated": 1617775,
-      "vivado_set": 2884581,
+      "unobserved_data_positions": 9843637,
+      "vivado_corroborated": 1714402,
+      "vivado_set": 2955038,
       "xray_candidate": 11857330
     }
   },
@@ -761,6 +769,7 @@
     "basys3-io-sstl-v16-v17.json": "2acc915bac586f2aafae5f4558259cd59023eb763cfdff8590ebce780efd1263",
     "basys3-io-standards-timing-probe.json": "861be5d0c3e03d94e245454f16e10e383635b191e61aa1b9c3839b8ea8848503",
     "basys3-iserdes-input-states.json": "36030ddb5f881140da8b8488a256f2a55b6bcf69647e97aa6de9dd300e8c03f0",
+    "basys3-logic-output-diagonal-pilot.json": "3cddd225a52bef981afcde3cf19359467eb2ccd0cc39b971a6a5949b33c530df",
     "basys3-lut2-init-x0y2.json": "451653ceef686f18a7d7dce1014c6983676a09d4fc1c955cd0a39831a16d1b8d",
     "basys3-lut2-init-x0y62.json": "7f9f31ec657a4bfb807008e930bbd42582f64e6c18c3d03b680d5a19e04129bc",
     "basys3-lut2-init.json": "52f20ddc8d94319f413f0f2045cc7cd6d20036bccea086a723fba2af35e07bd3",
@@ -838,47 +847,47 @@
       "INT_L": {
         "implicit": 108,
         "named": 3636,
-        "named_controlled": 183,
-        "named_replayed": 3234,
-        "named_replayed_at_multiple_tiles": 3092,
-        "named_replayed_in_multiple_clock_rows": 2861,
-        "named_verified": 3287
+        "named_controlled": 191,
+        "named_replayed": 3250,
+        "named_replayed_at_multiple_tiles": 3103,
+        "named_replayed_in_multiple_clock_rows": 2882,
+        "named_verified": 3308
       },
       "INT_R": {
         "implicit": 108,
         "named": 3636,
-        "named_controlled": 163,
-        "named_replayed": 3241,
-        "named_replayed_at_multiple_tiles": 3064,
-        "named_replayed_in_multiple_clock_rows": 2851,
-        "named_verified": 3294
+        "named_controlled": 171,
+        "named_replayed": 3253,
+        "named_replayed_at_multiple_tiles": 3079,
+        "named_replayed_in_multiple_clock_rows": 2880,
+        "named_verified": 3311
       }
     },
-    "template_table_sha256": "e40e97c3c9178d127bb82e8f8a4f1a76d40049140be82b9468f3fc54778f5481"
+    "template_table_sha256": "e65fb0fb752fbc53851b53544b08d90f25a1070811a38971733ace4ab957caa2"
   },
   "observations": {
-    "set_positions": 2915299,
+    "set_positions": 2985699,
     "set_positions_without_candidate_or_independent_evidence": 0,
-    "set_positions_without_independent_evidence": 848437
+    "set_positions_without_independent_evidence": 836483
   },
   "part": "xc7a35tcpg236-1",
   "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
   "positions": {
-    "controlled": 5084899,
+    "controlled": 5085141,
     "data_without_tile_window": 1772108,
     "essential_without_role": 5701,
     "frame_ecc": 70304,
     "observed_set_without_xray": 220,
-    "open_assigned": 1651308,
-    "open_set": 1488767,
+    "open_assigned": 1747797,
+    "open_set": 1579393,
     "positions": 17478656,
-    "positions_corroborated_or_controlled": 6129321,
+    "positions_corroborated_or_controlled": 6193132,
     "tile_window": 15636244,
     "unattributed_data_positions": 2786222,
     "unexplained": 0,
-    "unobserved_data_positions": 10426936,
-    "vivado_corroborated": 1617775,
-    "vivado_set": 2902994,
+    "unobserved_data_positions": 10375093,
+    "vivado_corroborated": 1714402,
+    "vivado_set": 2973451,
     "xray_candidate": 14622130
   },
   "prjxray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
@@ -1180,6 +1189,7 @@
     "5f2cb4ada05c9806371117f94550b787d2b213a9002e887d51ed7b75f1f9444a": 17394,
     "5fe864569f0731612c326121cd69bc57527c6cddcd445168c555e63a596ff694": 657,
     "6036cb5f3af4af33f473e49d671825d52ec37adc2e6a3ec99b79907a640b095b": 1129,
+    "60caed3aadeeee4d42dd84f91df7af76ab8d888fbab08bb48c34254b71bcc357": 2303,
     "60f5b1e0012bb3b0d76f59f745598e484eb0beea0609827711efcf678229ea08": 21017,
     "611ab1f4e595b6c936fcbbc00244a49d480a31dca5e019736cf359b0130d5580": 1006,
     "61b9489555ee93b7ac57abeb50e48e5541547a1e0503bda119bdcc3c7a3765ff": 1003,
@@ -1235,6 +1245,7 @@
     "885414a966dda64049b0a4d7705290263ed1e3d789b7117b52fd2310600514ab": 560,
     "8917a1966e492f0aceaed3a4ab66bc62725b65c5c06391e29f4012fec8ebfec0": 391,
     "894d2d98fa0ac7a100c3ed4900d1fa0c38dccb2ea475357b1de691fd0420d33a": 393,
+    "8a44df29610f93f936398e3498d32d218c455ea4a617b00cbf6793e4952c63e8": 158642,
     "8b1b30280fd19f850384092bbd30973bb4cdc3ca0b9633cbd648e040e913d7f3": 195710,
     "8b63f83a1fdac606ff30fd09536e890e8c4ea4da4cf990ac935ef070a11feaf9": 18014,
     "8bb1653d3ecebe27a602dbfc945a7869c91b70c9ad44b97830ac079bdf2c38dc": 63686,
@@ -1341,6 +1352,7 @@
     "d9bf1c26172705f3b1236ca737ea6a66a279143854288ea9d74b630a4a375403": 324,
     "daed66a537e358c35cacf3a6c602bacff34c419be10ea67948ceca6317586e8e": 1004,
     "daf64220fc785572df30db76ee364da99f05cc5ceac19490e83c4e98f582aac2": 590,
+    "dc2377325f60c756f3f6adf6f7750b255182a98a5d0a9549f8a8f2511685363f": 2331,
     "dd1f20bf930cf66e61d9847e0a7d13fec58a3a11d04a2c99abf0f31ab27acea0": 1002,
     "dd99f01df9d9b934d79c167322ce652b5c4fd1bd15314d23d016815c3ac097e2": 33013,
     "ddd80c4fca01edf4581571b91a07b020c343881b99aaabd748131c2dff122850": 10552,
