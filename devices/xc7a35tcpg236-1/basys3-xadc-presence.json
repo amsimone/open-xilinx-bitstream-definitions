@@ -1,0 +1,118 @@
+{
+  "additional_active_bitstreams_sha256": [
+    "c2269e843405a059eb26d8fb4a38c4d2eabef84f9fe15f58935b90561899aa15",
+    "ec9ee34597fbec8be17a3ba8b3f4a645a4c6907bf6327114bfa8a2d9c2539a0e",
+    "b8be9bef730950f0b6d86023b42e40fbc3f57e12b010399bd43f42acb057fdce"
+  ],
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0000091a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "59": "00000001"
+      }
+    }
+  ],
+  "feature": "MONITOR_BOT.XADC.IN_USE",
+  "feature_token": "26_1888",
+  "heldout": {
+    "base": {
+      "bitstream_sha256": "fca562967ba6475fa2a7770dc9ce0d7ec81ef5251a7a6fc403ea032624e99858",
+      "checkpoint_sha256": "4baf9f920c3c758d57a53f2b78c668ae4ce0f52aae333d78a2ec585c7c23575e",
+      "placed_cells_sha256": "eaf8f754c4cba4b865354eae0bf52d0c869d70065801f6005b1edbcb298914ae",
+      "route_counts": {
+        "fully routed nets": 3,
+        "nets with routing errors": 0,
+        "routable nets": 3
+      },
+      "routed_pips_sha256": "efc395e4ab4cacf380e4579371a2e3af5954f5e27feaeca0d88292ade1bde53a",
+      "source_sha256": "99f05b86db677150f4ded93058e65e6581110a4d867fdb310ce9a07019312c8b"
+    },
+    "present": {
+      "bitstream_sha256": "67f927a27c5310000964bf5c345e438fe7cf895f1741243c7f4134ed86762b4d",
+      "checkpoint_sha256": "12d05a327f44314adc1f32271aa20f5c9aac61d94336b24173c450d65730a301",
+      "placed_cells_sha256": "6be7d767f2f93f1e7b6e6eaef131199bb6d7140a7468a8a9d0cc3d371d5d6df3",
+      "route_counts": {
+        "fully routed nets": 4,
+        "nets with routing errors": 0,
+        "routable nets": 4
+      },
+      "routed_pips_sha256": "df215808f306d9dac1ed7c208a95d838e91086aafe12d06efd851c0cab95dd82",
+      "source_sha256": "8812ed20fe67349c2897c6d6c40bdc64060e19535667ffeeb3e68508b61c9641"
+    }
+  },
+  "implicit_ground_clock": {
+    "clear_positions_before_and_after": [
+      "00000900_053_29"
+    ],
+    "feature": "INT_L.CLK_L1.FAN_BOUNCE5",
+    "set": {
+      "00000900_053_27": 1,
+      "00000900_053_30": 1,
+      "00000901_053_26": 1,
+      "00000901_053_29": 1
+    },
+    "tile": "INT_L_X18Y76"
+  },
+  "part": "xc7a35tcpg236-1",
+  "pilot": {
+    "base": {
+      "bitstream_sha256": "e4806362ed9da593ad5defbfe37043f297815ddba9f03ed5886538ceb149cb56",
+      "checkpoint_sha256": "4cbc875faf049e27e2f6d64b0f98726bf40e4fdc0dc102e470b028d50ecce94e",
+      "placed_cells_sha256": "ae63e78d0f1416b68e85a4d720d946690fdf89b1f5c16f35cfc476ce7f72db85",
+      "route_counts": {
+        "fully routed nets": 3,
+        "nets with routing errors": 0,
+        "routable nets": 3
+      },
+      "routed_pips_sha256": "84de64d95a4f757e6ae77b149fa928d19f8784a87a1f6cc4a873e73894602735",
+      "source_sha256": "b25cc74f72f030d9cddcff6839081c6f9a36cd7eedf1df815aa49c356ae4894a"
+    },
+    "present": {
+      "bitstream_sha256": "cf49ffbaa3abff8b5977f5b737dfd8c18b38594240f9958e3b62248c9b99f68a",
+      "checkpoint_sha256": "59a6118db99787fa7f512f53eec41825d76d07ca7671b065189f6552cde96f07",
+      "placed_cells_sha256": "436e865270e1d63d1e75183338cd511c7e75fd4d8a5025cc123ca839ec1329ae",
+      "route_counts": {
+        "fully routed nets": 4,
+        "nets with routing errors": 0,
+        "routable nets": 4
+      },
+      "routed_pips_sha256": "79bded385958d6516317eb8428c224eaa88cd31c0d86e8a8c88b90fa534282b8",
+      "source_sha256": "8214b0501def1c953f2022d3f98f745f6758111d6e0b805d2769f96f302c1a8b"
+    }
+  },
+  "position": "0000091a_059_00",
+  "predictions_sha256": "bae9d028eb55657566477f8d16d9a3b805f9ea1b516ae9bb5fd2aa1905c246d4",
+  "scope": "Two independent fabric designs with and without an idle XADC at XADC_X0Y0",
+  "signed_presence_delta": {
+    "00000900_053_11": 1,
+    "00000900_053_27": 1,
+    "00000900_053_30": 1,
+    "00000900_055_11": 1,
+    "00000900_056_10": 1,
+    "00000901_053_14": 1,
+    "00000901_053_26": 1,
+    "00000901_053_29": 1,
+    "00000901_055_14": 1,
+    "00000901_056_00": 1,
+    "00000901_056_04": 1,
+    "00000901_056_09": 1,
+    "00000915_053_14": 1,
+    "00000915_053_22": 1,
+    "00000915_053_30": 1,
+    "00000919_053_14": 1,
+    "00000919_053_22": 1,
+    "00000919_053_30": 1,
+    "0000091a_059_00": 1,
+    "0000091b_060_08": 1
+  },
+  "status": "controlled-xadc-presence-verified",
+  "tile": "MONITOR_BOT_X46Y79",
+  "verifier_sha256": "4e550aca08c23d4678a939971973c3e4a7635e8f8cd0015b50f202e15707ad78",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
