@@ -1,0 +1,87 @@
+{
+  "base_fixture_sha256": "a441f9a29908635fcb03bb1ed6b7d9c68ad865a03ebe3d1e189ff234b4567590",
+  "constraints_sha256": "904baba78ea0be5ed47822cfb63ea74bdab31edd9aadcf034925a22ce47a99ef",
+  "controlled_frame_masks": [],
+  "driver_sha256": "867d251d8828ffb3df0df11ac4474c28de7baa3de50ced3c6f112c999df027dc",
+  "fixture_sha256": "9b8bdf09d0bb3baba1643b7c6d47ef13d7d312c1d84df4c3de3dc71decd6fadc",
+  "implicit_mux_choices": [
+    {
+      "feature": "INT_L.BYP_L1.BYP_ALT1",
+      "tile": "INT_L_X22Y34"
+    },
+    {
+      "feature": "INT_L.BYP_L3.BYP_ALT3",
+      "tile": "INT_L_X22Y34"
+    },
+    {
+      "feature": "INT_L.BYP_L4.BYP_ALT4",
+      "tile": "INT_L_X22Y34"
+    },
+    {
+      "feature": "INT_L.BYP_L6.BYP_ALT6",
+      "tile": "INT_L_X22Y34"
+    },
+    {
+      "feature": "INT_L.FAN_L0.FAN_ALT0",
+      "tile": "INT_L_X22Y34"
+    },
+    {
+      "feature": "INT_L.FAN_L2.FAN_ALT2",
+      "tile": "INT_L_X22Y34"
+    },
+    {
+      "feature": "INT_L.FAN_L3.FAN_ALT3",
+      "tile": "INT_L_X22Y34"
+    },
+    {
+      "feature": "INT_L.FAN_L4.FAN_ALT4",
+      "tile": "INT_L_X22Y34"
+    },
+    {
+      "feature": "INT_L.FAN_L5.FAN_ALT5",
+      "tile": "INT_L_X22Y34"
+    },
+    {
+      "feature": "INT_L.FAN_L7.FAN_ALT7",
+      "tile": "INT_L_X22Y34"
+    },
+    {
+      "feature": "INT_R.BYP0.BYP_ALT0",
+      "tile": "INT_R_X21Y33"
+    },
+    {
+      "feature": "INT_R.BYP0.BYP_ALT0",
+      "tile": "INT_R_X21Y34"
+    },
+    {
+      "feature": "INT_R.BYP3.BYP_ALT3",
+      "tile": "INT_R_X21Y34"
+    },
+    {
+      "feature": "INT_R.BYP5.BYP_ALT5",
+      "tile": "INT_R_X21Y34"
+    }
+  ],
+  "native_bitstream_sha256": "c964736db7a1a9027a2739f33be0320a84a358443c68fb639b869aaacb365581",
+  "native_pips_sha256": "4c1e08ee1a50d113db072c19ba06d5dd5c97be1f0b877103b50aecadaa52e50b",
+  "nextpnr_seed": 201,
+  "open_ledger_sha256": "ac3a54c3493db9efc7db7e541077f4cbb86877fc7765aad2e9542a1c1346fa46",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "placed_slice": "SLICE_X34Y34",
+  "positions": 0,
+  "replay_evidence_sha256": "c0d5829844063ea1a426c0f27a0fb4e06a284d82bf8e5ff694c3d960f41aec3b",
+  "replay_verification_sha256": "f85a5c84a14aa653917fb0a4962b8e3d80b4aacc143b840635787208a314b7bd",
+  "route_counts": {
+    "fully routed nets": 22,
+    "nets with fixed routing": 22,
+    "nets with routing errors": 0,
+    "routable nets": 22
+  },
+  "rust_payload_sha256": "e759e4b112b3f1b1d17c86239f9c69f9b3f3b7c53f250f86f2511bb032ae8d76",
+  "scope": "Left SLICEM data and dedicated RAM32M write-enable terminals in a whole-frame replay",
+  "status": "controlled-routing-implicit-verified",
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
