@@ -1,0 +1,215 @@
+{
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040091a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "68": "38800000",
+        "69": "00000020"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040091b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "68": "c7000000",
+        "69": "00000084"
+      }
+    }
+  ],
+  "fixed_route_width_calibration_sha256": {
+    "base": {
+      "base.bit": "bb2d091fea82e5603f6b8e706d9026228c15116c0d8d73bc0b5b69e38c17890a",
+      "base.dcp": "fd34d1b9390d58d27a1c8bb8f36ffe5f5b511291d49e99b6aee751380619ea3e"
+    },
+    "combined": {
+      "combined.bit": "04d38f520bdfb948551da04322c466411860df556270cc30c30cf703a14a6d26",
+      "combined.dcp": "b762588de67c18766b776a7bf32c1e930282ca2ec9d2de2d7e83ced37e0992fa"
+    },
+    "dna": {
+      "dna.bit": "1ff3155f4c74fed2bdeb40f30d1dcc45b94d0aa6d783de9167c0eb7c6ed0bfed",
+      "dna.dcp": "bf2f408f2eb403335a5128bb7aeb900e2e47e047b2fb67601d6f41f726674192"
+    },
+    "icap16": {
+      "icap16.bit": "1788c77aca0c66499f4926bcee86fb5c47fc187d9ad746d90a1d887a7295d4d1",
+      "icap16.dcp": "4e75c55207267e5b7bb4e2594f283dfb0f2ce1db5bc0f8acadadb27986c2a6b5"
+    },
+    "icap32": {
+      "icap32.bit": "43aefb864bc671f266930c7fd6a3c7fd3ef03eb5e5810a72ba391b86f2f14aff",
+      "icap32.dcp": "250d641828f1b4902f531ee42b4f711619c9ef4be0dbc158da2c627060be8cfb"
+    },
+    "icap8": {
+      "icap8.bit": "685a908dda043328ba22fe241d0785323ef4b85f588f6e1a6e53e82039d3842b",
+      "icap8.dcp": "a91c686c08363373c78fe3073ac663b62b05102c04ecb727708f86c0fdcec0e8"
+    }
+  },
+  "held_out_cases": {
+    "base": {
+      "artifacts_sha256": {
+        "probe.v": "603d2f23803bc01192ae7cb7cb1dac16a216b69ec6a2cef7897ceb9f24a71789",
+        "reference.bit": "f06d98b738b43c78d2707a52fba3788a6abded7da619a344463c5c4c7c8c3261",
+        "reference.dcp": "97ab8fa3a83c0ba94dd4496635c061935c9fbb04b8fbb616baf8ce81504cc5ac",
+        "route-status.rpt": "e45f49381c62ca2e2eafdd43d20bc1367a71d9bd9aaf6b8d1947b59c3a435c7c"
+      },
+      "configuration_fields": {
+        "0040091a_068_23": 0,
+        "0040091a_068_27": 0,
+        "0040091a_068_28": 0,
+        "0040091a_068_29": 0,
+        "0040091a_068_30": 0,
+        "0040091a_068_31": 0,
+        "0040091a_069_05": 0,
+        "0040091b_068_24": 0,
+        "0040091b_068_25": 0,
+        "0040091b_068_26": 0,
+        "0040091b_068_29": 0,
+        "0040091b_068_30": 0,
+        "0040091b_068_31": 0,
+        "0040091b_069_02": 0,
+        "0040091b_069_07": 0
+      },
+      "entire_frame_delta_positions": 0,
+      "route_counts": {
+        "fully routed nets": 4,
+        "nets with routing errors": 0,
+        "routable nets": 4
+      }
+    },
+    "combined": {
+      "artifacts_sha256": {
+        "probe.v": "222ceac3229e3cd39671e8a9ac6f89899c752f5cf64318ba0510b2e719e0a058",
+        "reference.bit": "ee83b75f44291ce0be47e823ae369098eac70194d2de27b09662e4c58c16e4e3",
+        "reference.dcp": "34cb9678bff9a1a621694a2e44cafc46c77f83f0ffd768904987d95c7a8259b5",
+        "route-status.rpt": "c6e8f12802fcd9408ed3fc44934cadeb70cf64e99809d93e8a4175abd50c5eab"
+      },
+      "configuration_fields": {
+        "0040091a_068_23": 0,
+        "0040091a_068_27": 1,
+        "0040091a_068_28": 1,
+        "0040091a_068_29": 1,
+        "0040091a_068_30": 0,
+        "0040091a_068_31": 0,
+        "0040091a_069_05": 1,
+        "0040091b_068_24": 0,
+        "0040091b_068_25": 0,
+        "0040091b_068_26": 1,
+        "0040091b_068_29": 0,
+        "0040091b_068_30": 1,
+        "0040091b_068_31": 1,
+        "0040091b_069_02": 1,
+        "0040091b_069_07": 1
+      },
+      "entire_frame_delta_positions": 319,
+      "route_counts": {
+        "fully routed nets": 9,
+        "nets with routing errors": 0,
+        "routable nets": 9
+      }
+    },
+    "dna": {
+      "artifacts_sha256": {
+        "probe.v": "42b8c7595ab5e1d94ed7ac7fc6b807cb68be00990c8a00db6b754bdea59945f2",
+        "reference.bit": "6bd81398f768243376737a74d7c954a0fa2e7d53283f2ea7e276adcbd8b786a8",
+        "reference.dcp": "33ccc401515ec8f0b7b905cd4dcee2b16209d43b3a44095aee1c198e553008b5",
+        "route-status.rpt": "14c145594e3c4236c0a7f7f53eaf6b9e6d0b7ff609c2c0f6fcf2534d2be68612"
+      },
+      "configuration_fields": {
+        "0040091a_068_23": 0,
+        "0040091a_068_27": 0,
+        "0040091a_068_28": 0,
+        "0040091a_068_29": 0,
+        "0040091a_068_30": 0,
+        "0040091a_068_31": 0,
+        "0040091a_069_05": 1,
+        "0040091b_068_24": 0,
+        "0040091b_068_25": 0,
+        "0040091b_068_26": 0,
+        "0040091b_068_29": 0,
+        "0040091b_068_30": 0,
+        "0040091b_068_31": 0,
+        "0040091b_069_02": 1,
+        "0040091b_069_07": 1
+      },
+      "entire_frame_delta_positions": 156,
+      "route_counts": {
+        "fully routed nets": 7,
+        "nets with routing errors": 0,
+        "routable nets": 7
+      }
+    },
+    "icap32": {
+      "artifacts_sha256": {
+        "probe.v": "5f9a475a4f3f02878b1d763521557396d6289135e5d13a9e9720eefabfbe07d2",
+        "reference.bit": "587a77bdf3be10cce1a23b6638feca40367f9e98e72524e4b73e00c9a02dc6e7",
+        "reference.dcp": "4a5c7dbc101f65b50b1f67cb84a11298ff252aa9aa544f36df6e3d225cb6f2da",
+        "route-status.rpt": "ed625ef2ae902a294e56c0653f062598aea5f8c922d7aa5ad409675c68e2ac99"
+      },
+      "configuration_fields": {
+        "0040091a_068_23": 0,
+        "0040091a_068_27": 0,
+        "0040091a_068_28": 0,
+        "0040091a_068_29": 1,
+        "0040091a_068_30": 0,
+        "0040091a_068_31": 0,
+        "0040091a_069_05": 0,
+        "0040091b_068_24": 0,
+        "0040091b_068_25": 0,
+        "0040091b_068_26": 0,
+        "0040091b_068_29": 0,
+        "0040091b_068_30": 1,
+        "0040091b_068_31": 1,
+        "0040091b_069_02": 0,
+        "0040091b_069_07": 0
+      },
+      "entire_frame_delta_positions": 238,
+      "route_counts": {
+        "fully routed nets": 8,
+        "nets with routing errors": 0,
+        "routable nets": 8
+      }
+    }
+  },
+  "part": "xc7a35tcpg236-1",
+  "predictions_sha256": "a1cec9bbd0993bc0c671514a68793bbdfb8d15f24ff64c4285ee066ac4d25630",
+  "scope": "ICAP presence and width and DNA_PORT presence at the Basys 3 configuration center",
+  "source_fields": {
+    "DNA_PORT.IN_USE": [
+      "0040091a_069_05",
+      "0040091b_069_02",
+      "0040091b_069_07"
+    ],
+    "ICAP.ICAP_WIDTH_X16": [
+      "0040091a_068_23",
+      "0040091b_068_24",
+      "0040091b_068_25"
+    ],
+    "ICAP.ICAP_WIDTH_X8": [
+      "0040091a_068_27",
+      "0040091a_068_28",
+      "0040091b_068_26"
+    ],
+    "ICAP.IN_USE": [
+      "0040091a_068_29",
+      "0040091b_068_30",
+      "0040091b_068_31"
+    ]
+  },
+  "status": "controlled-config-center-verified",
+  "tile": "CFG_CENTER_MID_X46Y32",
+  "upstream_fork_presence_fields_expected_clear": [
+    "0040091a_068_30",
+    "0040091a_068_31",
+    "0040091b_068_29"
+  ],
+  "upstream_fork_revision": "8a0a5e656e49d292fd845bceab11401158aa2559",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
