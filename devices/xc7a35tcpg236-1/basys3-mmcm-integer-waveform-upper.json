@@ -1,0 +1,143 @@
+{
+  "cases": {
+    "base": {
+      "bitstream_sha256": "cbc4eefb4f257a3a913772d7d5e98ae217d72c4e2e9b7f333ad19d10e9a61621",
+      "settings": {},
+      "signed_frame_delta": {}
+    },
+    "duty1_short": {
+      "bitstream_sha256": "3612ab64b894afae50eab6281c76f76ee4e531b2d2f17b667834ae80bf1755ec",
+      "settings": {
+        "CLKOUT1_DUTY_CYCLE": "0.035"
+      },
+      "signed_frame_delta": {
+        "0000151c_029_11": 0,
+        "0000151c_029_12": 0,
+        "0000151c_029_14": 0,
+        "0000151d_029_12": 1,
+        "0000151d_029_13": 1,
+        "0000151d_029_15": 1
+      }
+    },
+    "duty_mixed": {
+      "bitstream_sha256": "e159110def8913f977b3d5cb4cc6a66b98385af1ec5062ee362938fb853b9403",
+      "settings": {
+        "CLKOUT1_DUTY_CYCLE": "0.338",
+        "CLKOUT2_DUTY_CYCLE": "0.425",
+        "CLKOUT3_DUTY_CYCLE": "0.365"
+      },
+      "signed_frame_delta": {
+        "0000151c_028_04": 1,
+        "0000151c_028_11": 1,
+        "0000151c_028_12": 1,
+        "0000151c_028_14": 1,
+        "0000151c_028_15": 1,
+        "0000151c_028_28": 1,
+        "0000151c_028_31": 1,
+        "0000151c_029_11": 0,
+        "0000151c_029_15": 0,
+        "0000151d_028_10": 0,
+        "0000151d_028_14": 0,
+        "0000151d_028_27": 0,
+        "0000151d_029_11": 1,
+        "0000151d_029_12": 1,
+        "0000151d_029_14": 1,
+        "0000151d_029_15": 1
+      }
+    },
+    "feedback_five": {
+      "bitstream_sha256": "d9d767df9b6e32b017f4ad7c50e3fc93e792229e142a1fbb3ea5d6a8277ec66f",
+      "settings": {
+        "CLKFBOUT_PHASE": "22.5"
+      },
+      "signed_frame_delta": {
+        "0000151c_021_24": 1,
+        "0000151c_021_26": 1,
+        "0000151c_026_24": 1,
+        "0000151c_026_25": 1,
+        "0000151c_027_01": 1,
+        "0000151c_027_02": 1,
+        "0000151d_021_25": 1
+      }
+    },
+    "output0_one": {
+      "bitstream_sha256": "f20a06881881a630f0a5a4068ab5ed75e9dca25986737870bc01fa05f98abfde",
+      "settings": {
+        "CLKOUT0_PHASE": "4.5"
+      },
+      "signed_frame_delta": {
+        "0000151c_021_24": 1,
+        "0000151c_021_26": 1,
+        "0000151c_029_25": 1,
+        "0000151c_030_02": 1,
+        "0000151d_021_25": 1
+      }
+    },
+    "phase_mixed": {
+      "bitstream_sha256": "4ad29e4a89d810c17f890bb390578800d61eb39911beb1f3ec61ac5767a38bab",
+      "settings": {
+        "CLKOUT1_PHASE": "-45.0",
+        "CLKOUT2_PHASE": "45.0",
+        "CLKOUT3_PHASE": "-22.5"
+      },
+      "signed_frame_delta": {
+        "0000151c_021_24": 1,
+        "0000151c_021_26": 1,
+        "0000151c_028_05": 1,
+        "0000151c_028_08": 1,
+        "0000151c_028_23": 1,
+        "0000151c_028_25": 1,
+        "0000151c_029_08": 1,
+        "0000151d_021_25": 1,
+        "0000151d_028_06": 1,
+        "0000151d_028_07": 1,
+        "0000151d_028_23": 1,
+        "0000151d_029_05": 1,
+        "0000151d_029_07": 1
+      }
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0000151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "21": "05000000",
+        "26": "03000000",
+        "27": "00000006",
+        "28": "9280d930",
+        "29": "0200d900",
+        "30": "00000004"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0000151d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "21": "02000000",
+        "28": "088044c0",
+        "29": "0000f8a0"
+      }
+    }
+  ],
+  "driver_sha256": "198ca8c5aa9d96ba6b1628ac62dcbb9e637a4ccb530360d1ec511c5b6e499c15",
+  "fixture_sha256": "42ba3aae410235fb186de18b3378eaa2b0ba4de1cda209ccd515c4b5a949253d",
+  "part": "xc7a35tcpg236-1",
+  "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "positions": 38,
+  "prediction_sha256": "aa0c8febb027084f4c0266907db5f58498bdf966f2715eced4c5ba8395242c0e",
+  "prjxray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
+  "status": "controlled-mmcm-integer-waveforms-verified",
+  "tile": "CMT_TOP_L_LOWER_B_X106Y61",
+  "verification": "exact-decoded-frame-data-match",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
