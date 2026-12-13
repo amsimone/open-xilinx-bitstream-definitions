@@ -1,0 +1,71 @@
+{
+  "bitstreams_sha256": {
+    "lower": {
+      "base": "71f3620ea55657d1b3adb629c58305140d68b01c5b2b517b0ece709150c6dadf",
+      "both": "b5b06bca7d469dababfa3ec31e2db80d993b22a32ebb692ba5140b9001449d20",
+      "power": "4ac54737055ecd4528792340ff58066f2b8a722ac4ec2d053e0d3f7695c7fb3c",
+      "reset": "48a5c12a329f570febf9999c29204820f230b62bed41fad171e9dae3e5142141"
+    },
+    "upper": {
+      "base": "e3efea603df6b5c93f59242b197a25c6a7a36dd237e4e6fdbfa670f252105fcb",
+      "both": "5784404f9c464b4ec29c7c80086e939453bf33d3d8097b45a35e6a9903f7c93a",
+      "power": "b77d19c4b82100864b5c1ffc2cc2372f70aed56e0732714a8fdb00354202962c",
+      "reset": "5f3b1ed85276451f682665e93635fee647c3c26daba2ffa24feedf0627a7a488"
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0000151c",
+          "frames": 1
+        },
+        {
+          "first": "0040151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "53": "00010000"
+      }
+    }
+  ],
+  "extraction": {
+    "base": {},
+    "both": {
+      "0040151c_053_16": 1
+    },
+    "power": {},
+    "reset": {
+      "0040151c_053_16": 1
+    }
+  },
+  "lower_reference_sha256": "fe8dd115f051c3382a075eb43dd3378652e91ea3dd0da35b21eec4c2c6f07f0c",
+  "native_driver_sha256": "966c18cb63b51a10d870cdab33f6a16e95eb0d4b14a850a1b11dcd081e61f6c7",
+  "part": "xc7a35tcpg236-1",
+  "positions": 2,
+  "powerdown_polarity_scope": "Grounded powerdown input. Its tested setting produced an empty signed frame delta at both sites.",
+  "predicted_transfer": {
+    "base": {},
+    "both": {
+      "0000151c_053_16": 1
+    },
+    "power": {},
+    "reset": {
+      "0000151c_053_16": 1
+    }
+  },
+  "predictions_sha256": "fa8c284cab9d4a469b630496b4382094d1c3b443108cc5af191a61f8db836611",
+  "region_frame_addend": "-0x00400000",
+  "reset_inversion_field": {
+    "PHASER_REF_X1Y0": "0040151c_053_16",
+    "PHASER_REF_X1Y1": "0000151c_053_16"
+  },
+  "scope": "Powerdown and reset polarity on two PHASER_REF sites, with placed fabric and routed nets fixed",
+  "status": "controlled-phaser-ref-polarity-transferred",
+  "upper_controls_sha256": "720ea2d3625d62c5a97b720c35bfc63da2141022b52abe5002c02c9d9f190a54",
+  "upper_reference_sha256": "cd70e301b4175c10d16487856c783ca025a675ce424072979c62dfebdb21b416",
+  "vivado": "2026.2",
+  "vivado_build": "6713330",
+  "word_offset": 0
+}
