@@ -1,0 +1,1336 @@
+{
+  "combined_predictions_sha256": "52fd8d9916c593866acb371aee5795e6a13e323a800003db21ccad2ee4349f77",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0000151c",
+          "frames": 1
+        },
+        {
+          "first": "0040151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "33": "00000008"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0000151d",
+          "frames": 1
+        },
+        {
+          "first": "0040151d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "33": "10000000"
+      }
+    }
+  ],
+  "matrix_predictions_sha256": "e68e9479f85a0a5243cb80f91b26f4c1886370a42726f1939ff355971f1af0b8",
+  "part": "xc7a35tcpg236-1",
+  "roles": {
+    "lower": {
+      "channel_1_occupied": "0040151c_033_03",
+      "memory_reference_channel_1": "0040151d_033_28"
+    },
+    "upper": {
+      "channel_1_occupied": "0000151c_033_03",
+      "memory_reference_channel_1": "0000151d_033_28"
+    }
+  },
+  "scope": "Distinct frequency and memory reference channels with two fixed endpoints and clock sources",
+  "single_transition_sha256": "cc5cc5876fa78359cd6275f944888c78632ded3724a44e7fa947f7154b9b93bf",
+  "sites": {
+    "lower": {
+      "f0m1": {
+        "added_pips": [
+          "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT1",
+          "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT1->>MMCM_CLK_FREQBB_REBUFOUT1",
+          "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN1->>CMT_FREQ_PHASER_REFMUX_1",
+          "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT1->>CMT_FREQ_BB_PREF_IN1"
+        ],
+        "bitstream_sha256": "40b644d68a1b9a8809c082e6f97ad06ae4d38e9c70b7359cf29b5f951dc8411b",
+        "complete_signed_delta": {
+          "0040151c_033_01": 1,
+          "0040151c_033_02": 0,
+          "0040151c_033_03": 1,
+          "0040151c_033_04": 0,
+          "0040151c_033_11": 1,
+          "0040151c_033_13": 0,
+          "0040151c_033_19": 1,
+          "0040151c_033_21": 0,
+          "0040151c_049_28": 0,
+          "0040151c_049_29": 1,
+          "0040151c_074_01": 1,
+          "0040151c_074_02": 0,
+          "0040151d_033_28": 1,
+          "0040151d_033_30": 0,
+          "0040151d_074_10": 1,
+          "0040151d_074_12": 0,
+          "0040151d_074_18": 1,
+          "0040151d_074_20": 0,
+          "0040151d_074_25": 0
+        },
+        "net": "memory_ref",
+        "new_channel": 1,
+        "old_channel": 3,
+        "removed_pips": [
+          "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+          "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+          "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+          "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+        ],
+        "routing": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 1,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f0m2": {
+        "added_pips": [
+          "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT2",
+          "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT2->>MMCM_CLK_FREQBB_REBUFOUT2",
+          "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN2->>CMT_FREQ_PHASER_REFMUX_1",
+          "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT2->>CMT_FREQ_BB_PREF_IN2"
+        ],
+        "bitstream_sha256": "2bc0760783d929822f4822a277d053bdd60cfe39d25771918f91c8d7f4efac23",
+        "complete_signed_delta": {
+          "0040151c_033_02": 0,
+          "0040151c_033_04": 0,
+          "0040151c_033_12": 1,
+          "0040151c_033_13": 0,
+          "0040151c_033_20": 1,
+          "0040151c_033_21": 0,
+          "0040151c_049_28": 0,
+          "0040151c_074_02": 0,
+          "0040151c_074_09": 0,
+          "0040151d_033_01": 1,
+          "0040151d_033_03": 1,
+          "0040151d_033_29": 1,
+          "0040151d_033_30": 0,
+          "0040151d_049_28": 1,
+          "0040151d_074_01": 1,
+          "0040151d_074_11": 1,
+          "0040151d_074_12": 0,
+          "0040151d_074_19": 1,
+          "0040151d_074_20": 0
+        },
+        "net": "memory_ref",
+        "new_channel": 2,
+        "old_channel": 3,
+        "removed_pips": [
+          "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+          "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+          "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+          "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+        ],
+        "routing": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 1,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f0m3": {
+        "added_pips": [],
+        "bitstream_sha256": "b7df8db8c2f9379ff49d22cb8faa6e7cde81cfaf03723057b38990a649d48c7f",
+        "complete_signed_delta": {},
+        "net": "frequency_ref",
+        "new_channel": 0,
+        "old_channel": 0,
+        "removed_pips": [],
+        "routing": {
+          "fully routed nets": 13,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f1m0": {
+        "bitstream_sha256": "f4f45a2216363131f762a76d82a630675b1babb1ad19825f871534ff53146194",
+        "complete_signed_delta": {
+          "0040151c_033_01": 1,
+          "0040151c_033_02": 0,
+          "0040151c_033_03": 1,
+          "0040151c_033_04": 0,
+          "0040151c_033_11": 1,
+          "0040151c_033_13": 0,
+          "0040151c_033_19": 1,
+          "0040151c_033_21": 0,
+          "0040151c_049_28": 0,
+          "0040151c_049_29": 1,
+          "0040151c_074_01": 1,
+          "0040151c_074_02": 0,
+          "0040151c_074_05": 1,
+          "0040151c_074_09": 0,
+          "0040151d_033_27": 1,
+          "0040151d_033_30": 0,
+          "0040151d_074_10": 1,
+          "0040151d_074_12": 0,
+          "0040151d_074_18": 1,
+          "0040151d_074_20": 0,
+          "0040151d_074_25": 0
+        },
+        "pips": {
+          "frequency_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT1",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT1->>MMCM_CLK_FREQBB_REBUFOUT1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN1->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT1->>CMT_FREQ_BB_PREF_IN1"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ]
+          },
+          "memory_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ]
+          }
+        },
+        "route_counts": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 2,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f1m2": {
+        "bitstream_sha256": "917750bcbeb685b38e0203e215f3a45f8522599cd238e2ebceef41e71f3d3a59",
+        "complete_signed_delta": {
+          "0040151c_033_01": 1,
+          "0040151c_033_02": 0,
+          "0040151c_033_03": 1,
+          "0040151c_033_04": 0,
+          "0040151c_033_10": 0,
+          "0040151c_033_11": 1,
+          "0040151c_033_12": 1,
+          "0040151c_033_13": 0,
+          "0040151c_033_18": 0,
+          "0040151c_033_19": 1,
+          "0040151c_033_20": 1,
+          "0040151c_033_21": 0,
+          "0040151c_049_28": 0,
+          "0040151c_049_29": 1,
+          "0040151c_074_01": 1,
+          "0040151c_074_02": 0,
+          "0040151c_074_05": 1,
+          "0040151c_074_09": 0,
+          "0040151d_033_00": 0,
+          "0040151d_033_01": 1,
+          "0040151d_033_02": 0,
+          "0040151d_033_03": 1,
+          "0040151d_033_29": 1,
+          "0040151d_033_30": 0,
+          "0040151d_049_28": 1,
+          "0040151d_049_29": 0,
+          "0040151d_074_00": 0,
+          "0040151d_074_01": 1,
+          "0040151d_074_09": 0,
+          "0040151d_074_10": 1,
+          "0040151d_074_11": 1,
+          "0040151d_074_12": 0,
+          "0040151d_074_17": 0,
+          "0040151d_074_18": 1,
+          "0040151d_074_19": 1,
+          "0040151d_074_20": 0
+        },
+        "pips": {
+          "frequency_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT1",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT1->>MMCM_CLK_FREQBB_REBUFOUT1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN1->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT1->>CMT_FREQ_BB_PREF_IN1"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ]
+          },
+          "memory_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT2",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT2->>MMCM_CLK_FREQBB_REBUFOUT2",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN2->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT2->>CMT_FREQ_BB_PREF_IN2"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ]
+          }
+        },
+        "route_counts": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 2,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f1m3": {
+        "added_pips": [
+          "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT1",
+          "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT1->>MMCM_CLK_FREQBB_REBUFOUT1",
+          "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN1->>CMT_FREQ_PHASER_REFMUX_0",
+          "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT1->>CMT_FREQ_BB_PREF_IN1"
+        ],
+        "bitstream_sha256": "5991237a99e9688fd7773d009b02dc986adb4431d7c22814cef8b05c21493dbf",
+        "complete_signed_delta": {
+          "0040151c_033_01": 1,
+          "0040151c_033_03": 1,
+          "0040151c_033_10": 0,
+          "0040151c_033_11": 1,
+          "0040151c_033_18": 0,
+          "0040151c_033_19": 1,
+          "0040151c_049_29": 1,
+          "0040151c_074_01": 1,
+          "0040151c_074_05": 1,
+          "0040151d_033_00": 0,
+          "0040151d_033_02": 0,
+          "0040151d_049_29": 0,
+          "0040151d_074_00": 0,
+          "0040151d_074_09": 0,
+          "0040151d_074_10": 1,
+          "0040151d_074_17": 0,
+          "0040151d_074_18": 1
+        },
+        "net": "frequency_ref",
+        "new_channel": 1,
+        "old_channel": 0,
+        "removed_pips": [
+          "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+          "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+          "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+          "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+        ],
+        "routing": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 1,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f2m0": {
+        "bitstream_sha256": "13cb85e465bf5010db32a42fbd34b45fdd327ac0394bb9ab50de49d66d44b215",
+        "complete_signed_delta": {
+          "0040151c_033_02": 0,
+          "0040151c_033_04": 0,
+          "0040151c_033_12": 1,
+          "0040151c_033_13": 0,
+          "0040151c_033_20": 1,
+          "0040151c_033_21": 0,
+          "0040151c_049_28": 0,
+          "0040151c_074_02": 0,
+          "0040151c_074_09": 0,
+          "0040151d_033_01": 1,
+          "0040151d_033_03": 1,
+          "0040151d_033_27": 1,
+          "0040151d_033_30": 0,
+          "0040151d_049_28": 1,
+          "0040151d_074_01": 1,
+          "0040151d_074_05": 1,
+          "0040151d_074_11": 1,
+          "0040151d_074_12": 0,
+          "0040151d_074_19": 1,
+          "0040151d_074_20": 0,
+          "0040151d_074_25": 0
+        },
+        "pips": {
+          "frequency_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT2",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT2->>MMCM_CLK_FREQBB_REBUFOUT2",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN2->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT2->>CMT_FREQ_BB_PREF_IN2"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ]
+          },
+          "memory_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ]
+          }
+        },
+        "route_counts": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 2,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f2m1": {
+        "bitstream_sha256": "1fa9bcb7d5cbb697abd1fae1f86b16f85f6efc8cde2357fdd006bbbce36574b2",
+        "complete_signed_delta": {
+          "0040151c_033_01": 1,
+          "0040151c_033_02": 0,
+          "0040151c_033_03": 1,
+          "0040151c_033_04": 0,
+          "0040151c_033_10": 0,
+          "0040151c_033_11": 1,
+          "0040151c_033_12": 1,
+          "0040151c_033_13": 0,
+          "0040151c_033_18": 0,
+          "0040151c_033_19": 1,
+          "0040151c_033_20": 1,
+          "0040151c_033_21": 0,
+          "0040151c_049_28": 0,
+          "0040151c_049_29": 1,
+          "0040151c_074_01": 1,
+          "0040151c_074_02": 0,
+          "0040151d_033_00": 0,
+          "0040151d_033_01": 1,
+          "0040151d_033_02": 0,
+          "0040151d_033_03": 1,
+          "0040151d_033_28": 1,
+          "0040151d_033_30": 0,
+          "0040151d_049_28": 1,
+          "0040151d_049_29": 0,
+          "0040151d_074_00": 0,
+          "0040151d_074_01": 1,
+          "0040151d_074_05": 1,
+          "0040151d_074_09": 0,
+          "0040151d_074_10": 1,
+          "0040151d_074_11": 1,
+          "0040151d_074_12": 0,
+          "0040151d_074_17": 0,
+          "0040151d_074_18": 1,
+          "0040151d_074_19": 1,
+          "0040151d_074_20": 0,
+          "0040151d_074_25": 0
+        },
+        "pips": {
+          "frequency_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT2",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT2->>MMCM_CLK_FREQBB_REBUFOUT2",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN2->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT2->>CMT_FREQ_BB_PREF_IN2"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ]
+          },
+          "memory_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT1",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT1->>MMCM_CLK_FREQBB_REBUFOUT1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN1->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT1->>CMT_FREQ_BB_PREF_IN1"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ]
+          }
+        },
+        "route_counts": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 2,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f2m3": {
+        "added_pips": [
+          "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT2",
+          "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT2->>MMCM_CLK_FREQBB_REBUFOUT2",
+          "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN2->>CMT_FREQ_PHASER_REFMUX_0",
+          "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT2->>CMT_FREQ_BB_PREF_IN2"
+        ],
+        "bitstream_sha256": "d30feed692ef79b7843ebd7022887cc37358eaf84502bc1e6f246183d7d4c2f6",
+        "complete_signed_delta": {
+          "0040151c_033_10": 0,
+          "0040151c_033_12": 1,
+          "0040151c_033_18": 0,
+          "0040151c_033_20": 1,
+          "0040151d_033_00": 0,
+          "0040151d_033_01": 1,
+          "0040151d_033_02": 0,
+          "0040151d_033_03": 1,
+          "0040151d_049_28": 1,
+          "0040151d_049_29": 0,
+          "0040151d_074_00": 0,
+          "0040151d_074_01": 1,
+          "0040151d_074_05": 1,
+          "0040151d_074_09": 0,
+          "0040151d_074_11": 1,
+          "0040151d_074_17": 0,
+          "0040151d_074_19": 1
+        },
+        "net": "frequency_ref",
+        "new_channel": 2,
+        "old_channel": 0,
+        "removed_pips": [
+          "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+          "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+          "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+          "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+        ],
+        "routing": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 1,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f3m0": {
+        "bitstream_sha256": "b8ba9d69e72ae8278495571e57d9675b3d6e8625367c7ce0deb9f633f0c7d3c1",
+        "complete_signed_delta": {
+          "0040151c_074_05": 1,
+          "0040151c_074_09": 0,
+          "0040151d_033_27": 1,
+          "0040151d_033_30": 0,
+          "0040151d_074_05": 1,
+          "0040151d_074_25": 0
+        },
+        "pips": {
+          "frequency_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ]
+          },
+          "memory_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ]
+          }
+        },
+        "route_counts": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 2,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f3m1": {
+        "bitstream_sha256": "bb6cfceaa624664ca53356ccde32ab1f00e8b8179542139a071ebd3f76db3b66",
+        "complete_signed_delta": {
+          "0040151c_033_01": 1,
+          "0040151c_033_03": 1,
+          "0040151c_033_10": 0,
+          "0040151c_033_11": 1,
+          "0040151c_033_18": 0,
+          "0040151c_033_19": 1,
+          "0040151c_049_29": 1,
+          "0040151c_074_01": 1,
+          "0040151c_074_05": 1,
+          "0040151d_033_00": 0,
+          "0040151d_033_02": 0,
+          "0040151d_033_28": 1,
+          "0040151d_033_30": 0,
+          "0040151d_049_29": 0,
+          "0040151d_074_00": 0,
+          "0040151d_074_05": 1,
+          "0040151d_074_09": 0,
+          "0040151d_074_10": 1,
+          "0040151d_074_17": 0,
+          "0040151d_074_18": 1,
+          "0040151d_074_25": 0
+        },
+        "pips": {
+          "frequency_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ]
+          },
+          "memory_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT1",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT1->>MMCM_CLK_FREQBB_REBUFOUT1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN1->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT1->>CMT_FREQ_BB_PREF_IN1"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ]
+          }
+        },
+        "route_counts": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 2,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f3m2": {
+        "bitstream_sha256": "2dbba8344914ab75fd0e0f83d3d3e869fda271c5b55f15b9bd2851f1aeff5eb3",
+        "complete_signed_delta": {
+          "0040151c_033_10": 0,
+          "0040151c_033_12": 1,
+          "0040151c_033_18": 0,
+          "0040151c_033_20": 1,
+          "0040151c_074_05": 1,
+          "0040151c_074_09": 0,
+          "0040151d_033_00": 0,
+          "0040151d_033_01": 1,
+          "0040151d_033_02": 0,
+          "0040151d_033_03": 1,
+          "0040151d_033_29": 1,
+          "0040151d_033_30": 0,
+          "0040151d_049_28": 1,
+          "0040151d_049_29": 0,
+          "0040151d_074_00": 0,
+          "0040151d_074_01": 1,
+          "0040151d_074_05": 1,
+          "0040151d_074_09": 0,
+          "0040151d_074_11": 1,
+          "0040151d_074_17": 0,
+          "0040151d_074_19": 1
+        },
+        "pips": {
+          "frequency_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ]
+          },
+          "memory_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT2",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT2->>MMCM_CLK_FREQBB_REBUFOUT2",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN2->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT2->>CMT_FREQ_BB_PREF_IN2"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y18/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y31/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ]
+          }
+        },
+        "route_counts": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 2,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      }
+    },
+    "upper": {
+      "f0m1": {
+        "added_pips": [
+          "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT1",
+          "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT1->>MMCM_CLK_FREQBB_REBUFOUT1",
+          "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN1->>CMT_FREQ_PHASER_REFMUX_1",
+          "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT1->>CMT_FREQ_BB_PREF_IN1"
+        ],
+        "bitstream_sha256": "680f8239689d691268ac2deec7832aab586f3dbda974a993d79c8a73039a685d",
+        "complete_signed_delta": {
+          "0000151c_033_01": 1,
+          "0000151c_033_02": 0,
+          "0000151c_033_03": 1,
+          "0000151c_033_04": 0,
+          "0000151c_033_11": 1,
+          "0000151c_033_13": 0,
+          "0000151c_033_19": 1,
+          "0000151c_033_21": 0,
+          "0000151c_049_28": 0,
+          "0000151c_049_29": 1,
+          "0000151c_074_01": 1,
+          "0000151c_074_02": 0,
+          "0000151d_033_28": 1,
+          "0000151d_033_30": 0,
+          "0000151d_074_10": 1,
+          "0000151d_074_12": 0,
+          "0000151d_074_18": 1,
+          "0000151d_074_20": 0,
+          "0000151d_074_25": 0
+        },
+        "net": "memory_ref",
+        "new_channel": 1,
+        "old_channel": 3,
+        "removed_pips": [
+          "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+          "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+          "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+          "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+        ],
+        "routing": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 1,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f0m2": {
+        "added_pips": [
+          "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT2",
+          "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT2->>MMCM_CLK_FREQBB_REBUFOUT2",
+          "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN2->>CMT_FREQ_PHASER_REFMUX_1",
+          "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT2->>CMT_FREQ_BB_PREF_IN2"
+        ],
+        "bitstream_sha256": "94a445072192a15f027acbaf6c0fa196c6292ea51955a788247e08cc992f65c3",
+        "complete_signed_delta": {
+          "0000151c_033_02": 0,
+          "0000151c_033_04": 0,
+          "0000151c_033_12": 1,
+          "0000151c_033_13": 0,
+          "0000151c_033_20": 1,
+          "0000151c_033_21": 0,
+          "0000151c_049_28": 0,
+          "0000151c_074_02": 0,
+          "0000151c_074_09": 0,
+          "0000151d_033_01": 1,
+          "0000151d_033_03": 1,
+          "0000151d_033_29": 1,
+          "0000151d_033_30": 0,
+          "0000151d_049_28": 1,
+          "0000151d_074_01": 1,
+          "0000151d_074_11": 1,
+          "0000151d_074_12": 0,
+          "0000151d_074_19": 1,
+          "0000151d_074_20": 0
+        },
+        "net": "memory_ref",
+        "new_channel": 2,
+        "old_channel": 3,
+        "removed_pips": [
+          "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+          "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+          "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+          "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+        ],
+        "routing": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 1,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f0m3": {
+        "added_pips": [],
+        "bitstream_sha256": "0255799ead0d715a6ee39a378efc5e55f869ab79d334e6a6782b5e4ee051655e",
+        "complete_signed_delta": {},
+        "net": "frequency_ref",
+        "new_channel": 0,
+        "old_channel": 0,
+        "removed_pips": [],
+        "routing": {
+          "fully routed nets": 13,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f1m0": {
+        "bitstream_sha256": "9a3ee619981a855847a4fa7ee5c89cd5450112ebc784ed6818ea81c3efe6a7c2",
+        "complete_signed_delta": {
+          "0000151c_033_01": 1,
+          "0000151c_033_02": 0,
+          "0000151c_033_03": 1,
+          "0000151c_033_04": 0,
+          "0000151c_033_11": 1,
+          "0000151c_033_13": 0,
+          "0000151c_033_19": 1,
+          "0000151c_033_21": 0,
+          "0000151c_049_28": 0,
+          "0000151c_049_29": 1,
+          "0000151c_074_01": 1,
+          "0000151c_074_02": 0,
+          "0000151c_074_05": 1,
+          "0000151c_074_09": 0,
+          "0000151d_033_27": 1,
+          "0000151d_033_30": 0,
+          "0000151d_074_10": 1,
+          "0000151d_074_12": 0,
+          "0000151d_074_18": 1,
+          "0000151d_074_20": 0,
+          "0000151d_074_25": 0
+        },
+        "pips": {
+          "frequency_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT1",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT1->>MMCM_CLK_FREQBB_REBUFOUT1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN1->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT1->>CMT_FREQ_BB_PREF_IN1"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ]
+          },
+          "memory_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ]
+          }
+        },
+        "route_counts": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 2,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f1m2": {
+        "bitstream_sha256": "c97348bf0cf7e2ac0539f31ca3b72961d5bc02d59f843529c9a3e184e1e6ec75",
+        "complete_signed_delta": {
+          "0000151c_033_01": 1,
+          "0000151c_033_02": 0,
+          "0000151c_033_03": 1,
+          "0000151c_033_04": 0,
+          "0000151c_033_10": 0,
+          "0000151c_033_11": 1,
+          "0000151c_033_12": 1,
+          "0000151c_033_13": 0,
+          "0000151c_033_18": 0,
+          "0000151c_033_19": 1,
+          "0000151c_033_20": 1,
+          "0000151c_033_21": 0,
+          "0000151c_049_28": 0,
+          "0000151c_049_29": 1,
+          "0000151c_074_01": 1,
+          "0000151c_074_02": 0,
+          "0000151c_074_05": 1,
+          "0000151c_074_09": 0,
+          "0000151d_033_00": 0,
+          "0000151d_033_01": 1,
+          "0000151d_033_02": 0,
+          "0000151d_033_03": 1,
+          "0000151d_033_29": 1,
+          "0000151d_033_30": 0,
+          "0000151d_049_28": 1,
+          "0000151d_049_29": 0,
+          "0000151d_074_00": 0,
+          "0000151d_074_01": 1,
+          "0000151d_074_09": 0,
+          "0000151d_074_10": 1,
+          "0000151d_074_11": 1,
+          "0000151d_074_12": 0,
+          "0000151d_074_17": 0,
+          "0000151d_074_18": 1,
+          "0000151d_074_19": 1,
+          "0000151d_074_20": 0
+        },
+        "pips": {
+          "frequency_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT1",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT1->>MMCM_CLK_FREQBB_REBUFOUT1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN1->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT1->>CMT_FREQ_BB_PREF_IN1"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ]
+          },
+          "memory_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT2",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT2->>MMCM_CLK_FREQBB_REBUFOUT2",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN2->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT2->>CMT_FREQ_BB_PREF_IN2"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ]
+          }
+        },
+        "route_counts": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 2,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f1m3": {
+        "added_pips": [
+          "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT1",
+          "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT1->>MMCM_CLK_FREQBB_REBUFOUT1",
+          "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN1->>CMT_FREQ_PHASER_REFMUX_0",
+          "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT1->>CMT_FREQ_BB_PREF_IN1"
+        ],
+        "bitstream_sha256": "0726e285dd1f776fad42ac6349181b9949b266e2fbb98d70c0078d9b0fc7c275",
+        "complete_signed_delta": {
+          "0000151c_033_01": 1,
+          "0000151c_033_03": 1,
+          "0000151c_033_10": 0,
+          "0000151c_033_11": 1,
+          "0000151c_033_18": 0,
+          "0000151c_033_19": 1,
+          "0000151c_049_29": 1,
+          "0000151c_074_01": 1,
+          "0000151c_074_05": 1,
+          "0000151d_033_00": 0,
+          "0000151d_033_02": 0,
+          "0000151d_049_29": 0,
+          "0000151d_074_00": 0,
+          "0000151d_074_09": 0,
+          "0000151d_074_10": 1,
+          "0000151d_074_17": 0,
+          "0000151d_074_18": 1
+        },
+        "net": "frequency_ref",
+        "new_channel": 1,
+        "old_channel": 0,
+        "removed_pips": [
+          "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+          "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+          "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+          "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+        ],
+        "routing": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 1,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f2m0": {
+        "bitstream_sha256": "22f78aa00e3c06909986d47b9a4aae108fd899425dd7ee2dc59d1674cdc0a11b",
+        "complete_signed_delta": {
+          "0000151c_033_02": 0,
+          "0000151c_033_04": 0,
+          "0000151c_033_12": 1,
+          "0000151c_033_13": 0,
+          "0000151c_033_20": 1,
+          "0000151c_033_21": 0,
+          "0000151c_049_28": 0,
+          "0000151c_074_02": 0,
+          "0000151c_074_09": 0,
+          "0000151d_033_01": 1,
+          "0000151d_033_03": 1,
+          "0000151d_033_27": 1,
+          "0000151d_033_30": 0,
+          "0000151d_049_28": 1,
+          "0000151d_074_01": 1,
+          "0000151d_074_05": 1,
+          "0000151d_074_11": 1,
+          "0000151d_074_12": 0,
+          "0000151d_074_19": 1,
+          "0000151d_074_20": 0,
+          "0000151d_074_25": 0
+        },
+        "pips": {
+          "frequency_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT2",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT2->>MMCM_CLK_FREQBB_REBUFOUT2",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN2->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT2->>CMT_FREQ_BB_PREF_IN2"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ]
+          },
+          "memory_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ]
+          }
+        },
+        "route_counts": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 2,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f2m1": {
+        "bitstream_sha256": "1d3011f1a95422364ad5a3531a6224feb08063ec3222e65d1c6136637da32769",
+        "complete_signed_delta": {
+          "0000151c_033_01": 1,
+          "0000151c_033_02": 0,
+          "0000151c_033_03": 1,
+          "0000151c_033_04": 0,
+          "0000151c_033_10": 0,
+          "0000151c_033_11": 1,
+          "0000151c_033_12": 1,
+          "0000151c_033_13": 0,
+          "0000151c_033_18": 0,
+          "0000151c_033_19": 1,
+          "0000151c_033_20": 1,
+          "0000151c_033_21": 0,
+          "0000151c_049_28": 0,
+          "0000151c_049_29": 1,
+          "0000151c_074_01": 1,
+          "0000151c_074_02": 0,
+          "0000151d_033_00": 0,
+          "0000151d_033_01": 1,
+          "0000151d_033_02": 0,
+          "0000151d_033_03": 1,
+          "0000151d_033_28": 1,
+          "0000151d_033_30": 0,
+          "0000151d_049_28": 1,
+          "0000151d_049_29": 0,
+          "0000151d_074_00": 0,
+          "0000151d_074_01": 1,
+          "0000151d_074_05": 1,
+          "0000151d_074_09": 0,
+          "0000151d_074_10": 1,
+          "0000151d_074_11": 1,
+          "0000151d_074_12": 0,
+          "0000151d_074_17": 0,
+          "0000151d_074_18": 1,
+          "0000151d_074_19": 1,
+          "0000151d_074_20": 0,
+          "0000151d_074_25": 0
+        },
+        "pips": {
+          "frequency_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT2",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT2->>MMCM_CLK_FREQBB_REBUFOUT2",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN2->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT2->>CMT_FREQ_BB_PREF_IN2"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ]
+          },
+          "memory_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT1",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT1->>MMCM_CLK_FREQBB_REBUFOUT1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN1->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT1->>CMT_FREQ_BB_PREF_IN1"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ]
+          }
+        },
+        "route_counts": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 2,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f2m3": {
+        "added_pips": [
+          "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT2",
+          "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT2->>MMCM_CLK_FREQBB_REBUFOUT2",
+          "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN2->>CMT_FREQ_PHASER_REFMUX_0",
+          "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT2->>CMT_FREQ_BB_PREF_IN2"
+        ],
+        "bitstream_sha256": "f8dcb9e0cd216a0e30b6457c64f75e4ddfccc40c6f784d612e3d974ec9ef7f52",
+        "complete_signed_delta": {
+          "0000151c_033_10": 0,
+          "0000151c_033_12": 1,
+          "0000151c_033_18": 0,
+          "0000151c_033_20": 1,
+          "0000151d_033_00": 0,
+          "0000151d_033_01": 1,
+          "0000151d_033_02": 0,
+          "0000151d_033_03": 1,
+          "0000151d_049_28": 1,
+          "0000151d_049_29": 0,
+          "0000151d_074_00": 0,
+          "0000151d_074_01": 1,
+          "0000151d_074_05": 1,
+          "0000151d_074_09": 0,
+          "0000151d_074_11": 1,
+          "0000151d_074_17": 0,
+          "0000151d_074_19": 1
+        },
+        "net": "frequency_ref",
+        "new_channel": 2,
+        "old_channel": 0,
+        "removed_pips": [
+          "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+          "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+          "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+          "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+        ],
+        "routing": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 1,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f3m0": {
+        "bitstream_sha256": "60afc70629b44c847ed4f3851cbbd01908a4c4cba7b4d153ab037daade8b0f2f",
+        "complete_signed_delta": {
+          "0000151c_074_05": 1,
+          "0000151c_074_09": 0,
+          "0000151d_033_27": 1,
+          "0000151d_033_30": 0,
+          "0000151d_074_05": 1,
+          "0000151d_074_25": 0
+        },
+        "pips": {
+          "frequency_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ]
+          },
+          "memory_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ]
+          }
+        },
+        "route_counts": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 2,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f3m1": {
+        "bitstream_sha256": "ba06d0316e98226d59a57afcb4ff40c31902752b45f7b4aacbf6b1c63cab3925",
+        "complete_signed_delta": {
+          "0000151c_033_01": 1,
+          "0000151c_033_03": 1,
+          "0000151c_033_10": 0,
+          "0000151c_033_11": 1,
+          "0000151c_033_18": 0,
+          "0000151c_033_19": 1,
+          "0000151c_049_29": 1,
+          "0000151c_074_01": 1,
+          "0000151c_074_05": 1,
+          "0000151d_033_00": 0,
+          "0000151d_033_02": 0,
+          "0000151d_033_28": 1,
+          "0000151d_033_30": 0,
+          "0000151d_049_29": 0,
+          "0000151d_074_00": 0,
+          "0000151d_074_05": 1,
+          "0000151d_074_09": 0,
+          "0000151d_074_10": 1,
+          "0000151d_074_17": 0,
+          "0000151d_074_18": 1,
+          "0000151d_074_25": 0
+        },
+        "pips": {
+          "frequency_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ]
+          },
+          "memory_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT1",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT1->>MMCM_CLK_FREQBB_REBUFOUT1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN1->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT1->>CMT_FREQ_BB_PREF_IN1"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ]
+          }
+        },
+        "route_counts": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 2,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      },
+      "f3m2": {
+        "bitstream_sha256": "94de04b417ef0e94242f48e1947e2cebc3569b6c7e5ac83ef0cb4c2c20b1162d",
+        "complete_signed_delta": {
+          "0000151c_033_10": 0,
+          "0000151c_033_12": 1,
+          "0000151c_033_18": 0,
+          "0000151c_033_20": 1,
+          "0000151c_074_05": 1,
+          "0000151c_074_09": 0,
+          "0000151d_033_00": 0,
+          "0000151d_033_01": 1,
+          "0000151d_033_02": 0,
+          "0000151d_033_03": 1,
+          "0000151d_033_29": 1,
+          "0000151d_033_30": 0,
+          "0000151d_049_28": 1,
+          "0000151d_049_29": 0,
+          "0000151d_074_00": 0,
+          "0000151d_074_01": 1,
+          "0000151d_074_05": 1,
+          "0000151d_074_09": 0,
+          "0000151d_074_11": 1,
+          "0000151d_074_17": 0,
+          "0000151d_074_19": 1
+        },
+        "pips": {
+          "frequency_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN0->>MMCMOUT_CLK_FREQ_BB_REBUFOUT0",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT0->>MMCM_CLK_FREQBB_REBUFOUT0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN0->>CMT_FREQ_PHASER_REFMUX_0",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT0->>CMT_FREQ_BB_PREF_IN0"
+            ]
+          },
+          "memory_ref": {
+            "added": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT2",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT2->>MMCM_CLK_FREQBB_REBUFOUT2",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN2->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT2->>CMT_FREQ_BB_PREF_IN2"
+            ],
+            "removed": [
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFIN1->>MMCMOUT_CLK_FREQ_BB_REBUFOUT3",
+              "CMT_TOP_L_LOWER_T_X106Y70/CMT_TOP_L_LOWER_T.MMCMOUT_CLK_FREQ_BB_REBUFOUT3->>MMCM_CLK_FREQBB_REBUFOUT3",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.CMT_FREQ_BB_PREF_IN3->>CMT_FREQ_PHASER_REFMUX_1",
+              "CMT_TOP_L_UPPER_B_X106Y83/CMT_TOP_L_UPPER_B.PLL_CLK_FREQBB_REBUFOUT3->>CMT_FREQ_BB_PREF_IN3"
+            ]
+          }
+        },
+        "route_counts": {
+          "fully routed nets": 13,
+          "nets with fixed routing": 2,
+          "nets with routing errors": 0,
+          "routable nets": 13
+        }
+      }
+    }
+  },
+  "status": "controlled-phaser-reference-clock-channel-roles-verified",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
