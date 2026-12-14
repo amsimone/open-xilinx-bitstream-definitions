@@ -1,0 +1,66 @@
+{
+  "added_hold_uncertainty_ps": 900,
+  "baseline_delay_verification_sha256": "dd5785089dfcd54b4cf4ef1c8decc34de30aac1f304b35cc958a61342a38e254",
+  "clock_model_seed": 219,
+  "empirical_decisions": {
+    "fail": 14,
+    "pass": 20,
+    "reference-check": 54
+  },
+  "empirical_false_failures": [],
+  "empirical_false_passes": [],
+  "empirical_margin_seed": 220,
+  "empirical_signed_margins_ps": {
+    "overestimate": 184.0,
+    "underestimate": 207.0
+  },
+  "guard_sha256": "bd7465ed3f5071b57b7bbd6fb2fa8d0c187772d3b026552c24f8fa5d1a8e5a45",
+  "hold_clock_skew_ps_by_region_pair": {
+    "0-1": 269.0,
+    "0-2": 355.0,
+    "1-0": 271.5,
+    "same": 35.0
+  },
+  "hold_clock_skew_samples": {
+    "0-1": 14,
+    "0-2": 24,
+    "1-0": 10,
+    "same": 40
+  },
+  "metrics": {
+    "clock_skew_slack_ps": {
+      "false_failures": 3,
+      "false_passes": 1,
+      "max_abs_ps": 290.0,
+      "median_abs_ps": 48.0,
+      "p95_abs_ps": 154.0
+    },
+    "raw_slack_ps": {
+      "false_failures": 1,
+      "false_passes": 24,
+      "max_abs_ps": 451.0,
+      "median_abs_ps": 234.0,
+      "p95_abs_ps": 382.0
+    }
+  },
+  "model_sha256": "3e472e4bc35112ae7dbdc852f196c6a2041155903a4af7d8de7ea5245689add6",
+  "model_verifier_sha256": "668e799df21229b1240171bcc5845d33f5192ce30c0cea0a7c17920d782b56fc",
+  "modeled_paths": 88,
+  "native_failures": 43,
+  "native_fast_corner": "hold",
+  "outside_empirical_ranges": [
+    "path_021",
+    "path_065",
+    "path_069"
+  ],
+  "part": "xc7a35tcpg236-1",
+  "paths": 88,
+  "predictions_sha256": "2578754a5e59d19ae894961fad6a9072e3ffe365a64690faa7f6b2d217b6ce89",
+  "reference_sha256": "3ad4858cbe03383942e7e3dbaec91416039bf1fe6a0cbcd57a94c0754b67ce1e",
+  "reproduced_predictions_sha256": "8f5ce2c0a1d43f2bf3e2981f6e81a4c831891173e49fa882d35e51e65485faf5",
+  "scope": "Fixed physical CLB paths in one shared BUFG clock domain on Basys 3, fast-corner hold, with a 900 ps uncertainty stress",
+  "seed": 224,
+  "status": "heldout-clb-hold-clock-skew-verified",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
