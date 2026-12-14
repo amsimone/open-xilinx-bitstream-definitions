@@ -1,0 +1,81 @@
+{
+  "channel": 15,
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "000015a6",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "59": "00004104",
+        "61": "41000000",
+        "62": "00400000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "000015a7",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "59": "00000200",
+        "60": "00000082",
+        "62": "20820000"
+      }
+    }
+  ],
+  "pads": {
+    "n": {
+      "buffer_site": "IOB_X1Y79",
+      "complete_signed_delta": {
+        "000015a6_059_02": 0,
+        "000015a6_059_08": 0,
+        "000015a6_059_14": 0,
+        "000015a7_059_09": 0,
+        "000015a7_060_01": 0,
+        "000015a7_060_07": 0
+      },
+      "detached_sha256": "167cd6e6401666208489ee1244fcf873002e8dc93ab534fb2a83762e1c4e054c",
+      "pin": "N1",
+      "pips": "MONITOR_BOT_X46Y79/MONITOR_BOT.MONITOR_HORIZ_VAUXN15->MONITOR_VERT_VAUXN15 MONITOR_BOT_X46Y79/MONITOR_BOT.MONITOR_VERT_VAUXN15->MONITOR_VAUXN15 RIOB33_X43Y79/RIOB33.IOB_PADOUT1->RIOB_MONITOR_N",
+      "route_counts": {
+        "fully routed nets": 30,
+        "nets with routing errors": 0,
+        "routable nets": 30
+      }
+    },
+    "p": {
+      "buffer_site": "IOB_X1Y80",
+      "complete_signed_delta": {
+        "000015a6_061_24": 0,
+        "000015a6_061_30": 0,
+        "000015a6_062_22": 0,
+        "000015a7_062_17": 0,
+        "000015a7_062_23": 0,
+        "000015a7_062_29": 0
+      },
+      "detached_sha256": "3e0e5829d8d708c60a532d9059986ea752f668518fa5a25afb089252994355b8",
+      "pin": "N2",
+      "pips": "MONITOR_BOT_X46Y79/MONITOR_BOT.MONITOR_HORIZ_VAUXP15->MONITOR_VERT_VAUXP15 MONITOR_BOT_X46Y79/MONITOR_BOT.MONITOR_VERT_VAUXP15->MONITOR_VAUXP15 RIOB33_X43Y79/RIOB33.IOB_PADOUT0->RIOB_MONITOR_P",
+      "route_counts": {
+        "fully routed nets": 30,
+        "nets with routing errors": 0,
+        "routable nets": 30
+      }
+    }
+  },
+  "paired_detached_sha256": "586d4cb64a9cb0266634158346548049cbbaee66be6c70561bcc85a52e8cbfa4",
+  "part": "xc7a35tcpg236-1",
+  "prediction": "tile_relative_pad_fields p and n of the source definition, translated to the RIOB33_X43Y79 CLB_IO_CLK window",
+  "reference_sha256": "d5e0b4aafd07133705a65e4fd08dd045f829b918ca8438175acaf7450ad4ccdd",
+  "scope": "Removal of one auxiliary pad buffer at a time on channel 15 with fixed XADC INIT, the other pad routed, and unrelated placement and routing unchanged",
+  "source_definition_sha256": "c3adfce7a7c0f968155238641883d2ac4e8a3784c190eb99b6968217313cda36",
+  "status": "controlled-xadc-auxiliary-single-pads-transferred",
+  "tile": "RIOB33_X43Y79",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
