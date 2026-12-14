@@ -1,0 +1,63 @@
+{
+  "bitstreams_sha256": {
+    "lower/base": "9c64c1c75cc879f2a71090e11eb4418e0c4520be3b28ed1e9e14c7e7afe2a2b8",
+    "lower/freq_source": "b89116eada62b1322f0e68b74e23bda988e7bad94cda9b2de526c8d1d59aac7d",
+    "lower/memory_source": "196e492cbcb4d0889ef75ae2dc8ec1e06c33ffdf299c7c25245a1700e58b9ec4",
+    "lower/phase_source": "3fce54cffe7bf29e86748bf04e8f3be5aef7c5403c57b76fde4a461dfd2a13c8",
+    "upper/base": "ebc3572906b80ce3481253eae32f21206840b865f0775ce3d15e0d7af2af7970",
+    "upper/freq_source": "a06b11ba5be886ee50366a62001a1b99b29d161fab2aa887df8fc6c86e4cd670",
+    "upper/memory_source": "b6fad3ff4253d7ad7f8c63b7f19e22352b558fae0b7838989da3c14a3e481ea6",
+    "upper/phase_source": "9be82e22c4a67361562feb74271684d7476dfecfe327f45ab8d72510adb88be5"
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0000151c",
+          "frames": 1
+        },
+        {
+          "first": "0040151c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "37": "02400000"
+      }
+    }
+  ],
+  "encoding": {
+    "FREQ_REF": "default",
+    "MEM_REF": "clear word 37 bit 22 and set word 37 bit 25",
+    "PHASE_REF": "clear word 37 bit 22"
+  },
+  "lower_controls_sha256": "1647180357d7520f77f8fe18aed22a94d263477ee4989c0fafc92ae1329c23ec",
+  "lower_signed_deltas": {
+    "freq_source": {},
+    "memory_source": {
+      "0040151c_037_22": 0,
+      "0040151c_037_25": 1
+    },
+    "phase_source": {
+      "0040151c_037_22": 0
+    }
+  },
+  "part": "xc7a35tcpg236-1",
+  "positions": 4,
+  "predictions_sha256": "ab9accf83c3f9cc172fe78754412906cec7efcdea682f8c7bde28d2a55cccfa2",
+  "scope": "PHASER_IN OUTPUT_CLK_SRC FREQ_REF, PHASE_REF and MEM_REF with fixed placement and routes, measured at PHASER_IN_PHY_X1Y0 and transferred to PHASER_IN_PHY_X1Y4",
+  "status": "controlled-phaser-output-source-transferred",
+  "upper_controls_sha256": "31ae09f1499da65400d3484b51154b43c050d67f281cd2be24ec758210c3d477",
+  "upper_signed_deltas": {
+    "freq_source": {},
+    "memory_source": {
+      "0000151c_037_22": 0,
+      "0000151c_037_25": 1
+    },
+    "phase_source": {
+      "0000151c_037_22": 0
+    }
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
