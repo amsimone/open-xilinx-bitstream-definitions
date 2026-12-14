@@ -108,6 +108,86 @@
         "VCC_2"
       ],
       "reference_sha256": "0f1c8ac3d770b4538b7c1ea924e9bee1ca88c22f5a42065a7e736d11659a177a",
+      "removed_routing_assignments": {
+        "00401500_038_11": [
+          "INT_L_X42Y19/INT_L.GND_WIRE->>GFAN0"
+        ],
+        "00401500_038_17": [
+          "INT_L_X42Y19/INT_L.GND_WIRE->>GFAN1"
+        ],
+        "00401501_038_13": [
+          "INT_L_X42Y19/INT_L.GND_WIRE->>GFAN1"
+        ],
+        "00401501_038_14": [
+          "INT_L_X42Y19/INT_L.GND_WIRE->>GFAN0"
+        ],
+        "00401514_038_27": [
+          "INT_L_X42Y19/INT_L.GFAN0->>IMUX_L19"
+        ],
+        "00401515_038_02": [
+          "INT_L_X42Y19/INT_L.GFAN0->>IMUX_L8"
+        ],
+        "00401515_038_26": [
+          "INT_L_X42Y19/INT_L.GFAN0->>IMUX_L11"
+        ],
+        "00401515_038_28": [
+          "INT_L_X42Y19/INT_L.GFAN0->>IMUX_L27"
+        ],
+        "00401515_038_30": [
+          "INT_L_X42Y19/INT_L.GFAN0->>IMUX_L43"
+        ],
+        "00401515_039_02": [
+          "INT_L_X42Y19/INT_L.GFAN1->>IMUX_L12"
+        ],
+        "00401515_039_04": [
+          "INT_L_X42Y19/INT_L.GFAN1->>IMUX_L28"
+        ],
+        "00401515_039_12": [
+          "INT_L_X42Y19/INT_L.GFAN1->>IMUX_L29"
+        ],
+        "00401515_039_14": [
+          "INT_L_X42Y19/INT_L.GFAN1->>IMUX_L45"
+        ],
+        "00401515_039_18": [
+          "INT_L_X42Y19/INT_L.GFAN1->>IMUX_L14"
+        ],
+        "00401515_039_20": [
+          "INT_L_X42Y19/INT_L.GFAN1->>IMUX_L30"
+        ],
+        "00401518_038_27": [
+          "INT_L_X42Y19/INT_L.GFAN0->>IMUX_L19"
+        ],
+        "00401519_038_02": [
+          "INT_L_X42Y19/INT_L.GFAN0->>IMUX_L8"
+        ],
+        "00401519_038_26": [
+          "INT_L_X42Y19/INT_L.GFAN0->>IMUX_L11"
+        ],
+        "00401519_038_28": [
+          "INT_L_X42Y19/INT_L.GFAN0->>IMUX_L27"
+        ],
+        "00401519_038_30": [
+          "INT_L_X42Y19/INT_L.GFAN0->>IMUX_L43"
+        ],
+        "00401519_039_02": [
+          "INT_L_X42Y19/INT_L.GFAN1->>IMUX_L12"
+        ],
+        "00401519_039_04": [
+          "INT_L_X42Y19/INT_L.GFAN1->>IMUX_L28"
+        ],
+        "00401519_039_12": [
+          "INT_L_X42Y19/INT_L.GFAN1->>IMUX_L29"
+        ],
+        "00401519_039_14": [
+          "INT_L_X42Y19/INT_L.GFAN1->>IMUX_L45"
+        ],
+        "00401519_039_18": [
+          "INT_L_X42Y19/INT_L.GFAN1->>IMUX_L14"
+        ],
+        "00401519_039_20": [
+          "INT_L_X42Y19/INT_L.GFAN1->>IMUX_L30"
+        ]
+      },
       "removed_sha256": "1ed0c1dabb38ab27080fbca2e8112bea5f063966f0fa3894e339c3f194c2d925",
       "routes": {
         "fully routed nets": 10,
@@ -153,7 +233,21 @@
         "0040151d_037_20": 0,
         "0040151d_037_28": 0,
         "0040151d_038_19": 0
-      }
+      },
+      "unassigned_presence_positions": [
+        "0040151c_037_17",
+        "0040151c_037_22",
+        "0040151c_037_23",
+        "0040151c_037_24",
+        "0040151c_038_19",
+        "0040151c_038_22",
+        "0040151c_038_24",
+        "0040151c_038_25",
+        "0040151c_039_25",
+        "0040151d_037_20",
+        "0040151d_037_28",
+        "0040151d_038_19"
+      ]
     },
     "upper": {
       "complete_signed_delta": {
@@ -262,6 +356,86 @@
         "VCC_2"
       ],
       "reference_sha256": "cd70e301b4175c10d16487856c783ca025a675ce424072979c62dfebdb21b416",
+      "removed_routing_assignments": {
+        "00001500_038_11": [
+          "INT_L_X42Y69/INT_L.GND_WIRE->>GFAN0"
+        ],
+        "00001500_038_17": [
+          "INT_L_X42Y69/INT_L.GND_WIRE->>GFAN1"
+        ],
+        "00001501_038_13": [
+          "INT_L_X42Y69/INT_L.GND_WIRE->>GFAN1"
+        ],
+        "00001501_038_14": [
+          "INT_L_X42Y69/INT_L.GND_WIRE->>GFAN0"
+        ],
+        "00001514_038_27": [
+          "INT_L_X42Y69/INT_L.GFAN0->>IMUX_L19"
+        ],
+        "00001515_038_02": [
+          "INT_L_X42Y69/INT_L.GFAN0->>IMUX_L8"
+        ],
+        "00001515_038_26": [
+          "INT_L_X42Y69/INT_L.GFAN0->>IMUX_L11"
+        ],
+        "00001515_038_28": [
+          "INT_L_X42Y69/INT_L.GFAN0->>IMUX_L27"
+        ],
+        "00001515_038_30": [
+          "INT_L_X42Y69/INT_L.GFAN0->>IMUX_L43"
+        ],
+        "00001515_039_02": [
+          "INT_L_X42Y69/INT_L.GFAN1->>IMUX_L12"
+        ],
+        "00001515_039_04": [
+          "INT_L_X42Y69/INT_L.GFAN1->>IMUX_L28"
+        ],
+        "00001515_039_12": [
+          "INT_L_X42Y69/INT_L.GFAN1->>IMUX_L29"
+        ],
+        "00001515_039_14": [
+          "INT_L_X42Y69/INT_L.GFAN1->>IMUX_L45"
+        ],
+        "00001515_039_18": [
+          "INT_L_X42Y69/INT_L.GFAN1->>IMUX_L14"
+        ],
+        "00001515_039_20": [
+          "INT_L_X42Y69/INT_L.GFAN1->>IMUX_L30"
+        ],
+        "00001518_038_27": [
+          "INT_L_X42Y69/INT_L.GFAN0->>IMUX_L19"
+        ],
+        "00001519_038_02": [
+          "INT_L_X42Y69/INT_L.GFAN0->>IMUX_L8"
+        ],
+        "00001519_038_26": [
+          "INT_L_X42Y69/INT_L.GFAN0->>IMUX_L11"
+        ],
+        "00001519_038_28": [
+          "INT_L_X42Y69/INT_L.GFAN0->>IMUX_L27"
+        ],
+        "00001519_038_30": [
+          "INT_L_X42Y69/INT_L.GFAN0->>IMUX_L43"
+        ],
+        "00001519_039_02": [
+          "INT_L_X42Y69/INT_L.GFAN1->>IMUX_L12"
+        ],
+        "00001519_039_04": [
+          "INT_L_X42Y69/INT_L.GFAN1->>IMUX_L28"
+        ],
+        "00001519_039_12": [
+          "INT_L_X42Y69/INT_L.GFAN1->>IMUX_L29"
+        ],
+        "00001519_039_14": [
+          "INT_L_X42Y69/INT_L.GFAN1->>IMUX_L45"
+        ],
+        "00001519_039_18": [
+          "INT_L_X42Y69/INT_L.GFAN1->>IMUX_L14"
+        ],
+        "00001519_039_20": [
+          "INT_L_X42Y69/INT_L.GFAN1->>IMUX_L30"
+        ]
+      },
       "removed_sha256": "ef5c637a76eb884e1506e47714c5af23d751b209a7d025f2b695503cb5b5fbd8",
       "routes": {
         "fully routed nets": 10,
@@ -307,10 +481,24 @@
         "0000151d_037_20": 0,
         "0000151d_037_28": 0,
         "0000151d_038_19": 0
-      }
+      },
+      "unassigned_presence_positions": [
+        "0000151c_037_17",
+        "0000151c_037_22",
+        "0000151c_037_23",
+        "0000151c_037_24",
+        "0000151c_038_19",
+        "0000151c_038_22",
+        "0000151c_038_24",
+        "0000151c_038_25",
+        "0000151c_039_25",
+        "0000151d_037_20",
+        "0000151d_037_28",
+        "0000151d_038_19"
+      ]
     }
   },
-  "scope": "Site-local PHASER input configuration with regional clock load moved to the system clock",
+  "scope": "PHASER input presence and interconnect sharing the same frame words, with regional clock load moved to the system clock",
   "site_data_words": [
     37,
     38,
