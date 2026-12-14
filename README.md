@@ -4,7 +4,7 @@ This is the repository for the versioned bitstream format, canonical device and 
 
 The Rust crate reads Vivado `.bit` containers and raw `.bin` files, decodes Series-7 configuration packets, and writes back the same bytes. Round trips preserve register writes and existing CRC values. The Basys 3 assembler calculates frame ECC and generates a full uncompressed programming payload from a part layout and a ledger with resolved feature coordinates. It supports the default CRC-disabled OpenXC7 profile and an optional CRC-enabled profile. [AMD 7 Series Configuration User Guide](https://docs.amd.com/v/u/en-US/ug470_7Series_Config) · [Project X-Ray bitstream format](https://f4pga.readthedocs.io/projects/prjxray/en/latest/architecture/bitstream_format.html)
 
-The companion `open-xilinx-bitstream-harness` repository contains the reusable Vivado drivers, experiment definitions, extraction code, and validation checks. It pins the definitions revision used in each validation run. Generated bitstreams, checkpoints, reports, and one-off scripts live in the harness's ignored run and scratch directories.
+The [companion harness](https://github.com/amsimone/open-xilinx-bitstream-harness) contains the reusable Vivado drivers, experiment definitions, extraction code, and validation checks. It pins the definitions revision used in each validation run. Generated bitstreams, checkpoints, reports, and one-off scripts live in the harness's ignored run and scratch directories.
 
 ## Inspect a stream
 
