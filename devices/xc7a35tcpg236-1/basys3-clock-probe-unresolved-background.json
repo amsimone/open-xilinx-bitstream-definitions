@@ -1,5 +1,5 @@
 {
-  "coverage_snapshot_sha256": "0d7c6aee26a6aaa16f1f9057422154980fe1ff09a9a02999d3b12f0a09720293",
+  "coverage_snapshot_sha256": "8cda832ef638001b496aacd7762fdfb0d5223d53fd41c39a5182eab8aa29591b",
   "groups": {
     "phaser_lower_source_0": {
       "images_sha256": [
@@ -3024,6 +3024,76 @@
         "b8be9bef730950f0b6d86023b42e40fbc3f57e12b010399bd43f42acb057fdce"
       ],
       "scope": "Both conversion-clock polarity settings.",
+      "unresolved_positions": []
+    },
+    "xadc_auxiliary_15_pn": {
+      "images_sha256": [
+        "586d4cb64a9cb0266634158346548049cbbaee66be6c70561bcc85a52e8cbfa4"
+      ],
+      "scope": "Native Basys 3 auxiliary XADC pad configuration with fixed placement and unaffected routing.",
+      "unresolved_positions": []
+    },
+    "xadc_auxiliary_15_reference": {
+      "images_sha256": [
+        "d5e0b4aafd07133705a65e4fd08dd045f829b918ca8438175acaf7450ad4ccdd"
+      ],
+      "scope": "Native Basys 3 auxiliary XADC pad configuration with fixed placement and unaffected routing.",
+      "unresolved_positions": []
+    },
+    "xadc_auxiliary_6_n": {
+      "images_sha256": [
+        "818ec8d22de1224acf4867500d4b4fea0e5f9ecacdd39531f2a5e34f47508d97"
+      ],
+      "scope": "Native Basys 3 auxiliary XADC pad configuration with fixed placement and unaffected routing.",
+      "unresolved_positions": []
+    },
+    "xadc_auxiliary_6_p": {
+      "images_sha256": [
+        "b4b490dedf72a27a8bc9eb761ebd2cd971f2c3b4c84fdfa706c10b617252000b"
+      ],
+      "scope": "Native Basys 3 auxiliary XADC pad configuration with fixed placement and unaffected routing.",
+      "unresolved_positions": []
+    },
+    "xadc_auxiliary_6_pn": {
+      "images_sha256": [
+        "3c45a7c5eb1745d8d0424622a2eb8d39921acfcbf8a1ab77c3c9be62fceacceb"
+      ],
+      "scope": "Native Basys 3 auxiliary XADC pad configuration with fixed placement and unaffected routing.",
+      "unresolved_positions": []
+    },
+    "xadc_auxiliary_6_reference": {
+      "images_sha256": [
+        "8a7184a49bcf9653e55a8bd720e7fc2f8f8e4b19310d9d665b0d4a07292608ba"
+      ],
+      "scope": "Native Basys 3 auxiliary XADC pad configuration with fixed placement and unaffected routing.",
+      "unresolved_positions": []
+    },
+    "xadc_auxiliary_7_n": {
+      "images_sha256": [
+        "8593eed0a7c633ae583d265aeb8e3deead82f8f5d41afb71958076bb481f2988"
+      ],
+      "scope": "Native Basys 3 auxiliary XADC pad configuration with fixed placement and unaffected routing.",
+      "unresolved_positions": []
+    },
+    "xadc_auxiliary_7_p": {
+      "images_sha256": [
+        "74e70c734927aef02bcb4aedbb26daf5e6958611d30272255b42bfa613ff8d6c"
+      ],
+      "scope": "Native Basys 3 auxiliary XADC pad configuration with fixed placement and unaffected routing.",
+      "unresolved_positions": []
+    },
+    "xadc_auxiliary_7_pn": {
+      "images_sha256": [
+        "ae43e2025639b995497bf078ef05804206bc53ed5434cdefd98695f2a5c0c6bc"
+      ],
+      "scope": "Native Basys 3 auxiliary XADC pad configuration with fixed placement and unaffected routing.",
+      "unresolved_positions": []
+    },
+    "xadc_auxiliary_7_reference": {
+      "images_sha256": [
+        "34155fa6c3eaa00e47746dd4a520288af18cc13e2d9b3eb887858c4564a0b9a3"
+      ],
+      "scope": "Native Basys 3 auxiliary XADC pad configuration with fixed placement and unaffected routing.",
       "unresolved_positions": []
     }
   },
