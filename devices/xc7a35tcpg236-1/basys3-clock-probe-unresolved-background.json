@@ -1,5 +1,5 @@
 {
-  "coverage_snapshot_sha256": "7cbca023dc0384aae47b4e2d22f77cf4ef3a5cca21d5dea0d6ee89841754d20b",
+  "coverage_snapshot_sha256": "479d6375a9235f1a6e30c70ab0cb0b5301ab01711a037af6595eabe17b924335",
   "groups": {
     "phaser_lower_source_0": {
       "images_sha256": [
@@ -9,7 +9,6 @@
       "unresolved_positions": [
         "0040151c_031_19",
         "0040151c_037_17",
-        "0040151c_037_22",
         "0040151c_037_23",
         "0040151c_037_24",
         "0040151c_038_19",
@@ -377,7 +376,6 @@
       "unresolved_positions": [
         "0040151c_031_19",
         "0040151c_037_17",
-        "0040151c_037_22",
         "0040151c_037_23",
         "0040151c_037_24",
         "0040151c_038_19",
@@ -466,7 +464,6 @@
       "unresolved_positions": [
         "0040151c_031_19",
         "0040151c_037_17",
-        "0040151c_037_22",
         "0040151c_037_23",
         "0040151c_037_24",
         "0040151c_038_19",
@@ -555,7 +552,6 @@
       "unresolved_positions": [
         "0040151c_031_19",
         "0040151c_037_17",
-        "0040151c_037_22",
         "0040151c_037_23",
         "0040151c_037_24",
         "0040151c_038_19",
@@ -644,7 +640,6 @@
       "unresolved_positions": [
         "0040151c_031_19",
         "0040151c_037_17",
-        "0040151c_037_22",
         "0040151c_037_23",
         "0040151c_037_24",
         "0040151c_038_19",
@@ -732,7 +727,6 @@
       "scope": "Fixed-endpoint PHASER reference-clock channel selection. Pending positions include shared backgrounds and any unassigned individual routing bits.",
       "unresolved_positions": [
         "0000151c_031_19",
-        "0000151c_037_22",
         "0000151c_037_23",
         "0000151c_037_24",
         "0000151c_038_19",
@@ -818,7 +812,6 @@
       "scope": "Fixed-endpoint PHASER reference-clock channel selection. Pending positions include shared backgrounds and any unassigned individual routing bits.",
       "unresolved_positions": [
         "0000151c_031_19",
-        "0000151c_037_22",
         "0000151c_037_23",
         "0000151c_037_24",
         "0000151c_038_19",
@@ -905,7 +898,6 @@
       "unresolved_positions": [
         "0040151c_031_19",
         "0040151c_037_17",
-        "0040151c_037_22",
         "0040151c_037_23",
         "0040151c_037_24",
         "0040151c_038_19",
@@ -994,7 +986,6 @@
       "unresolved_positions": [
         "0040151c_031_19",
         "0040151c_037_17",
-        "0040151c_037_22",
         "0040151c_037_23",
         "0040151c_037_24",
         "0040151c_038_19",
@@ -1083,7 +1074,6 @@
       "unresolved_positions": [
         "0040151c_031_19",
         "0040151c_037_17",
-        "0040151c_037_22",
         "0040151c_037_23",
         "0040151c_037_24",
         "0040151c_038_19",
@@ -1171,7 +1161,6 @@
       "scope": "Fixed-endpoint PHASER reference-clock channel selection. Pending positions include shared backgrounds and any unassigned individual routing bits.",
       "unresolved_positions": [
         "0000151c_031_19",
-        "0000151c_037_22",
         "0000151c_037_23",
         "0000151c_037_24",
         "0000151c_038_19",
@@ -1257,7 +1246,6 @@
       "scope": "Fixed-endpoint PHASER reference-clock channel selection. Pending positions include shared backgrounds and any unassigned individual routing bits.",
       "unresolved_positions": [
         "0000151c_031_19",
-        "0000151c_037_22",
         "0000151c_037_23",
         "0000151c_037_24",
         "0000151c_038_19",
@@ -1343,7 +1331,6 @@
       "scope": "Fixed-endpoint PHASER reference-clock channel selection. Pending positions include shared backgrounds and any unassigned individual routing bits.",
       "unresolved_positions": [
         "0000151c_031_19",
-        "0000151c_037_22",
         "0000151c_037_23",
         "0000151c_037_24",
         "0000151c_038_19",
@@ -1429,7 +1416,6 @@
       "scope": "Fixed-endpoint PHASER reference-clock channel selection. Pending positions include shared backgrounds and any unassigned individual routing bits.",
       "unresolved_positions": [
         "0000151c_031_19",
-        "0000151c_037_22",
         "0000151c_037_23",
         "0000151c_037_24",
         "0000151c_038_19",
@@ -1515,7 +1501,6 @@
       "scope": "Fixed-endpoint PHASER reference-clock channel selection. Pending positions include shared backgrounds and any unassigned individual routing bits.",
       "unresolved_positions": [
         "0000151c_031_19",
-        "0000151c_037_22",
         "0000151c_037_23",
         "0000151c_037_24",
         "0000151c_038_19",
@@ -1602,7 +1587,6 @@
       "unresolved_positions": [
         "0040151c_031_19",
         "0040151c_037_17",
-        "0040151c_037_22",
         "0040151c_037_23",
         "0040151c_037_24",
         "0040151c_038_19",
@@ -1691,7 +1675,6 @@
       "unresolved_positions": [
         "0040151c_031_19",
         "0040151c_037_17",
-        "0040151c_037_22",
         "0040151c_037_23",
         "0040151c_037_24",
         "0040151c_038_19",
@@ -1780,7 +1763,6 @@
       "unresolved_positions": [
         "0040151c_031_19",
         "0040151c_037_17",
-        "0040151c_037_22",
         "0040151c_037_23",
         "0040151c_037_24",
         "0040151c_038_19",
@@ -1869,7 +1851,6 @@
       "unresolved_positions": [
         "0040151c_031_19",
         "0040151c_037_17",
-        "0040151c_037_22",
         "0040151c_037_23",
         "0040151c_037_24",
         "0040151c_038_19",
@@ -1958,7 +1939,6 @@
       "unresolved_positions": [
         "0040151c_031_19",
         "0040151c_037_17",
-        "0040151c_037_22",
         "0040151c_037_23",
         "0040151c_037_24",
         "0040151c_038_19",
@@ -2047,7 +2027,6 @@
       "unresolved_positions": [
         "0040151c_031_19",
         "0040151c_037_17",
-        "0040151c_037_22",
         "0040151c_037_23",
         "0040151c_037_24",
         "0040151c_038_19",
@@ -2135,7 +2114,6 @@
       "scope": "Fixed-endpoint PHASER reference-clock channel selection. Pending positions include shared backgrounds and any unassigned individual routing bits.",
       "unresolved_positions": [
         "0000151c_031_19",
-        "0000151c_037_22",
         "0000151c_037_23",
         "0000151c_037_24",
         "0000151c_038_19",
@@ -2221,7 +2199,6 @@
       "scope": "Fixed-endpoint PHASER reference-clock channel selection. Pending positions include shared backgrounds and any unassigned individual routing bits.",
       "unresolved_positions": [
         "0000151c_031_19",
-        "0000151c_037_22",
         "0000151c_037_23",
         "0000151c_037_24",
         "0000151c_038_19",
@@ -2307,7 +2284,6 @@
       "scope": "Fixed-endpoint PHASER reference-clock channel selection. Pending positions include shared backgrounds and any unassigned individual routing bits.",
       "unresolved_positions": [
         "0000151c_031_19",
-        "0000151c_037_22",
         "0000151c_037_23",
         "0000151c_037_24",
         "0000151c_038_19",
@@ -2393,7 +2369,6 @@
       "scope": "Fixed-endpoint PHASER reference-clock channel selection. Pending positions include shared backgrounds and any unassigned individual routing bits.",
       "unresolved_positions": [
         "0000151c_031_19",
-        "0000151c_037_22",
         "0000151c_037_23",
         "0000151c_037_24",
         "0000151c_038_19",
@@ -2479,7 +2454,6 @@
       "scope": "Fixed-endpoint PHASER reference-clock channel selection. Pending positions include shared backgrounds and any unassigned individual routing bits.",
       "unresolved_positions": [
         "0000151c_031_19",
-        "0000151c_037_22",
         "0000151c_037_23",
         "0000151c_037_24",
         "0000151c_038_19",
@@ -2565,7 +2539,6 @@
       "scope": "Fixed-endpoint PHASER reference-clock channel selection. Pending positions include shared backgrounds and any unassigned individual routing bits.",
       "unresolved_positions": [
         "0000151c_031_19",
-        "0000151c_037_22",
         "0000151c_037_23",
         "0000151c_037_24",
         "0000151c_038_19",
@@ -2654,7 +2627,6 @@
       "scope": "Four upper source 0 route images.",
       "unresolved_positions": [
         "0000151c_031_19",
-        "0000151c_037_22",
         "0000151c_037_23",
         "0000151c_037_24",
         "0000151c_038_19",
@@ -3099,7 +3071,7 @@
   },
   "part": "xc7a35tcpg236-1",
   "status": "observed-role-pending",
-  "unresolved_set_positions": 231,
+  "unresolved_set_positions": 229,
   "vivado": "2026.2",
   "vivado_build": "6713330"
 }
