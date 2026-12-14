@@ -1,0 +1,90 @@
+{
+  "checkpoint_sha256": "6ad90ea16df632fb4f23cc6a8dfe3b75d6a64a46c2ff5fee091b3fc0ac72ab47",
+  "part": "xc7a35tcpg236-1",
+  "region_aware_routing_sha256": "71084cbd7728d4f102e6d5844d27a9ba987386c1f0148ed69642484a1a9c130b",
+  "results": {
+    "hold": {
+      "check": "hold",
+      "constraint_ps": 900,
+      "metrics": {
+        "calibrated_data": {
+          "false_failures": 4,
+          "false_passes": 20,
+          "max_abs_ps": 526.0,
+          "median_abs_ps": 160.0,
+          "p95_abs_ps": 406.0
+        },
+        "physical_routing": {
+          "false_failures": 0,
+          "false_passes": 22,
+          "max_abs_ps": 790.0,
+          "median_abs_ps": 315.5,
+          "p95_abs_ps": 621.0
+        },
+        "raw": {
+          "false_failures": 0,
+          "false_passes": 46,
+          "max_abs_ps": 3306.0,
+          "median_abs_ps": 1381.0,
+          "p95_abs_ps": 2937.0
+        },
+        "region_aware_routing": {
+          "false_failures": 0,
+          "false_passes": 20,
+          "max_abs_ps": 469.0,
+          "median_abs_ps": 158.0,
+          "p95_abs_ps": 385.0
+        }
+      },
+      "paths": 92,
+      "paths_sha256": "f64e4180a025afca51ebeffc7b5759f76cab7aaff1264f03e05516d18afd7e08",
+      "predictions_sha256": "43e06649ab623f73e8765f3003187ea260f3801a1124b2717f6a3d92c260fa53",
+      "reference_failures": 46,
+      "verification_sha256": "0c88d756cb1b30ea3352029916d215988d9a608888775816b45d789c9d3e3934"
+    },
+    "setup": {
+      "check": "setup",
+      "constraint_ps": 2800,
+      "metrics": {
+        "calibrated_data": {
+          "false_failures": 8,
+          "false_passes": 2,
+          "max_abs_ps": 568.0,
+          "median_abs_ps": 149.5,
+          "p95_abs_ps": 318.0
+        },
+        "physical_routing": {
+          "false_failures": 17,
+          "false_passes": 0,
+          "max_abs_ps": 912.0,
+          "median_abs_ps": 276.0,
+          "p95_abs_ps": 628.0
+        },
+        "raw": {
+          "false_failures": 0,
+          "false_passes": 19,
+          "max_abs_ps": 869.0,
+          "median_abs_ps": 339.5,
+          "p95_abs_ps": 570.0
+        },
+        "region_aware_routing": {
+          "false_failures": 10,
+          "false_passes": 0,
+          "max_abs_ps": 440.0,
+          "median_abs_ps": 85.5,
+          "p95_abs_ps": 329.0
+        }
+      },
+      "paths": 92,
+      "paths_sha256": "79b50b7fb0890a410e981fc48a3ebe00f620301e475df58bb94582485765184b",
+      "predictions_sha256": "17ac6af99d2d1f8c89e03979000887229b2bdb63a4fab429c609a2beb84058be",
+      "reference_failures": 47,
+      "verification_sha256": "02178464352ba53086ea3c87bde2f64e76377b755d531769766e9eec4fd269c6"
+    }
+  },
+  "scope": "Stressed setup and hold slack on the same 92 independently routed CLB paths at the Vivado slow and fast corners",
+  "seed": 220,
+  "slack_verifier_sha256": "f74b70f32da5d7abe5856ad8fcf9004f3bc7fbdc777a0123afc6e132cd677787",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
