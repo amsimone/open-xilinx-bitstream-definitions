@@ -1,0 +1,282 @@
+{
+  "analog_selectors": [
+    "38_88",
+    "39_39"
+  ],
+  "channels": {
+    "6": {
+      "analog_routes": [
+        {
+          "buffer": "aux_p_IBUF_inst",
+          "buffer_site": "IOB_X1Y86",
+          "monitor_pin": "monitor/VAUXP[6]",
+          "net": "aux_p_IBUF",
+          "pin": "J3",
+          "pips": "MONITOR_BOT_X46Y79/MONITOR_BOT.MONITOR_VERT_VAUXP6->MONITOR_VAUXP6 MONITOR_MID_X46Y89/MONITOR_MID.MONITOR_HORIZ_VAUXP6->MONITOR_VERT_VAUXP6 RIOB33_X43Y85/RIOB33.IOB_PADOUT0->RIOB_MONITOR_P",
+          "port": "aux_p",
+          "route": " { RIOB33_X43Y85/IOB_PADOUT0 RIOB33_X43Y85/RIOB_MONITOR_P MONITOR_MID_X46Y89/MONITOR_VERT_VAUXP6 MONITOR_BOT_X46Y79/MONITOR_VAUXP6 }  ",
+          "standard": "LVCMOS18"
+        },
+        {
+          "buffer": "aux_n_IBUF_inst",
+          "buffer_site": "IOB_X1Y85",
+          "monitor_pin": "monitor/VAUXN[6]",
+          "net": "aux_n_IBUF",
+          "pin": "K3",
+          "pips": "MONITOR_BOT_X46Y79/MONITOR_BOT.MONITOR_VERT_VAUXN6->MONITOR_VAUXN6 MONITOR_MID_X46Y89/MONITOR_MID.MONITOR_HORIZ_VAUXN6->MONITOR_VERT_VAUXN6 RIOB33_X43Y85/RIOB33.IOB_PADOUT1->RIOB_MONITOR_N",
+          "port": "aux_n",
+          "route": " { RIOB33_X43Y85/IOB_PADOUT1 RIOB33_X43Y85/RIOB_MONITOR_N MONITOR_MID_X46Y89/MONITOR_VERT_VAUXN6 MONITOR_BOT_X46Y79/MONITOR_VAUXN6 }  ",
+          "standard": "LVCMOS18"
+        }
+      ],
+      "digital_reference_sha256": "a19a9eb4eb39c917fbd6f0e7ebe86845c5956cfba62cccc3a317e117fabfc12a",
+      "digital_to_analog_tile_delta": {
+        "04_14": 0,
+        "04_78": 0,
+        "06_12": 0,
+        "06_76": 0,
+        "28_18": 0,
+        "29_109": 0,
+        "38_32": 0,
+        "38_42": 0,
+        "38_86": 0,
+        "38_88": 1,
+        "39_39": 1,
+        "39_41": 0,
+        "39_85": 0,
+        "39_95": 0
+      },
+      "native_cases": {
+        "n": {
+          "bitstream_sha256": "818ec8d22de1224acf4867500d4b4fea0e5f9ecacdd39531f2a5e34f47508d97",
+          "routes": {
+            "fully routed nets": 30,
+            "nets with routing errors": 0,
+            "routable nets": 30
+          },
+          "signed_delta": {
+            "000015a6_071_02": 0,
+            "000015a6_071_08": 0,
+            "000015a6_071_14": 0,
+            "000015a7_071_09": 0,
+            "000015a7_072_01": 0,
+            "000015a7_072_07": 0
+          }
+        },
+        "p": {
+          "bitstream_sha256": "b4b490dedf72a27a8bc9eb761ebd2cd971f2c3b4c84fdfa706c10b617252000b",
+          "routes": {
+            "fully routed nets": 30,
+            "nets with routing errors": 0,
+            "routable nets": 30
+          },
+          "signed_delta": {
+            "000015a6_073_24": 0,
+            "000015a6_073_30": 0,
+            "000015a6_074_22": 0,
+            "000015a7_074_17": 0,
+            "000015a7_074_23": 0,
+            "000015a7_074_29": 0
+          }
+        },
+        "pn": {
+          "bitstream_sha256": "3c45a7c5eb1745d8d0424622a2eb8d39921acfcbf8a1ab77c3c9be62fceacceb",
+          "routes": {
+            "fully routed nets": 29,
+            "nets with routing errors": 0,
+            "routable nets": 29
+          },
+          "signed_delta": {
+            "000015a6_071_02": 0,
+            "000015a6_071_08": 0,
+            "000015a6_071_14": 0,
+            "000015a6_073_24": 0,
+            "000015a6_073_30": 0,
+            "000015a6_074_22": 0,
+            "000015a7_071_09": 0,
+            "000015a7_072_01": 0,
+            "000015a7_072_07": 0,
+            "000015a7_074_17": 0,
+            "000015a7_074_23": 0,
+            "000015a7_074_29": 0
+          }
+        }
+      },
+      "reference_sha256": "8a7184a49bcf9653e55a8bd720e7fc2f8f8e4b19310d9d665b0d4a07292608ba",
+      "tile": "RIOB33_X43Y85"
+    },
+    "7": {
+      "analog_routes": [
+        {
+          "buffer": "aux_p_IBUF_inst",
+          "buffer_site": "IOB_X1Y82",
+          "monitor_pin": "monitor/VAUXP[7]",
+          "net": "aux_p_IBUF",
+          "pin": "M2",
+          "pips": "MONITOR_BOT_X46Y79/MONITOR_BOT.MONITOR_HORIZ_VAUXP7->MONITOR_VERT_VAUXP7 MONITOR_BOT_X46Y79/MONITOR_BOT.MONITOR_VERT_VAUXP7->MONITOR_VAUXP7 RIOB33_X43Y81/RIOB33.IOB_PADOUT0->RIOB_MONITOR_P",
+          "port": "aux_p",
+          "route": " { RIOB33_X43Y81/IOB_PADOUT0 RIOB33_X43Y81/RIOB_MONITOR_P MONITOR_BOT_X46Y79/MONITOR_VERT_VAUXP7 MONITOR_BOT_X46Y79/MONITOR_VAUXP7 }  ",
+          "standard": "LVCMOS18"
+        },
+        {
+          "buffer": "aux_n_IBUF_inst",
+          "buffer_site": "IOB_X1Y81",
+          "monitor_pin": "monitor/VAUXN[7]",
+          "net": "aux_n_IBUF",
+          "pin": "M1",
+          "pips": "MONITOR_BOT_X46Y79/MONITOR_BOT.MONITOR_HORIZ_VAUXN7->MONITOR_VERT_VAUXN7 MONITOR_BOT_X46Y79/MONITOR_BOT.MONITOR_VERT_VAUXN7->MONITOR_VAUXN7 RIOB33_X43Y81/RIOB33.IOB_PADOUT1->RIOB_MONITOR_N",
+          "port": "aux_n",
+          "route": " { RIOB33_X43Y81/IOB_PADOUT1 RIOB33_X43Y81/RIOB_MONITOR_N MONITOR_BOT_X46Y79/MONITOR_VERT_VAUXN7 MONITOR_BOT_X46Y79/MONITOR_VAUXN7 }  ",
+          "standard": "LVCMOS18"
+        }
+      ],
+      "digital_reference_sha256": "0ab77e950ca3616ac5ac2cbb51018b53aa42309fb3d2bb15df05e87cbdef53f0",
+      "digital_to_analog_tile_delta": {
+        "04_78": 0,
+        "06_14": 0,
+        "06_76": 0,
+        "07_15": 0,
+        "28_18": 0,
+        "29_109": 0,
+        "38_32": 0,
+        "38_42": 0,
+        "38_86": 0,
+        "38_88": 1,
+        "39_39": 1,
+        "39_41": 0,
+        "39_85": 0,
+        "39_95": 0
+      },
+      "native_cases": {
+        "n": {
+          "bitstream_sha256": "8593eed0a7c633ae583d265aeb8e3deead82f8f5d41afb71958076bb481f2988",
+          "routes": {
+            "fully routed nets": 30,
+            "nets with routing errors": 0,
+            "routable nets": 30
+          },
+          "signed_delta": {
+            "000015a6_063_02": 0,
+            "000015a6_063_08": 0,
+            "000015a6_063_14": 0,
+            "000015a7_063_09": 0,
+            "000015a7_064_01": 0,
+            "000015a7_064_07": 0
+          }
+        },
+        "p": {
+          "bitstream_sha256": "74e70c734927aef02bcb4aedbb26daf5e6958611d30272255b42bfa613ff8d6c",
+          "routes": {
+            "fully routed nets": 30,
+            "nets with routing errors": 0,
+            "routable nets": 30
+          },
+          "signed_delta": {
+            "000015a6_065_24": 0,
+            "000015a6_065_30": 0,
+            "000015a6_066_22": 0,
+            "000015a7_066_17": 0,
+            "000015a7_066_23": 0,
+            "000015a7_066_29": 0
+          }
+        },
+        "pn": {
+          "bitstream_sha256": "ae43e2025639b995497bf078ef05804206bc53ed5434cdefd98695f2a5c0c6bc",
+          "routes": {
+            "fully routed nets": 29,
+            "nets with routing errors": 0,
+            "routable nets": 29
+          },
+          "signed_delta": {
+            "000015a6_063_02": 0,
+            "000015a6_063_08": 0,
+            "000015a6_063_14": 0,
+            "000015a6_065_24": 0,
+            "000015a6_065_30": 0,
+            "000015a6_066_22": 0,
+            "000015a7_063_09": 0,
+            "000015a7_064_01": 0,
+            "000015a7_064_07": 0,
+            "000015a7_066_17": 0,
+            "000015a7_066_23": 0,
+            "000015a7_066_29": 0
+          }
+        }
+      },
+      "reference_sha256": "34155fa6c3eaa00e47746dd4a520288af18cc13e2d9b3eb887858c4564a0b9a3",
+      "tile": "RIOB33_X43Y81"
+    }
+  },
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "000015a6",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "63": "00004104",
+        "65": "41000000",
+        "66": "00400000",
+        "71": "00004104",
+        "73": "41000000",
+        "74": "00400000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "000015a7",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "63": "00000200",
+        "64": "00000082",
+        "66": "20820000",
+        "71": "00000200",
+        "72": "00000082",
+        "74": "20820000"
+      }
+    }
+  ],
+  "digital_plan_sha256": "3c1acdfaf588f5d5f141a4802b2fa1206cef7e75cb958cda325b347ec9afae43",
+  "part": "xc7a35tcpg236-1",
+  "scope": "Dedicated analog auxiliary pads on Basys 3 package channels 6 and 7 with fixed XADC INIT and placement",
+  "status": "controlled-xadc-auxiliary-pads-transferred",
+  "tile_relative_pad_fields": {
+    "n": {
+      "38_02": 0,
+      "38_08": 0,
+      "38_14": 0,
+      "39_09": 0,
+      "39_33": 0,
+      "39_39": 0
+    },
+    "p": {
+      "38_118": 0,
+      "38_88": 0,
+      "38_94": 0,
+      "39_113": 0,
+      "39_119": 0,
+      "39_125": 0
+    },
+    "pn": {
+      "38_02": 0,
+      "38_08": 0,
+      "38_118": 0,
+      "38_14": 0,
+      "38_88": 0,
+      "38_94": 0,
+      "39_09": 0,
+      "39_113": 0,
+      "39_119": 0,
+      "39_125": 0,
+      "39_33": 0,
+      "39_39": 0
+    }
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
