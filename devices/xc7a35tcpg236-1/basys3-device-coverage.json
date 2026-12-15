@@ -1183,6 +1183,22 @@
       "top": "dense_routing_probe"
     },
     {
+      "bitstream_sha256": "b03660b6e30cb22e9161e7de0e5d76c1729f0a0c75a89c9f1a9a938f8c696d3b",
+      "feature_ledger_sha256": "4528070a7ef18c77d823f0cbac81d3176b3a8b02cf195d46410a491709f87841",
+      "frames_sha256": "3406cfe3ac1fb86f4f145fe5fd2034c3f76f7283d90003f83f3a3936368188b5",
+      "replay_feature_evidence_sha256": "876b9d59ff38863c8a3c1537c18e4b6cbbf9670958d773f034a5a43bf7e88ead",
+      "seed": 82,
+      "top": "dense_routing_probe"
+    },
+    {
+      "bitstream_sha256": "ef387da615e09c5eb09116868cc16770b4cb2919198ea1922a6ad63241ad662f",
+      "feature_ledger_sha256": "5dcae450b286db82ba40cb2f1e5001d7fe3a4f5f50c611e5f24ab341efcc9e35",
+      "frames_sha256": "64d990d111334379b7ec2b9d9463f65eb5348f6349b5e6904c3bea660051755a",
+      "replay_feature_evidence_sha256": "06f7b37996cc2d66ec5323c5e6d16693789a139fdd137a016efb9d792c388e2e",
+      "seed": 91,
+      "top": "dense_routing_probe"
+    },
+    {
       "bitstream_sha256": "0862b1d543ee21c65b6fbbec41d60c6b91bf32b24d5b19d50b1c1b123492cdd4",
       "feature_ledger_sha256": "b59cac37fe370518a1b6021f7bb33bb723946608483779bde46e5b1c477ebb05",
       "frames_sha256": "f63e6fc0fb39a48149f831f519505bedb16836598bd43f8a90376c9964ff51ab",
@@ -1216,16 +1232,16 @@
       "essential_without_role": 5591,
       "frame_ecc": 56992,
       "observed_set_without_xray": 798,
-      "open_assigned": 5710515,
-      "open_set": 5381234,
+      "open_assigned": 6411464,
+      "open_set": 6133561,
       "positions": 14169088,
-      "positions_corroborated_or_controlled": 6183659,
+      "positions_corroborated_or_controlled": 6733086,
       "tile_window": 12564244,
       "unattributed_data_positions": 2254766,
       "unexplained": 229,
-      "unobserved_data_positions": 7528856,
-      "vivado_corroborated": 5697079,
-      "vivado_set": 5991382,
+      "unobserved_data_positions": 7037504,
+      "vivado_corroborated": 6398394,
+      "vivado_set": 6624020,
       "xray_candidate": 11857330
     }
   },
@@ -1493,9 +1509,9 @@
         "implicit_controlled": 108,
         "named": 3636,
         "named_controlled": 476,
-        "named_replayed": 3528,
-        "named_replayed_at_multiple_tiles": 3484,
-        "named_replayed_in_multiple_clock_rows": 3394,
+        "named_replayed": 3539,
+        "named_replayed_at_multiple_tiles": 3501,
+        "named_replayed_in_multiple_clock_rows": 3427,
         "named_verified": 3636
       },
       "INT_R": {
@@ -1503,18 +1519,18 @@
         "implicit_controlled": 108,
         "named": 3636,
         "named_controlled": 463,
-        "named_replayed": 3530,
-        "named_replayed_at_multiple_tiles": 3465,
-        "named_replayed_in_multiple_clock_rows": 3378,
+        "named_replayed": 3538,
+        "named_replayed_at_multiple_tiles": 3484,
+        "named_replayed_in_multiple_clock_rows": 3417,
         "named_verified": 3636
       }
     },
-    "template_table_sha256": "c27d05f83afc7da693cc1874f06b29278b9c8a642458a99d31734824d729abc2"
+    "template_table_sha256": "a0f2956cf2f1733bee9eea54d5f99915f4a1e5017fbdc103f514822a065a2ad6"
   },
   "observations": {
-    "set_positions": 6021301,
+    "set_positions": 6653665,
     "set_positions_without_candidate_or_independent_evidence": 229,
-    "set_positions_without_independent_evidence": 396051
+    "set_positions_without_independent_evidence": 337992
   },
   "part": "xc7a35tcpg236-1",
   "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
@@ -1524,16 +1540,16 @@
     "essential_without_role": 5591,
     "frame_ecc": 70304,
     "observed_set_without_xray": 798,
-    "open_assigned": 5728928,
-    "open_set": 5399647,
+    "open_assigned": 6429877,
+    "open_set": 6151974,
     "positions": 17478656,
-    "positions_corroborated_or_controlled": 8948459,
+    "positions_corroborated_or_controlled": 9497886,
     "tile_window": 15636244,
     "unattributed_data_positions": 2786222,
     "unexplained": 229,
-    "unobserved_data_positions": 8060312,
-    "vivado_corroborated": 5697079,
-    "vivado_set": 6009795,
+    "unobserved_data_positions": 7568960,
+    "vivado_corroborated": 6398394,
+    "vivado_set": 6642433,
     "xray_candidate": 14622130
   },
   "prjxray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
@@ -2139,6 +2155,7 @@
     "8bf26bae9644b258f60ec332696cf49f5bcaacff898af5efa0082610fcd974e5": 585,
     "8c2f6bf293302b628d35be20e3d6a947a061113fcb96e0e00801ef94a6aad3c5": 73346,
     "8c6c0495103a5ffe5c93fae0aa9329a22a946855c1d954192ede0b56ab76feda": 625,
+    "8cb5f40fd186ca0812af1fb458962596a37d158644eb3416592e374a2b203638": 1587296,
     "8cc9c97175bdb0f6cbff1a772de7ff2aac0c700395f9440be9ca29b234fe668a": 569,
     "8edac7f2facc360159f18fa563c84a0bf82d2ee5b4557a1eb074a8292d5b9aa7": 313,
     "8ee2a39ab6e686e3d8bb265bc507c2d7604da5f4c9eae4ee7cff938f27f1d7e7": 1244,
@@ -2170,6 +2187,7 @@
     "98c79c37e7a57ee2b7ff55b6603536252f2a11dde0d63c09eef93a67fc892275": 621,
     "98ccf9a9780564a44433835277f179f6336ba39e87c9cac83b6513b2784de8ca": 657,
     "99bbd1875d7c1cce815066d8a4b04e723f3ccbe505250c5b39c1c5a80e3fcb94": 643,
+    "9a36fea517b1a0a9d625589474b8690f18e876f79e52bacf11cf5331d54ce9e2": 1536687,
     "9a3ee619981a855847a4fa7ee5c89cd5450112ebc784ed6818ea81c3efe6a7c2": 655,
     "9a67a7bf76d753c66b45f8df20131455484f288bbc1c83c2486b93dbff3e4b45": 656,
     "9a7cf7d818c77cf61466681d0a02aba5c462d9dc445eabb299a0ae17f16b8d1a": 658,
