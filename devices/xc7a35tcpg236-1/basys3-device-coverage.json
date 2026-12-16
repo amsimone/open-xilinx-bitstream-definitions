@@ -1247,6 +1247,30 @@
       "top": "dense_routing_probe"
     },
     {
+      "bitstream_sha256": "8e36fd138ad9e6d176e7105dc154c3a677eb1d4985e7dcdb4b9fc05460e9dc84",
+      "feature_ledger_sha256": "417e32970edad995bdf7fdab75ccb3ad75fd8e30d3acaa9054f16a31a865d1e1",
+      "frames_sha256": "9c370b6a494ad726065cc2dca8673e54a24f34cae2ce5821d90687b89d10aa2c",
+      "replay_feature_evidence_sha256": "2aff9d974bf06bcf64d27287cb54353b5837fc439790bf0fa0c48aa44e6dc25f",
+      "seed": 1,
+      "top": "dense_routing_probe"
+    },
+    {
+      "bitstream_sha256": "9984e3a7bdb9c6e6256ac374c3deb83126e6e9342e454ba31c0eba36bcc733dc",
+      "feature_ledger_sha256": "e35505c96d79a4d8b1dd5326b40188ad510323e94a88771857d668d47a5d0ee2",
+      "frames_sha256": "0c68f552d119d4760e79d66a874d3582132b232a2f5f83a4e949c7b65b7eeaf9",
+      "replay_feature_evidence_sha256": "f6f1ab7e44893e2fbf454462341fa10f25f9fa1dae74ac7640bf314c89dcf910",
+      "seed": 1,
+      "top": "dense_routing_probe"
+    },
+    {
+      "bitstream_sha256": "7a321983b5d5798d4c755876c3c0ce3538144ffe05a62d8fbb4f19241482df7a",
+      "feature_ledger_sha256": "c4f0529289504ffab6702007221a56fcb27de0e3a647e668300ec088bd1c79b4",
+      "frames_sha256": "f6b9eb4501774cca9c8eee53580bd42349167a5a0c7a640b11542d8b708370d2",
+      "replay_feature_evidence_sha256": "70e12c6636b4af9c957bdc96a2835460ad42d85c3d817e9a4d3de0a18933e463",
+      "seed": 1,
+      "top": "dense_routing_probe"
+    },
+    {
       "bitstream_sha256": "0862b1d543ee21c65b6fbbec41d60c6b91bf32b24d5b19d50b1c1b123492cdd4",
       "feature_ledger_sha256": "b59cac37fe370518a1b6021f7bb33bb723946608483779bde46e5b1c477ebb05",
       "frames_sha256": "f63e6fc0fb39a48149f831f519505bedb16836598bd43f8a90376c9964ff51ab",
@@ -1280,16 +1304,16 @@
       "essential_without_role": 5591,
       "frame_ecc": 56992,
       "observed_set_without_xray": 798,
-      "open_assigned": 7747245,
-      "open_set": 7545947,
+      "open_assigned": 7927189,
+      "open_set": 7729219,
       "positions": 14169088,
-      "positions_corroborated_or_controlled": 7898812,
+      "positions_corroborated_or_controlled": 8069519,
       "tile_window": 12564244,
       "unattributed_data_positions": 2254766,
       "unexplained": 229,
-      "unobserved_data_positions": 5987571,
-      "vivado_corroborated": 7734926,
-      "vivado_set": 7849245,
+      "unobserved_data_positions": 5833240,
+      "vivado_corroborated": 7914972,
+      "vivado_set": 8012423,
       "xray_candidate": 11857330
     }
   },
@@ -1557,9 +1581,9 @@
         "implicit_controlled": 108,
         "named": 3636,
         "named_controlled": 476,
-        "named_replayed": 3549,
-        "named_replayed_at_multiple_tiles": 3516,
-        "named_replayed_in_multiple_clock_rows": 3457,
+        "named_replayed": 3553,
+        "named_replayed_at_multiple_tiles": 3521,
+        "named_replayed_in_multiple_clock_rows": 3461,
         "named_verified": 3636
       },
       "INT_R": {
@@ -1567,18 +1591,18 @@
         "implicit_controlled": 108,
         "named": 3636,
         "named_controlled": 463,
-        "named_replayed": 3547,
-        "named_replayed_at_multiple_tiles": 3512,
-        "named_replayed_in_multiple_clock_rows": 3458,
+        "named_replayed": 3548,
+        "named_replayed_at_multiple_tiles": 3513,
+        "named_replayed_in_multiple_clock_rows": 3460,
         "named_verified": 3636
       }
     },
-    "template_table_sha256": "d420870478b260a7799bbf3222f6437c21d0866d0e63e183f84d7e4e5a703835"
+    "template_table_sha256": "3523065c420f930c8fbfe427656e2c9ab16c81eab89620ad9ca51951ea0dc1c5"
   },
   "observations": {
-    "set_positions": 7878301,
+    "set_positions": 8041407,
     "set_positions_without_candidate_or_independent_evidence": 229,
-    "set_positions_without_independent_evidence": 222229
+    "set_positions_without_independent_evidence": 205862
   },
   "part": "xc7a35tcpg236-1",
   "part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
@@ -1588,16 +1612,16 @@
     "essential_without_role": 5591,
     "frame_ecc": 70304,
     "observed_set_without_xray": 798,
-    "open_assigned": 7765658,
-    "open_set": 7564360,
+    "open_assigned": 7945602,
+    "open_set": 7747632,
     "positions": 17478656,
-    "positions_corroborated_or_controlled": 10663612,
+    "positions_corroborated_or_controlled": 10834319,
     "tile_window": 15636244,
     "unattributed_data_positions": 2786222,
     "unexplained": 229,
-    "unobserved_data_positions": 6519027,
-    "vivado_corroborated": 7734926,
-    "vivado_set": 7867658,
+    "unobserved_data_positions": 6364696,
+    "vivado_corroborated": 7914972,
+    "vivado_set": 8030836,
     "xray_candidate": 14622130
   },
   "prjxray_db": "a90f27c1caefee5276f47440f4c730b50519a86f",
@@ -1805,6 +1829,7 @@
     "02eac2525a8532180772849178a977de333c89f00b21212326c6f9c65d419046": 647,
     "03977cfed56c2c915f9c8b9db75ecd013792d55450f8fdcc0fd67ef2e5c8e1a2": 77575,
     "040ef0c98da5d4a3e8c10743a9abed6ba2c7a9fa9df5f5f61e22168260aba0a9": 21647,
+    "0426026d0ee3b86ae9ec24010dbda1a6cc8174ca228b3672218a08abd1affd6b": 1135240,
     "042dec5dd9a4cc4bb9977ce885bcc7f7c02aa2a302b10e66d10abc2af5b4e671": 613,
     "04468a654ac706f71cec753fd2c28ce10495d46851481b9cfb153937b4528c4f": 2645,
     "04880a18571927c676d23feb847694228df9495df7307c387b69deda360d7860": 622,
@@ -2097,6 +2122,7 @@
     "64bf1fc18df3522b902ccc955a8c9ffe49eff462c1e78b28a530f5541658dd53": 996,
     "64e61862822ab09d7c5ae74c5a36bc4dfd9d585af633f25c63c842d5d4acc6c7": 81037,
     "6566a39b7fefcff87bb979e793e2ae13761188232eaf966870298fcff6524339": 996,
+    "65d6c07d819aa14a9e1913061975fd1264c51d81d14ccef1daaefdcbcde4a9e0": 192779,
     "66130f26821d07456768c6c6b89cf1ee91d391f44e2f810af7e4813d936ed641": 106018,
     "66ae68408850098eb517259c564e6c23071d4d705c9bb918b9ab24477792ab46": 1050,
     "66c17242ab5fafa706f6d5fad4ad4620af9618bce2d397b425282794db4ad29b": 104614,
@@ -2122,6 +2148,7 @@
     "6e8330af68f21d9ce53fcf7bb379472e9491d284f4c7dd1ac77c6054e45ca12c": 11161,
     "6f527fdac7dc9691c29f5e3bd2661b7b57e546ae2c9c764f8642c23f5fae69bb": 2414,
     "6f5c26b1e814fac8d7a2a81b9f101dc3771dd74ab3469e2e617cf2fbd378ebf6": 4277,
+    "7010756489063e9ca8d0e9dcb3e6b69868f218903734bf6fcdcbed6cda8e145a": 188950,
     "71a8b720b0d5b12a797539e7fe1f3ae9df4b11a0e4ecd5272b980a17e1a88eb0": 326,
     "71e3daeb8cb4eae5e11f57a1ad1a4f1afaf6f929779143b3b5f57a7524f6ed28": 614,
     "71f3620ea55657d1b3adb629c58305140d68b01c5b2b517b0ece709150c6dadf": 614,
