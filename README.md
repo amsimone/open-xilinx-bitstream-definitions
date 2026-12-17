@@ -17,19 +17,19 @@ cmp input.bit copy.bit
 
 The `payload` command extracts the raw programming stream. The `fdri` command emits the frame data from FDRI writes in stream order. `verify-crc` recomputes and checks the explicit CRC writes. Generated output paths must be new files.
 
-## Assemble a Basys 3 payload
+## Assemble a full-device payload
 
 ```sh
-target/debug/xc7-bitstream assemble-basys3 part-layout.txt feature-ledger.tsv design.bin
-target/debug/xc7-bitstream assemble-basys3 --crc part-layout.txt feature-ledger.tsv design-crc.bin
+target/debug/xc7-bitstream assemble part-layout.txt feature-ledger.tsv design.bin
+target/debug/xc7-bitstream assemble --crc part-layout.txt feature-ledger.tsv design-crc.bin
 target/debug/xc7-bitstream verify-crc design-crc.bin
 ```
 
-The companion harness exports the frame layout and resolves feature assignments using Project X-Ray. Its encoder check compares the generated payload with OpenXC7 for the clocked timing probe and a separate binary counter build. Physical programming and masked readback are pending.
+The companion harness exports the frame layout and resolves feature assignments using Project X-Ray. The layout carries the part's IDCODE and frame ranges, so the same command assembles any 7-series part; `assemble-basys3` remains as an alias. Its encoder check compares the generated payload with OpenXC7 for the clocked Basys 3 timing probe, a separate Basys 3 binary counter build and a PYNQ-Z2 (`xc7z020clg400-1`) counter build. Physical programming and masked readback are pending.
 
 The [configuration CRC validation](devices/xc7a35tcpg236-1/basys3-configuration-crc.json) reproduced both raw payloads in each of three Vivado reference pairs. The assembler received the frame positions measured in the CRC-disabled references and computed frame ECC and the two configuration CRC words.
 
-Use `assemble-basys3 --startup-cor0 HEX` to supply the startup settings in COR0, with `--crc` before that option to include configuration CRC checks. Use the complete COR0 word and keep the other COR0 fields at their Basys 3 defaults. The [startup validation](devices/xc7a35tcpg236-1/basys3-configuration-startup.json) matches 12 full Vivado payloads, including two mixed startup settings and a mixed case with CRC. [AMD configuration register definitions](https://docs.amd.com/api/khub/documents/FOs3lXmlcWxBhTIFxVKyGA/content#page=108)
+Use `assemble --startup-cor0 HEX` to supply the startup settings in COR0, with `--crc` before that option to include configuration CRC checks. Use the complete COR0 word and keep the other COR0 fields at their Basys 3 defaults. The [startup validation](devices/xc7a35tcpg236-1/basys3-configuration-startup.json) matches 12 full Vivado payloads, including two mixed startup settings and a mixed case with CRC. [AMD configuration register definitions](https://docs.amd.com/api/khub/documents/FOs3lXmlcWxBhTIFxVKyGA/content#page=108)
 
 The [startup clock validation](devices/xc7a35tcpg236-1/basys3-configuration-user-clock.json) matches five full payloads. Vivado selected `UserClk` when the `STARTUPE2.CLK` input was active. With that input tied low, Vivado selected `Cclk`. Both designs also matched the explicit `JtagClk` encoding.
 

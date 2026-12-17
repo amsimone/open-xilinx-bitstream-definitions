@@ -1,4 +1,4 @@
-use xc7_bitstream::{Bitstream, FormatError, Operation, FDRI};
+use xc7_bitstream::{Bitstream, FormatError, Operation, FDRI, IDCODE};
 
 fn bytes(words: &[u32]) -> Vec<u8> {
     words.iter().flat_map(|word| word.to_be_bytes()).collect()
@@ -140,4 +140,19 @@ fn assembly_rejects_unresolved_and_conflicting_features() {
         assert!(xc7_bitstream::assemble_basys3(&exercise_layout(), &ledger, &mut output).is_err());
         assert!(output.is_empty());
     }
+}
+
+#[test]
+fn assembly_writes_the_layout_idcode_for_other_parts() {
+    // The PYNQ-Z2 Zynq-7020 IDCODE with a short layout: the part comes from the layout, not the encoder.
+    let layout = "idcode 03727093\n00000000 128\n00000080 36\n";
+    let ledger = format!("{LEDGER_HEADER}test\t0\tnextpnr\tTEST\tbit_mapping\t00000000_000_00=1\n");
+    let mut output = Vec::new();
+    xc7_bitstream::assemble_basys3(layout, &ledger, &mut output).unwrap();
+    let parsed = Bitstream::parse(&output).unwrap();
+    let ids: Vec<u32> = parsed
+        .register_writes(IDCODE)
+        .map(|packet| packet.data()[0])
+        .collect();
+    assert_eq!(ids, [0x0372_7093]);
 }

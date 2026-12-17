@@ -7,7 +7,7 @@ use std::process::ExitCode;
 
 use xc7_bitstream::{Bitstream, CRC, FAR, FDRI, IDCODE};
 
-const USAGE: &str = "Usage: xc7-bitstream <inspect|verify-crc|roundtrip|payload|fdri> <input.bit|input.bin> [new-output-file]\n       xc7-bitstream assemble-basys3 [--crc] [--startup-cor0 HEX] <part-layout> <feature-ledger.tsv> <new-output.bin>";
+const USAGE: &str = "Usage: xc7-bitstream <inspect|verify-crc|roundtrip|payload|fdri> <input.bit|input.bin> [new-output-file]\n       xc7-bitstream assemble [--crc] [--startup-cor0 HEX] <part-layout> <feature-ledger.tsv> <new-output.bin>";
 
 fn main() -> ExitCode {
     match run(std::env::args_os().skip(1).collect()) {
@@ -21,7 +21,8 @@ fn main() -> ExitCode {
 
 fn run(args: Vec<OsString>) -> Result<(), Box<dyn Error>> {
     if let [command, options @ ..] = args.as_slice() {
-        if command == "assemble-basys3" {
+        // assemble-basys3 is the earlier name of the same part-independent command.
+        if command == "assemble" || command == "assemble-basys3" {
             let [flags @ .., layout, ledger, output] = options else {
                 return Err(USAGE.into());
             };

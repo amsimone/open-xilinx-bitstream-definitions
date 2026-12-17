@@ -1,4 +1,5 @@
-//! Basys 3 uncompressed full-device assembly from a resolved feature ledger.
+//! Uncompressed full-device 7-series assembly from a resolved feature ledger.
+//! The part layout supplies the IDCODE and frame ranges, so one profile serves any part.
 //!
 //! Frame ECC and programming order follow the public Project X-Ray Series-7
 //! descriptions and reference code. See licenses/Project-X-Ray-ISC.txt.
@@ -8,8 +9,6 @@ use std::io::{self, Write};
 
 use crate::{configuration_crc, CMD, CRC, FAR, FDRI, IDCODE, RCRC, SYNC};
 
-const BASYS3_IDCODE: u32 = 0x0362_d093;
-const BASYS3_FRAMES: usize = 5408;
 const FRAME_WORDS: usize = 101;
 const ECC_WORD: usize = 50;
 const ECC_MASK: u32 = 0x1fff;
@@ -28,12 +27,13 @@ fn hex(text: &str) -> io::Result<u32> {
     u32::from_str_radix(text, 16).map_err(|_| invalid(format!("invalid hex value {text}")))
 }
 
-fn read_layout(layout: &str) -> io::Result<BTreeMap<u32, Frame>> {
+fn read_layout(layout: &str) -> io::Result<(u32, BTreeMap<u32, Frame>)> {
     let mut lines = layout.lines();
-    let id = lines.next().and_then(|line| line.strip_prefix("idcode "));
-    if id.map(hex).transpose()? != Some(BASYS3_IDCODE) {
-        return Err(invalid("the assembly profile requires the Basys 3 IDCODE"));
-    }
+    let idcode = lines
+        .next()
+        .and_then(|line| line.strip_prefix("idcode "))
+        .ok_or_else(|| invalid("the part layout must start with its IDCODE"))
+        .and_then(hex)?;
 
     let mut frames = BTreeMap::new();
     for line in lines {
@@ -53,12 +53,12 @@ fn read_layout(layout: &str) -> io::Result<BTreeMap<u32, Frame>> {
             }
         }
     }
-    if frames.len() != BASYS3_FRAMES || !frames.contains_key(&0) {
+    if !frames.contains_key(&0) {
         return Err(invalid(
-            "the Basys 3 layout must cover all 5,408 configuration frames",
+            "the part layout must list every configuration frame, starting at address 0",
         ));
     }
-    Ok(frames)
+    Ok((idcode, frames))
 }
 
 fn apply_assignment(frames: &mut BTreeMap<u32, Frame>, field: &str) -> io::Result<()> {
@@ -183,6 +183,7 @@ fn frame_payload(frames: BTreeMap<u32, Frame>) -> Vec<u32> {
 struct PacketWriter<W> {
     output: W,
     crc: Option<u32>,
+    idcode: u32,
 }
 
 impl<W: Write> PacketWriter<W> {
@@ -251,7 +252,7 @@ impl<W: Write> PacketWriter<W> {
         self.write_register(19, 0)?; // RBCRC_SW
         self.write_register(9, startup_cor0)?; // COR0
         self.write_register(14, 0)?; // COR1
-        self.write_register(IDCODE, BASYS3_IDCODE)?;
+        self.write_register(IDCODE, self.idcode)?;
         self.cmd(9)?; // SWITCH
         self.nops(1)?;
         self.write_register(6, 0x401)?; // MASK
@@ -315,11 +316,12 @@ pub fn assemble_basys3_with_startup(
             "the COR0 word changes fields outside the Basys 3 startup profile",
         ));
     }
-    let mut frames = read_layout(layout)?;
+    let (idcode, mut frames) = read_layout(layout)?;
     read_assignments(feature_ledger, &mut frames)?;
     PacketWriter {
         output,
         crc: crc.then_some(0),
+        idcode,
     }
     .open_basys3_profile(&frame_payload(frames), startup_cor0)
 }
