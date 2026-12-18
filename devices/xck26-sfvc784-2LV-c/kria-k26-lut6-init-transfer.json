@@ -1,0 +1,375 @@
+{
+  "part": "xck26-sfvc784-2LV-c",
+  "site": "SLICE_X14Y0",
+  "tile": "CLEL_R_X10Y0",
+  "tile_type": "CLEL_R",
+  "bel": "SLICEL.A6LUT",
+  "feature": "LUT6.INIT",
+  "physical_pins": "I0:A1 I1:A2 I2:A3 I3:A4 I4:A5 I5:A6",
+  "scope": "Kria K26 LUT6: the ZCU104 SLICE_X48Y0 positions transferred to this held-out slice by a prediction sealed before the pattern bitstreams were built (second attempt; the first failed on a rule error, see the harness record).",
+  "status": "transfer-verified",
+  "vivado": {
+    "version": "2026.2",
+    "build": 6713330
+  },
+  "experiment": {
+    "fixture": "vivado/us_lut_fixture.v",
+    "driver": "vivado/us_lut_probe.tcl",
+    "locator": "vivado/us_lut_positions.py",
+    "sha256": {
+      "us_lut_fixture.v": "670ffec072045823f3be55b54560a7bf16bd7bca256c74e252ac1a841b8a8034",
+      "us_lut_probe.tcl": "83f892be6503e423effb1d9d8b2db20900c9b634eac5f74103fd28dbba1b8bbb",
+      "us_lut_positions.py": "413ee37023e40ea2dcdc8f0c05ce7fbf80681951195313457a6b591c111b3dd7"
+    },
+    "patterns": "base INIT 0; lut<k> (k=0..5) sets INIT bit i when bit k of i is set; lut6 all ones; ff toggles one register of the slice to calibrate offsets against the logic location file",
+    "bitstreams_sha256": {
+      "base.bit": "3cac7ceab2e605b3a86b0c120d21b71f5294b924194234ab0f42fa768b19a95b",
+      "ff.bit": "709f23435578a1f01befc51e0912ced3876d64706dae9b1fddbb13647cf63791",
+      "lut0.bit": "594b8f45761ba24df5dedd74890ab56afe26fc843f0afb1057bfe62184ebea3b",
+      "lut1.bit": "1c6189ec9ba642babd327a1c9b8c36d335cb1e6a6aba8c7ebb8712e83fde9d36",
+      "lut2.bit": "e778b498772162a66a37ec535a2c16921549bf2a0f607643a28addd304c18679",
+      "lut3.bit": "57096385c6c5e0d6bdb7c9aecd736709dde063016eb15adf42edfff0b3d99e39",
+      "lut4.bit": "e0c34a8a5adff019d8767a0af77830cb98f3d90c4fdcd9eb8a6c056854f58eab",
+      "lut5.bit": "1a7b1b78b5e0ba926943905c1ef63e0145bd805d4bb8bb4b453c8b6c439ce342",
+      "lut6.bit": "2a48283feef0747cbd27b1f30e5fc4a210a133dd56784a4dee702a5ebba1874c"
+    },
+    "logic_location_sha256": "0cc90d9c249ebd17847a3d6a5acbe06ca0636f33638f51a136126d61d94c5fc8"
+  },
+  "frame_format": {
+    "words_per_frame": 93,
+    "bit_numbering": "word*32+bit, bit 0 = least significant, as in Vivado logic location files",
+    "ecc_words": [
+      45,
+      46
+    ]
+  },
+  "positions": {
+    "INIT[0]": {
+      "frame_address": "0x0000210b",
+      "word": 0,
+      "bit": 15
+    },
+    "INIT[1]": {
+      "frame_address": "0x0000210a",
+      "word": 0,
+      "bit": 15
+    },
+    "INIT[2]": {
+      "frame_address": "0x00002109",
+      "word": 0,
+      "bit": 15
+    },
+    "INIT[3]": {
+      "frame_address": "0x00002108",
+      "word": 0,
+      "bit": 15
+    },
+    "INIT[4]": {
+      "frame_address": "0x0000210b",
+      "word": 0,
+      "bit": 14
+    },
+    "INIT[5]": {
+      "frame_address": "0x0000210a",
+      "word": 0,
+      "bit": 14
+    },
+    "INIT[6]": {
+      "frame_address": "0x00002109",
+      "word": 0,
+      "bit": 14
+    },
+    "INIT[7]": {
+      "frame_address": "0x00002108",
+      "word": 0,
+      "bit": 14
+    },
+    "INIT[8]": {
+      "frame_address": "0x0000210b",
+      "word": 0,
+      "bit": 13
+    },
+    "INIT[9]": {
+      "frame_address": "0x0000210a",
+      "word": 0,
+      "bit": 13
+    },
+    "INIT[10]": {
+      "frame_address": "0x00002109",
+      "word": 0,
+      "bit": 13
+    },
+    "INIT[11]": {
+      "frame_address": "0x00002108",
+      "word": 0,
+      "bit": 13
+    },
+    "INIT[12]": {
+      "frame_address": "0x0000210b",
+      "word": 0,
+      "bit": 12
+    },
+    "INIT[13]": {
+      "frame_address": "0x0000210a",
+      "word": 0,
+      "bit": 12
+    },
+    "INIT[14]": {
+      "frame_address": "0x00002109",
+      "word": 0,
+      "bit": 12
+    },
+    "INIT[15]": {
+      "frame_address": "0x00002108",
+      "word": 0,
+      "bit": 12
+    },
+    "INIT[16]": {
+      "frame_address": "0x0000210b",
+      "word": 0,
+      "bit": 11
+    },
+    "INIT[17]": {
+      "frame_address": "0x0000210a",
+      "word": 0,
+      "bit": 11
+    },
+    "INIT[18]": {
+      "frame_address": "0x00002109",
+      "word": 0,
+      "bit": 11
+    },
+    "INIT[19]": {
+      "frame_address": "0x00002108",
+      "word": 0,
+      "bit": 11
+    },
+    "INIT[20]": {
+      "frame_address": "0x0000210b",
+      "word": 0,
+      "bit": 10
+    },
+    "INIT[21]": {
+      "frame_address": "0x0000210a",
+      "word": 0,
+      "bit": 10
+    },
+    "INIT[22]": {
+      "frame_address": "0x00002109",
+      "word": 0,
+      "bit": 10
+    },
+    "INIT[23]": {
+      "frame_address": "0x00002108",
+      "word": 0,
+      "bit": 10
+    },
+    "INIT[24]": {
+      "frame_address": "0x0000210b",
+      "word": 0,
+      "bit": 9
+    },
+    "INIT[25]": {
+      "frame_address": "0x0000210a",
+      "word": 0,
+      "bit": 9
+    },
+    "INIT[26]": {
+      "frame_address": "0x00002109",
+      "word": 0,
+      "bit": 9
+    },
+    "INIT[27]": {
+      "frame_address": "0x00002108",
+      "word": 0,
+      "bit": 9
+    },
+    "INIT[28]": {
+      "frame_address": "0x0000210b",
+      "word": 0,
+      "bit": 8
+    },
+    "INIT[29]": {
+      "frame_address": "0x0000210a",
+      "word": 0,
+      "bit": 8
+    },
+    "INIT[30]": {
+      "frame_address": "0x00002109",
+      "word": 0,
+      "bit": 8
+    },
+    "INIT[31]": {
+      "frame_address": "0x00002108",
+      "word": 0,
+      "bit": 8
+    },
+    "INIT[32]": {
+      "frame_address": "0x0000210b",
+      "word": 0,
+      "bit": 7
+    },
+    "INIT[33]": {
+      "frame_address": "0x0000210a",
+      "word": 0,
+      "bit": 7
+    },
+    "INIT[34]": {
+      "frame_address": "0x00002109",
+      "word": 0,
+      "bit": 7
+    },
+    "INIT[35]": {
+      "frame_address": "0x00002108",
+      "word": 0,
+      "bit": 7
+    },
+    "INIT[36]": {
+      "frame_address": "0x0000210b",
+      "word": 0,
+      "bit": 6
+    },
+    "INIT[37]": {
+      "frame_address": "0x0000210a",
+      "word": 0,
+      "bit": 6
+    },
+    "INIT[38]": {
+      "frame_address": "0x00002109",
+      "word": 0,
+      "bit": 6
+    },
+    "INIT[39]": {
+      "frame_address": "0x00002108",
+      "word": 0,
+      "bit": 6
+    },
+    "INIT[40]": {
+      "frame_address": "0x0000210b",
+      "word": 0,
+      "bit": 5
+    },
+    "INIT[41]": {
+      "frame_address": "0x0000210a",
+      "word": 0,
+      "bit": 5
+    },
+    "INIT[42]": {
+      "frame_address": "0x00002109",
+      "word": 0,
+      "bit": 5
+    },
+    "INIT[43]": {
+      "frame_address": "0x00002108",
+      "word": 0,
+      "bit": 5
+    },
+    "INIT[44]": {
+      "frame_address": "0x0000210b",
+      "word": 0,
+      "bit": 4
+    },
+    "INIT[45]": {
+      "frame_address": "0x0000210a",
+      "word": 0,
+      "bit": 4
+    },
+    "INIT[46]": {
+      "frame_address": "0x00002109",
+      "word": 0,
+      "bit": 4
+    },
+    "INIT[47]": {
+      "frame_address": "0x00002108",
+      "word": 0,
+      "bit": 4
+    },
+    "INIT[48]": {
+      "frame_address": "0x0000210b",
+      "word": 0,
+      "bit": 3
+    },
+    "INIT[49]": {
+      "frame_address": "0x0000210a",
+      "word": 0,
+      "bit": 3
+    },
+    "INIT[50]": {
+      "frame_address": "0x00002109",
+      "word": 0,
+      "bit": 3
+    },
+    "INIT[51]": {
+      "frame_address": "0x00002108",
+      "word": 0,
+      "bit": 3
+    },
+    "INIT[52]": {
+      "frame_address": "0x0000210b",
+      "word": 0,
+      "bit": 2
+    },
+    "INIT[53]": {
+      "frame_address": "0x0000210a",
+      "word": 0,
+      "bit": 2
+    },
+    "INIT[54]": {
+      "frame_address": "0x00002109",
+      "word": 0,
+      "bit": 2
+    },
+    "INIT[55]": {
+      "frame_address": "0x00002108",
+      "word": 0,
+      "bit": 2
+    },
+    "INIT[56]": {
+      "frame_address": "0x0000210b",
+      "word": 0,
+      "bit": 1
+    },
+    "INIT[57]": {
+      "frame_address": "0x0000210a",
+      "word": 0,
+      "bit": 1
+    },
+    "INIT[58]": {
+      "frame_address": "0x00002109",
+      "word": 0,
+      "bit": 1
+    },
+    "INIT[59]": {
+      "frame_address": "0x00002108",
+      "word": 0,
+      "bit": 1
+    },
+    "INIT[60]": {
+      "frame_address": "0x0000210b",
+      "word": 0,
+      "bit": 0
+    },
+    "INIT[61]": {
+      "frame_address": "0x0000210a",
+      "word": 0,
+      "bit": 0
+    },
+    "INIT[62]": {
+      "frame_address": "0x00002109",
+      "word": 0,
+      "bit": 0
+    },
+    "INIT[63]": {
+      "frame_address": "0x00002108",
+      "word": 0,
+      "bit": 0
+    }
+  },
+  "transfer": {
+    "source": "devices/xczu7ev-ffvc1156-2-e/zcu104-lut6-init-x48y0.json",
+    "prediction_sha256": "bb1a92c6f434c9d68567886828df6035697e1ded5171d2c00e2bbbd6478115bd",
+    "matched": "64/64",
+    "failed_first_attempt": "builds/kria-260-lut-init-transfer-v1.json"
+  },
+  "harness_record": "builds/kria-260-lut-init-transfer.json"
+}
