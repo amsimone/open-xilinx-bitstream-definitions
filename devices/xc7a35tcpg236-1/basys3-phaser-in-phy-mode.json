@@ -1,0 +1,182 @@
+{
+ "background_sha256": "84d8be661595313a9d144548e5c724fb622cc12c986170dcc690fa3549e1d477",
+ "controlled_frame_masks": [
+  {
+   "frame_ranges": [
+    {
+     "first": "0040151c",
+     "frames": 1
+    },
+    {
+     "first": "0000151c",
+     "frames": 1
+    }
+   ],
+   "word_masks": {
+    "38": "01000000",
+    "45": "01000000",
+    "59": "01000000",
+    "66": "01000000"
+   }
+  }
+ ],
+ "evidence_level": "Controlled native primitive swap at all eight sites with complete signed frame comparisons",
+ "part": "xc7a35tcpg236-1",
+ "role": "Set when the PHASER_IN site runs as PHASER_IN_PHY, clear for plain PHASER_IN",
+ "scope": "PHASER_IN_PHY against plain PHASER_IN at the same site with the same settings, nets and preserved routes",
+ "sites": {
+  "lower0": {
+   "checkpoint": "/home/simone/open-xilinx-bitstream/runs/basys3-phaser-perfclk-refclock.f6GCEH9q/reference.dcp",
+   "checkpoint_sha256": "6ed518ad9196281dcfe9dc6508f2ee49968ca96e9d3b28b15d0d13fd3a8b63a3",
+   "complete_signed_delta": {
+    "00401515_038_02": 0,
+    "00401519_038_02": 0,
+    "0040151c_038_24": 0
+   },
+   "phy_bitstream_sha256": "346a49e8fe49d87a2df232918ba02008f03d2e7cebed39d8464477aaef8f12cf",
+   "phy_mode_position": "0040151c_038_24",
+   "plain_bitstream_sha256": "40be8075b1e65df24dd78117226dc09d684c88947c3a24eb3c1ed3a7432cfdf2",
+   "site": "PHASER_IN_PHY_X1Y0",
+   "tie_off_changes": {
+    "00401515_038_02": 0,
+    "00401519_038_02": 0
+   },
+   "unconnected_phy_only_pins": "BURSTPENDINGPHY {ENCALIBPHY[1]} {ENCALIBPHY[0]} {RANKSELPHY[1]} {RANKSELPHY[0]} RSTDQSFIND"
+  },
+  "lower1": {
+   "checkpoint": "/home/simone/open-xilinx-bitstream/runs/basys3-phaser-other-source-switches.FepBS6jx/source-1/reference.dcp",
+   "checkpoint_sha256": "ad3072117d14b22856e82b3787cfa7108024f11250a78992a41468f3ad195dc5",
+   "complete_signed_delta": {
+    "00401514_046_01": 0,
+    "00401518_046_01": 0,
+    "0040151c_045_24": 0
+   },
+   "phy_bitstream_sha256": "0f19bb1815ed247616d35f22de6610f3e8382187727633268effc379378bd0fd",
+   "phy_mode_position": "0040151c_045_24",
+   "plain_bitstream_sha256": "d2ef77d9b5ee25f755144c813d5ce1a093d5afb6ba1c0140c9092d75d22c057f",
+   "site": "PHASER_IN_PHY_X1Y1",
+   "tie_off_changes": {
+    "00401514_046_01": 0,
+    "00401518_046_01": 0
+   },
+   "unconnected_phy_only_pins": "BURSTPENDINGPHY {ENCALIBPHY[1]} {ENCALIBPHY[0]} {RANKSELPHY[1]} {RANKSELPHY[0]} RSTDQSFIND"
+  },
+  "lower2": {
+   "checkpoint": "/home/simone/open-xilinx-bitstream/runs/basys3-phaser-other-source-switches.FepBS6jx/source-2/reference.dcp",
+   "checkpoint_sha256": "890b485ea0720133871bba9ec43151f8115a2b5257ee09ba8a5c4cb292025b8c",
+   "complete_signed_delta": {
+    "00401500_057_11": 0,
+    "00401501_057_14": 0,
+    "00401514_057_01": 0,
+    "00401518_057_01": 0,
+    "0040151c_059_24": 0
+   },
+   "phy_bitstream_sha256": "7d81b912f9873b139f91e84a551dba8594d50c8327a45d4a9192a81d39fb6756",
+   "phy_mode_position": "0040151c_059_24",
+   "plain_bitstream_sha256": "c4a04f26f23598fae229763b026a503db63f5bb28822216589c6bc95a6de32e9",
+   "site": "PHASER_IN_PHY_X1Y2",
+   "tie_off_changes": {
+    "00401500_057_11": 0,
+    "00401501_057_14": 0,
+    "00401514_057_01": 0,
+    "00401518_057_01": 0
+   },
+   "unconnected_phy_only_pins": "BURSTPENDINGPHY {ENCALIBPHY[1]} {ENCALIBPHY[0]} {RANKSELPHY[1]} {RANKSELPHY[0]} RSTDQSFIND"
+  },
+  "lower3": {
+   "checkpoint": "/home/simone/open-xilinx-bitstream/runs/basys3-phaser-other-source-switches.FepBS6jx/source-3/reference.dcp",
+   "checkpoint_sha256": "d56e670e657191067db908fe4097ae9d62d6af8ce598f1466902b6c82d8fb714",
+   "complete_signed_delta": {
+    "00401515_065_02": 0,
+    "00401519_065_02": 0,
+    "0040151c_066_24": 0
+   },
+   "phy_bitstream_sha256": "eab972a52fab797d0adfa2aa27a42b9d03552c025e3b27da14cc3b361a52bd74",
+   "phy_mode_position": "0040151c_066_24",
+   "plain_bitstream_sha256": "043a9241524bf860b8f992b13cb8e3f23aa5f90341885bcc64045498dda5b32e",
+   "site": "PHASER_IN_PHY_X1Y3",
+   "tie_off_changes": {
+    "00401515_065_02": 0,
+    "00401519_065_02": 0
+   },
+   "unconnected_phy_only_pins": "BURSTPENDINGPHY {ENCALIBPHY[1]} {ENCALIBPHY[0]} {RANKSELPHY[1]} {RANKSELPHY[0]} RSTDQSFIND"
+  },
+  "upper0": {
+   "checkpoint": "/home/simone/open-xilinx-bitstream/runs/basys3-phaser-upper-source0.IPkrDaKt/reference/reference.dcp",
+   "checkpoint_sha256": "72e7379b2d7dab1190ceb05b9592deb580fea83884deef856ec791ba8e461502",
+   "complete_signed_delta": {
+    "00001515_038_02": 0,
+    "00001519_038_02": 0,
+    "0000151c_038_24": 0
+   },
+   "phy_bitstream_sha256": "866478cfac6cddcbdfbc9bd0c21fb965641b9bb195315fb09bdc15a6d94c62a2",
+   "phy_mode_position": "0000151c_038_24",
+   "plain_bitstream_sha256": "62d2d71505d309fd5ed79e6c6ddccc9b3505380d4180ca8102e9e4a472076848",
+   "site": "PHASER_IN_PHY_X1Y4",
+   "tie_off_changes": {
+    "00001515_038_02": 0,
+    "00001519_038_02": 0
+   },
+   "unconnected_phy_only_pins": "BURSTPENDINGPHY {ENCALIBPHY[1]} {ENCALIBPHY[0]} {RANKSELPHY[1]} {RANKSELPHY[0]} RSTDQSFIND"
+  },
+  "upper1": {
+   "checkpoint": "/home/simone/open-xilinx-bitstream/runs/basys3-phaser-upper-other-sources.KqDaCmRA/source-1/reference/reference.dcp",
+   "checkpoint_sha256": "fe49075a3c6c78d504dbdb36218b30b4940f293f11b932479d6bb4cd295a96e0",
+   "complete_signed_delta": {
+    "00001514_046_01": 0,
+    "00001518_046_01": 0,
+    "0000151c_045_24": 0
+   },
+   "phy_bitstream_sha256": "747ff7b98024fc3b536470616be79485cc23907d4dffe23e1be8bbeb58cbfb14",
+   "phy_mode_position": "0000151c_045_24",
+   "plain_bitstream_sha256": "39ac3c87fecffd8f2acc84cfade49ce54742ee66287b8adc8ee8b6ea04e40937",
+   "site": "PHASER_IN_PHY_X1Y5",
+   "tie_off_changes": {
+    "00001514_046_01": 0,
+    "00001518_046_01": 0
+   },
+   "unconnected_phy_only_pins": "BURSTPENDINGPHY {ENCALIBPHY[1]} {ENCALIBPHY[0]} {RANKSELPHY[1]} {RANKSELPHY[0]} RSTDQSFIND"
+  },
+  "upper2": {
+   "checkpoint": "/home/simone/open-xilinx-bitstream/runs/basys3-phaser-upper-other-sources.KqDaCmRA/source-2/reference/reference.dcp",
+   "checkpoint_sha256": "20e165fd10c243c32f2806ff4d9aea0168815a366a04dcf775161f394ef9b6bb",
+   "complete_signed_delta": {
+    "00001500_057_11": 0,
+    "00001501_057_14": 0,
+    "00001514_057_01": 0,
+    "00001518_057_01": 0,
+    "0000151c_059_24": 0
+   },
+   "phy_bitstream_sha256": "da781ac5cea80f11872da3b95d4fe17dfd8ed16b373063ffc05644267913790f",
+   "phy_mode_position": "0000151c_059_24",
+   "plain_bitstream_sha256": "c99f9b16e8739e71450282309e27d46f8f44cab52114747a07d121a4d60b7e13",
+   "site": "PHASER_IN_PHY_X1Y6",
+   "tie_off_changes": {
+    "00001500_057_11": 0,
+    "00001501_057_14": 0,
+    "00001514_057_01": 0,
+    "00001518_057_01": 0
+   },
+   "unconnected_phy_only_pins": "BURSTPENDINGPHY {ENCALIBPHY[1]} {ENCALIBPHY[0]} {RANKSELPHY[1]} {RANKSELPHY[0]} RSTDQSFIND"
+  },
+  "upper3": {
+   "checkpoint": "/home/simone/open-xilinx-bitstream/runs/basys3-phaser-upper-other-sources.KqDaCmRA/source-3/reference/reference.dcp",
+   "checkpoint_sha256": "e797e31a6d01f4f082dcc69046f619285b794f65bcdc3cb6ec1b367b5a446887",
+   "complete_signed_delta": {
+    "00001515_065_02": 0,
+    "00001519_065_02": 0,
+    "0000151c_066_24": 0
+   },
+   "phy_bitstream_sha256": "a3b10fe019e3cc2f7a15187e2c1b84be164f891f463bb96d454ddb1eb7d0644b",
+   "phy_mode_position": "0000151c_066_24",
+   "plain_bitstream_sha256": "8428a893a2b61617bf3666c91745eefec7e760cdba74a0b3154d9412cfdb5e70",
+   "site": "PHASER_IN_PHY_X1Y7",
+   "tie_off_changes": {
+    "00001515_065_02": 0,
+    "00001519_065_02": 0
+   },
+   "unconnected_phy_only_pins": "BURSTPENDINGPHY {ENCALIBPHY[1]} {ENCALIBPHY[0]} {RANKSELPHY[1]} {RANKSELPHY[0]} RSTDQSFIND"
+  }
+ },
+ "status": "controlled-phaser-in-phy-mode-verified"
+}
