@@ -1,0 +1,304 @@
+{
+  "bitstreams_sha256": {
+    "all_set": "f85780a2044585fdb801cbde147e3461c5030dc8846a424c711383d2a857edf7",
+    "held_out": "689da4c8f9ba95ccaf218f551eb6d8e737c1f568fcc59c6b9deaa2d0f2dfc67d"
+  },
+  "checkpoint_sha256": "60829d2556eaee9bab3e481c123c29d8e92bf01c0f5c3117ab12334eb0db1c42",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00000980",
+          "frames": 1
+        },
+        {
+          "first": "00000a00",
+          "frames": 1
+        },
+        {
+          "first": "00000c00",
+          "frames": 1
+        },
+        {
+          "first": "00001180",
+          "frames": 1
+        },
+        {
+          "first": "00400980",
+          "frames": 1
+        },
+        {
+          "first": "00400a00",
+          "frames": 1
+        },
+        {
+          "first": "00400c00",
+          "frames": 1
+        },
+        {
+          "first": "00401180",
+          "frames": 1
+        },
+        {
+          "first": "00420500",
+          "frames": 1
+        },
+        {
+          "first": "00420580",
+          "frames": 1
+        },
+        {
+          "first": "00420900",
+          "frames": 1
+        },
+        {
+          "first": "00421180",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "00010000",
+        "1": "01001000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00000981",
+          "frames": 1
+        },
+        {
+          "first": "00000a01",
+          "frames": 1
+        },
+        {
+          "first": "00000c01",
+          "frames": 1
+        },
+        {
+          "first": "00001181",
+          "frames": 1
+        },
+        {
+          "first": "00400981",
+          "frames": 1
+        },
+        {
+          "first": "00400a01",
+          "frames": 1
+        },
+        {
+          "first": "00400c01",
+          "frames": 1
+        },
+        {
+          "first": "00401181",
+          "frames": 1
+        },
+        {
+          "first": "00420501",
+          "frames": 1
+        },
+        {
+          "first": "00420581",
+          "frames": 1
+        },
+        {
+          "first": "00420901",
+          "frames": 1
+        },
+        {
+          "first": "00421181",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "00080088",
+        "1": "00808000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0000099e",
+          "frames": 1
+        },
+        {
+          "first": "00000a1e",
+          "frames": 1
+        },
+        {
+          "first": "00000c1e",
+          "frames": 1
+        },
+        {
+          "first": "0000119e",
+          "frames": 1
+        },
+        {
+          "first": "0040099e",
+          "frames": 1
+        },
+        {
+          "first": "00400a1e",
+          "frames": 1
+        },
+        {
+          "first": "00400c1e",
+          "frames": 1
+        },
+        {
+          "first": "0040119e",
+          "frames": 1
+        },
+        {
+          "first": "0042051e",
+          "frames": 1
+        },
+        {
+          "first": "0042059e",
+          "frames": 1
+        },
+        {
+          "first": "0042091e",
+          "frames": 1
+        },
+        {
+          "first": "0042119e",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "40001000",
+        "1": "00040006"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0000099f",
+          "frames": 1
+        },
+        {
+          "first": "00000a1f",
+          "frames": 1
+        },
+        {
+          "first": "00000c1f",
+          "frames": 1
+        },
+        {
+          "first": "0000119f",
+          "frames": 1
+        },
+        {
+          "first": "0040099f",
+          "frames": 1
+        },
+        {
+          "first": "00400a1f",
+          "frames": 1
+        },
+        {
+          "first": "00400c1f",
+          "frames": 1
+        },
+        {
+          "first": "0040119f",
+          "frames": 1
+        },
+        {
+          "first": "0042051f",
+          "frames": 1
+        },
+        {
+          "first": "0042059f",
+          "frames": 1
+        },
+        {
+          "first": "0042091f",
+          "frames": 1
+        },
+        {
+          "first": "0042119f",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "0": "40008000",
+        "1": "00040000"
+      }
+    }
+  ],
+  "driver_sha256": "537d50deafe3a6eab455cdaa6f1ca20c8f3c8cf7e6202ba0447d25d4a72c17b8",
+  "frame_decoder_part_yaml_sha256": "a5e33398424d02770e3fdccc4d7fe41f0ba8b8440b79a62ad09b60cae6048174",
+  "held_out_result": "exact-decoded-frame-data-match",
+  "model_part": "xc7a35tcpg236-1",
+  "model_sha256": "5212f3c4175226a306599ea680778ef8afc834562cc29ac940604dd65377f2f4",
+  "part": "xc7z020clg400-1",
+  "positions": 192,
+  "predicted_changes": {
+    "all_set": "98c8c1db162bd6166535c84f15d85e8c235afae138970445a32f1819966137fc",
+    "held_out": "48594a99275de43a766b4fdffe5b6a29e14e4e874775b514caa717e4340dd816"
+  },
+  "prediction_sealed_at": "2026-12-20T10:01:42+04:00",
+  "prediction_sha256": "19b475beeca8500e69fc081605753b5125ccaec7a2f459479e239dc9a5afa7ba",
+  "reference_bank": "devices/xc7z020clg400-1/pynq-z2-ff-init-transfer-pilot.json",
+  "reference_sha256": "0c63516bc3a9ea283d0376c0fe58b07d4536aaf30e86128bf28139e6d4f9b7c6",
+  "requested_sha256": "ccf9abe14191071c639dcb9687b541e57e61bee3633ab6b2d5c1bc0133b78a69",
+  "reset_plan_sha256": "e1b4ac91c3c4a131312c74d176a2c45a26d50756a4545c9f7d8c31d9609e8022",
+  "reset_values": [
+    0,
+    1
+  ],
+  "route_counts": {
+    "all_set": {
+      "fully routed nets": 7,
+      "nets with fixed routing": 3,
+      "nets with routing errors": 0,
+      "routable nets": 7
+    },
+    "held_out": {
+      "fully routed nets": 7,
+      "nets with fixed routing": 3,
+      "nets with routing errors": 0,
+      "routable nets": 7
+    }
+  },
+  "scope": "Synchronous reset and set value at fixed FF BELs with fixed per-net physical PIPs",
+  "scope_note": "The PYNQ-Z2 FF INIT pilot bank (every CLB tile type and frame row of the xc7z020, both slices, all eight FF BELs) with FDRE and FDSE swapped on the same BELs and each net's physical PIPs checked unchanged. Predictions from the Basys 3 tile-relative FF reset model were sealed before Vivado ran; the all-set case and a per-cell held-out mix matched the full decoded frame data.",
+  "source_model": "devices/xc7a35tcpg236-1/basys3-ff-reset-bank-model.json",
+  "status": "controlled-ff-reset-transferred",
+  "tested_sites": [
+    "SLICE_X12Y0",
+    "SLICE_X13Y0",
+    "SLICE_X14Y0",
+    "SLICE_X15Y0",
+    "SLICE_X24Y0",
+    "SLICE_X25Y0",
+    "SLICE_X26Y100",
+    "SLICE_X26Y50",
+    "SLICE_X27Y100",
+    "SLICE_X27Y50",
+    "SLICE_X28Y100",
+    "SLICE_X28Y50",
+    "SLICE_X29Y100",
+    "SLICE_X29Y50",
+    "SLICE_X34Y100",
+    "SLICE_X34Y50",
+    "SLICE_X35Y100",
+    "SLICE_X35Y50",
+    "SLICE_X52Y0",
+    "SLICE_X52Y100",
+    "SLICE_X52Y50",
+    "SLICE_X53Y0",
+    "SLICE_X53Y100",
+    "SLICE_X53Y50"
+  ],
+  "vivado": "2026.2",
+  "vivado_build": "6713330",
+  "vivado_elapsed_seconds": {
+    "all_set": 59,
+    "held_out": 13
+  }
+}
