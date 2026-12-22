@@ -1,0 +1,2352 @@
+{
+ "controlled_frame_masks": [
+  {
+   "frame_ranges": [
+    {
+     "first": "0040031b",
+     "frames": 1
+    },
+    {
+     "first": "00400f1b",
+     "frames": 1
+    },
+    {
+     "first": "0040129b",
+     "frames": 1
+    }
+   ],
+   "word_masks": {
+    "1": "01000000",
+    "11": "01000000",
+    "12": "00000019",
+    "13": "30000001",
+    "16": "00000018",
+    "17": "30000001",
+    "18": "00000101",
+    "2": "00000019",
+    "21": "01000000",
+    "22": "00000019",
+    "23": "30000001",
+    "26": "00000018",
+    "27": "30000001",
+    "28": "00000101",
+    "3": "30000001",
+    "31": "01000000",
+    "32": "00000019",
+    "33": "30000001",
+    "36": "00000018",
+    "37": "30000001",
+    "38": "00000101",
+    "41": "01000000",
+    "42": "00000019",
+    "43": "30000001",
+    "46": "00000018",
+    "47": "30000001",
+    "48": "00000101",
+    "52": "01000000",
+    "53": "00000019",
+    "54": "30000001",
+    "57": "00000018",
+    "58": "30000001",
+    "59": "00000101",
+    "6": "00000018",
+    "62": "01000000",
+    "63": "00000019",
+    "64": "30000001",
+    "67": "00000018",
+    "68": "30000001",
+    "69": "00000101",
+    "7": "30000001",
+    "72": "01000000",
+    "73": "00000019",
+    "74": "30000001",
+    "77": "00000018",
+    "78": "30000001",
+    "79": "00000101",
+    "8": "00000101",
+    "82": "01000000",
+    "83": "00000019",
+    "84": "30000001",
+    "87": "00000018",
+    "88": "30000001",
+    "89": "00000101",
+    "92": "01000000",
+    "93": "00000019",
+    "94": "30000001",
+    "97": "00000018",
+    "98": "30000001",
+    "99": "00000101"
+   }
+  },
+  {
+   "frame_ranges": [
+    {
+     "first": "00000f1b",
+     "frames": 1
+    }
+   ],
+   "word_masks": {
+    "1": "01000000",
+    "11": "01000000",
+    "12": "00000019",
+    "13": "30000001",
+    "16": "00000018",
+    "17": "30000001",
+    "18": "00000101",
+    "2": "00000019",
+    "21": "01000000",
+    "22": "00000019",
+    "23": "30000001",
+    "26": "00000018",
+    "27": "30000001",
+    "28": "00000101",
+    "3": "30000001",
+    "36": "00000018",
+    "37": "30000001",
+    "38": "00000101",
+    "41": "01000000",
+    "42": "00000019",
+    "43": "30000001",
+    "46": "00000018",
+    "47": "30000001",
+    "48": "00000101",
+    "52": "01000000",
+    "53": "00000019",
+    "54": "30000001",
+    "57": "00000018",
+    "58": "30000001",
+    "59": "00000101",
+    "6": "00000018",
+    "62": "01000000",
+    "63": "00000019",
+    "64": "30000001",
+    "67": "00000018",
+    "68": "30000001",
+    "69": "00000101",
+    "7": "30000001",
+    "8": "00000101",
+    "82": "01000000",
+    "83": "00000019",
+    "84": "30000001",
+    "92": "01000000",
+    "93": "00000019",
+    "94": "30000001"
+   }
+  },
+  {
+   "frame_ranges": [
+    {
+     "first": "0000031b",
+     "frames": 1
+    }
+   ],
+   "word_masks": {
+    "1": "01000000",
+    "11": "01000000",
+    "12": "00000019",
+    "13": "30000001",
+    "16": "00000018",
+    "17": "30000001",
+    "18": "00000101",
+    "2": "00000019",
+    "21": "01000000",
+    "22": "00000019",
+    "23": "30000001",
+    "26": "00000018",
+    "27": "30000001",
+    "28": "00000101",
+    "3": "30000001",
+    "46": "00000018",
+    "47": "30000001",
+    "48": "00000101",
+    "52": "01000000",
+    "53": "00000019",
+    "54": "30000001",
+    "6": "00000018",
+    "62": "01000000",
+    "63": "00000019",
+    "64": "30000001",
+    "67": "00000018",
+    "68": "30000001",
+    "69": "00000101",
+    "7": "30000001",
+    "77": "00000018",
+    "78": "30000001",
+    "79": "00000101",
+    "8": "00000101",
+    "82": "01000000",
+    "83": "00000019",
+    "84": "30000001",
+    "87": "00000018",
+    "88": "30000001",
+    "89": "00000101",
+    "92": "01000000",
+    "93": "00000019",
+    "94": "30000001"
+   }
+  },
+  {
+   "frame_ranges": [
+    {
+     "first": "0000129b",
+     "frames": 1
+    }
+   ],
+   "word_masks": {
+    "1": "01000000",
+    "11": "01000000",
+    "12": "00000019",
+    "13": "30000001",
+    "16": "00000018",
+    "17": "30000001",
+    "18": "00000101",
+    "2": "00000019",
+    "26": "00000018",
+    "27": "30000001",
+    "28": "00000101",
+    "3": "30000001",
+    "31": "01000000",
+    "32": "00000019",
+    "33": "30000001",
+    "36": "00000018",
+    "37": "30000001",
+    "38": "00000101",
+    "46": "00000018",
+    "47": "30000001",
+    "48": "00000101",
+    "52": "01000000",
+    "53": "00000019",
+    "54": "30000001",
+    "57": "00000018",
+    "58": "30000001",
+    "59": "00000101",
+    "6": "00000018",
+    "62": "01000000",
+    "63": "00000019",
+    "64": "30000001",
+    "7": "30000001",
+    "8": "00000101"
+   }
+  }
+ ],
+ "evidence_level": "Sweeps of a placed and routed Vivado design with every RAMB18E1 in SDP mode set alike; each case changed the same tile-relative positions in every BRAM tile holding the same sites",
+ "part": "xc7a35tcpg236-1",
+ "positions": {
+  "0000031b_001_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_002_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_002_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_002_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_003_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000031b_003_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_003_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_006_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_006_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_007_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000031b_007_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_007_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_008_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_008_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_011_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_012_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_012_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_012_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_013_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000031b_013_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_013_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_016_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_016_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_017_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000031b_017_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_017_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_018_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_018_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_021_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_022_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_022_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_022_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_023_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000031b_023_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_023_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_026_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_026_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_027_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000031b_027_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_027_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_028_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_028_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_046_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_046_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_047_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000031b_047_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_047_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_048_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_048_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_052_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_053_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_053_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_053_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_054_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000031b_054_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_054_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_062_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_063_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_063_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_063_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_064_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000031b_064_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_064_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_067_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_067_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_068_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000031b_068_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_068_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_069_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_069_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_077_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_077_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_078_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000031b_078_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_078_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_079_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_079_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_082_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_083_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_083_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_083_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_084_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000031b_084_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_084_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_087_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_087_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_088_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000031b_088_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_088_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_089_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_089_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_092_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_093_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_093_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_093_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000031b_094_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000031b_094_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000031b_094_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_001_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_002_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_002_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_002_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_003_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00000f1b_003_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_003_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_006_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_006_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_007_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00000f1b_007_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_007_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_008_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_008_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_011_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_012_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_012_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_012_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_013_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00000f1b_013_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_013_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_016_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_016_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_017_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00000f1b_017_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_017_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_018_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_018_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_021_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_022_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_022_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_022_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_023_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00000f1b_023_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_023_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_026_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_026_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_027_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00000f1b_027_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_027_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_028_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_028_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_036_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_036_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_037_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00000f1b_037_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_037_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_038_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_038_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_041_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_042_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_042_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_042_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_043_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00000f1b_043_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_043_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_046_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_046_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_047_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00000f1b_047_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_047_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_048_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_048_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_052_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_053_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_053_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_053_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_054_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00000f1b_054_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_054_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_057_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_057_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_058_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00000f1b_058_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_058_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_059_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_059_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_062_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_063_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_063_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_063_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_064_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00000f1b_064_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_064_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_067_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_067_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_068_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00000f1b_068_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_068_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_069_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_069_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_082_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_083_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_083_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_083_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_084_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00000f1b_084_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_084_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_092_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_093_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_093_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_093_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00000f1b_094_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00000f1b_094_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00000f1b_094_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_001_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_002_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_002_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_002_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_003_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000129b_003_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_003_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_006_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_006_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_007_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000129b_007_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_007_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_008_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_008_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_011_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_012_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_012_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_012_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_013_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000129b_013_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_013_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_016_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_016_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_017_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000129b_017_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_017_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_018_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_018_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_026_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_026_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_027_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000129b_027_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_027_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_028_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_028_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_031_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_032_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_032_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_032_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_033_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000129b_033_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_033_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_036_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_036_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_037_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000129b_037_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_037_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_038_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_038_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_046_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_046_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_047_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000129b_047_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_047_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_048_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_048_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_052_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_053_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_053_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_053_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_054_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000129b_054_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_054_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_057_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_057_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_058_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000129b_058_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_058_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_059_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_059_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_062_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_063_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_063_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_063_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0000129b_064_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0000129b_064_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0000129b_064_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_001_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_002_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_002_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_002_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_003_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_003_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_003_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_006_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_006_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_007_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_007_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_007_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_008_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_008_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_011_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_012_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_012_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_012_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_013_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_013_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_013_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_016_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_016_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_017_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_017_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_017_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_018_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_018_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_021_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_022_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_022_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_022_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_023_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_023_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_023_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_026_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_026_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_027_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_027_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_027_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_028_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_028_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_031_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_032_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_032_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_032_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_033_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_033_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_033_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_036_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_036_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_037_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_037_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_037_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_038_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_038_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_041_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_042_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_042_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_042_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_043_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_043_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_043_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_046_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_046_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_047_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_047_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_047_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_048_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_048_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_052_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_053_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_053_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_053_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_054_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_054_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_054_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_057_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_057_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_058_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_058_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_058_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_059_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_059_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_062_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_063_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_063_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_063_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_064_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_064_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_064_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_067_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_067_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_068_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_068_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_068_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_069_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_069_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_072_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_073_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_073_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_073_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_074_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_074_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_074_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_077_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_077_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_078_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_078_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_078_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_079_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_079_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_082_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_083_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_083_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_083_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_084_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_084_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_084_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_087_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_087_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_088_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_088_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_088_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_089_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_089_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_092_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_093_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_093_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_093_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_094_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_094_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_094_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_097_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_097_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040031b_098_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040031b_098_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_098_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_099_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040031b_099_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_001_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_002_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_002_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_002_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_003_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_003_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_003_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_006_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_006_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_007_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_007_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_007_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_008_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_008_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_011_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_012_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_012_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_012_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_013_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_013_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_013_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_016_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_016_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_017_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_017_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_017_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_018_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_018_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_021_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_022_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_022_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_022_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_023_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_023_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_023_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_026_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_026_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_027_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_027_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_027_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_028_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_028_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_031_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_032_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_032_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_032_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_033_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_033_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_033_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_036_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_036_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_037_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_037_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_037_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_038_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_038_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_041_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_042_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_042_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_042_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_043_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_043_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_043_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_046_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_046_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_047_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_047_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_047_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_048_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_048_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_052_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_053_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_053_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_053_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_054_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_054_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_054_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_057_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_057_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_058_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_058_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_058_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_059_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_059_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_062_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_063_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_063_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_063_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_064_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_064_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_064_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_067_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_067_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_068_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_068_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_068_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_069_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_069_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_072_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_073_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_073_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_073_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_074_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_074_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_074_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_077_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_077_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_078_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_078_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_078_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_079_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_079_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_082_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_083_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_083_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_083_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_084_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_084_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_084_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_087_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_087_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_088_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_088_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_088_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_089_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_089_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_092_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_093_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_093_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_093_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_094_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_094_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_094_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_097_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_097_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "00400f1b_098_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "00400f1b_098_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_098_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_099_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "00400f1b_099_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_001_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_002_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_002_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_002_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_003_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_003_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_003_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_006_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_006_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_007_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_007_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_007_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_008_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_008_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_011_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_012_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_012_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_012_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_013_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_013_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_013_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_016_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_016_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_017_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_017_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_017_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_018_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_018_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_021_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_022_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_022_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_022_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_023_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_023_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_023_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_026_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_026_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_027_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_027_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_027_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_028_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_028_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_031_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_032_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_032_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_032_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_033_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_033_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_033_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_036_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_036_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_037_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_037_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_037_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_038_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_038_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_041_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_042_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_042_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_042_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_043_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_043_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_043_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_046_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_046_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_047_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_047_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_047_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_048_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_048_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_052_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_053_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_053_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_053_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_054_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_054_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_054_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_057_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_057_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_058_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_058_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_058_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_059_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_059_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_062_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_063_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_063_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_063_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_064_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_064_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_064_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_067_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_067_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_068_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_068_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_068_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_069_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_069_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_072_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_073_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_073_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_073_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_074_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_074_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_074_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_077_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_077_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_078_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_078_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_078_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_079_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_079_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_082_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_083_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_083_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_083_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_084_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_084_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_084_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_087_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_087_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_088_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_088_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_088_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_089_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_089_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_092_24": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_093_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_093_03": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_093_04": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_094_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_094_28": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_094_29": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_097_03": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_097_04": [
+   "basys3-dsp-bram-attrs/regce"
+  ],
+  "0040129b_098_00": [
+   "basys3-dsp-bram-attrs/performance"
+  ],
+  "0040129b_098_28": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_098_29": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_099_00": [
+   "basys3-dsp-bram-attrs/read-first"
+  ],
+  "0040129b_099_08": [
+   "basys3-dsp-bram-attrs/read-first"
+  ]
+ },
+ "runs": {
+  "runs/basys3-dsp-bram-attrs/sdp-values": {
+   "bitstreams_sha256": {
+    "base": "4606eca10b3de45028a61b09d8a534f5b60e0fa361dd6802df1abbd484a09f7c",
+    "performance": "78b9e7347fd8e7751e74204c06b3dba73dee500cb9e1e88a24825e8a75f08f38",
+    "read-first": "fe90609eca3366491b480866da72a96712e073657312af40ab9cd84909a593e6",
+    "regce": "794623c6b08becebf129b7a56a0646fce55abb4f0d390a05b1673f347cfefc0c"
+   },
+   "cases": 3,
+   "decoded_positions": 700,
+   "decoded_sha256": "380bc31a8459b7658d7ca30b5384522bc6123d2e10eb14cc1fbf43c8028c6c34",
+   "settings_sha256": "97b54ced0122d53039161a8728b30617fb3f8f934722141593a401cd15cadcec"
+  }
+ },
+ "scope": "All 100 RAMB18E1 sites in simple dual-port mode set alike: READ_FIRST write modes, REGCE reset priority and the PERFORMANCE collision setting",
+ "status": "controlled-uniform-sweep-verified"
+}

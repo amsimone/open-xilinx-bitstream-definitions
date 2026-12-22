@@ -1,0 +1,1063 @@
+{
+ "controlled_frame_masks": [
+  {
+   "frame_ranges": [
+    {
+     "first": "00000b9a",
+     "frames": 1
+    }
+   ],
+   "word_masks": {
+    "0": "18061806",
+    "1": "18061806",
+    "2": "18061806",
+    "3": "18061806",
+    "4": "18061806",
+    "5": "18061806",
+    "6": "18061806",
+    "7": "18061806"
+   }
+  },
+  {
+   "frame_ranges": [
+    {
+     "first": "00000b9b",
+     "frames": 1
+    }
+   ],
+   "word_masks": {
+    "0": "380c380c",
+    "1": "380c380c",
+    "2": "380c380c",
+    "3": "380c380c",
+    "4": "380c380c",
+    "5": "380c380c",
+    "6": "380c380c",
+    "7": "380c380c"
+   }
+  },
+  {
+   "frame_ranges": [
+    {
+     "first": "00400b9a",
+     "frames": 1
+    }
+   ],
+   "word_masks": {
+    "100": "18061806",
+    "93": "18061806",
+    "94": "18061806",
+    "95": "18061806",
+    "96": "18061806",
+    "97": "18061806",
+    "98": "18061806",
+    "99": "18061806"
+   }
+  },
+  {
+   "frame_ranges": [
+    {
+     "first": "00400b9b",
+     "frames": 1
+    }
+   ],
+   "word_masks": {
+    "100": "380c380c",
+    "93": "380c380c",
+    "94": "380c380c",
+    "95": "380c380c",
+    "96": "380c380c",
+    "97": "380c380c",
+    "98": "380c380c",
+    "99": "380c380c"
+   }
+  }
+ ],
+ "evidence_level": "Sweeps of a placed and routed Vivado design with every BUFGCTRL set alike; each case changed the same tile-relative positions in both clock tiles, and a combined case changed exactly the union of its parts",
+ "part": "xc7a35tcpg236-1",
+ "positions": {
+  "00000b9a_000_01": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00000b9a_000_02": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00000b9a_000_11": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00000b9a_000_12": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00000b9a_000_17": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00000b9a_000_18": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00000b9a_000_27": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00000b9a_000_28": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00000b9a_001_01": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00000b9a_001_02": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00000b9a_001_11": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00000b9a_001_12": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00000b9a_001_17": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00000b9a_001_18": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00000b9a_001_27": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00000b9a_001_28": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00000b9a_002_01": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00000b9a_002_02": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00000b9a_002_11": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00000b9a_002_12": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00000b9a_002_17": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00000b9a_002_18": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00000b9a_002_27": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00000b9a_002_28": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00000b9a_003_01": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00000b9a_003_02": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00000b9a_003_11": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00000b9a_003_12": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00000b9a_003_17": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00000b9a_003_18": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00000b9a_003_27": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00000b9a_003_28": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00000b9a_004_01": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00000b9a_004_02": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00000b9a_004_11": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00000b9a_004_12": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00000b9a_004_17": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00000b9a_004_18": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00000b9a_004_27": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00000b9a_004_28": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00000b9a_005_01": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00000b9a_005_02": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00000b9a_005_11": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00000b9a_005_12": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00000b9a_005_17": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00000b9a_005_18": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00000b9a_005_27": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00000b9a_005_28": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00000b9a_006_01": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00000b9a_006_02": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00000b9a_006_11": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00000b9a_006_12": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00000b9a_006_17": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00000b9a_006_18": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00000b9a_006_27": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00000b9a_006_28": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00000b9a_007_01": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00000b9a_007_02": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00000b9a_007_11": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00000b9a_007_12": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00000b9a_007_17": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00000b9a_007_18": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00000b9a_007_27": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00000b9a_007_28": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00000b9b_000_02": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00000b9b_000_03": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00000b9b_000_11": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00000b9b_000_12": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00000b9b_000_13": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00000b9b_000_18": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00000b9b_000_19": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00000b9b_000_27": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00000b9b_000_28": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00000b9b_000_29": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00000b9b_001_02": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00000b9b_001_03": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00000b9b_001_11": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00000b9b_001_12": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00000b9b_001_13": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00000b9b_001_18": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00000b9b_001_19": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00000b9b_001_27": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00000b9b_001_28": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00000b9b_001_29": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00000b9b_002_02": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00000b9b_002_03": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00000b9b_002_11": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00000b9b_002_12": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00000b9b_002_13": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00000b9b_002_18": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00000b9b_002_19": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00000b9b_002_27": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00000b9b_002_28": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00000b9b_002_29": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00000b9b_003_02": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00000b9b_003_03": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00000b9b_003_11": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00000b9b_003_12": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00000b9b_003_13": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00000b9b_003_18": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00000b9b_003_19": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00000b9b_003_27": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00000b9b_003_28": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00000b9b_003_29": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00000b9b_004_02": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00000b9b_004_03": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00000b9b_004_11": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00000b9b_004_12": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00000b9b_004_13": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00000b9b_004_18": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00000b9b_004_19": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00000b9b_004_27": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00000b9b_004_28": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00000b9b_004_29": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00000b9b_005_02": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00000b9b_005_03": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00000b9b_005_11": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00000b9b_005_12": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00000b9b_005_13": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00000b9b_005_18": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00000b9b_005_19": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00000b9b_005_27": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00000b9b_005_28": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00000b9b_005_29": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00000b9b_006_02": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00000b9b_006_03": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00000b9b_006_11": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00000b9b_006_12": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00000b9b_006_13": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00000b9b_006_18": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00000b9b_006_19": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00000b9b_006_27": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00000b9b_006_28": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00000b9b_006_29": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00000b9b_007_02": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00000b9b_007_03": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00000b9b_007_11": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00000b9b_007_12": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00000b9b_007_13": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00000b9b_007_18": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00000b9b_007_19": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00000b9b_007_27": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00000b9b_007_28": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00000b9b_007_29": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00400b9a_093_01": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00400b9a_093_02": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00400b9a_093_11": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00400b9a_093_12": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00400b9a_093_17": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00400b9a_093_18": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00400b9a_093_27": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00400b9a_093_28": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00400b9a_094_01": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00400b9a_094_02": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00400b9a_094_11": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00400b9a_094_12": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00400b9a_094_17": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00400b9a_094_18": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00400b9a_094_27": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00400b9a_094_28": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00400b9a_095_01": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00400b9a_095_02": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00400b9a_095_11": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00400b9a_095_12": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00400b9a_095_17": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00400b9a_095_18": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00400b9a_095_27": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00400b9a_095_28": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00400b9a_096_01": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00400b9a_096_02": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00400b9a_096_11": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00400b9a_096_12": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00400b9a_096_17": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00400b9a_096_18": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00400b9a_096_27": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00400b9a_096_28": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00400b9a_097_01": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00400b9a_097_02": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00400b9a_097_11": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00400b9a_097_12": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00400b9a_097_17": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00400b9a_097_18": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00400b9a_097_27": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00400b9a_097_28": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00400b9a_098_01": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00400b9a_098_02": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00400b9a_098_11": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00400b9a_098_12": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00400b9a_098_17": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00400b9a_098_18": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00400b9a_098_27": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00400b9a_098_28": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00400b9a_099_01": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00400b9a_099_02": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00400b9a_099_11": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00400b9a_099_12": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00400b9a_099_17": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00400b9a_099_18": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00400b9a_099_27": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00400b9a_099_28": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00400b9a_100_01": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00400b9a_100_02": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00400b9a_100_11": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00400b9a_100_12": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00400b9a_100_17": [
+   "basys3-clock-attrs/inv-IGNORE0"
+  ],
+  "00400b9a_100_18": [
+   "basys3-clock-attrs/preselect-i0"
+  ],
+  "00400b9a_100_27": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-S1"
+  ],
+  "00400b9a_100_28": [
+   "basys3-clock-attrs/preselect-i1"
+  ],
+  "00400b9b_093_02": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00400b9b_093_03": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00400b9b_093_11": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00400b9b_093_12": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00400b9b_093_13": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00400b9b_093_18": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00400b9b_093_19": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00400b9b_093_27": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00400b9b_093_28": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00400b9b_093_29": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00400b9b_094_02": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00400b9b_094_03": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00400b9b_094_11": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00400b9b_094_12": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00400b9b_094_13": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00400b9b_094_18": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00400b9b_094_19": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00400b9b_094_27": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00400b9b_094_28": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00400b9b_094_29": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00400b9b_095_02": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00400b9b_095_03": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00400b9b_095_11": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00400b9b_095_12": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00400b9b_095_13": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00400b9b_095_18": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00400b9b_095_19": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00400b9b_095_27": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00400b9b_095_28": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00400b9b_095_29": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00400b9b_096_02": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00400b9b_096_03": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00400b9b_096_11": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00400b9b_096_12": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00400b9b_096_13": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00400b9b_096_18": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00400b9b_096_19": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00400b9b_096_27": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00400b9b_096_28": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00400b9b_096_29": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00400b9b_097_02": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00400b9b_097_03": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00400b9b_097_11": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00400b9b_097_12": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00400b9b_097_13": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00400b9b_097_18": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00400b9b_097_19": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00400b9b_097_27": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00400b9b_097_28": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00400b9b_097_29": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00400b9b_098_02": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00400b9b_098_03": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00400b9b_098_11": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00400b9b_098_12": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00400b9b_098_13": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00400b9b_098_18": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00400b9b_098_19": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00400b9b_098_27": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00400b9b_098_28": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00400b9b_098_29": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00400b9b_099_02": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00400b9b_099_03": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00400b9b_099_11": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00400b9b_099_12": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00400b9b_099_13": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00400b9b_099_18": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00400b9b_099_19": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00400b9b_099_27": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00400b9b_099_28": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00400b9b_099_29": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00400b9b_100_02": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00400b9b_100_03": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00400b9b_100_11": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00400b9b_100_12": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00400b9b_100_13": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ],
+  "00400b9b_100_18": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/inv-CE0"
+  ],
+  "00400b9b_100_19": [
+   "basys3-clock-attrs/inv-S0"
+  ],
+  "00400b9b_100_27": [
+   "basys3-clock-attrs/inv-CE1"
+  ],
+  "00400b9b_100_28": [
+   "basys3-clock-attrs/inv-IGNORE1"
+  ],
+  "00400b9b_100_29": [
+   "basys3-clock-attrs/combo-1",
+   "basys3-clock-attrs/init-out"
+  ]
+ },
+ "runs": {
+  "runs/basys3-clock-attrs/bufg-values": {
+   "bitstreams_sha256": {
+    "base": "745c132cbb8f1dcb069e17cd47d4a7a172e23a171abcf1cc3861e77f259d3d68",
+    "combo-1": "57f281aa083bb1c1d7e24bc9b61ee6be3bb91bb244dfd560bdcc894b80a9ad74",
+    "init-out": "516ddc86fd28ed68366e5e7a571928fe4aa0c2480fbc0ba7e6716d7b166824b7",
+    "inv-CE0": "4a3a9194d1b3960534d225669bc03bebddee91d979143cc2a43db434e6717172",
+    "inv-CE1": "7471576263eeaa1fcffb319e1d3f40c7877e9d73283df8a694f2c05ff4dee899",
+    "inv-IGNORE0": "767f6eb10bec25d2e12f6cccb8b51509bca3245255fe0d81dac08edaca899876",
+    "inv-IGNORE1": "8d217db6e44fd304afe8d935112b6d7f7a65b145cc3a12129e57515470ef5dc9",
+    "inv-S0": "373ff63fd77e21ecb5f04e04934fe8a8eaf49e1f02b2e54d90e2b417beb6f552",
+    "inv-S1": "07b1bc2cb0046403a0cc3414a8572ed3c36b7e73ddeb421c3557e7938fd53c2f",
+    "preselect-i0": "78b21b5eb4b2cfe4686665ddaa4db215d3f001ec33930d17244d30abc2e74b94",
+    "preselect-i1": "5a418bf2f8a7f659107bd3af7a33bc36c20147a53c6da18271ec730db5e2dc65"
+   },
+   "cases": 10,
+   "decoded_positions": 288,
+   "decoded_sha256": "877bf69db992e90c36943e7f57cd319c7083d82589cb57256ffd692f68a805ab",
+   "settings_sha256": "50b1ce02814b37ae0f97c5909f05f850cccfad49a517b156defe4ec3ef9b8644"
+  }
+ },
+ "scope": "All 32 BUFGCTRL sites set alike: CE, S and IGNORE inversions, INIT_OUT and PRESELECT_I0/I1 (I0 and I1 inversions are not supported in this site)",
+ "status": "controlled-uniform-sweep-verified"
+}
