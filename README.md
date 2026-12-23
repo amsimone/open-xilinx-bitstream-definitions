@@ -62,7 +62,7 @@ These upstream rows are wrong or misleading:
 
 ## Fabric checks
 
-An explained position does not show that a row has the right name. The fabric check records of the [PYNQ-Z2](devices/xc7z020clg400-1/pynq-z2-fabric-checks.json) and the [Basys 3](devices/xc7a35tcpg236-1/basys3-fabric-checks.json) take Vivado's routes and settings as the reference: every routed pip has its row, no interconnect row matches without a routed pip, and block RAM, look-up table and register contents are where the database puts them. On the PYNQ-Z2 the record also counts which rows of the database the designs reach and lists the rest. Some of the rest have no driver on this part.
+An explained position does not show that a row has the right name. The fabric check records of the [PYNQ-Z2](devices/xc7z020clg400-1/pynq-z2-fabric-checks.json) and the [Basys 3](devices/xc7a35tcpg236-1/basys3-fabric-checks.json) take Vivado's routes and settings as the reference: every routed pip has its row, no interconnect row matches without a routed pip, block RAM, look-up table and register contents are where the database puts them, and clock manager registers hold the values that the settings call for. On the PYNQ-Z2 the record also counts which rows of the database the designs reach and lists the rest. Some of the rest have no driver on this part.
 
 ## Configuration registers
 

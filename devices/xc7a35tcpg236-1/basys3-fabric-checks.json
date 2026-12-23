@@ -16,6 +16,12 @@
   "positions_compared": 1557360,
   "wrong": 0
  },
+ "clock_managers_held_out": {
+  "designs": 3,
+  "fields_compared": 1230,
+  "wrong": 0,
+  "reference": "XAPP888 arithmetic and the lock and filter tables of the clocking wizard in Vivado 2026.2"
+ },
  "tied_pins_held_out": [
   {
    "designs": 6,
