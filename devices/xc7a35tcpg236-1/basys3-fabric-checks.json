@@ -1,0 +1,66 @@
+{
+ "part": "xc7a35tcpg236-1",
+ "status": "fabric-checks-passed",
+ "vivado": "2026.2",
+ "vivado_build": "6713330",
+ "database_revision": "8d6875ce04dbc9917aae791811e2fa4a72217ab4",
+ "scope": "Vivado bitstreams only; no board has loaded them",
+ "routes_held_out": {
+  "designs": 54,
+  "routed_pips": 517468,
+  "missing": 0,
+  "extra": 0
+ },
+ "contents": {
+  "designs": 2,
+  "positions_compared": 1557360,
+  "wrong": 0
+ },
+ "tied_pins_held_out": [
+  {
+   "designs": 6,
+   "attribute_positions": 13920,
+   "predictions_sha256": "32057d348d97abe8c961cfd60c6f74ebf2fb1f71f89c9fcb5092eb15356be106",
+   "sources_sha256": {
+    "configuration_model.py": "ede29901b7e10856d53dfd70a4dca5c5db238fd4b72910d524729792bfcd19e6",
+    "dsp_fields.json": "0239bfad2ee1cfc5011e34ac308df04e6fd78848eea6af05041a2cc348b3460a",
+    "field_supplement.py": "9660cc5d15d2a653280496581aeb2aa094274f42df797f9fd60c289299d278b4",
+    "generate_device_block_probes.py": "9cde0d8ea4a0a9c54a105f938352b8b3ff34b7639f27bf2e47a20c1a44d56084",
+    "generate_fabric_probes.py": "703ba8a984f730066b197252b0cde43e492a0d4f92e6d4b7b563bbb29c9784d7",
+    "generate_hard_block_probes.py": "6bb7ae5da634246e4241f0b48cb9da997d46a312f4f49051e84121ba36925f6d",
+    "generate_io_logic_probes.py": "873cce3c9d3b14fed1d5bd06827089e68ca9fbbd1474279a5151ed8a25a261f2",
+    "generate_packing_probes.py": "3dc19248a30f5a3348ba5fdc5e9b5f0bc9f62b9830cc3f4a601934943dc543f3",
+    "generate_transceiver_probes.py": "93a2a23ff4cce3e9036e9ea516df52231db2410fd036b40022a9648a1748de0d",
+    "generate_unmapped_probes.py": "65e96bd6c69651e41ae57d3e3edd13e5ea55fd6a96b26c0318b5d4c8337fb0ee",
+    "pad_fields.json": "1a2c8cc3007f13968fbb139eb86573021e648e3a9d1b1c5e86fd31dfb3e10eeb",
+    "pad_model.py": "0369fb3d78855a6fc3678d9d89e1cca1be28972875ce3a9fd21e955e9b05f5a7",
+    "phaser_fields.json": "5b0fdf60f4a9320574cb52d8966ada07475e378ae593173d53754e96e8ef1a30",
+    "random_probe.tcl": "e6ebe961aa92e97ed281d2812790d847fbbbc784d9d0ccf99ede93d5b5c6e3f7",
+    "transceiver_fields.json": "f78c491fad9f9ecf32dd0179b83649122c388d9976bd819b175bbe6a91e383e8"
+   }
+  },
+  {
+   "designs": 4,
+   "attribute_positions": 16240,
+   "predictions_sha256": "eadd573bb5eeafd5d47501793d8c1c169ee96ac4c27f63c9329021989d12e3d1",
+   "sources_sha256": {
+    "configuration_model.py": "ede29901b7e10856d53dfd70a4dca5c5db238fd4b72910d524729792bfcd19e6",
+    "dsp_fields.json": "c8d2a116f8359595af2b2f7e86b85e523e03613a9b93177fdfff436625e27452",
+    "field_supplement.py": "494a78c261727cffc360825d13c918bd0068ad09c59a4c39c90f7c110678f3f9",
+    "generate_device_block_probes.py": "9cde0d8ea4a0a9c54a105f938352b8b3ff34b7639f27bf2e47a20c1a44d56084",
+    "generate_fabric_probes.py": "703ba8a984f730066b197252b0cde43e492a0d4f92e6d4b7b563bbb29c9784d7",
+    "generate_hard_block_probes.py": "6bb7ae5da634246e4241f0b48cb9da997d46a312f4f49051e84121ba36925f6d",
+    "generate_io_logic_probes.py": "873cce3c9d3b14fed1d5bd06827089e68ca9fbbd1474279a5151ed8a25a261f2",
+    "generate_packing_probes.py": "3dc19248a30f5a3348ba5fdc5e9b5f0bc9f62b9830cc3f4a601934943dc543f3",
+    "generate_tied_dsp_probes.py": "fe6b8787e00782e00c34e13a04705ef2d0aaffa977b9165addf5bf7236770ce6",
+    "generate_transceiver_probes.py": "93a2a23ff4cce3e9036e9ea516df52231db2410fd036b40022a9648a1748de0d",
+    "generate_unmapped_probes.py": "65e96bd6c69651e41ae57d3e3edd13e5ea55fd6a96b26c0318b5d4c8337fb0ee",
+    "pad_fields.json": "1a2c8cc3007f13968fbb139eb86573021e648e3a9d1b1c5e86fd31dfb3e10eeb",
+    "pad_model.py": "0369fb3d78855a6fc3678d9d89e1cca1be28972875ce3a9fd21e955e9b05f5a7",
+    "phaser_fields.json": "5b0fdf60f4a9320574cb52d8966ada07475e378ae593173d53754e96e8ef1a30",
+    "random_probe.tcl": "e6ebe961aa92e97ed281d2812790d847fbbbc784d9d0ccf99ede93d5b5c6e3f7",
+    "transceiver_fields.json": "f78c491fad9f9ecf32dd0179b83649122c388d9976bd819b175bbe6a91e383e8"
+   }
+  }
+ ]
+}

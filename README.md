@@ -51,13 +51,18 @@ The block field records of the [Basys 3](devices/xc7a35tcpg236-1/basys3-block-fi
 
 These upstream rows are wrong or misleading:
 
-- `DSP48.DSP_*.AREG_1` and `BREG_1` ask for a position that Vivado sets only for 0 registers. One register sets none of the three positions.
+- `DSP48.DSP_*.AREG_1` and `BREG_1` hold only when `INMODE[0]` or `INMODE[4]` is tied to 0. Otherwise one register sets none of the three positions.
+- `ZIS_OPMODE_INVERTED[5:0]`, `ZIS_ALUMODE_INVERTED[1:0]` and `ZIS_CARRYIN_INVERTED` are flipped when the pin is tied to 0, because Vivado makes that 0 from a 1.
 - `SLICEM_X0.DOUTMUX.MC31` also asks for `30_10`, which belongs to `A5FFMUX.IN_B`.
 - `CFG_CENTER_MID.ALWAYS_ON_PROP1` to `3` are the three positions of `ICAP_X0Y1` in use.
 - `GTPE2_COMMON.ENABLE_DRP` is set when the fabric drives `DRPWE` of a channel.
 - Phaser position `29_123` follows the strobe source, and `RCLK` plays no part in it.
 - The Zynq tables lack rows that the Artix tables have, 30 of them in `HCLK_CMT`. Where both families have a row, it is the same.
 - `ILOGIC.IFF.ZHOLD` depends on the die: `28_82 28_102 28_112 29_119` on the xc7a35t and `28_82 28_102 29_105 29_119` on the xc7z020.
+
+## Fabric checks
+
+An explained position does not show that a row has the right name. The fabric check records of the [PYNQ-Z2](devices/xc7z020clg400-1/pynq-z2-fabric-checks.json) and the [Basys 3](devices/xc7a35tcpg236-1/basys3-fabric-checks.json) take Vivado's routes and settings as the reference: every routed pip has its row, no interconnect row matches without a routed pip, and block RAM, look-up table and register contents are where the database puts them. On the PYNQ-Z2 the record also counts which rows of the database the designs reach and lists the rest. Some of the rest have no driver on this part.
 
 ## Configuration registers
 
