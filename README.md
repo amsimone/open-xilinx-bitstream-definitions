@@ -41,6 +41,10 @@ The [comparison record](devices/xc7a35tcpg236-1/basys3-database-comparison-8d687
 - `XADC.IN_USE` includes a position that Vivado leaves clear when every control input is tied.
 - The eight rows for fabric inputs of the BUFMRs each lack three positions. The [BUFMR input record](devices/xc7a35tcpg236-1/basys3-bufmr-inputs.json) has the complete rows.
 
+## Fields missing from Project X-Ray
+
+A check that every set position has an explanation found fields with no Project X-Ray row. The [record](devices/xc7a35tcpg236-1/basys3-fifo-clock-startup-fields.json) defines all 40 IN_FIFO and OUT_FIFO sites, BUFGs that feed a neighboring BUFG, BUFHCEs clocked from the fabric, and designs that drive GSR or GTS through STARTUPE2.
+
 ## First device mapping
 
 The [Basys 3 LUT2 INIT mapping](devices/xc7a35tcpg236-1/basys3-lut2-init.json) covers `SLICE_X0Y11`, `SLICEL.A6LUT`, and the input routing of the LUT probe. The harness flipped each of the four truth-table entries separately, then used those changes to predict the independently generated `INIT=4'hB` raw bitstream byte for byte. Project X-Ray supplied the frame addresses for the observed changes. The mapping records the Vivado version and evidence hashes for this placement.
