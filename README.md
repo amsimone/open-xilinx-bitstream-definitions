@@ -45,6 +45,8 @@ The [comparison record](devices/xc7a35tcpg236-1/basys3-database-comparison-8d687
 
 A check that every set position has an explanation found fields with no Project X-Ray row. The [record](devices/xc7a35tcpg236-1/basys3-fifo-clock-startup-fields.json) defines all 40 IN_FIFO and OUT_FIFO sites, BUFGs that feed a neighboring BUFG, BUFHCEs clocked from the fabric, and designs that drive GSR or GTS through STARTUPE2.
 
+A second [record](devices/xc7a35tcpg236-1/basys3-io-register-and-drp-fields.json) defines flip-flops and latches in I/O pins, inverted IDELAYE2 clocks, and MMCMs and PLLs whose reconfiguration write enable is driven by the fabric.
+
 ## First device mapping
 
 The [Basys 3 LUT2 INIT mapping](devices/xc7a35tcpg236-1/basys3-lut2-init.json) covers `SLICE_X0Y11`, `SLICEL.A6LUT`, and the input routing of the LUT probe. The harness flipped each of the four truth-table entries separately, then used those changes to predict the independently generated `INIT=4'hB` raw bitstream byte for byte. Project X-Ray supplied the frame addresses for the observed changes. The mapping records the Vivado version and evidence hashes for this placement.

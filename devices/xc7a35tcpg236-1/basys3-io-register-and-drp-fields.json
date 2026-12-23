@@ -1,0 +1,1743 @@
+{
+  "bitread_sha256": "dc89d80313b637581faf675fb6064cb0514e5f21769c16ac92355b89517a2fda",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "00000098",
+          "frames": 2
+        },
+        {
+          "first": "00001519",
+          "frames": 1
+        },
+        {
+          "first": "00020098",
+          "frames": 2
+        },
+        {
+          "first": "00400098",
+          "frames": 2
+        },
+        {
+          "first": "00401518",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "00002000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0000159a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "23": "02000000",
+        "52": "02000000",
+        "60": "02000000",
+        "64": "02000000",
+        "96": "02000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0000159b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "69": "00000040",
+        "73": "00000040",
+        "81": "00000040",
+        "97": "00000040"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0000159c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "61": "00040000",
+        "62": "00010040",
+        "69": "00040000",
+        "70": "00010040"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0000159d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "62": "00800000",
+        "70": "00800000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "000015a0",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "22": "00004000",
+        "54": "00004000",
+        "74": "00004000",
+        "76": "10000000",
+        "82": "00004000",
+        "87": "00004000",
+        "90": "00004000",
+        "91": "00004000",
+        "95": "00004000",
+        "98": "00004000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "000015a1",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "54": "00020000",
+        "62": "00020000",
+        "66": "00020000",
+        "71": "00020000",
+        "75": "00020000",
+        "79": "00020000",
+        "82": "00020000",
+        "91": "00020000",
+        "96": "08000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "000015a2",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "61": "01000000",
+        "89": "01000000",
+        "97": "01000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "000015a3",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "23": "00000080",
+        "68": "00000080",
+        "76": "00000080",
+        "80": "00000080"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0002001a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "23": "02000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0002001c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "24": "00040000",
+        "25": "00010040"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0002001d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "25": "00800000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020020",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "22": "00004000",
+        "25": "00004000",
+        "42": "00004000",
+        "46": "00004000",
+        "49": "00004000",
+        "53": "00000010",
+        "55": "00004000",
+        "58": "00004000",
+        "75": "00004000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020021",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "24": "00000008",
+        "48": "00000008",
+        "54": "00020000",
+        "57": "00000008",
+        "76": "08000000",
+        "78": "00020000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020022",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "24": "01000000",
+        "44": "01000000",
+        "48": "01000000",
+        "57": "01000000",
+        "77": "01000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00020023",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "43": "00000080",
+        "52": "00000080",
+        "76": "00000080"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040001a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "3": "02000000",
+        "35": "02000000",
+        "56": "02000000",
+        "68": "02000000",
+        "80": "02000000",
+        "88": "02000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040001b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "12": "00000040",
+        "20": "00000040",
+        "4": "00000040",
+        "40": "00000040",
+        "81": "00000040"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040001c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "12": "00040000",
+        "13": "00010040",
+        "40": "00040000",
+        "41": "00010040",
+        "51": "00000100",
+        "57": "00040000",
+        "58": "00010040",
+        "59": "00000100",
+        "63": "00000100",
+        "69": "00040000",
+        "70": "00010040",
+        "71": "00000100",
+        "79": "00000100",
+        "87": "00000100"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040001d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "13": "00800000",
+        "41": "00800000",
+        "51": "02008000",
+        "52": "00002000",
+        "58": "00800000",
+        "59": "02008000",
+        "60": "00002000",
+        "63": "02008000",
+        "64": "00002000",
+        "70": "00800000",
+        "71": "02008000",
+        "72": "00002000",
+        "79": "02008000",
+        "80": "00002000",
+        "87": "02008000",
+        "88": "00002000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400020",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "1": "00004000",
+        "14": "00004000",
+        "16": "00000010",
+        "18": "00004000",
+        "2": "00004000",
+        "21": "00004000",
+        "33": "00004000",
+        "34": "00004000",
+        "47": "10000000",
+        "49": "00004000",
+        "55": "00004000",
+        "58": "00004000",
+        "59": "00004000",
+        "63": "00004000",
+        "83": "00004000",
+        "91": "00004000",
+        "94": "00004000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400021",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "13": "00020000",
+        "17": "00020000",
+        "2": "00020000",
+        "21": "00020000",
+        "3": "08000000",
+        "46": "00020000",
+        "49": "00020000",
+        "60": "08000000",
+        "71": "00020000",
+        "86": "00020000",
+        "92": "08000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400022",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "12": "01000000",
+        "24": "01000000",
+        "28": "01000000",
+        "36": "01000000",
+        "53": "01000000",
+        "69": "01000000",
+        "73": "01000000",
+        "77": "01000000",
+        "81": "01000000",
+        "85": "01000000",
+        "89": "01000000",
+        "97": "01000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "00400023",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "11": "00000080",
+        "27": "00000080",
+        "31": "00000080",
+        "35": "00000080",
+        "39": "00000080",
+        "52": "00000080",
+        "76": "00000080",
+        "80": "00000080",
+        "88": "00000080",
+        "96": "00000080"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040159a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "35": "02000000",
+        "43": "02000000",
+        "80": "02000000",
+        "88": "02000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040159b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "44": "00000040",
+        "57": "00000040",
+        "77": "00000040",
+        "81": "00000040",
+        "97": "00000040"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040159c",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "24": "00040000",
+        "25": "00010040",
+        "42": "00000100",
+        "44": "00040000",
+        "45": "00010040",
+        "48": "00040000",
+        "49": "00010040",
+        "77": "00040000",
+        "78": "00010040",
+        "97": "00040000",
+        "98": "00010040"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040159d",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "25": "00800000",
+        "42": "02008000",
+        "43": "00002000",
+        "45": "00800000",
+        "49": "00800000",
+        "78": "00800000",
+        "98": "00800000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a0",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "58": "00004000",
+        "63": "00004000",
+        "65": "00000010",
+        "79": "00004000",
+        "80": "10000000",
+        "87": "00004000",
+        "88": "10000000",
+        "91": "00004000",
+        "95": "00004000",
+        "97": "00000010"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a1",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "22": "00020000",
+        "37": "00020000",
+        "66": "00020000",
+        "78": "00020000",
+        "79": "00020000",
+        "82": "00020000",
+        "87": "00020000",
+        "91": "00020000",
+        "92": "08000000",
+        "94": "00020000",
+        "96": "08000000",
+        "98": "00020000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a2",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "24": "01000000",
+        "36": "01000000",
+        "48": "01000000",
+        "57": "01000000",
+        "65": "01000000",
+        "77": "01000000",
+        "89": "01000000",
+        "97": "01000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "004015a3",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "23": "00000080",
+        "35": "00000080",
+        "47": "00000080",
+        "52": "00000080",
+        "64": "00000080",
+        "80": "00000080"
+      }
+    }
+  ],
+  "database_revision": "8d6875ce04dbc9917aae791811e2fa4a72217ab4",
+  "designs": {
+    "io-30": {
+      "bitstream_sha256": "f53dacd70641f9b16669096b3acb90685f696c7a1e1cf9e6a77ed32e2bd4f7a3",
+      "expected": [
+        "00000098_050_13",
+        "00000099_050_13",
+        "0000159b_081_06",
+        "000015a0_074_14",
+        "000015a0_076_28",
+        "000015a1_075_17",
+        "00020020_058_14",
+        "00020021_057_03",
+        "00020022_057_24",
+        "00020023_043_07",
+        "00400020_002_14",
+        "00400020_055_14",
+        "00400020_063_14",
+        "00400022_024_24",
+        "00400022_028_24",
+        "00400022_036_24",
+        "00400022_077_24",
+        "00400023_011_07",
+        "00400023_035_07",
+        "00400023_076_07",
+        "00400023_080_07",
+        "00400099_050_13",
+        "0040159a_080_25",
+        "004015a0_080_28",
+        "004015a1_022_17",
+        "004015a1_066_17",
+        "004015a1_079_17",
+        "004015a1_091_17",
+        "004015a2_024_24",
+        "004015a3_064_07",
+        "004015a3_080_07"
+      ],
+      "extra": [],
+      "fields": {
+        "IOB_X0Y1": [
+          "output flip-flop"
+        ],
+        "IOB_X0Y12": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y121": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y128": [
+          "output latch",
+          "tristate latch",
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y14": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y17": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y18": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y27": [
+          "output flip-flop"
+        ],
+        "IOB_X0Y31": [
+          "output flip-flop"
+        ],
+        "IOB_X0Y37": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y38": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y39": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y5": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y11": [
+          "output latch"
+        ],
+        "IOB_X1Y12": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y31": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y32": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y39": [
+          "input latch",
+          "output latch",
+          "tristate latch",
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y45": [
+          "output latch"
+        ],
+        "IOB_X1Y86": [
+          "output latch"
+        ],
+        "IOB_X1Y87": [
+          "output latch",
+          "tristate latch"
+        ],
+        "IOB_X1Y90": [
+          "input latch"
+        ],
+        "MMCME2_ADV_X0Y1": [
+          "DWE driven"
+        ],
+        "PLLE2_ADV_X0Y0": [
+          "DWE driven"
+        ],
+        "PLLE2_ADV_X0Y1": [
+          "DWE driven"
+        ]
+      },
+      "missing": [],
+      "route_counts": {
+        "fully routed nets": 632,
+        "nets with routing errors": 0,
+        "routable nets": 632
+      },
+      "set_positions": 25131,
+      "sites": 99
+    },
+    "io-31": {
+      "bitstream_sha256": "edde0b4ba9680592c7a0dcdc60258ffb38017e9e0214e264448010543353076c",
+      "expected": [
+        "00001519_050_13",
+        "0000159b_069_06",
+        "000015a0_082_14",
+        "00020099_050_13",
+        "0040001c_012_18",
+        "0040001c_013_06",
+        "0040001c_013_16",
+        "0040001d_013_23",
+        "00400020_094_14",
+        "00400022_081_24",
+        "004015a1_037_17",
+        "004015a1_078_17"
+      ],
+      "extra": [],
+      "fields": {
+        "IOB_X0Y40": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y46": [
+          "output latch"
+        ],
+        "IOB_X0Y6": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X1Y18": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y38": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y84": [
+          "input latch"
+        ],
+        "IOB_X1Y90": [
+          "output latch"
+        ],
+        "PLLE2_ADV_X0Y2": [
+          "DWE driven"
+        ],
+        "PLLE2_ADV_X1Y1": [
+          "DWE driven"
+        ]
+      },
+      "missing": [],
+      "route_counts": {
+        "fully routed nets": 367,
+        "nets with routing errors": 0,
+        "routable nets": 367
+      },
+      "set_positions": 12200,
+      "sites": 48
+    },
+    "io-32": {
+      "bitstream_sha256": "aeaf2b3a4ffee53f4a5568071e5bb2485eee6bf0606291ba527448e3a7aafcfd",
+      "expected": [
+        "0000159b_073_06",
+        "0000159c_061_18",
+        "0000159c_062_06",
+        "0000159c_062_16",
+        "0000159c_069_18",
+        "0000159c_070_06",
+        "0000159c_070_16",
+        "0000159d_062_23",
+        "0000159d_070_23",
+        "000015a0_022_14",
+        "00020020_022_14",
+        "00020020_046_14",
+        "00020021_078_17",
+        "00020098_050_13",
+        "00020099_050_13",
+        "0040001b_004_06",
+        "0040001c_079_08",
+        "0040001c_087_08",
+        "0040001d_079_15",
+        "0040001d_079_25",
+        "0040001d_080_13",
+        "0040001d_087_15",
+        "0040001d_087_25",
+        "0040001d_088_13",
+        "00400020_047_28",
+        "00400021_046_17",
+        "00400022_081_24",
+        "00400022_089_24",
+        "00400099_050_13",
+        "00401518_050_13",
+        "0040159b_097_06",
+        "004015a0_065_04",
+        "004015a0_097_04",
+        "004015a1_066_17",
+        "004015a1_098_17",
+        "004015a2_048_24",
+        "004015a2_097_24",
+        "004015a3_023_07",
+        "004015a3_052_07"
+      ],
+      "extra": [],
+      "fields": {
+        "IOB_X0Y111": [
+          "output flip-flop"
+        ],
+        "IOB_X0Y123": [
+          "output flip-flop"
+        ],
+        "IOB_X0Y138": [
+          "output flip-flop"
+        ],
+        "IOB_X0Y2": [
+          "input latch"
+        ],
+        "IOB_X0Y23": [
+          "output latch",
+          "tristate latch"
+        ],
+        "IOB_X0Y39": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X0Y40": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y43": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X0Y44": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y11": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y24": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y25": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y32": [
+          "output flip-flop",
+          "tristate flip-flop"
+        ],
+        "IOB_X1Y48": [
+          "input latch",
+          "output flip-flop",
+          "tristate flip-flop",
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y61": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y80": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X1Y84": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X1Y86": [
+          "input latch"
+        ],
+        "MMCME2_ADV_X0Y2": [
+          "DWE driven"
+        ],
+        "MMCME2_ADV_X1Y0": [
+          "DWE driven"
+        ],
+        "PLLE2_ADV_X0Y0": [
+          "DWE driven"
+        ],
+        "PLLE2_ADV_X0Y2": [
+          "DWE driven"
+        ]
+      },
+      "missing": [],
+      "route_counts": {
+        "fully routed nets": 726,
+        "nets with routing errors": 0,
+        "routable nets": 726
+      },
+      "set_positions": 27395,
+      "sites": 102
+    },
+    "io-33": {
+      "bitstream_sha256": "8587c89afa0c568b874770934ea6177a5630d3f51567b962a89d9e221f129407",
+      "expected": [
+        "00000098_050_13",
+        "00000099_050_13",
+        "0000159a_096_25",
+        "000015a0_054_14",
+        "000015a0_091_14",
+        "000015a3_068_07",
+        "000015a3_080_07",
+        "00020023_076_07",
+        "00020099_050_13",
+        "0040001a_068_25",
+        "0040001c_059_08",
+        "0040001d_059_15",
+        "0040001d_059_25",
+        "0040001d_060_13",
+        "00400020_016_04",
+        "00400021_017_17",
+        "00400021_021_17",
+        "00400022_069_24",
+        "00400022_081_24",
+        "00400022_089_24",
+        "00400023_088_07",
+        "0040159a_035_25",
+        "004015a0_088_28",
+        "004015a0_091_14",
+        "004015a1_087_17",
+        "004015a2_065_24"
+      ],
+      "extra": [],
+      "fields": {
+        "IOB_X0Y10": [
+          "output flip-flop"
+        ],
+        "IOB_X0Y137": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y29": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X0Y33": [
+          "input latch"
+        ],
+        "IOB_X0Y34": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y40": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y43": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y44": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y8": [
+          "output flip-flop",
+          "tristate flip-flop"
+        ],
+        "IOB_X1Y17": [
+          "input latch"
+        ],
+        "IOB_X1Y32": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y43": [
+          "output latch",
+          "tristate latch"
+        ],
+        "IOB_X1Y45": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y76": [
+          "output latch"
+        ],
+        "IOB_X1Y83": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y89": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y95": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y97": [
+          "input latch"
+        ],
+        "MMCME2_ADV_X0Y1": [
+          "DWE driven"
+        ],
+        "PLLE2_ADV_X0Y1": [
+          "DWE driven"
+        ],
+        "PLLE2_ADV_X0Y2": [
+          "DWE driven"
+        ]
+      },
+      "missing": [],
+      "route_counts": {
+        "fully routed nets": 750,
+        "nets with routing errors": 0,
+        "routable nets": 750
+      },
+      "set_positions": 27301,
+      "sites": 100
+    },
+    "io-34": {
+      "bitstream_sha256": "211cc504cdf797bcb342b9dd0d02dfd12bbaed89162d0c02204da8bb0c87e57f",
+      "expected": [
+        "00000099_050_13",
+        "0000159a_064_25",
+        "000015a0_087_14",
+        "000015a0_095_14",
+        "000015a1_062_17",
+        "000015a1_096_27",
+        "0002001c_024_18",
+        "0002001c_025_06",
+        "0002001c_025_16",
+        "0002001d_025_23",
+        "00020022_044_24",
+        "0040001c_063_08",
+        "0040001d_063_15",
+        "0040001d_063_25",
+        "0040001d_064_13",
+        "00400020_001_14",
+        "00400020_018_14",
+        "00400020_034_14",
+        "00400020_059_14",
+        "00400020_083_14",
+        "00400021_049_17",
+        "00400021_060_27",
+        "00400023_011_07",
+        "00400023_096_07",
+        "00400098_050_13",
+        "0040159a_088_25",
+        "0040159b_044_06",
+        "0040159c_042_08",
+        "0040159c_048_18",
+        "0040159c_049_06",
+        "0040159c_049_16",
+        "0040159d_042_15",
+        "0040159d_042_25",
+        "0040159d_043_13",
+        "0040159d_049_23",
+        "004015a0_063_14",
+        "004015a1_082_17",
+        "004015a2_036_24",
+        "004015a2_077_24",
+        "004015a3_047_07"
+      ],
+      "extra": [],
+      "fields": {
+        "IOB_X0Y0": [
+          "output latch"
+        ],
+        "IOB_X0Y112": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X0Y122": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y17": [
+          "output flip-flop"
+        ],
+        "IOB_X0Y24": [
+          "output flip-flop"
+        ],
+        "IOB_X0Y29": [
+          "output flip-flop",
+          "tristate flip-flop"
+        ],
+        "IOB_X0Y31": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X0Y41": [
+          "output flip-flop"
+        ],
+        "IOB_X0Y47": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y5": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y9": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y18": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y21": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X1Y22": [
+          "input latch"
+        ],
+        "IOB_X1Y23": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y24": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X1Y31": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y38": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y40": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y43": [
+          "input latch"
+        ],
+        "IOB_X1Y80": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y81": [
+          "input latch"
+        ],
+        "IOB_X1Y93": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y97": [
+          "output flip-flop",
+          "tristate flip-flop"
+        ],
+        "MMCME2_ADV_X0Y0": [
+          "DWE driven"
+        ],
+        "PLLE2_ADV_X0Y1": [
+          "DWE driven"
+        ]
+      },
+      "missing": [],
+      "route_counts": {
+        "fully routed nets": 668,
+        "nets with routing errors": 0,
+        "routable nets": 668
+      },
+      "set_positions": 26044,
+      "sites": 104
+    },
+    "io-35": {
+      "bitstream_sha256": "9a2474195860cd4194ec45bce77958c7492e52caf25e4bc87783f12b7743e8e3",
+      "expected": [
+        "0000159b_097_06",
+        "000015a1_054_17",
+        "00020098_050_13",
+        "00020099_050_13",
+        "0040001b_020_06",
+        "00400020_058_14",
+        "00400021_086_17",
+        "00400099_050_13",
+        "00401518_050_13",
+        "0040159b_057_06",
+        "004015a2_057_24"
+      ],
+      "extra": [],
+      "fields": {
+        "IOB_X0Y10": [
+          "input latch"
+        ],
+        "IOB_X0Y28": [
+          "output latch"
+        ],
+        "IOB_X0Y42": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y28": [
+          "input latch",
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y76": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y98": [
+          "input latch"
+        ],
+        "MMCME2_ADV_X0Y2": [
+          "DWE driven"
+        ],
+        "MMCME2_ADV_X1Y0": [
+          "DWE driven"
+        ],
+        "PLLE2_ADV_X0Y0": [
+          "DWE driven"
+        ],
+        "PLLE2_ADV_X0Y2": [
+          "DWE driven"
+        ]
+      },
+      "missing": [],
+      "route_counts": {
+        "fully routed nets": 321,
+        "nets with routing errors": 0,
+        "routable nets": 321
+      },
+      "set_positions": 11435,
+      "sites": 50
+    },
+    "io-36": {
+      "bitstream_sha256": "63abde25078eb73d1575d88223f80814e6de38a93a9cb291a8a404ec8714c514",
+      "expected": [
+        "0000159a_052_25",
+        "000015a0_087_14",
+        "000015a2_089_24",
+        "000015a2_097_24",
+        "0040001a_056_25",
+        "0040001b_081_06",
+        "0040001c_071_08",
+        "0040001d_071_15",
+        "0040001d_071_25",
+        "0040001d_072_13",
+        "00400020_091_14",
+        "00400021_002_17",
+        "00400021_013_17",
+        "00400021_092_27",
+        "00400022_053_24",
+        "00400023_027_07",
+        "00400023_052_07",
+        "00400023_076_07",
+        "00400099_050_13",
+        "00401518_050_13",
+        "004015a0_087_14",
+        "004015a0_095_14",
+        "004015a1_037_17",
+        "004015a1_096_27",
+        "004015a2_077_24"
+      ],
+      "extra": [],
+      "fields": {
+        "IOB_X0Y1": [
+          "output latch"
+        ],
+        "IOB_X0Y13": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y25": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y26": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y27": [
+          "input latch"
+        ],
+        "IOB_X0Y35": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X0Y37": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y40": [
+          "input latch"
+        ],
+        "IOB_X0Y45": [
+          "output flip-flop",
+          "tristate flip-flop"
+        ],
+        "IOB_X0Y6": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y18": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y38": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y43": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y47": [
+          "output flip-flop",
+          "tristate flip-flop"
+        ],
+        "IOB_X1Y75": [
+          "input latch"
+        ],
+        "IOB_X1Y93": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y94": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y98": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "MMCME2_ADV_X1Y0": [
+          "DWE driven"
+        ],
+        "PLLE2_ADV_X0Y0": [
+          "DWE driven"
+        ]
+      },
+      "missing": [],
+      "route_counts": {
+        "fully routed nets": 585,
+        "nets with routing errors": 0,
+        "routable nets": 585
+      },
+      "set_positions": 23308,
+      "sites": 101
+    },
+    "io-38": {
+      "bitstream_sha256": "24a9e3eea67ba820215daae3e90b70316355d05490a72520001f94252d805fd0",
+      "expected": [
+        "000015a0_087_14",
+        "000015a1_071_17",
+        "000015a1_082_17",
+        "000015a2_061_24",
+        "0002001a_023_25",
+        "0040001a_035_25",
+        "0040001c_040_18",
+        "0040001c_041_06",
+        "0040001c_041_16",
+        "0040001c_069_18",
+        "0040001c_070_06",
+        "0040001c_070_16",
+        "0040001d_041_23",
+        "0040001d_070_23",
+        "00400020_002_14",
+        "00400020_014_14",
+        "00400021_003_27",
+        "00400022_073_24",
+        "00400022_097_24",
+        "00400023_031_07",
+        "00400023_039_07",
+        "00400099_050_13",
+        "0040159c_024_18",
+        "0040159c_025_06",
+        "0040159c_025_16",
+        "0040159c_077_18",
+        "0040159c_078_06",
+        "0040159c_078_16",
+        "0040159d_025_23",
+        "0040159d_078_23",
+        "004015a0_091_14",
+        "004015a1_092_27",
+        "004015a2_089_24",
+        "004015a3_035_07",
+        "004015a3_047_07"
+      ],
+      "extra": [],
+      "fields": {
+        "IOB_X0Y1": [
+          "output flip-flop",
+          "tristate flip-flop"
+        ],
+        "IOB_X0Y111": [
+          "input latch"
+        ],
+        "IOB_X0Y15": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y17": [
+          "input latch"
+        ],
+        "IOB_X0Y19": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y20": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X0Y34": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X0Y36": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y48": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y7": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y12": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X1Y17": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y23": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y38": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X1Y44": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y45": [
+          "output flip-flop",
+          "tristate flip-flop"
+        ],
+        "IOB_X1Y80": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y85": [
+          "output latch"
+        ],
+        "IOB_X1Y90": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y93": [
+          "output flip-flop"
+        ],
+        "PLLE2_ADV_X0Y0": [
+          "DWE driven"
+        ]
+      },
+      "missing": [],
+      "route_counts": {
+        "fully routed nets": 709,
+        "nets with routing errors": 0,
+        "routable nets": 709
+      },
+      "set_positions": 26814,
+      "sites": 104
+    },
+    "io-39": {
+      "bitstream_sha256": "c52f54a88472bf93df07cdf502009a95676c57118a41566bfce0fe416bbdbd5f",
+      "expected": [
+        "0000159b_069_06",
+        "000015a0_090_14",
+        "00020022_077_24",
+        "00020099_050_13",
+        "00400020_021_14",
+        "00400020_049_14",
+        "00400099_050_13",
+        "0040159b_077_06",
+        "0040159b_081_06",
+        "0040159b_097_06",
+        "004015a0_058_14",
+        "004015a1_037_17"
+      ],
+      "extra": [],
+      "fields": {
+        "IOB_X0Y10": [
+          "output latch"
+        ],
+        "IOB_X0Y138": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y24": [
+          "output latch"
+        ],
+        "IOB_X1Y18": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y28": [
+          "output latch"
+        ],
+        "IOB_X1Y38": [
+          "input latch"
+        ],
+        "IOB_X1Y40": [
+          "input latch"
+        ],
+        "IOB_X1Y48": [
+          "input latch"
+        ],
+        "IOB_X1Y84": [
+          "input latch"
+        ],
+        "IOB_X1Y94": [
+          "output latch"
+        ],
+        "PLLE2_ADV_X0Y0": [
+          "DWE driven"
+        ],
+        "PLLE2_ADV_X0Y2": [
+          "DWE driven"
+        ]
+      },
+      "missing": [],
+      "route_counts": {
+        "fully routed nets": 348,
+        "nets with routing errors": 0,
+        "routable nets": 348
+      },
+      "set_positions": 12470,
+      "sites": 49
+    },
+    "io-40": {
+      "bitstream_sha256": "1064cd985c18115f1de601996748f40d4767ef34b68fc73c7a9656cc6231c2d7",
+      "expected": [
+        "0000159c_069_18",
+        "0000159c_070_06",
+        "0000159c_070_16",
+        "0000159d_070_23",
+        "000015a0_087_14",
+        "000015a0_098_14",
+        "000015a1_066_17",
+        "000015a1_079_17",
+        "000015a3_023_07",
+        "00020020_042_14",
+        "00020020_049_14",
+        "00020020_055_14",
+        "00020021_048_03",
+        "00020023_052_07",
+        "0040001a_003_25",
+        "0040001a_088_25",
+        "0040001b_012_06",
+        "0040001b_040_06",
+        "00400020_033_14",
+        "00400021_071_17",
+        "00400022_024_24",
+        "00400022_085_24",
+        "0040159c_044_18",
+        "0040159c_045_06",
+        "0040159c_045_16",
+        "0040159c_097_18",
+        "0040159c_098_06",
+        "0040159c_098_16",
+        "0040159d_045_23",
+        "0040159d_098_23",
+        "004015a2_077_24",
+        "004015a3_064_07"
+      ],
+      "extra": [],
+      "fields": {
+        "IOB_X0Y1": [
+          "input latch"
+        ],
+        "IOB_X0Y12": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y121": [
+          "output flip-flop"
+        ],
+        "IOB_X0Y124": [
+          "output latch",
+          "tristate latch"
+        ],
+        "IOB_X0Y125": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y127": [
+          "output flip-flop"
+        ],
+        "IOB_X0Y16": [
+          "output latch"
+        ],
+        "IOB_X0Y20": [
+          "input latch"
+        ],
+        "IOB_X0Y35": [
+          "output latch"
+        ],
+        "IOB_X0Y42": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y43": [
+          "input latch"
+        ],
+        "IOB_X0Y6": [
+          "input latch"
+        ],
+        "IOB_X1Y22": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X1Y31": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y38": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y48": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X1Y61": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y82": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y84": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X1Y89": [
+          "output latch"
+        ],
+        "IOB_X1Y93": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y98": [
+          "output latch"
+        ]
+      },
+      "missing": [],
+      "route_counts": {
+        "fully routed nets": 676,
+        "nets with routing errors": 0,
+        "routable nets": 676
+      },
+      "set_positions": 26652,
+      "sites": 104
+    },
+    "io-41": {
+      "bitstream_sha256": "ec98047419d387c144c8d72ae61c1fd3016dff3a896a7a9261d5bea18a0e6669",
+      "expected": [
+        "0000159a_023_25",
+        "0000159a_060_25",
+        "0000159b_097_06",
+        "000015a1_091_17",
+        "000015a2_061_24",
+        "000015a3_076_07",
+        "00020020_025_14",
+        "00020020_053_04",
+        "00020020_075_14",
+        "00020021_024_03",
+        "00020021_054_17",
+        "00020021_076_27",
+        "00020021_078_17",
+        "00020022_024_24",
+        "00020022_048_24",
+        "0040001a_080_25",
+        "0040001c_051_08",
+        "0040001c_057_18",
+        "0040001c_058_06",
+        "0040001c_058_16",
+        "0040001d_051_15",
+        "0040001d_051_25",
+        "0040001d_052_13",
+        "0040001d_058_23",
+        "00400020_001_14",
+        "00400020_021_14",
+        "00400022_012_24",
+        "00400022_097_24",
+        "00400098_050_13",
+        "0040159a_043_25",
+        "0040159c_048_18",
+        "0040159c_049_06",
+        "0040159c_049_16",
+        "0040159d_049_23",
+        "004015a0_079_14",
+        "004015a1_094_17"
+      ],
+      "extra": [],
+      "fields": {
+        "IOB_X0Y0": [
+          "output latch"
+        ],
+        "IOB_X0Y10": [
+          "output latch"
+        ],
+        "IOB_X0Y112": [
+          "output latch",
+          "tristate latch",
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y124": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y126": [
+          "output flip-flop",
+          "tristate flip-flop"
+        ],
+        "IOB_X0Y137": [
+          "output flip-flop",
+          "tristate flip-flop"
+        ],
+        "IOB_X0Y138": [
+          "output flip-flop"
+        ],
+        "IOB_X0Y25": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X0Y28": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X0Y39": [
+          "input latch"
+        ],
+        "IOB_X0Y48": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X0Y6": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y21": [
+          "input latch"
+        ],
+        "IOB_X1Y24": [
+          "input flip-flop fed directly from the pad"
+        ],
+        "IOB_X1Y39": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y46": [
+          "output flip-flop"
+        ],
+        "IOB_X1Y61": [
+          "input latch"
+        ],
+        "IOB_X1Y79": [
+          "input latch"
+        ],
+        "IOB_X1Y80": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y87": [
+          "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE"
+        ],
+        "IOB_X1Y95": [
+          "output latch"
+        ],
+        "IOB_X1Y98": [
+          "input latch"
+        ],
+        "MMCME2_ADV_X0Y0": [
+          "DWE driven"
+        ]
+      },
+      "missing": [],
+      "route_counts": {
+        "fully routed nets": 623,
+        "nets with routing errors": 0,
+        "routable nets": 623
+      },
+      "set_positions": 25728,
+      "sites": 101
+    }
+  },
+  "drivers_sha256": {
+    "generate_io_logic_probes.py": "c9ecef52486eb54e7200eb4f472003eb94260ce81b2cd0f5f61e28471ea08387",
+    "primitive_probe.tcl": "ee7175c8f557cdb5c5e564144805d78d20e982e3594f653dad149f0f773c61ae"
+  },
+  "failed": [],
+  "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "not_routed_by_vivado": [
+    "io-37"
+  ],
+  "odd_site_transform": "minor ^ 1, 127 - bit",
+  "part": "xc7a35tcpg236-1",
+  "predictions_sha256": "21e49134a6386c5720b10a78d65cc148990d52a0c841fcfb5d582d48d0eee667",
+  "rules": {
+    "cmt": {
+      "MMCME2_ADV DWE driven": "24_173",
+      "PLLE2_ADV DWE driven": "25_173"
+    },
+    "io": {
+      "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE": "34_88",
+      "input flip-flop fed directly from the pad": "28_82 28_102 28_112 29_119",
+      "input latch": "27_70",
+      "output flip-flop": "33_113",
+      "output latch": "32_110",
+      "tristate flip-flop": "32_68",
+      "tristate latch": "33_67"
+    }
+  },
+  "scope": "Registers and latches in I/O pins, inverted IDELAYE2 clocks, and MMCM and PLL DWE driven by the fabric. Vivado bitstreams only.",
+  "single_pin_tile_even_site": "bit - 64",
+  "status": "io-logic-fields-verified",
+  "times_verified": {
+    "IDELAYE2 IS_C_INVERTED with CINVCTRL_SEL FALSE": 63,
+    "MMCME2 DWE driven": 9,
+    "PLLE2 DWE driven": 15,
+    "input flip-flop fed directly from the pad": 21,
+    "input latch": 33,
+    "output flip-flop": 49,
+    "output latch": 28,
+    "tristate flip-flop": 11,
+    "tristate latch": 7
+  },
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}
