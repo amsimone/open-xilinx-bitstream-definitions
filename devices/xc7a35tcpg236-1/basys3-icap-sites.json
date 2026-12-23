@@ -1,0 +1,242 @@
+{
+  "bitread_sha256": "dc89d80313b637581faf675fb6064cb0514e5f21769c16ac92355b89517a2fda",
+  "control_bitstreams_sha256": {
+    "ICAP_X0Y0-X16.bit": "a46bf5491439f70563831b4302ec604d6e5ed1b8654e5a0fba222ab4ea477ee3",
+    "ICAP_X0Y0-X32.bit": "49be899306dac67387a475a118051e03df3e36366a560040af775f72f0264427",
+    "ICAP_X0Y0-X8.bit": "65057005992ca52067089dd33321fadee31ae0ef95f6f9b3e6b6584638f49de9",
+    "ICAP_X0Y1-X16.bit": "55e46eb5b1e6fd96da4051690ad590e55f2af41b25185e8ddf42047fd5a68552",
+    "ICAP_X0Y1-X32.bit": "1cee054f349ef537baa6a4aca3446e08bf1fd5ff64bea2a92bc41305f9ec03ab",
+    "ICAP_X0Y1-X8.bit": "07e2668c196360ab4174f93d8de6b29e30a3a141bea170ecd94a6ae673670913",
+    "base.bit": "99ababf8df8f66cfa756abc7dfa7cf55f22b4ee351d6b1558cb8ac233c852823"
+  },
+  "control_register_note": "Vivado sets CTL0 bit 30 for ICAP_X0Y0. The frame positions alone do not select that site.",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0040091a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "68": "f8800000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0040091b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "68": "e7000000"
+      }
+    }
+  ],
+  "drivers_sha256": {
+    "basys3.xdc": "4fa97994d1d07f27cfd7c6848a766c70be5157a7e34012d6d59bf030dfed24a2",
+    "hardblock_probe.tcl": "6c1cadfb23ae859473efadfc16b6bd113cafe04c387b2322cd7aa78dae27e2e6",
+    "icap_site_controls.tcl": "16de629b28c2f9a794c98ee2691f11e20aa05e4f8843aedaf9a0b0703504f047",
+    "verify_config_center.py": "95f6c0b5ae754b73f6827c2927dd6256fba14b8645a27153cd9faaf5b1402a96",
+    "verify_icap_sites.py": "399e70c8d912ff2cff4da73310892c958651fc1cbd308fc9d1649eec6e244328"
+  },
+  "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "held_out_cases": {
+    "ICAP_X0Y0-X16-dna": {
+      "artifacts_sha256": {
+        "probe.v": "d5de5fb3cffd367eb56102db805511a604d843e4a1520ec8d664d330d3284039",
+        "reference.bit": "63830a1b7926cabdd0127ea51ecf0e63b1edbd7bbfbff9d86d09f7775dedd8ac",
+        "reference.dcp": "8d33a81628d9c2d3fb0bf87ecd0f32887bfeec6f61f1a7f93d59984a48ee0fb0"
+      },
+      "control_register_0": "40000501",
+      "dna": true,
+      "route_counts": {
+        "fully routed nets": 9,
+        "nets with routing errors": 0,
+        "routable nets": 9
+      },
+      "set_positions": [
+        "0040091a_068_23",
+        "0040091a_068_29",
+        "0040091a_069_05",
+        "0040091b_068_24",
+        "0040091b_068_25",
+        "0040091b_068_30",
+        "0040091b_068_31",
+        "0040091b_069_02",
+        "0040091b_069_07"
+      ],
+      "site": "ICAP_X0Y0",
+      "width": "X16"
+    },
+    "ICAP_X0Y0-X32": {
+      "artifacts_sha256": {
+        "probe.v": "5f9a475a4f3f02878b1d763521557396d6289135e5d13a9e9720eefabfbe07d2",
+        "reference.bit": "e2b50d82dd4ae58291f28e5ecc23b0e4fe36d35d5ef9b6b657177addcee5631e",
+        "reference.dcp": "4407fdbb297c05eaccb9eace180cd49efb4548d9761ae304a1e81be84a144dfb"
+      },
+      "control_register_0": "40000501",
+      "dna": false,
+      "route_counts": {
+        "fully routed nets": 8,
+        "nets with routing errors": 0,
+        "routable nets": 8
+      },
+      "set_positions": [
+        "0040091a_068_29",
+        "0040091b_068_30",
+        "0040091b_068_31"
+      ],
+      "site": "ICAP_X0Y0",
+      "width": "X32"
+    },
+    "ICAP_X0Y0-X8": {
+      "artifacts_sha256": {
+        "probe.v": "40977a91da691a722711f529d70f81d4bf2c2656a8f8dd9d0a563bf510df47ef",
+        "reference.bit": "e49457e7c484ebb244c44a8c1f20e1b6145a084a1bc34b345746f49a29625b8e",
+        "reference.dcp": "451a843bec8dd2ab0182f5488e4196b10e01fb6be3e2c68a49c31ef3f511eafe"
+      },
+      "control_register_0": "40000501",
+      "dna": false,
+      "route_counts": {
+        "fully routed nets": 8,
+        "nets with routing errors": 0,
+        "routable nets": 8
+      },
+      "set_positions": [
+        "0040091a_068_27",
+        "0040091a_068_28",
+        "0040091a_068_29",
+        "0040091b_068_26",
+        "0040091b_068_30",
+        "0040091b_068_31"
+      ],
+      "site": "ICAP_X0Y0",
+      "width": "X8"
+    },
+    "ICAP_X0Y1-X16-dna": {
+      "artifacts_sha256": {
+        "probe.v": "13655ab15285dbdf05613f23bf163ccf59030279c81ee397be805919265a7a9e",
+        "reference.bit": "c36bcfa6dd2a4e7ff682522da614112978b322534bf24b1ac0d075d88c267e8f",
+        "reference.dcp": "8e452411d0b894eb63da024575e870c6db684f7d8de40c822c2914052e483d04"
+      },
+      "control_register_0": "00000501",
+      "dna": true,
+      "route_counts": {
+        "fully routed nets": 9,
+        "nets with routing errors": 0,
+        "routable nets": 9
+      },
+      "set_positions": [
+        "0040091a_068_23",
+        "0040091a_068_30",
+        "0040091a_068_31",
+        "0040091a_069_05",
+        "0040091b_068_24",
+        "0040091b_068_25",
+        "0040091b_068_29",
+        "0040091b_069_02",
+        "0040091b_069_07"
+      ],
+      "site": "ICAP_X0Y1",
+      "width": "X16"
+    },
+    "ICAP_X0Y1-X32": {
+      "artifacts_sha256": {
+        "probe.v": "61aec7ba90b9f5719ea25ac611d10d26590a3baa7ecf616aa63cb4b1399102d2",
+        "reference.bit": "f053fb84996db507f59576a8cd0a84db70f4a5c0c5c8ee357959f74f1a8595b2",
+        "reference.dcp": "c54df425ff67a1bd421b6544d3af3e3b5fdcfb11c7cc47b8626e4467f823e614"
+      },
+      "control_register_0": "00000501",
+      "dna": false,
+      "route_counts": {
+        "fully routed nets": 8,
+        "nets with routing errors": 0,
+        "routable nets": 8
+      },
+      "set_positions": [
+        "0040091a_068_30",
+        "0040091a_068_31",
+        "0040091b_068_29"
+      ],
+      "site": "ICAP_X0Y1",
+      "width": "X32"
+    },
+    "ICAP_X0Y1-X8": {
+      "artifacts_sha256": {
+        "probe.v": "a34deb972ddd33da56407605bce116ab410e3d72d68f3032d95ac65eada5c0a5",
+        "reference.bit": "3adfb75d5f54d25bddc08aeb1ce1899d3aafdfa58ee83b97886a727b4734c6fe",
+        "reference.dcp": "328d3261345c8764f0056183369dfd37a86c90db18a5288ca9f410c816eb2c70"
+      },
+      "control_register_0": "00000501",
+      "dna": false,
+      "route_counts": {
+        "fully routed nets": 8,
+        "nets with routing errors": 0,
+        "routable nets": 8
+      },
+      "set_positions": [
+        "0040091a_068_27",
+        "0040091a_068_28",
+        "0040091a_068_30",
+        "0040091a_068_31",
+        "0040091b_068_26",
+        "0040091b_068_29"
+      ],
+      "site": "ICAP_X0Y1",
+      "width": "X8"
+    },
+    "none": {
+      "artifacts_sha256": {
+        "probe.v": "603d2f23803bc01192ae7cb7cb1dac16a216b69ec6a2cef7897ceb9f24a71789",
+        "reference.bit": "1daad3bf4f77866a6be4da535c76fe4e5425e00c4e4c6184ef02b8b6cd8b88c2",
+        "reference.dcp": "ca39ffa68f4135b7601bf2e4e21bbbc9e7c860c00398f80fe47a74eef88ca0cc"
+      },
+      "control_register_0": "00000501",
+      "dna": false,
+      "route_counts": {
+        "fully routed nets": 4,
+        "nets with routing errors": 0,
+        "routable nets": 4
+      },
+      "set_positions": [],
+      "site": null,
+      "width": null
+    }
+  },
+  "part": "xc7a35tcpg236-1",
+  "predictions_sha256": "b73e4274fdff910d599376a42c5031bafb20fe0f2b48c4e49e7ef65141eb46f8",
+  "scope": "ICAPE2 presence at ICAP_X0Y0 and ICAP_X0Y1, and the width fields the sites share. DNA_PORT fields come from basys3-config-center.json. Vivado bitstreams only; no open build or board check.",
+  "source_fields": {
+    "DNA_PORT.IN_USE": [
+      "0040091a_069_05",
+      "0040091b_069_02",
+      "0040091b_069_07"
+    ],
+    "ICAP.ICAP_WIDTH_X16": [
+      "0040091a_068_23",
+      "0040091b_068_24",
+      "0040091b_068_25"
+    ],
+    "ICAP.ICAP_WIDTH_X8": [
+      "0040091a_068_27",
+      "0040091a_068_28",
+      "0040091b_068_26"
+    ],
+    "ICAP_X0Y0.ICAP.IN_USE": [
+      "0040091a_068_29",
+      "0040091b_068_30",
+      "0040091b_068_31"
+    ],
+    "ICAP_X0Y1.ICAP.IN_USE": [
+      "0040091a_068_30",
+      "0040091a_068_31",
+      "0040091b_068_29"
+    ]
+  },
+  "status": "controlled-icap-sites-verified",
+  "tile": "CFG_CENTER_MID_X46Y32",
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

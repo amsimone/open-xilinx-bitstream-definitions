@@ -33,6 +33,10 @@ Use `assemble --startup-cor0 HEX` to supply the startup settings in COR0, with `
 
 The [startup clock validation](devices/xc7a35tcpg236-1/basys3-configuration-user-clock.json) matches five full payloads. Vivado selected `UserClk` when the `STARTUPE2.CLK` input was active. With that input tied low, Vivado selected `Cclk`. Both designs also matched the explicit `JtagClk` encoding.
 
+## Comparison with upstream Project X-Ray
+
+The [comparison record](devices/xc7a35tcpg236-1/basys3-database-comparison-8d6875c.json) checks the 731 Artix-7 bit-table rows that changed between database revisions `a90f27c` and `8d6875c`. Of these, 575 match accepted records, 30 match [new Vivado runs](devices/xc7a35tcpg236-1/basys3-database-update-6ce4c9c.json), and 116 are not verified yet. Two rows differ. `ICAP.IN_USE` applies only to `ICAP_X0Y1`; the [ICAP site record](devices/xc7a35tcpg236-1/basys3-icap-sites.json) has the positions of both sites and the CTL0 value each one needs. `XADC.IN_USE` includes a position that Vivado leaves clear when every control input is tied.
+
 ## First device mapping
 
 The [Basys 3 LUT2 INIT mapping](devices/xc7a35tcpg236-1/basys3-lut2-init.json) covers `SLICE_X0Y11`, `SLICEL.A6LUT`, and the input routing of the LUT probe. The harness flipped each of the four truth-table entries separately, then used those changes to predict the independently generated `INIT=4'hB` raw bitstream byte for byte. Project X-Ray supplied the frame addresses for the observed changes. The mapping records the Vivado version and evidence hashes for this placement.
