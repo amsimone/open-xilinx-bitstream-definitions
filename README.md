@@ -47,11 +47,21 @@ A check that every set position has an explanation found fields with no Project 
 
 A second [record](devices/xc7a35tcpg236-1/basys3-io-register-and-drp-fields.json) defines flip-flops and latches in I/O pins, inverted IDELAYE2 clocks, and MMCMs and PLLs whose reconfiguration write enable is driven by the fabric.
 
-The [block field record](devices/xc7a35tcpg236-1/basys3-block-fields.json) defines the PHASER_IN, PHASER_OUT, PHASER_REF and PHY_CONTROL blocks with their parameters, clock sources and reference clock lines, the FIFO connections to them, memory-mode I/O clocks and tristate bytes, and wide serialisers. Together with the database, its rows explain every set position of 24 held-out random designs, and each row matches exactly where the settings and routes call for it. No board has loaded these bitstreams.
+The block field records of the [Basys 3](devices/xc7a35tcpg236-1/basys3-block-fields.json) and the [PYNQ-Z2](devices/xc7z020clg400-1/pynq-z2-block-fields.json) add memory interface blocks with their clocks, FIFO connections and memory-mode I/O, wide serialisers, I/O bank bias generators, XADC inputs, and, on the Artix part, the GTP transceivers and PCI Express. Together with the database, the rows explain every set position of 44 and 49 held-out random designs. Each row matches exactly where the settings and routes call for it, and every pad, DSP48E1, transceiver and PCI Express attribute position equals the prediction. The [field tables](families/xc7/README.md) hold the values of the settings. No board has loaded these bitstreams.
+
+These upstream rows are wrong or misleading:
+
+- `DSP48.DSP_*.AREG_1` and `BREG_1` ask for a position that Vivado sets only for 0 registers. One register sets none of the three positions.
+- `SLICEM_X0.DOUTMUX.MC31` also asks for `30_10`, which belongs to `A5FFMUX.IN_B`.
+- `CFG_CENTER_MID.ALWAYS_ON_PROP1` to `3` are the three positions of `ICAP_X0Y1` in use.
+- `GTPE2_COMMON.ENABLE_DRP` is set when the fabric drives `DRPWE` of a channel.
+- Phaser position `29_123` follows the strobe source, and `RCLK` plays no part in it.
+- The Zynq tables lack rows that the Artix tables have, 30 of them in `HCLK_CMT`. Where both families have a row, it is the same.
+- `ILOGIC.IFF.ZHOLD` depends on the die: `28_82 28_102 28_112 29_119` on the xc7a35t and `28_82 28_102 29_105 29_119` on the xc7z020.
 
 ## Configuration registers
 
-The [configuration register record](devices/xc7a35tcpg236-1/basys3-configuration-registers.json) covers the packets that Vivado's `BITSTREAM` options change: 31 random option combinations matched in every packet, CRC value and dedicated frame position. Encryption, per-frame CRC and debug streams are not covered.
+The configuration register records of the [Basys 3](devices/xc7a35tcpg236-1/basys3-configuration-registers.json) and the [PYNQ-Z2](devices/xc7z020clg400-1/pynq-z2-configuration-registers.json) cover the packets that Vivado's `BITSTREAM` options change: 31 and 41 bitstreams, all but one per part with random options, matched in every packet, CRC value and dedicated frame position. The design changes two registers as well. `CAPTUREE2` with `ONESHOT` sets `COR0` bit 23. `FRAME_ECCE2` clears `CTL0` bit 8, and its `FARSRC` value `FAR` sets bit 7. Encryption, per-frame CRC and debug streams are not covered.
 
 ## First device mapping
 
