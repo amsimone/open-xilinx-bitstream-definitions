@@ -47,6 +47,12 @@ A check that every set position has an explanation found fields with no Project 
 
 A second [record](devices/xc7a35tcpg236-1/basys3-io-register-and-drp-fields.json) defines flip-flops and latches in I/O pins, inverted IDELAYE2 clocks, and MMCMs and PLLs whose reconfiguration write enable is driven by the fabric.
 
+The [block field record](devices/xc7a35tcpg236-1/basys3-block-fields.json) defines the PHASER_IN, PHASER_OUT, PHASER_REF and PHY_CONTROL blocks with their parameters, clock sources and reference clock lines, the FIFO connections to them, memory-mode I/O clocks and tristate bytes, and wide serialisers. Together with the database, its rows explain every set position of 24 held-out random designs, and each row matches exactly where the settings and routes call for it. No board has loaded these bitstreams.
+
+## Configuration registers
+
+The [configuration register record](devices/xc7a35tcpg236-1/basys3-configuration-registers.json) covers the packets that Vivado's `BITSTREAM` options change: 31 random option combinations matched in every packet, CRC value and dedicated frame position. Encryption, per-frame CRC and debug streams are not covered.
+
 ## First device mapping
 
 The [Basys 3 LUT2 INIT mapping](devices/xc7a35tcpg236-1/basys3-lut2-init.json) covers `SLICE_X0Y11`, `SLICEL.A6LUT`, and the input routing of the LUT probe. The harness flipped each of the four truth-table entries separately, then used those changes to predict the independently generated `INIT=4'hB` raw bitstream byte for byte. Project X-Ray supplied the frame addresses for the observed changes. The mapping records the Vivado version and evidence hashes for this placement.
