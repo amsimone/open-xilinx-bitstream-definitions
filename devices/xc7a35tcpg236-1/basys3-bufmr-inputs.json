@@ -1,0 +1,224 @@
+{
+  "bitread_sha256": "dc89d80313b637581faf675fb6064cb0514e5f21769c16ac92355b89517a2fda",
+  "controlled_frame_masks": [
+    {
+      "frame_ranges": [
+        {
+          "first": "0002009a",
+          "frames": 1
+        },
+        {
+          "first": "0040009a",
+          "frames": 1
+        },
+        {
+          "first": "0040151a",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "5c004000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0002009b",
+          "frames": 1
+        },
+        {
+          "first": "0040009b",
+          "frames": 1
+        },
+        {
+          "first": "0040151b",
+          "frames": 1
+        }
+      ],
+      "word_masks": {
+        "50": "a4000000"
+      }
+    },
+    {
+      "frame_ranges": [
+        {
+          "first": "0002009c",
+          "frames": 2
+        },
+        {
+          "first": "0040009c",
+          "frames": 2
+        },
+        {
+          "first": "0040151c",
+          "frames": 2
+        }
+      ],
+      "word_masks": {
+        "51": "00000004"
+      }
+    }
+  ],
+  "database_revision": "8d6875ce04dbc9917aae791811e2fa4a72217ab4",
+  "designs": {
+    "x0y0-1": {
+      "bitstream_sha256": "ae60471a616362ae78d53e9154ee80aa0c16cb8c4a5f14a9fae33bfb06e18b89",
+      "checkpoint_sha256": "080b2c1bf186553fca649baf01fb73a2b3cd8131e16ae03a3b30db6fe269e126",
+      "fabric_inputs": "0:1",
+      "mismatches": {},
+      "positions_checked": 12,
+      "route_counts": {
+        "fully routed nets": 15,
+        "nets with routing errors": 0,
+        "routable nets": 15
+      },
+      "tile": "HCLK_CMT_X8Y26"
+    },
+    "x0y0-2": {
+      "bitstream_sha256": "9606e74e567b454a6e7fc992cdc3b41abb40671728b40cd45c126140c9c85e5c",
+      "checkpoint_sha256": "05594fb698b18af8a08f44ce6c9c16005882152904a23c759498a0e48aa571e5",
+      "fabric_inputs": "1:1",
+      "mismatches": {},
+      "positions_checked": 12,
+      "route_counts": {
+        "fully routed nets": 15,
+        "nets with routing errors": 0,
+        "routable nets": 15
+      },
+      "tile": "HCLK_CMT_X8Y26"
+    },
+    "x0y0-3": {
+      "bitstream_sha256": "5415551346ebeafeb915b72e8545bd3d9ada27f240b703fb27ac5f2eb276041a",
+      "checkpoint_sha256": "85993038cb8ff1fa4db4ae7d9fdcb44b3f04154968c315ed30578773d1841ddb",
+      "fabric_inputs": "0:1 1:0",
+      "mismatches": {},
+      "positions_checked": 12,
+      "route_counts": {
+        "fully routed nets": 15,
+        "nets with routing errors": 0,
+        "routable nets": 15
+      },
+      "tile": "HCLK_CMT_X8Y26"
+    },
+    "x0y2-1": {
+      "bitstream_sha256": "0d7f78bc779795899844135f510adf48c5ee7c14be456330efa099be7d3a3afa",
+      "checkpoint_sha256": "3bff7e13f76ca343562de9d6f586086a9db181dc16fe88946dcc5a3ea677c5ed",
+      "fabric_inputs": "0:1",
+      "mismatches": {},
+      "positions_checked": 12,
+      "route_counts": {
+        "fully routed nets": 15,
+        "nets with routing errors": 0,
+        "routable nets": 15
+      },
+      "tile": "HCLK_CMT_X8Y130"
+    },
+    "x0y2-2": {
+      "bitstream_sha256": "69972fe58166ca962aae92a0abaee0c7ad4a93e7ab8c391f4baf1493b69b48e6",
+      "checkpoint_sha256": "21c68c81f81295618b93e8c600ddc7a3a38ddf2cebda52b81b65de5fe82b884e",
+      "fabric_inputs": "1:1",
+      "mismatches": {},
+      "positions_checked": 12,
+      "route_counts": {
+        "fully routed nets": 15,
+        "nets with routing errors": 0,
+        "routable nets": 15
+      },
+      "tile": "HCLK_CMT_X8Y130"
+    },
+    "x0y2-3": {
+      "bitstream_sha256": "e6cb9211d6b1de308e433795892ba76ae676b54fb7b9fe358c8fc4ec0a9efa7b",
+      "checkpoint_sha256": "d68d9347d1cab4c0815477198b36513685ccf03ff992ac10656e45d0782da4d6",
+      "fabric_inputs": "0:1 1:0",
+      "mismatches": {},
+      "positions_checked": 12,
+      "route_counts": {
+        "fully routed nets": 15,
+        "nets with routing errors": 0,
+        "routable nets": 15
+      },
+      "tile": "HCLK_CMT_X8Y130"
+    },
+    "x1y0-1": {
+      "bitstream_sha256": "89420d3fd0e7029673442230fc7d91656bcdc73eda366d5b6ca73dbfb4cd3bc5",
+      "checkpoint_sha256": "3252800ee2ed3f820080cfef8cd0d926ab623f4109c4a64de8cfa89eaf2aa21d",
+      "fabric_inputs": "0:1",
+      "mismatches": {},
+      "positions_checked": 12,
+      "route_counts": {
+        "fully routed nets": 15,
+        "nets with routing errors": 0,
+        "routable nets": 15
+      },
+      "tile": "HCLK_CMT_L_X106Y26"
+    },
+    "x1y0-2": {
+      "bitstream_sha256": "94bab05623471d940e89a7664508866659f35b2c6588cfc4cc4a3d9a0dd0b3b3",
+      "checkpoint_sha256": "8bf6a7b5a481e1f9422cde62495736eb6aaa745c84d274e071a7a80669a23119",
+      "fabric_inputs": "1:1",
+      "mismatches": {},
+      "positions_checked": 12,
+      "route_counts": {
+        "fully routed nets": 15,
+        "nets with routing errors": 0,
+        "routable nets": 15
+      },
+      "tile": "HCLK_CMT_L_X106Y26"
+    },
+    "x1y0-3": {
+      "bitstream_sha256": "94712218cdc53d30ddfb099afda74185a94bb7d08f38213a683ad2ffb299c011",
+      "checkpoint_sha256": "2170bda898efd5e7d80455de8f5c612c28b9c8d0ee7a41af5b2435def03c6277",
+      "fabric_inputs": "0:1 1:0",
+      "mismatches": {},
+      "positions_checked": 12,
+      "route_counts": {
+        "fully routed nets": 15,
+        "nets with routing errors": 0,
+        "routable nets": 15
+      },
+      "tile": "HCLK_CMT_L_X106Y26"
+    }
+  },
+  "drivers_sha256": {
+    "bufmr_input_probe.tcl": "3c40e4f91936cae503c41dc7bbd278b02e0b36345dc1801d23d66db88fdbe140",
+    "bufmr_input_probe.v": "edc82a1fab9f65c31307af2304669effc973412a82b88475a4c9b258f7900ad8"
+  },
+  "frame_decoder_part_yaml_sha256": "ef0724733da87455426a0f833642d96e9d206d047f4eb97072c3093f80c40d7d",
+  "part": "xc7a35tcpg236-1",
+  "prediction_failures": {},
+  "predictions_sha256": "5b64e6eed9546d7fbe217c0d7b9dccd07d2f63a32367c6097f01a290a157d98d",
+  "scope": "Fabric and clock-pad inputs of both BUFMRs in three clock regions, on Vivado's own routes. Vivado only.",
+  "source_features": {
+    "HCLK_CMT_BUFMR_INP0.HCLK_CMT_MUX_CLKINT_0": [
+      "26_174",
+      "26_188",
+      "26_191",
+      "29_194"
+    ],
+    "HCLK_CMT_BUFMR_INP0.HCLK_CMT_MUX_CLKINT_1": [
+      "26_188",
+      "27_174",
+      "27_191",
+      "29_194"
+    ],
+    "HCLK_CMT_BUFMR_INP1.HCLK_CMT_MUX_CLKINT_0": [
+      "26_174",
+      "26_187",
+      "27_186",
+      "27_189"
+    ],
+    "HCLK_CMT_BUFMR_INP1.HCLK_CMT_MUX_CLKINT_1": [
+      "26_187",
+      "26_190",
+      "27_174",
+      "27_186"
+    ]
+  },
+  "status": "controlled-bufmr-inputs-verified",
+  "tile_types": [
+    "HCLK_CMT",
+    "HCLK_CMT_L"
+  ],
+  "vivado": "2026.2",
+  "vivado_build": "6713330"
+}

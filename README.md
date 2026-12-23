@@ -35,7 +35,11 @@ The [startup clock validation](devices/xc7a35tcpg236-1/basys3-configuration-user
 
 ## Comparison with upstream Project X-Ray
 
-The [comparison record](devices/xc7a35tcpg236-1/basys3-database-comparison-8d6875c.json) checks the 731 Artix-7 bit-table rows that changed between database revisions `a90f27c` and `8d6875c`. Of these, 575 match accepted records, 30 match [new Vivado runs](devices/xc7a35tcpg236-1/basys3-database-update-6ce4c9c.json), and 116 are not verified yet. Two rows differ. `ICAP.IN_USE` applies only to `ICAP_X0Y1`; the [ICAP site record](devices/xc7a35tcpg236-1/basys3-icap-sites.json) has the positions of both sites and the CTL0 value each one needs. `XADC.IN_USE` includes a position that Vivado leaves clear when every control input is tied.
+The [comparison record](devices/xc7a35tcpg236-1/basys3-database-comparison-8d6875c.json) checks the 731 Artix-7 bit-table rows that changed between database revisions `a90f27c` and `8d6875c`. Of these, 575 match accepted records and 138 match new Vivado runs ([first](devices/xc7a35tcpg236-1/basys3-database-update-6ce4c9c.json), [second](devices/xc7a35tcpg236-1/basys3-database-clock-io-8d6875c.json)). Two rows differ and eight are incomplete.
+
+- `ICAP.IN_USE` applies only to `ICAP_X0Y1`. The [ICAP site record](devices/xc7a35tcpg236-1/basys3-icap-sites.json) has the positions of both sites and the CTL0 value each one needs.
+- `XADC.IN_USE` includes a position that Vivado leaves clear when every control input is tied.
+- The eight rows for fabric inputs of the BUFMRs each lack three positions. The [BUFMR input record](devices/xc7a35tcpg236-1/basys3-bufmr-inputs.json) has the complete rows.
 
 ## First device mapping
 

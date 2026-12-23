@@ -1,11 +1,12 @@
 {
+  "clock_io_run_sha256": "c870c5283253ff13767723d9f4a75be5189eb2986db2e291a5464f62d74c0edd",
   "counts": {
     "differs": 2,
     "follows-diff-term": 2,
-    "matches-new-vivado-run": 30,
+    "incomplete": 8,
+    "matches-new-vivado-run": 138,
     "matches-record": 575,
-    "not-on-this-device": 6,
-    "unverified": 116
+    "not-on-this-device": 6
   },
   "database_after": "8d6875ce04dbc9917aae791811e2fa4a72217ab4",
   "database_before": "a90f27c1caefee5276f47440f4c730b50519a86f",
@@ -228,7 +229,8 @@
       ]
     },
     "CMT_TOP_L_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_A.CMT_PHASER_DOWN_PHASERREF0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_379",
         "!28_380",
@@ -236,7 +238,8 @@
       ]
     },
     "CMT_TOP_L_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_A.CMT_PHASER_DOWN_PHASERREF1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_380",
         "28_379",
@@ -244,7 +247,8 @@
       ]
     },
     "CMT_TOP_L_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_A.CMT_PHASER_DOWN_PHASERREF_ABOVE0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_379",
         "!29_379",
@@ -252,7 +256,8 @@
       ]
     },
     "CMT_TOP_L_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_A.CMT_PHASER_DOWN_PHASERREF_ABOVE1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!29_379",
         "28_379",
@@ -260,7 +265,8 @@
       ]
     },
     "CMT_TOP_L_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_A.CMT_PHASER_DOWN_PHASERREF_BELOW0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_379",
         "!28_380",
@@ -268,7 +274,8 @@
       ]
     },
     "CMT_TOP_L_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_A.CMT_PHASER_DOWN_PHASERREF_BELOW1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_380",
         "!29_379",
@@ -276,7 +283,8 @@
       ]
     },
     "CMT_TOP_L_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_B.CMT_PHASER_DOWN_PHASERREF0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_603",
         "!28_604",
@@ -284,7 +292,8 @@
       ]
     },
     "CMT_TOP_L_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_B.CMT_PHASER_DOWN_PHASERREF1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_604",
         "28_603",
@@ -292,7 +301,8 @@
       ]
     },
     "CMT_TOP_L_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_B.CMT_PHASER_DOWN_PHASERREF_ABOVE0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_603",
         "!29_603",
@@ -300,7 +310,8 @@
       ]
     },
     "CMT_TOP_L_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_B.CMT_PHASER_DOWN_PHASERREF_ABOVE1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!29_603",
         "28_603",
@@ -308,7 +319,8 @@
       ]
     },
     "CMT_TOP_L_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_B.CMT_PHASER_DOWN_PHASERREF_BELOW0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_603",
         "!28_604",
@@ -316,7 +328,8 @@
       ]
     },
     "CMT_TOP_L_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_B.CMT_PHASER_DOWN_PHASERREF_BELOW1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_604",
         "!29_603",
@@ -324,21 +337,24 @@
       ]
     },
     "CMT_TOP_L_LOWER_T.CMT_PHASER_IN_CA_RCLK.CMT_PHASER_IN_CA_PHASEREFCLK": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_344",
         "29_347"
       ]
     },
     "CMT_TOP_L_LOWER_T.CMT_PHASER_IN_DB_RCLK.CMT_PHASER_IN_DB_PHASEREFCLK": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_568",
         "29_571"
       ]
     },
     "CMT_TOP_L_UPPER_B.CMT_PHASERREF_PHASERIN_C.CMT_PHASER_UP_PHASERREF0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_155",
         "!28_156",
@@ -346,7 +362,8 @@
       ]
     },
     "CMT_TOP_L_UPPER_B.CMT_PHASERREF_PHASERIN_C.CMT_PHASER_UP_PHASERREF1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_156",
         "28_155",
@@ -354,7 +371,8 @@
       ]
     },
     "CMT_TOP_L_UPPER_B.CMT_PHASERREF_PHASERIN_C.CMT_PHASER_UP_PHASERREF_ABOVE0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_155",
         "!29_155",
@@ -362,7 +380,8 @@
       ]
     },
     "CMT_TOP_L_UPPER_B.CMT_PHASERREF_PHASERIN_C.CMT_PHASER_UP_PHASERREF_ABOVE1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!29_155",
         "28_155",
@@ -370,7 +389,8 @@
       ]
     },
     "CMT_TOP_L_UPPER_B.CMT_PHASERREF_PHASERIN_C.CMT_PHASER_UP_PHASERREF_BELOW0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_155",
         "!28_156",
@@ -378,7 +398,8 @@
       ]
     },
     "CMT_TOP_L_UPPER_B.CMT_PHASERREF_PHASERIN_C.CMT_PHASER_UP_PHASERREF_BELOW1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_156",
         "!29_155",
@@ -386,7 +407,8 @@
       ]
     },
     "CMT_TOP_L_UPPER_B.CMT_PHASERREF_PHASERIN_D.CMT_PHASER_UP_PHASERREF0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_379",
         "!28_380",
@@ -394,7 +416,8 @@
       ]
     },
     "CMT_TOP_L_UPPER_B.CMT_PHASERREF_PHASERIN_D.CMT_PHASER_UP_PHASERREF1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_380",
         "28_379",
@@ -402,7 +425,8 @@
       ]
     },
     "CMT_TOP_L_UPPER_B.CMT_PHASERREF_PHASERIN_D.CMT_PHASER_UP_PHASERREF_ABOVE0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_379",
         "!29_379",
@@ -410,7 +434,8 @@
       ]
     },
     "CMT_TOP_L_UPPER_B.CMT_PHASERREF_PHASERIN_D.CMT_PHASER_UP_PHASERREF_ABOVE1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!29_379",
         "28_379",
@@ -418,7 +443,8 @@
       ]
     },
     "CMT_TOP_L_UPPER_B.CMT_PHASERREF_PHASERIN_D.CMT_PHASER_UP_PHASERREF_BELOW0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_379",
         "!28_380",
@@ -426,7 +452,8 @@
       ]
     },
     "CMT_TOP_L_UPPER_B.CMT_PHASERREF_PHASERIN_D.CMT_PHASER_UP_PHASERREF_BELOW1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_380",
         "!29_379",
@@ -434,14 +461,16 @@
       ]
     },
     "CMT_TOP_L_UPPER_B.CMT_PHASER_IN_CA_RCLK.CMT_PHASER_IN_CA_PHASEREFCLK": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_120",
         "29_123"
       ]
     },
     "CMT_TOP_L_UPPER_B.CMT_PHASER_IN_DB_RCLK.CMT_PHASER_IN_DB_PHASEREFCLK": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_344",
         "29_347"
@@ -638,7 +667,8 @@
       ]
     },
     "CMT_TOP_R_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_A.CMT_PHASER_DOWN_PHASERREF0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_379",
         "!28_380",
@@ -646,7 +676,8 @@
       ]
     },
     "CMT_TOP_R_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_A.CMT_PHASER_DOWN_PHASERREF1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_380",
         "28_379",
@@ -654,7 +685,8 @@
       ]
     },
     "CMT_TOP_R_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_A.CMT_PHASER_DOWN_PHASERREF_ABOVE0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_379",
         "!29_379",
@@ -662,7 +694,8 @@
       ]
     },
     "CMT_TOP_R_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_A.CMT_PHASER_DOWN_PHASERREF_ABOVE1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!29_379",
         "28_379",
@@ -670,7 +703,8 @@
       ]
     },
     "CMT_TOP_R_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_A.CMT_PHASER_DOWN_PHASERREF_BELOW0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_379",
         "!28_380",
@@ -678,7 +712,8 @@
       ]
     },
     "CMT_TOP_R_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_A.CMT_PHASER_DOWN_PHASERREF_BELOW1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_380",
         "!29_379",
@@ -686,7 +721,8 @@
       ]
     },
     "CMT_TOP_R_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_B.CMT_PHASER_DOWN_PHASERREF0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_603",
         "!28_604",
@@ -694,7 +730,8 @@
       ]
     },
     "CMT_TOP_R_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_B.CMT_PHASER_DOWN_PHASERREF1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_604",
         "28_603",
@@ -702,7 +739,8 @@
       ]
     },
     "CMT_TOP_R_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_B.CMT_PHASER_DOWN_PHASERREF_ABOVE0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_603",
         "!29_603",
@@ -710,7 +748,8 @@
       ]
     },
     "CMT_TOP_R_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_B.CMT_PHASER_DOWN_PHASERREF_ABOVE1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!29_603",
         "28_603",
@@ -718,7 +757,8 @@
       ]
     },
     "CMT_TOP_R_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_B.CMT_PHASER_DOWN_PHASERREF_BELOW0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_603",
         "!28_604",
@@ -726,7 +766,8 @@
       ]
     },
     "CMT_TOP_R_LOWER_T.CMT_PHASERREF_DOWN_PHASERIN_B.CMT_PHASER_DOWN_PHASERREF_BELOW1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_604",
         "!29_603",
@@ -734,21 +775,24 @@
       ]
     },
     "CMT_TOP_R_LOWER_T.CMT_PHASER_IN_CA_RCLK.CMT_PHASER_IN_CA_PHASEREFCLK": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_344",
         "29_347"
       ]
     },
     "CMT_TOP_R_LOWER_T.CMT_PHASER_IN_DB_RCLK.CMT_PHASER_IN_DB_PHASEREFCLK": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_568",
         "29_571"
       ]
     },
     "CMT_TOP_R_UPPER_B.CMT_PHASERREF_PHASERIN_C.CMT_PHASER_UP_PHASERREF0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_155",
         "!28_156",
@@ -756,7 +800,8 @@
       ]
     },
     "CMT_TOP_R_UPPER_B.CMT_PHASERREF_PHASERIN_C.CMT_PHASER_UP_PHASERREF1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_156",
         "28_155",
@@ -764,7 +809,8 @@
       ]
     },
     "CMT_TOP_R_UPPER_B.CMT_PHASERREF_PHASERIN_C.CMT_PHASER_UP_PHASERREF_ABOVE0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_155",
         "!29_155",
@@ -772,7 +818,8 @@
       ]
     },
     "CMT_TOP_R_UPPER_B.CMT_PHASERREF_PHASERIN_C.CMT_PHASER_UP_PHASERREF_ABOVE1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!29_155",
         "28_155",
@@ -780,7 +827,8 @@
       ]
     },
     "CMT_TOP_R_UPPER_B.CMT_PHASERREF_PHASERIN_C.CMT_PHASER_UP_PHASERREF_BELOW0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_155",
         "!28_156",
@@ -788,7 +836,8 @@
       ]
     },
     "CMT_TOP_R_UPPER_B.CMT_PHASERREF_PHASERIN_C.CMT_PHASER_UP_PHASERREF_BELOW1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_156",
         "!29_155",
@@ -796,7 +845,8 @@
       ]
     },
     "CMT_TOP_R_UPPER_B.CMT_PHASERREF_PHASERIN_D.CMT_PHASER_UP_PHASERREF0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_379",
         "!28_380",
@@ -804,7 +854,8 @@
       ]
     },
     "CMT_TOP_R_UPPER_B.CMT_PHASERREF_PHASERIN_D.CMT_PHASER_UP_PHASERREF1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_380",
         "28_379",
@@ -812,7 +863,8 @@
       ]
     },
     "CMT_TOP_R_UPPER_B.CMT_PHASERREF_PHASERIN_D.CMT_PHASER_UP_PHASERREF_ABOVE0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_379",
         "!29_379",
@@ -820,7 +872,8 @@
       ]
     },
     "CMT_TOP_R_UPPER_B.CMT_PHASERREF_PHASERIN_D.CMT_PHASER_UP_PHASERREF_ABOVE1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!29_379",
         "28_379",
@@ -828,7 +881,8 @@
       ]
     },
     "CMT_TOP_R_UPPER_B.CMT_PHASERREF_PHASERIN_D.CMT_PHASER_UP_PHASERREF_BELOW0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_379",
         "!28_380",
@@ -836,7 +890,8 @@
       ]
     },
     "CMT_TOP_R_UPPER_B.CMT_PHASERREF_PHASERIN_D.CMT_PHASER_UP_PHASERREF_BELOW1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!28_380",
         "!29_379",
@@ -844,14 +899,16 @@
       ]
     },
     "CMT_TOP_R_UPPER_B.CMT_PHASER_IN_CA_RCLK.CMT_PHASER_IN_CA_PHASEREFCLK": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_120",
         "29_123"
       ]
     },
     "CMT_TOP_R_UPPER_B.CMT_PHASER_IN_DB_RCLK.CMT_PHASER_IN_DB_PHASEREFCLK": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_344",
         "29_347"
@@ -1004,85 +1061,99 @@
       ]
     },
     "HCLK_CMT.BUFMRCE.BUFMRCE_X0Y0.CE_TYPE.ASYNC": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_191"
       ]
     },
     "HCLK_CMT.BUFMRCE.BUFMRCE_X0Y0.INIT_OUT": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_189"
       ]
     },
     "HCLK_CMT.BUFMRCE.BUFMRCE_X0Y0.IN_USE": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_187"
       ]
     },
     "HCLK_CMT.BUFMRCE.BUFMRCE_X0Y0.ZINV_CE": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_188"
       ]
     },
     "HCLK_CMT.BUFMRCE.BUFMRCE_X0Y1.CE_TYPE.ASYNC": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "29_191"
       ]
     },
     "HCLK_CMT.BUFMRCE.BUFMRCE_X0Y1.INIT_OUT": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "29_189"
       ]
     },
     "HCLK_CMT.BUFMRCE.BUFMRCE_X0Y1.IN_USE": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "29_187"
       ]
     },
     "HCLK_CMT.BUFMRCE.BUFMRCE_X0Y1.ZINV_CE": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "29_188"
       ]
     },
     "HCLK_CMT.HCLK_CMT_BUFMR_INP0.HCLK_CMT_CCIO0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_194"
       ]
     },
     "HCLK_CMT.HCLK_CMT_BUFMR_INP0.HCLK_CMT_MUX_CLKINT_0": {
-      "status": "unverified",
+      "note": "Vivado also sets 26_174 26_188 29_194. See basys3-bufmr-inputs.json.",
+      "status": "incomplete",
       "tokens": [
         "26_191"
       ]
     },
     "HCLK_CMT.HCLK_CMT_BUFMR_INP0.HCLK_CMT_MUX_CLKINT_1": {
-      "status": "unverified",
+      "note": "Vivado also sets 26_188 27_174 29_194. See basys3-bufmr-inputs.json.",
+      "status": "incomplete",
       "tokens": [
         "27_191"
       ]
     },
     "HCLK_CMT.HCLK_CMT_BUFMR_INP1.HCLK_CMT_CCIO3": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "26_186"
       ]
     },
     "HCLK_CMT.HCLK_CMT_BUFMR_INP1.HCLK_CMT_MUX_CLKINT_0": {
-      "status": "unverified",
+      "note": "Vivado also sets 26_174 26_187 27_186. See basys3-bufmr-inputs.json.",
+      "status": "incomplete",
       "tokens": [
         "27_189"
       ]
     },
     "HCLK_CMT.HCLK_CMT_BUFMR_INP1.HCLK_CMT_MUX_CLKINT_1": {
-      "status": "unverified",
+      "note": "Vivado also sets 26_187 27_174 27_186. See basys3-bufmr-inputs.json.",
+      "status": "incomplete",
       "tokens": [
         "26_190"
       ]
@@ -1110,7 +1181,8 @@
       ]
     },
     "HCLK_CMT.HCLK_CMT_MUX_PHSR_PERFCLK0.HCLK_CMT_PHASERIN_RCLK0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "26_176",
         "27_179",
@@ -1118,7 +1190,8 @@
       ]
     },
     "HCLK_CMT.HCLK_CMT_MUX_PHSR_PERFCLK0.HCLK_CMT_PHASERIN_RCLK1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "26_177",
         "27_179",
@@ -1126,7 +1199,8 @@
       ]
     },
     "HCLK_CMT.HCLK_CMT_MUX_PHSR_PERFCLK0.HCLK_CMT_PHASERIN_RCLK2": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "26_178",
         "27_179",
@@ -1134,7 +1208,8 @@
       ]
     },
     "HCLK_CMT.HCLK_CMT_MUX_PHSR_PERFCLK0.HCLK_CMT_PHASERIN_RCLK3": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "26_178",
         "26_180",
@@ -1167,7 +1242,8 @@
       ]
     },
     "HCLK_CMT.HCLK_CMT_MUX_PHSR_PERFCLK1.HCLK_CMT_PHASERIN_RCLK0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "26_179",
         "27_176",
@@ -1175,7 +1251,8 @@
       ]
     },
     "HCLK_CMT.HCLK_CMT_MUX_PHSR_PERFCLK1.HCLK_CMT_PHASERIN_RCLK1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "26_179",
         "27_177",
@@ -1183,7 +1260,8 @@
       ]
     },
     "HCLK_CMT.HCLK_CMT_MUX_PHSR_PERFCLK1.HCLK_CMT_PHASERIN_RCLK2": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "26_179",
         "27_178",
@@ -1191,7 +1269,8 @@
       ]
     },
     "HCLK_CMT.HCLK_CMT_MUX_PHSR_PERFCLK1.HCLK_CMT_PHASERIN_RCLK3": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "27_178",
         "27_180",
@@ -1224,7 +1303,8 @@
       ]
     },
     "HCLK_CMT.HCLK_CMT_MUX_PHSR_PERFCLK2.HCLK_CMT_PHASERIN_RCLK0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_176",
         "29_132",
@@ -1232,7 +1312,8 @@
       ]
     },
     "HCLK_CMT.HCLK_CMT_MUX_PHSR_PERFCLK2.HCLK_CMT_PHASERIN_RCLK1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_132",
         "28_177",
@@ -1240,7 +1321,8 @@
       ]
     },
     "HCLK_CMT.HCLK_CMT_MUX_PHSR_PERFCLK2.HCLK_CMT_PHASERIN_RCLK2": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_178",
         "29_131",
@@ -1248,7 +1330,8 @@
       ]
     },
     "HCLK_CMT.HCLK_CMT_MUX_PHSR_PERFCLK2.HCLK_CMT_PHASERIN_RCLK3": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_131",
         "28_178",
@@ -1278,7 +1361,8 @@
       ]
     },
     "HCLK_CMT.HCLK_CMT_MUX_PHSR_PERFCLK3.HCLK_CMT_PHASERIN_RCLK0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_179",
         "29_132",
@@ -1286,7 +1370,8 @@
       ]
     },
     "HCLK_CMT.HCLK_CMT_MUX_PHSR_PERFCLK3.HCLK_CMT_PHASERIN_RCLK1": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_132",
         "28_179",
@@ -1294,7 +1379,8 @@
       ]
     },
     "HCLK_CMT.HCLK_CMT_MUX_PHSR_PERFCLK3.HCLK_CMT_PHASERIN_RCLK2": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_179",
         "29_131",
@@ -1302,7 +1388,8 @@
       ]
     },
     "HCLK_CMT.HCLK_CMT_MUX_PHSR_PERFCLK3.HCLK_CMT_PHASERIN_RCLK3": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_131",
         "29_178",
@@ -1310,85 +1397,99 @@
       ]
     },
     "HCLK_CMT_L.BUFMRCE.BUFMRCE_X0Y0.CE_TYPE.ASYNC": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_191"
       ]
     },
     "HCLK_CMT_L.BUFMRCE.BUFMRCE_X0Y0.INIT_OUT": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_189"
       ]
     },
     "HCLK_CMT_L.BUFMRCE.BUFMRCE_X0Y0.IN_USE": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_187"
       ]
     },
     "HCLK_CMT_L.BUFMRCE.BUFMRCE_X0Y0.ZINV_CE": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_188"
       ]
     },
     "HCLK_CMT_L.BUFMRCE.BUFMRCE_X0Y1.CE_TYPE.ASYNC": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "29_191"
       ]
     },
     "HCLK_CMT_L.BUFMRCE.BUFMRCE_X0Y1.INIT_OUT": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "29_189"
       ]
     },
     "HCLK_CMT_L.BUFMRCE.BUFMRCE_X0Y1.IN_USE": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "29_187"
       ]
     },
     "HCLK_CMT_L.BUFMRCE.BUFMRCE_X0Y1.ZINV_CE": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "29_188"
       ]
     },
     "HCLK_CMT_L.HCLK_CMT_BUFMR_INP0.HCLK_CMT_CCIO0": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "28_194"
       ]
     },
     "HCLK_CMT_L.HCLK_CMT_BUFMR_INP0.HCLK_CMT_MUX_CLKINT_0": {
-      "status": "unverified",
+      "note": "Vivado also sets 26_174 26_188 29_194. See basys3-bufmr-inputs.json.",
+      "status": "incomplete",
       "tokens": [
         "26_191"
       ]
     },
     "HCLK_CMT_L.HCLK_CMT_BUFMR_INP0.HCLK_CMT_MUX_CLKINT_1": {
-      "status": "unverified",
+      "note": "Vivado also sets 26_188 27_174 29_194. See basys3-bufmr-inputs.json.",
+      "status": "incomplete",
       "tokens": [
         "27_191"
       ]
     },
     "HCLK_CMT_L.HCLK_CMT_BUFMR_INP1.HCLK_CMT_CCIO3": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "26_186"
       ]
     },
     "HCLK_CMT_L.HCLK_CMT_BUFMR_INP1.HCLK_CMT_MUX_CLKINT_0": {
-      "status": "unverified",
+      "note": "Vivado also sets 26_174 26_187 27_186. See basys3-bufmr-inputs.json.",
+      "status": "incomplete",
       "tokens": [
         "27_189"
       ]
     },
     "HCLK_CMT_L.HCLK_CMT_BUFMR_INP1.HCLK_CMT_MUX_CLKINT_1": {
-      "status": "unverified",
+      "note": "Vivado also sets 26_187 27_174 27_186. See basys3-bufmr-inputs.json.",
+      "status": "incomplete",
       "tokens": [
         "26_190"
       ]
@@ -1608,7 +1709,8 @@
       ]
     },
     "LIOB33.IOB_Y0.HSTL_II.DRIVE.I_FIXED": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!38_100",
         "!38_102",
@@ -1631,7 +1733,8 @@
       ]
     },
     "LIOB33.IOB_Y0.HSTL_II_18.DRIVE.I_FIXED": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!38_100",
         "!38_102",
@@ -1654,7 +1757,8 @@
       ]
     },
     "LIOB33.IOB_Y0.HSTL_II_18_SSTL18_I_SSTL18_II.SLEW.FAST": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!38_106",
         "!38_110",
@@ -1665,7 +1769,8 @@
       ]
     },
     "LIOB33.IOB_Y0.HSTL_I_HSTL_II_HSTL_I_18.SLEW.FAST": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!38_106",
         "!38_110",
@@ -1727,7 +1832,8 @@
       ]
     },
     "LIOB33.IOB_Y1.HSTL_II.DRIVE.I_FIXED": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!38_00",
         "!38_02",
@@ -1742,7 +1848,8 @@
       ]
     },
     "LIOB33.IOB_Y1.HSTL_II_18.DRIVE.I_FIXED": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!38_02",
         "!39_09",
@@ -1757,7 +1864,8 @@
       ]
     },
     "LIOB33.IOB_Y1.HSTL_II_18_SSTL18_I_SSTL18_II.SLEW.FAST": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!39_17",
         "!39_21",
@@ -1768,7 +1876,8 @@
       ]
     },
     "LIOB33.IOB_Y1.HSTL_I_HSTL_II_HSTL_I_18.SLEW.FAST": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!38_18",
         "!39_17",
@@ -4879,7 +4988,8 @@
       ]
     },
     "RIOB33.IOB_Y0.HSTL_II.DRIVE.I_FIXED": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!38_100",
         "!38_102",
@@ -4902,7 +5012,8 @@
       ]
     },
     "RIOB33.IOB_Y0.HSTL_II_18.DRIVE.I_FIXED": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!38_100",
         "!38_102",
@@ -4925,7 +5036,8 @@
       ]
     },
     "RIOB33.IOB_Y0.HSTL_II_18_SSTL18_I_SSTL18_II.SLEW.FAST": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!38_106",
         "!38_110",
@@ -4936,7 +5048,8 @@
       ]
     },
     "RIOB33.IOB_Y0.HSTL_I_HSTL_II_HSTL_I_18.SLEW.FAST": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!38_106",
         "!38_110",
@@ -4998,7 +5111,8 @@
       ]
     },
     "RIOB33.IOB_Y1.HSTL_II.DRIVE.I_FIXED": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!38_00",
         "!38_02",
@@ -5013,7 +5127,8 @@
       ]
     },
     "RIOB33.IOB_Y1.HSTL_II_18.DRIVE.I_FIXED": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!38_02",
         "!39_09",
@@ -5028,7 +5143,8 @@
       ]
     },
     "RIOB33.IOB_Y1.HSTL_II_18_SSTL18_I_SSTL18_II.SLEW.FAST": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!39_17",
         "!39_21",
@@ -5039,7 +5155,8 @@
       ]
     },
     "RIOB33.IOB_Y1.HSTL_I_HSTL_II_HSTL_I_18.SLEW.FAST": {
-      "status": "unverified",
+      "note": "basys3-database-clock-io-8d6875c.json",
+      "status": "matches-new-vivado-run",
       "tokens": [
         "!38_18",
         "!39_17",
