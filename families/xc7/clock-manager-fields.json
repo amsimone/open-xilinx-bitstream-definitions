@@ -1,5 +1,5 @@
 {
- "scope": "MMCME2_ADV and PLLE2_ADV positions that upstream lacks or mislabels, relative to their tiles CMT_TOP_[LR]_LOWER_B and CMT_TOP_[LR]_UPPER_T. Counters follow XAPP888 and the upstream rows. Measured with Vivado 2026.2, no board has loaded them.",
+ "scope": "MMCME2_ADV and PLLE2_ADV positions that upstream lacks or mislabels, relative to their tiles CMT_TOP_[LR]_LOWER_B and CMT_TOP_[LR]_UPPER_T. Counters follow XAPP888 and the upstream rows. Measured with Vivado 2026.2. The Basys 3 tests in devices/xc7a35tcpg236-1/basys3-hard-block-tests.json cover the counters, phases and duty cycles, but not spread spectrum, dynamic phase shift or POWER_REG.",
  "MMCME2_ADV": {
   "COMPENSATION": {
    "ZHOLD": [

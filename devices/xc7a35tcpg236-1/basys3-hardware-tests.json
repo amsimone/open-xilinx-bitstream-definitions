@@ -3,7 +3,7 @@
  "board": "Digilent Basys 3, one sample",
  "status": "loaded-and-read-back",
  "database_revision": "8d6875ce04dbc9917aae791811e2fa4a72217ab4",
- "scope": "One board at room temperature, 34 to 35 degrees C on the die. Routes in the CLB interconnect with one load and without long lines, on 32 nets around SLICE_X4 to X42 and Y8 to Y82. Apart from the rows of these designs, no definition was tested on the board.",
+ "scope": "One board at room temperature, 34 to 35 degrees C on the die. Routes in the CLB interconnect with one load and without long lines, on 32 nets around SLICE_X4 to X42 and Y8 to Y82. Hard blocks and clock managers are in basys3-hard-block-tests.json, complete paths in basys3-delay-model.json.",
  "programming": {
   "design": "LED chaser placed and routed by nextpnr, resolved by hardware/fasm_to_ledger.py and assembled by xc7-bitstream with CRC",
   "stream_sha256": "ef5ee7b3b10de8d75ffabb38a757c06a778dbc92aec4f2e1ba0e4236f60f2220",
