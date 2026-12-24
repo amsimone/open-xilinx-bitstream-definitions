@@ -360,7 +360,12 @@
   "part": "xc7a200tfbg484-2",
   "percent_exercised": 99.1,
   "percent_with_structure": 99.49,
-  "rows": 115250
+  "rows": 115250,
+  "recount_with_reached_later": {
+   "exercised": 114308,
+   "rows": 115250,
+   "percent_exercised": 99.18
+  }
  },
  "rows_not_reached": {
   "note": "Every row now has a match or a reason. exercised_rows was counted before the rows in reached_later.",
@@ -984,9 +989,32 @@
    ],
    "attribute rows": "46: 31 XADC register positions set and cleared, 14 transceiver divider and mode values each present in the one design that asks for it and absent in four others, ICAP_WIDTH X8 against X16 and X32",
    "forced routes": "39 interconnect rows in 4 further designs of force_routes.tcl: 108 pips, 0 missing, 0 extra",
-   "clock choice": "GTPE2_COMMON.PLL1_CLOCKS.GTGREFCLK in one design of the xc7a200tffg1156-1 package",
+   "clock choice": "GTPE2_COMMON.PLL1_CLOCKS.GTGREFCLK in one design of the xc7a200tffg1156-1 package: a copy of the sealed transceiver design gtp-12 with the common block at GTPE2_COMMON_X0Y0 and GTREFCLK0 tied to 0. The four other choices are absent there",
    "phaser reference": "PHASER_IN_Y0.PHASEREFCLK.PHASERREF0 in one of 12 further sealed designs (phy, tied and logic, seeds 2071 to 2074), which all match completely",
-   "sealed_predictions_sha256": "2722e9547f83dbaf0468c4ef15fc0b60c9963c9bcad8f6b905267a921cd6c2b4"
+   "sealed_predictions_sha256": "2722e9547f83dbaf0468c4ef15fc0b60c9963c9bcad8f6b905267a921cd6c2b4",
+   "attribute_check": {
+    "command": "vivado/open_row_attributes.tcl, then vivado/check_open_attribute_rows.py",
+    "confirmed": 46,
+    "failed": 0,
+    "bitstreams_sha256": {
+     "gtL-0": "0c1386641114f741f96d5473fb5d37703f8116d66af5032deb570d47f493d2c8",
+     "gtL-1": "f7ce696b4252e3ba8467cd8ffaeb9e7d0646cf7a88271a15d97c1558f4ebc185",
+     "gtL-2": "2df59c05dd253a42df4b356c2aa231567a78368e741c41340da27f9fc1e7b0a1",
+     "gtL-3": "51f1b0b057f79878ef1f5ea1850a2b2863f78dbd332c361c5b733f63ae5cd2fa",
+     "gtL-4": "090dd43cefd3f8d079f5ea8938c77d127399e2afdeb3e9037067e157da34a18c",
+     "gtR-0": "4edbb6e1a01665030968461c86d6fb3e7482aa3551a33b9f648e6044afffb32e",
+     "gtR-1": "1f9a1da022511667ae550c36101161663f44fca57577982abc4b9f6bf371fdf6",
+     "gtR-2": "9942f7cafd4615264b34d4188c8ef4303108c66b47547cb457caba972bbbe02a",
+     "gtR-3": "650d306e99e510581ca0388adaa63d900143ac2fe82bdd6a1c5dfb9f082490f3",
+     "gtR-4": "2db8c1bc525b2a5110f6dc27f477d8793ef852d5a97b0d8b193fa143a8c95d02",
+     "icap-X16": "d15164b94833bcd461bc5f50fa55b1f1ba87a1220f7368c392d05038a42219f3",
+     "icap-X32": "6409b86ecb1885682a069c70a4d0084ece29cd4cc47369c2af5d6e1cf6e7bd73",
+     "icap-X8": "f4b4e3a178c385453f91f7322b667b73bf11c7777427b95d32c02bf246a537d6",
+     "xadc-clear": "f38974edbc174624755e5d75c38afda5d6a6e8e7db26f850b5426b158beb48c8",
+     "xadc-set": "077f36a1aa5334c0cccc00073ee1c396b4031165bf6551535306da6e129559ba"
+    }
+   },
+   "clock_choice_bitstream_sha256": "d561aae19015e907f88c13f74b09a3cee8b36264b4df1202ebeac345fa45cbd2"
   }
  },
  "evidence": "Forced routes and the row count also use designs that helped to find the rows, and designs of the xc7a200tffg1156-1 package of the same die."
