@@ -1,0 +1,190 @@
+{
+ "part": "xc7a35tcpg236-1",
+ "board": "Digilent Basys 3, one sample",
+ "status": "loaded-and-read-back",
+ "database_revision": "8d6875ce04dbc9917aae791811e2fa4a72217ab4",
+ "scope": "One board at room temperature, 34 to 35 degrees C on the die. Routes in the CLB interconnect without long lines, all through the lower half of the device.",
+ "programming": {
+  "design": "LED chaser placed and routed by nextpnr, resolved by hardware/fasm_to_ledger.py and assembled by xc7-bitstream with CRC",
+  "stream_sha256": "ef5ee7b3b10de8d75ffabb38a757c06a778dbc92aec4f2e1ba0e4236f60f2220",
+  "set_positions": 3727,
+  "differences_from_an_independent_assembler": 0,
+  "done": true,
+  "crc_error": false,
+  "readback": {
+   "bits_compared": 17478656,
+   "differences": 9600,
+   "note": "All differences are 0 in the stream and 1 in the readback, in the frames of unused block RAM. A Vivado design shows the same 9,600 positions, and Vivado's mask file excludes them."
+  }
+ },
+ "route_exchange": {
+  "note": "Routes exchanged in the bits of a Vivado base design by hardware/patch_routes.py.",
+  "variants_compared_with_vivado": 5,
+  "nets": 160,
+  "different_positions": 0,
+  "variants_loaded": 85,
+  "oscillators_that_stopped": 0,
+  "unexplained_reading": "One count read 0 once. It did not come back in more than 50 loads. The USB driver then cleared its own send buffer before reads, which was corrected later; whether that caused it is unknown."
+ },
+ "running_exchange": {
+  "exchanges": 30,
+  "nets": 960,
+  "milliseconds_per_exchange_of_32_routes": [
+   330.57,
+   594.27
+  ],
+  "restarts": 0,
+  "period_against_full_load_ps": {
+   "median": 0.5,
+   "max": 2.5
+  },
+  "readback_after_return_to_base": "equal to the base design outside unused block RAM"
+ },
+ "wire_delays": {
+  "method": "Half the change of the period of a ring oscillator, against the original route of the same net. Models and predictions were saved before the measurement.",
+  "fitting_routes": 954,
+  "test_routes": 795,
+  "predictions_sha256": "150108984ba98dadb65b2e32bdcadbbea16d3999f89d034efa524a24b16715d3",
+  "results": {
+   "vivado_slow": {
+    "correlation": 0.9891,
+    "chip_over_prediction": 0.533,
+    "median_error_ps": 14.2,
+    "p95_error_ps": 54.0,
+    "median_error_unscaled_ps": 453.7
+   },
+   "vivado_fast": {
+    "correlation": 0.9513,
+    "chip_over_prediction": 1.142,
+    "median_error_ps": 57.8,
+    "p95_error_ps": 139.5,
+    "median_error_unscaled_ps": 83.2
+   },
+   "wires_from_vivado": {
+    "correlation": 0.9729,
+    "chip_over_prediction": 0.536,
+    "median_error_ps": 32.3,
+    "p95_error_ps": 92.9,
+    "median_error_unscaled_ps": 460.0
+   },
+   "wires_from_chip": {
+    "correlation": 0.974,
+    "chip_over_prediction": 1.002,
+    "median_error_ps": 27.7,
+    "p95_error_ps": 95.7,
+    "median_error_unscaled_ps": 27.2
+   },
+   "vivado_corrected_by_chip": {
+    "correlation": 0.9917,
+    "chip_over_prediction": 0.997,
+    "median_error_ps": 11.2,
+    "p95_error_ps": 40.7,
+    "median_error_unscaled_ps": 11.7
+   }
+  },
+  "earlier_test": "A first set of 957 routes gave Vivado's slow corner a median error of 15.9 ps and the first wire models about 40 ps. Those models did not tell wires of different length apart.",
+  "models_ps": {
+   "wires_from_vivado": {
+    "BRKH_INT_SL": 144.36,
+    "BRKH_INT_SR": 138.75,
+    "BYP_ALT": 83.23,
+    "BYP_BOUNCE": 83.23,
+    "EE2": 151.73,
+    "EE4": 182.73,
+    "EL1": 138.21,
+    "ER1": 142.75,
+    "FAN_ALT": 86.09,
+    "FAN_BOUNCE": 86.09,
+    "GFAN": 87.13,
+    "NE2": 158.06,
+    "NE6": 213.31,
+    "NL1": 145.54,
+    "NN2": 155.96,
+    "NN6": 197.83,
+    "NR1": 148.22,
+    "NW2": 178.55,
+    "NW6": 231.41,
+    "SE2": 148.93,
+    "SE6": 208.56,
+    "SL1": 145.01,
+    "SR1": 151.27,
+    "SS2": 146.19,
+    "SS6": 199.81,
+    "SW2": 159.81,
+    "SW6": 242.26,
+    "WL1": 160.72,
+    "WR1": 165.23,
+    "WW2": 189.71,
+    "WW4": 256.79
+   },
+   "wires_from_chip": {
+    "BRKH_INT_SL": 73.13,
+    "BRKH_INT_SR": 70.22,
+    "BYP_ALT": 36.86,
+    "BYP_BOUNCE": 36.86,
+    "EE2": 83.7,
+    "EE4": 99.11,
+    "EL1": 72.2,
+    "ER1": 74.41,
+    "FAN_ALT": 34.75,
+    "FAN_BOUNCE": 34.75,
+    "GFAN": 50.94,
+    "NE2": 87.25,
+    "NE6": 119.57,
+    "NL1": 73.33,
+    "NN2": 88.12,
+    "NN6": 117.33,
+    "NR1": 72.98,
+    "NW2": 91.58,
+    "NW6": 131.48,
+    "SE2": 79.15,
+    "SE6": 114.34,
+    "SL1": 68.84,
+    "SR1": 75.43,
+    "SS2": 81.5,
+    "SS6": 113.81,
+    "SW2": 82.47,
+    "SW6": 130.54,
+    "WL1": 81.08,
+    "WR1": 82.13,
+    "WW2": 100.86,
+    "WW4": 135.25
+   },
+   "vivado_corrected_by_chip": {
+    "BRKH_INT_SL": 5.83,
+    "BRKH_INT_SR": 5.52,
+    "BYP_ALT": -6.84,
+    "BYP_BOUNCE": -6.84,
+    "EE2": 6.66,
+    "EE4": 5.62,
+    "EL1": 0.58,
+    "ER1": 1.08,
+    "FAN_ALT": -10.8,
+    "FAN_BOUNCE": -10.8,
+    "GFAN": 7.59,
+    "NE2": 4.97,
+    "NE6": 12.65,
+    "NL1": -1.0,
+    "NN2": 9.99,
+    "NN6": 16.8,
+    "NR1": -2.52,
+    "NW2": 0.93,
+    "NW6": 17.25,
+    "SE2": 0.58,
+    "SE6": 8.98,
+    "SL1": -5.59,
+    "SR1": -2.08,
+    "SS2": 7.44,
+    "SS6": 11.63,
+    "SW2": -0.4,
+    "SW6": 11.4,
+    "WL1": -0.01,
+    "WR1": -0.8,
+    "WW2": 7.53,
+    "WW4": 10.93,
+    "vivado fast / 100": -15.87,
+    "vivado slow / 100": 57.6
+   }
+  }
+ }
+}

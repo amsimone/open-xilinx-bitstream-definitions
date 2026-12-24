@@ -25,7 +25,7 @@ target/debug/xc7-bitstream assemble --crc part-layout.txt feature-ledger.tsv des
 target/debug/xc7-bitstream verify-crc design-crc.bin
 ```
 
-The companion harness exports the frame layout and resolves feature assignments using Project X-Ray. The layout carries the part's IDCODE and frame ranges, so the same command assembles any 7-series part; `assemble-basys3` remains as an alias. Its encoder check compares the generated payload with OpenXC7 for the clocked Basys 3 timing probe, a separate Basys 3 binary counter build and a PYNQ-Z2 (`xc7z020clg400-1`) counter build. Physical programming and masked readback are pending.
+The companion harness exports the frame layout and resolves feature assignments using Project X-Ray. The layout carries the part's IDCODE and frame ranges, so the same command assembles any 7-series part; `assemble-basys3` remains as an alias. Its encoder check compares the generated payload with OpenXC7 for the clocked Basys 3 timing probe, a separate Basys 3 binary counter build and a PYNQ-Z2 (`xc7z020clg400-1`) counter build. The [hardware record](devices/xc7a35tcpg236-1/basys3-hardware-tests.json) shows such a payload running on a Basys 3. Its readback equals the stream outside unused block RAM.
 
 The [configuration CRC validation](devices/xc7a35tcpg236-1/basys3-configuration-crc.json) reproduced both raw payloads in each of three Vivado reference pairs. The assembler received the frame positions measured in the CRC-disabled references and computed frame ECC and the two configuration CRC words.
 
@@ -74,6 +74,10 @@ Two effects depend on the netlist and do not make a row wrong. Vivado makes a co
 An explained position does not show that a row has the right name. The fabric check records of the [PYNQ-Z2](devices/xc7z020clg400-1/pynq-z2-fabric-checks.json) and the [Basys 3](devices/xc7a35tcpg236-1/basys3-fabric-checks.json) take Vivado's routes and settings as the reference: every routed pip has its row, no interconnect row matches without a routed pip, block RAM, look-up table and register contents are where the database puts them, and clock manager registers hold the values that the settings call for. Designs built from Vivado's own IP have no unexplained position either. On the PYNQ-Z2 the designs exercise 98.4% of the rows. The record gives a reason for every other row. The most common reason is that nothing on this part can drive the wire.
 
 On the XC7A200T the [checks](devices/xc7a200tfbg484-2/nitefury-fabric-checks.json) cover 3.4 million routed pips. The designs exercise 99.1% of the 115,250 rows, and 87 rows have neither a match nor a reason. In 52 forced designs, five routes through unused phasers are absent from the bitstream. Vivado writes the clock routes that leave a transceiver quad only if a clock also enters the quad. A tool that writes bitstreams has to know this rule, and no table states it.
+
+## Tests on a board
+
+The [Basys 3 hardware record](devices/xc7a35tcpg236-1/basys3-hardware-tests.json) covers one board. A design that Vivado never saw was loaded and read back without a difference. Routes were then exchanged in the bits of a design with 32 ring oscillators. The bits equal Vivado's for all 160 nets compared, and the exchange also works frame by frame while the design runs. The change of the period measures the delay of a wire. On 795 routes predicted before the measurement, Vivado's slow corner delay times 0.533 has a median error of 14 ps, a constant per kind of wire 28 ps, and Vivado's delays with a correction fitted to the chip 11 ps. These numbers hold for this sample at room temperature and are no limits for a design.
 
 ## Configuration registers
 
