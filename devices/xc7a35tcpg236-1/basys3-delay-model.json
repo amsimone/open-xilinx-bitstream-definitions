@@ -1,0 +1,125 @@
+{
+ "part": "xc7a35tcpg236-1",
+ "board": "Digilent Basys 3, one sample",
+ "scope": "This one chip at 33 to 35 degrees C and the board's core voltage, in the slices X0 to X45 and Y2 to Y97. Delays are the mean of rise and fall. Flip-flops, setup and hold, clock trees and hard blocks were not measured. Other chips of the type will differ, so these numbers are no safe limit.",
+ "model_of_vivado": {
+  "tool": "hardware/net_model.py",
+  "source": "Resistance, capacitance and switch delays from Project X-Ray, equal to Vivado 2026.2 for all 101,987 wires compared. Weights fitted to Vivado's delays of routed nets.",
+  "weights": {
+   "wire resistance on its own capacitance": 0.856,
+   "on the wires behind": 0.834,
+   "on the switches behind": 0.67,
+   "drive of switches and pins": 1.007
+  },
+  "check": "52,384 endpoints in 8 designs: median 0.4 ps, 95% under 3.0 ps in every design",
+  "known_gap_ps": {
+   "clock pad to BUFG through CLK_HROW": -186,
+   "long wires with several branches": "up to 40"
+  }
+ },
+ "chip_model": {
+  "tool": "hardware/chip_model.py",
+  "fitted_to": {
+   "route_changes": 2706,
+   "complete_paths": 96
+  },
+  "constants": {
+   "carry start": 209.53,
+   "carry step": 63.49,
+   "cross BRAM": 4.31,
+   "cross BRKH_INT": 2.94,
+   "cross CFG_CENTER_BOT": -34.92,
+   "cross CFG_CENTER_MID": -34.36,
+   "cross CFG_CENTER_TOP": -32.08,
+   "cross CLBLL": 0.77,
+   "cross CLBLM": 1.19,
+   "cross CMT_FIFO": 11.66,
+   "cross CMT_PMV": 5.89,
+   "cross CMT_TOP_R_LOWER_B": 6.65,
+   "cross CMT_TOP_R_LOWER_T": 2.75,
+   "cross CMT_TOP_R_UPPER_B": 3.62,
+   "cross CMT_TOP_R_UPPER_T": 4.52,
+   "cross DSP": -1.83,
+   "cross HCLK": 11.16,
+   "cross INT": 0.21,
+   "cross L_TERM_INT": -2.76,
+   "cross VBRK": 6.36,
+   "cross VFRAME": 56.76,
+   "fast": 4.39,
+   "input A1": 10.81,
+   "input A2": 3.31,
+   "input A3": -7.86,
+   "input A4": -9.29,
+   "input A5": -0.53,
+   "input A6": 3.55,
+   "lut": 54.77,
+   "rc": 6.21,
+   "slow": 7.99,
+   "wire BYP_ALT": -4.2,
+   "wire BYP_BOUNCE": -4.2,
+   "wire EE2": 13.16,
+   "wire EE4": 10.68,
+   "wire EL1": 8.19,
+   "wire ER1": 9.42,
+   "wire FAN_ALT": -5.31,
+   "wire FAN_BOUNCE": -5.31,
+   "wire GFAN": 20.19,
+   "wire IMUX": 0.0,
+   "wire LH": -6.47,
+   "wire LV": 3.76,
+   "wire LVB": -5.47,
+   "wire NE2": 13.28,
+   "wire NE6": 18.16,
+   "wire NL1": 3.65,
+   "wire NN2": 12.42,
+   "wire NN6": 21.71,
+   "wire NR1": 5.2,
+   "wire NW2": 10.13,
+   "wire NW6": 15.51,
+   "wire SE2": 12.07,
+   "wire SE6": 18.97,
+   "wire SL1": 2.67,
+   "wire SR1": 1.82,
+   "wire SS2": 13.14,
+   "wire SS6": 18.45,
+   "wire SW2": 12.81,
+   "wire SW6": 16.26,
+   "wire WL1": 6.66,
+   "wire WR1": 8.68,
+   "wire WW2": 7.53,
+   "wire WW4": 6.24
+  },
+  "units": "slow, fast and rc weigh the delay divided by 20; all others in ps",
+  "finding": "Wires that cross the configuration column in the middle of the chip (VFRAME and CFG_CENTER) take over 20 ps longer than Vivado's scaled data. The type of the columns crossed explains most of what a common scale leaves over."
+ },
+ "same_route_elsewhere": {
+  "routes": 764,
+  "median_difference_ps": 3.6,
+  "p95_difference_ps": 13.8,
+  "note": "The change of a route against the change of its copy 40 rows away in the same column. This spread comes from the place alone, so a model without the place cannot remove it."
+ },
+ "route_changes_held_out": {
+  "routes": 795,
+  "median_error_ps": 5.0,
+  "p95_error_ps": 17.4,
+  "note": "Not blind: the routes had been measured before this model existed. They were not used in this fit."
+ },
+ "complete_paths_blind": {
+  "paths": 64,
+  "predictions_sha256": "98b95fc61f4b2641175586bfbb34e57d84ca7f527e227a258241490618f28193",
+  "length_ns": [
+   1.2,
+   13.4
+  ],
+  "median_error_ps": 24.8,
+  "p95_error_ps": 67.1,
+  "max_error_ps": 81.6,
+  "median_error_percent": 0.42,
+  "p95_error_percent": 1.64,
+  "with_fitted_scales_only": {
+   "median_error_ps": 46.6,
+   "p95_error_ps": 185.9,
+   "max_error_ps": 229.8
+  }
+ }
+}

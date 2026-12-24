@@ -1,0 +1,19 @@
+{
+ "scope": "How the attributes of RAMB18E1, RAMB36E1, FIFO18E1 and FIFO36E1 map to the rows of Project X-Ray, where the names do not tell. Measured with Vivado 2026.2 on the xc7a35t. 72 random variants with 7 blocks each match in full, 24 of them held out, and the chip answers as computed.",
+ "INIT and SRVAL": {
+  "order": "ZINIT_A[17] holds bit 0 and ZINIT_A[0] bit 17. The same for B and SRVAL.",
+  "RAMB18E1, read width 9": "bits 8 and 16 change places",
+  "RAMB36E1": "RAMB18_Y0 takes the even bits and RAMB18_Y1 the odd bits. With read width 18, bits 16 and 17 move to the first parity place of the two halves and the bits after it shift. With width 9 the same happens for bit 8 in Y0 only."
+ },
+ "BRAM36_READ_WIDTH_x_1 and BRAM36_WRITE_WIDTH_x_1": "set for width 1 and also for width 9",
+ "WRITE_MODE": "WRITE_FIRST sets the NO_CHANGE row in SDP mode and in FIFOs",
+ "ZINV_REGCLK": "follows the inversion of the clock, and only when the output register is used; for port B only outside SDP mode",
+ "width 72 and 36 in SDP mode": "all four width rows are 18, plus SDP_READ_WIDTH_36 and SDP_WRITE_WIDTH_36",
+ "FIFO offsets": {
+  "ALMOST_FULL_OFFSET": "stored plus 1 when EN_SYN is FALSE",
+  "ALMOST_EMPTY_OFFSET": "stored minus 1 with FIRST_WORD_FALL_THROUGH"
+ },
+ "FIFO enables and reset": "ZINV_ENARDEN, ZINV_ENBWREN and ZINV_RSTRAMARSTRAM are set in the lower half only",
+ "FIFO INIT": "outside the wide mode, port B holds copies of INIT[0] in bit 0, and in a FIFO36E1 also in bit 1",
+ "DSP48E1": "USE_MULT NONE stores ADREG and DREG as 0, whatever the attributes say, like USE_DPORT FALSE"
+}

@@ -1,0 +1,185 @@
+{
+ "part": "xc7a35tcpg236-1",
+ "board": "Digilent Basys 3, one sample",
+ "status": "measured-on-chip",
+ "scope": "One DSP tile, one site of each block RAM and FIFO kind, one IN_FIFO, one OUT_FIFO, one MMCM and one PLL, at 33 to 34 degrees C. Every step is static, so no timing limit was tested. The settings change at random between variants, the placement does not.",
+ "hard_blocks": {
+  "method": "One JTAG register drives and reads all pins. The bits of the blocks come from the definitions and the attribute rules alone, on top of a Vivado design per variant. The same patterns ran in AMD's simulation models.",
+  "held_out_set": {
+   "seed": "bench-3",
+   "variants": 24,
+   "steps": 6000,
+   "variants_identical_to_vivado": 24,
+   "output_bits_compared_and_wrong": {
+    "dsp": [
+     14882888,
+     0
+    ],
+    "ram36": [
+     3894000,
+     0
+    ],
+    "ram18": [
+     1818000,
+     0
+    ],
+    "wide36": [
+     12063168,
+     112
+    ],
+    "fifo36": [
+     9444600,
+     0
+    ],
+    "fifo18": [
+     6480540,
+     0
+    ],
+    "sync36": [
+     9420840,
+     0
+    ],
+    "sync18": [
+     6848820,
+     0
+    ],
+    "in_fifo": [
+     6754387,
+     0
+    ],
+    "out_fifo": [
+     4939403,
+     0
+    ],
+    "shift": [
+     288000,
+     0
+    ]
+   }
+  },
+  "single_bit_flips": {
+   "note": "Every setting bit outside the memory contents, flipped one at a time in 4 variants, compared with the chip's own answers. A row without an effect here is not confirmed on the chip.",
+   "blocks": {
+    "DSP48E1": {
+     "flips": 1160,
+     "flips_that_changed_the_answers": 554,
+     "rows_with_an_effect": 122,
+     "rows_never_seen": [
+      "AUTORESET_PATDET_RESET_NOT_MATCH",
+      "PATTERN[12]",
+      "PATTERN[15]",
+      "PATTERN[16]",
+      "PATTERN[17]",
+      "PATTERN[21]",
+      "PATTERN[22]",
+      "PATTERN[23]",
+      "PATTERN[2]",
+      "PATTERN[32]",
+      "PATTERN[36]",
+      "PATTERN[38]",
+      "PATTERN[39]",
+      "PATTERN[3]",
+      "PATTERN[44]",
+      "PATTERN[45]",
+      "ZAREG_2_ACASCREG_1",
+      "ZCARRYINSELREG[0]"
+     ]
+    },
+    "RAMB18E1 and RAMB36E1": {
+     "flips": 2224,
+     "flips_that_changed_the_answers": 2010,
+     "rows_with_an_effect": 106,
+     "rows_never_seen": [
+      "RDADDR_COLLISION_HWCONFIG_DELAYED_WRITE"
+     ]
+    },
+    "FIFO18E1 and FIFO36E1": {
+     "flips": 3152,
+     "flips_that_changed_the_answers": 1783,
+     "rows_with_an_effect": 122,
+     "rows_never_seen": [
+      "BRAM36_READ_WIDTH_A_1",
+      "BRAM36_READ_WIDTH_B_1",
+      "BRAM36_WRITE_WIDTH_A_1",
+      "RAM_EXTENSION_A_LOWER",
+      "RDADDR_COLLISION_HWCONFIG_DELAYED_WRITE",
+      "READ_WIDTH_B_1",
+      "WRITE_MODE_A_NO_CHANGE",
+      "WRITE_MODE_A_READ_FIRST",
+      "WRITE_MODE_B_READ_FIRST",
+      "ZALMOST_EMPTY_OFFSET[12]",
+      "ZALMOST_FULL_OFFSET[12]",
+      "ZINV_REGCLKB",
+      "ZINV_RSTRAMB",
+      "ZINV_RSTREGB"
+     ]
+    },
+    "IN_FIFO": {
+     "flips": 44,
+     "flips_that_changed_the_answers": 18,
+     "rows_with_an_effect": 5,
+     "rows_never_seen": [
+      "IN_USE"
+     ]
+    },
+    "OUT_FIFO": {
+     "flips": 48,
+     "flips_that_changed_the_answers": 24,
+     "rows_with_an_effect": 6,
+     "rows_never_seen": [
+      "IN_USE"
+     ]
+    }
+   }
+  },
+  "differences_from_the_simulation_model": {
+   "RSTREG with ECC": "While RSTREG is active the chip holds the output registers of RDADDRECC, SBITERR and DBITERR. The model loads them. For RDADDRECC this rule fits all steps of 15 variants (45,000), and a reset or no effect does not.",
+   "RDADDRECC on a collision": "When a write goes to the address that is read at the same edge, the chip gives the new address and the model keeps the old one.",
+   "DOADO[30] with ECC reads": "Differs from the model in rare reads while both error flags agree. Not explained."
+  },
+  "left_out_of_the_comparison": [
+   "FIFO outputs before the first reset, IN_FIFO and OUT_FIFO data while EMPTY",
+   "OVERFLOW and UNDERFLOW of a DSP without PREG",
+   "DSP modes that the documentation forbids. Registers of different depth can mix two legal modes into such a mode for one clock, and the chip then differs from the model.",
+   "The two ECC cases above"
+  ]
+ },
+ "clock_managers": {
+  "variants": 24,
+  "outputs": 312,
+  "pairs_of_outputs": 864,
+  "predictions_sha256": "aae173b4aa822a05d0d1601e627564886054c12a201a1f48c00ed489ed7bb34c",
+  "positions_different_from_vivado": 0,
+  "note": "The first run of the test lacked two counters because the test tool, not the definitions, left out their rows. The numbers are from the second run with the same predictions.",
+  "frequency": "all within 1 count of 131072 cycles of 100 MHz",
+  "duty_cycle_error_ps": {
+   "median": 23,
+   "p95": 68,
+   "max": 755
+  },
+  "overlap_error_ps": {
+   "median": 17,
+   "p95": 99,
+   "max": 755
+  },
+  "large_errors": "All six duty cycle errors over 300 ps belong to outputs asked for a high time of half a VCO period. They stay high for about a whole period, the shortest that the counter makes. The prediction did not know that limit.",
+  "register_port": "2160 counter fields read back equal to the settings. Writing a counter through the port changed the frequency as computed.",
+  "FINE_PS_FRAC": "Without the field, the 5 pairs of outputs whose overlap should move by 40 to 127 ps moved within 10 ps of that. The pairs that should move by less than 30 ps moved by at most 26 ps.",
+  "DWE_USED": "No effect seen. The register port writes and reads the same without it.",
+  "not_tested": [
+   "spread spectrum",
+   "dynamic phase shift",
+   "lock and filter tables, beyond that every variant locks",
+   "POWER_REG",
+   "COMPENSATION other than INTERNAL"
+  ]
+ },
+ "not_tested_on_the_board": [
+  "pads and their standards",
+  "delay lines, ISERDES and OSERDES",
+  "phasers",
+  "XADC",
+  "transceivers and PCIe",
+  "configuration options"
+ ]
+}
