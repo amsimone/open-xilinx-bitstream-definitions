@@ -3,7 +3,7 @@
  "board": "Digilent Basys 3, one sample",
  "status": "loaded-and-read-back",
  "database_revision": "8d6875ce04dbc9917aae791811e2fa4a72217ab4",
- "scope": "One board at room temperature, 34 to 35 degrees C on the die. Routes in the CLB interconnect without long lines, all through the lower half of the device.",
+ "scope": "One board at room temperature, 34 to 35 degrees C on the die. Routes in the CLB interconnect with one load and without long lines, on 32 nets around SLICE_X4 to X42 and Y8 to Y82. Apart from the rows of these designs, no definition was tested on the board.",
  "programming": {
   "design": "LED chaser placed and routed by nextpnr, resolved by hardware/fasm_to_ledger.py and assembled by xc7-bitstream with CRC",
   "stream_sha256": "ef5ee7b3b10de8d75ffabb38a757c06a778dbc92aec4f2e1ba0e4236f60f2220",
@@ -15,7 +15,8 @@
    "bits_compared": 17478656,
    "differences": 9600,
    "note": "All differences are 0 in the stream and 1 in the readback, in the frames of unused block RAM. A Vivado design shows the same 9,600 positions, and Vivado's mask file excludes them."
-  }
+  },
+  "leds_observed": false
  },
  "route_exchange": {
   "note": "Routes exchanged in the bits of a Vivado base design by hardware/patch_routes.py.",
@@ -24,7 +25,7 @@
   "different_positions": 0,
   "variants_loaded": 85,
   "oscillators_that_stopped": 0,
-  "unexplained_reading": "One count read 0 once. It did not come back in more than 50 loads. The USB driver then cleared its own send buffer before reads, which was corrected later; whether that caused it is unknown."
+  "unexplained_reading": "One count read 0 once. It did not come back in more than 50 loads. The USB driver then cleared its own send buffer before reads, which was corrected later; whether that caused it is unknown. The first sweep after a load has been skipped since, which hides the effect."
  },
  "running_exchange": {
   "exchanges": 30,
@@ -185,6 +186,7 @@
     "vivado fast / 100": -15.87,
     "vivado slow / 100": 57.6
    }
-  }
+  },
+  "scale_note": "chip_over_prediction and the errors after scaling are fitted on the test routes. median_error_unscaled_ps is the error of the saved prediction. Fitting and test routes belong to the same 32 nets."
  }
 }
