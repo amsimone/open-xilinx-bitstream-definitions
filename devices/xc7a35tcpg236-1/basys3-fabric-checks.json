@@ -6,8 +6,8 @@
  "database_revision": "8d6875ce04dbc9917aae791811e2fa4a72217ab4",
  "scope": "Vivado bitstreams only; no board has loaded them",
  "routes_held_out": {
-  "designs": 54,
-  "routed_pips": 517468,
+  "designs": 89,
+  "routed_pips": 697010,
   "missing": 0,
   "extra": 0
  },
@@ -17,10 +17,10 @@
   "wrong": 0
  },
  "clock_managers_held_out": {
-  "designs": 3,
-  "fields_compared": 1230,
+  "designs": 14,
+  "fields_compared": 4021,
   "wrong": 0,
-  "reference": "XAPP888 arithmetic and the lock and filter tables of the clocking wizard in Vivado 2026.2"
+  "reference": "XAPP888 arithmetic, the rules in families/xc7/clock-manager-fields.json, and the lock and filter tables that Vivado ships"
  },
  "tied_pins_held_out": [
   {
@@ -68,5 +68,22 @@
     "transceiver_fields.json": "f78c491fad9f9ecf32dd0179b83649122c388d9976bd819b175bbe6a91e383e8"
    }
   }
- ]
+ ],
+ "pips_without_own_row": {
+  "wires_with_one_source": 8756,
+  "pairs_told_apart": 38731,
+  "told_apart_by_unrelated_rows": 87,
+  "not_told_apart_in_few_tiles": 21,
+  "not_told_apart": 84,
+  "note": "not_told_apart: block RAM output pins, where the RAMB18 or FIFO name of the same pin depends on the cell type"
+ },
+ "designs_from_vivado_ip": {
+  "a-clocks": {
+   "bitstream_sha256": "99d100d0f55e68d0d28c7515b5a697ff5b01d528417b2e73f157facb99f58353",
+   "set_positions": 71207,
+   "unexplained": {},
+   "unexplained_in_pads": {}
+  }
+ },
+ "evidence": "Held-out checks use designs whose predictions were saved before the build. Forced routes, directed routes and the row count also use designs that helped to find the rows. Some DSP48E1 and clock manager designs downgrade design rule checks, so they include settings that Vivado normally rejects."
 }

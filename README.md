@@ -47,22 +47,28 @@ A check that every set position has an explanation found fields with no Project 
 
 A second [record](devices/xc7a35tcpg236-1/basys3-io-register-and-drp-fields.json) defines flip-flops and latches in I/O pins, inverted IDELAYE2 clocks, and MMCMs and PLLs whose reconfiguration write enable is driven by the fabric.
 
-The block field records of the [Basys 3](devices/xc7a35tcpg236-1/basys3-block-fields.json) and the [PYNQ-Z2](devices/xc7z020clg400-1/pynq-z2-block-fields.json) add memory interface blocks with their clocks, FIFO connections and memory-mode I/O, wide serialisers, I/O bank bias generators, XADC inputs, and, on the Artix part, the GTP transceivers and PCI Express. Together with the database, the rows explain every set position of 44 and 49 held-out random designs. Each row matches exactly where the settings and routes call for it, and every pad, DSP48E1, transceiver and PCI Express attribute position equals the prediction. The [field tables](families/xc7/README.md) hold the values of the settings. No board has loaded these bitstreams.
+The block field records of the [Basys 3](devices/xc7a35tcpg236-1/basys3-block-fields.json) and the [PYNQ-Z2](devices/xc7z020clg400-1/pynq-z2-block-fields.json) add memory interface blocks with their clocks, FIFO connections and memory-mode I/O, wide serialisers, I/O bank bias generators, XADC inputs, and, on the Artix part, the GTP transceivers and PCI Express. Together with the database, the rows explain every set position of 89 and 87 held-out random designs. Each row matches exactly where the settings and routes call for it, and every pad, DSP48E1, transceiver and PCI Express attribute position equals the prediction. The [field tables](families/xc7/README.md) hold the values of the settings. No board has loaded these bitstreams.
 
 These upstream rows are wrong or misleading:
 
 - `DSP48.DSP_*.AREG_1` and `BREG_1` hold only when `INMODE[0]` or `INMODE[4]` is tied to 0. Otherwise one register sets none of the three positions.
-- `ZIS_OPMODE_INVERTED[5:0]`, `ZIS_ALUMODE_INVERTED[1:0]` and `ZIS_CARRYIN_INVERTED` are flipped when the pin is tied to 0, because Vivado makes that 0 from a 1.
 - `SLICEM_X0.DOUTMUX.MC31` also asks for `30_10`, which belongs to `A5FFMUX.IN_B`.
+- `MMCME2_ADV.IN_USE` includes `29_990`, which Vivado clears for the `DOWN` values of `SS_MODE`.
+- The rows for the feedback source of MMCMs and PLLs (`*_CLKFBIN.*`) include `29_979` and `28_76`. Vivado clears these with `ZHOLD` compensation, the usual setting of a clock from a pad, so the rows fail there.
+- `MMCM_CLK_FREQ_BB_NS*.MMCM_CLK_FREQ_BB_REBUF*_NS` covers one direction of a switch that works in both. The PLL tile has the same switches and no rows.
 - `CFG_CENTER_MID.ALWAYS_ON_PROP1` to `3` are the three positions of `ICAP_X0Y1` in use.
 - `GTPE2_COMMON.ENABLE_DRP` is set when the fabric drives `DRPWE` of a channel.
 - Phaser position `29_123` follows the strobe source, and `RCLK` plays no part in it.
 - The Zynq tables lack rows that the Artix tables have, 30 of them in `HCLK_CMT`. Where both families have a row, it is the same.
-- `ILOGIC.IFF.ZHOLD` depends on the die: `28_82 28_102 28_112 29_119` on the xc7a35t and `28_82 28_102 29_105 29_119` on the xc7z020.
+- `ILOGIC.IFF.ZHOLD` depends on the die: `28_82 28_102 28_112 29_119` on the xc7a35t and `28_82 28_102 29_105 29_119` on the xc7z020. The hold delay of the clock managers depends on the die and the clock region.
+
+These settings have no upstream row at all: `ZHOLD` delay and fine phase shift of the clock managers, `IS_CLKDIV_INVERTED` and `IS_CLKDIVP_INVERTED` of `ISERDESE2`, and `DQS_BIAS`. The [clock manager table](families/xc7/clock-manager-fields.json) also gives the rules for spread spectrum, the power register and the output cascade.
+
+Two effects depend on the netlist and do not make a row wrong. Vivado makes a constant 0 on `OPMODE[5:0]`, `ALUMODE[1:0]` and `CARRYIN` of a DSP48E1 from a 1, which flips `ZIS_*_INVERTED`. `OCLKB` of an `ILOGIC` can come from `IOI_OCLK` or `IOI_OCLKM`, and the choice is not stored: 25 pins moved to the other source left the bitstream unchanged.
 
 ## Fabric checks
 
-An explained position does not show that a row has the right name. The fabric check records of the [PYNQ-Z2](devices/xc7z020clg400-1/pynq-z2-fabric-checks.json) and the [Basys 3](devices/xc7a35tcpg236-1/basys3-fabric-checks.json) take Vivado's routes and settings as the reference: every routed pip has its row, no interconnect row matches without a routed pip, block RAM, look-up table and register contents are where the database puts them, and clock manager registers hold the values that the settings call for. On the PYNQ-Z2 the record also counts which rows of the database the designs reach and lists the rest. Some of the rest have no driver on this part.
+An explained position does not show that a row has the right name. The fabric check records of the [PYNQ-Z2](devices/xc7z020clg400-1/pynq-z2-fabric-checks.json) and the [Basys 3](devices/xc7a35tcpg236-1/basys3-fabric-checks.json) take Vivado's routes and settings as the reference: every routed pip has its row, no interconnect row matches without a routed pip, block RAM, look-up table and register contents are where the database puts them, and clock manager registers hold the values that the settings call for. Designs built from Vivado's own IP have no unexplained position either. On the PYNQ-Z2 the designs exercise 98.4% of the rows. The record gives a reason for every other row, except `PHASERREF_BELOW1` of `PHASER_IN_Y0`, which stays open. The most common reason is that nothing on this part can drive the wire.
 
 ## Configuration registers
 
