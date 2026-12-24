@@ -994,7 +994,7 @@
    "sealed_predictions_sha256": "2722e9547f83dbaf0468c4ef15fc0b60c9963c9bcad8f6b905267a921cd6c2b4",
    "attribute_check": {
     "command": "vivado/open_row_attributes.tcl, then vivado/check_open_attribute_rows.py",
-    "confirmed": 46,
+    "confirmed": 47,
     "failed": 0,
     "bitstreams_sha256": {
      "gtL-0": "0c1386641114f741f96d5473fb5d37703f8116d66af5032deb570d47f493d2c8",
@@ -1012,7 +1012,8 @@
      "icap-X8": "f4b4e3a178c385453f91f7322b667b73bf11c7777427b95d32c02bf246a537d6",
      "xadc-clear": "f38974edbc174624755e5d75c38afda5d6a6e8e7db26f850b5426b158beb48c8",
      "xadc-set": "077f36a1aa5334c0cccc00073ee1c396b4031165bf6551535306da6e129559ba"
-    }
+    },
+    "note": "the 46 attribute rows and the clock choice, which is absent in gtL-0 to gtL-4"
    },
    "clock_choice_bitstream_sha256": "d561aae19015e907f88c13f74b09a3cee8b36264b4df1202ebeac345fa45cbd2"
   }

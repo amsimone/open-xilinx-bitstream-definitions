@@ -85,7 +85,11 @@ The [delay model](devices/xc7a35tcpg236-1/basys3-delay-model.json) reproduces Vi
 
 ## ZCU104 (UltraScale+)
 
-The [ZCU104 record](devices/xczu7ev-ffvc1156-2-e/zcu104-baseline.json) covers the first work on the xczu7ev. It uses Vivado bitstreams only, and no board was involved. All 28 bitstreams tested are rebuilt byte for byte from their frames, with ECC and CRC computed anew. The tables of Project U-Ray come from a smaller part. With the additions in [families/usp](families/usp/README.md) they carry over: 3.46 million routed pips, 33,654 LUTs and 151,336 slice settings in eight random designs, none of them wrong. Two of these designs were also used to find the additions. The new block fields predict DSP, block RAM and UltraRAM tiles completely, including block RAM contents and cascades. In these eight designs, 547 of 9.8 million set positions have no explanation, and all of them lie in clock tiles and next to transceivers and PCIe. Pads, clock managers, most clock tiles, transceivers, PCIe and the processing system are still missing.
+The [ZCU104 record](devices/xczu7ev-ffvc1156-2-e/zcu104-baseline.json) covers the first work on the xczu7ev. It uses Vivado bitstreams only, and no board was involved. All 38 bitstreams tested are rebuilt byte for byte from their frames, with ECC and CRC computed anew. The tables of Project U-Ray come from a smaller part. With the additions in [families/usp](families/usp/README.md) they carry over: 3.8 million routed pips, 34,146 LUTs and 157,743 slice settings in eleven designs, none of them wrong. Two of these designs were also used to find the additions. In another 44 LUTs, half of the table passes a signal through, which Vivado does not report.
+
+The new block fields predict the DSP, block RAM and UltraRAM tiles of two sealed designs without an error. One has random settings, cascades and tied pins, and the other is ordinary Verilog. Three earlier versions passed their first test and then failed on a design made in another way, and the record says how. FIFOs and some setting combinations are not covered.
+
+In the eleven designs, 663 of 12.3 million set positions have no explanation. All of them lie in clock tiles and the transceiver column. Pads, clock managers, most clock tiles, transceivers, PCIe and the processing system are still missing.
 
 ## Configuration registers
 

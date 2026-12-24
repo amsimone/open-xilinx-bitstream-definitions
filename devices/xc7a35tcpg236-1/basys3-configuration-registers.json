@@ -701,5 +701,42 @@
   },
   "status": "configuration-model-verified",
   "vivado": "2026.2",
-  "vivado_build": "6713330"
+  "vivado_build": "6713330",
+  "clock_and_first_read_cycle": {
+    "scope": "EXTMASTERCCLK_EN with BPI_1ST_READ_CYCLE, 28 mixes and a default bitstream",
+    "complete_packet_lists_equal_to_the_model": 29,
+    "failed": 0,
+    "order": "COR1 before COR0 when an external master clock is enabled and BPI_1ST_READ_CYCLE is not 1",
+    "bitstreams_sha256": {
+      "base": "6fe9b26973280278defe9df5185cad3b865152c1f418b7c501c22a57655ff364",
+      "c1-DISABLE": "c24d00638198418cf4f0c68e8bdf8c735607a921ff94611102ba77339774e34c",
+      "c1-DIV-1": "ce14612ad84e1365bbf78ad306a1e6bad8b29f926b3ff5e2a027875db90bbe9a",
+      "c1-DIV-2": "4be196342ebf0fa39ba6a67753dd3c075ec1d9c48e1c05157c9a530ea86b90fd",
+      "c1-DIV-4": "bac5dea4aeccaf33627637c815f503071a266688979d6e5a58f4f838a8980f96",
+      "p1-DIV-4": "b91c98ccae8296aae381a1e565a19c4ad40927930fbc05e76a1ce9b734e2423e",
+      "c1-DIV-8": "0317bb219bef7c9fa821167bf6aa403c3142d3647c2786587c3b20100907a6ce",
+      "c2-DISABLE": "0b6f6cab775cdc891f87c1042bf036cb068649aed63d255fac502c5ece27f299",
+      "c2-DIV-1": "19ff827e38edd6c851ac91da5b45b2b31f640a863b91b32c92fc373c2b7ac72e",
+      "c2-DIV-2": "5e4fc67a077560110776bc4b22d1f4be41f24fd1e50bbd6071f75913ac33e1ea",
+      "c2-DIV-4": "afdce6432acf71cc6407d07daab0503ff3a64dcbcc767fb69f115db3bb0bc8b7",
+      "p2-DIV-4": "1d544bdc4d473eba63f04ffa9415f1d90b3d024e54348a09baef1d003fcd605a",
+      "c2-DIV-8": "e53345ef2bb06d24ce819dc2d3e8eb3f6fa50fee80d4cdd792a0f3e171371468",
+      "c3-DISABLE": "33d57ba55cd09c5b7ec387024149dac9454145122658489ec27736195b335337",
+      "c3-DIV-1": "67fa0b738132cc556c67c894e32301532c1a7adf8c00c8dded15643214057245",
+      "c3-DIV-2": "f920d205ad60d2540cd9ff9dc78e6842a3c21a4322d09c6f49552a9da712af3c",
+      "c3-DIV-4": "a82e69ffbe7be0ece5bec62ec907295f68fcc0ab7b7398e522c8ab899e2d80a2",
+      "p3-DIV-4": "ac40c8dd252c0a7f698ee2d5b00020bdd1a7d3dfb9a4bff9acc1ddba74f1a723",
+      "c3-DIV-8": "bd5602ac4996a190345e1d902340998d2761f1a4d2f5e55c6e4475dc27053dbb",
+      "c4-DISABLE": "628d942a4737bbf3b2e4b8b1bd96564fb311b44e642f0bdbb3095234b8fdb7ea",
+      "p4-DISABLE": "6ca55dabbef0afb61293713f3dd1b04194cb11fbe6cd5f58a5abfa4514eecf6b",
+      "c4-DIV-1": "b5535d4776a943ccd45a6516c5a2bcea3c96f45ea1822d1885dc6cfd29d7a5c2",
+      "p4-DIV-1": "519a0ff81e2771cac09b5dce81476417d11f6098795b667c9e64deb47fc28b47",
+      "c4-DIV-2": "f98505ff34f129fe80abd4f04fe8e8e5888fe1d27626d23e2c716e38fc3339ff",
+      "p4-DIV-2": "915236b2717f14ae5b4adeb6d84145e83dc8b846611a4e13297d1e3d3d328072",
+      "c4-DIV-4": "d5b4e0080cbbd695275727cff9a4aba5ff9564c0677ac30a8084719635837164",
+      "p4-DIV-4": "dd23c6bed671fd157f0e7ff98bdfd2445f9fcf7cbf25074f7d83701e9e0e73a1",
+      "c4-DIV-8": "9ab1ac358c79dbca211740336a5b43a4756fb1c97bbb9a93c794211c89ceb26c",
+      "p4-DIV-8": "54473b9b12cf297b882b00816384f24f67383dc222cf5409afa585f5350ae93d"
+    }
+  }
 }
