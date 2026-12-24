@@ -1,0 +1,320 @@
+{
+ "part": "xczu7ev-ffvc1156-2-e",
+ "status": "vivado-only",
+ "vivado": "2026.2",
+ "vivado_build": "6713330",
+ "database": {
+  "repository": "prjuray-db",
+  "revision": "affbc5e555ebae16475f32e8fb2d6565d4204f3f"
+ },
+ "scope": "Bitstreams written by Vivado. No ZCU104 or other board has loaded any of them. Designs without pads, clock managers, transceivers or the processing system.",
+ "format": {
+  "frame_words": 93,
+  "frames": 51882,
+  "clock_region_rows": 6,
+  "columns": 218,
+  "logic_frames_per_row": 7367,
+  "empty_frames_after_each_row_of_each_block_type": 2,
+  "ecc": "four interleaved copies of a 12-bit code in word 45 and the low half of word 46; none in block RAM content frames. The contents of LUT memories and shift registers count as 0: without this rule the ECC of 236 to 280 frames was wrong in each design with such LUTs",
+  "crc": "CRC-32C over the data word and the 5-bit register address",
+  "streams_rebuilt_byte_for_byte": 28,
+  "streams_that_differ": 0
+ },
+ "tile_grid": {
+  "method": "ultrascale_plus/grid.py",
+  "xczu3eg_entries_equal_to_project_uray": 15694,
+  "xczu3eg_differences": "extent of the HPIO, HDIO, CMT and PSS_ALTO tiles",
+  "logic_location_entries_in_the_predicted_tile": 1477184,
+  "logic_location_entries_elsewhere": 0
+ },
+ "rows": {
+  "command": "ultrascale_plus/check_rows.py with families/usp/rows.json",
+  "designs": {
+   "1": {
+    "bitstream_sha256": "da1d0cd12a2d4c3c0339629f1ac2024ea86df7a19b73e35d49ff5a66fb332c5a",
+    "design_sha256": "c8b83d14063c9f30aeb1baad701018c297453a8b6f60af745000dadb8c60963e",
+    "set_positions": 1316453,
+    "unexplained": 56
+   },
+   "2": {
+    "bitstream_sha256": "1dced79aeaa4b8d8689d5001553d2943f289cb7b606d3a6ffe3316e3fac39416",
+    "design_sha256": "1d708962ed97bf4c19ea7c85beab2d685932877c8fa52b7d6de4ebcbd83b15db",
+    "set_positions": 1340368,
+    "unexplained": 81
+   },
+   "3": {
+    "bitstream_sha256": "b990d6b0b74bf2bc3229ba21be20c0ab6efa5a726dfe4c725f1cd2bbc1805956",
+    "design_sha256": "eeed8fec0d5b3216d417a4b96e417498133b3d1a35ebde73ef9608cc446e46bf",
+    "set_positions": 1329673,
+    "unexplained": 81
+   },
+   "4": {
+    "bitstream_sha256": "15a64938e4fab4a35bb2d71b2787882aa1662409106fe89dc797471e0a45cdbe",
+    "design_sha256": "d19812806a6495960bfc688fa1a5cb42e524774f95a7ba11ae2229839b38d548",
+    "set_positions": 1344287,
+    "unexplained": 34
+   },
+   "5": {
+    "bitstream_sha256": "50d0df7a13b937f10ce4bb7b3776ac7aa247a70d4616107dd3c55d2b04f52cd0",
+    "design_sha256": "fd59ea8d887b4dbdc82fba2fedaac82f928db329848581939df5cdffd4744a11",
+    "set_positions": 1270328,
+    "unexplained": 47
+   },
+   "6": {
+    "bitstream_sha256": "1d78084ea33d2d703b67e4017e7f49e2017ca179f45dd69179210dc3e870e547",
+    "design_sha256": "22adf14594ad3d3c5f0620a61ed96904666b547d04c22937d903a5bc61a15551",
+    "set_positions": 1296896,
+    "unexplained": 76
+   },
+   "c3": {
+    "bitstream_sha256": "215f397faac03c4d1375dc282bb9187dad802c2476ce1db65b6437e6d1f7a251",
+    "design_sha256": "330822fe37cf31af16a19c4f48bf404bd5fe5526ed14438f304d790c6573dea2",
+    "set_positions": 1195183,
+    "unexplained": 91
+   },
+   "u4": {
+    "bitstream_sha256": "98d7dc1cb80b9c3913ccd158e4e491dd2a97f5efdea0516ba5629b1b60741b5f",
+    "design_sha256": "c7693b5d6cbae6477c30b263b0a116c7948e991070c0645b3eb2dc5d232ae84a",
+    "set_positions": 753016,
+    "unexplained": 81
+   }
+  },
+  "totals": {
+   "lut passes a signal": 44,
+   "lut right": 33610,
+   "pip right": 3462386,
+   "setting right": 151336,
+   "two-way pip right": 2978
+  },
+  "wrong": 0,
+  "pips_without_a_row": {
+   "pip in tile without rows BRAM": 204840,
+   "pip in tile without rows CMT_L": 254,
+   "pip in tile without rows DSP": 1686,
+   "pip in tile without rows INT_INTF_L_CMT": 16,
+   "pip in tile without rows INT_INTF_R_PCIE4": 144,
+   "pip in tile without rows RCLK_CLEM_CLKBUF_L": 2,
+   "pip in tile without rows RCLK_RCLK_XIPHY_INNER_FT": 31,
+   "pip in tile without rows URAM_URAM_DELAY_FT": 4163,
+   "pip in tile without rows URAM_URAM_FT": 21901,
+   "pip without row RCLK_BRAM_INTF_TD_L": 12,
+   "pip without row RCLK_DSP_INTF_L": 12,
+   "pip without row RCLK_INT_L": 681,
+   "pip without row RCLK_INT_R": 39
+  },
+  "unexplained_after_the_block_fields": {
+   "CMT_L CLB_IO_CLK": 374,
+   "RCLK_RCLK_XIPHY_INNER_FT CLB_IO_CLK": 109,
+   "GTH_QUAD_RIGHT CLB_IO_CLK": 25,
+   "INT_INTF_R_PCIE4 CLB_IO_CLK": 24,
+   "RCLK_CLEM_CLKBUF_L CLB_IO_CLK": 7,
+   "RCLK_DSP_INTF_L CLB_IO_CLK": 4,
+   "RCLK_BRAM_INTF_TD_L CLB_IO_CLK": 3,
+   "RCLK_RCLK_INTF_LEFT_TERM_DA6_FT CLB_IO_CLK": 1
+  },
+  "rows_seen": {
+   "CLEM": 158,
+   "CLEL_R": 146,
+   "CLEL_L": 137,
+   "CLEM_R": 49,
+   "INT": 3654,
+   "RCLK_DSP_INTF_CLKBUF_L": 5,
+   "RCLK_INT_L": 6,
+   "RCLK_INT_R": 6,
+   "RCLK_BRAM_INTF_TD_L": 10,
+   "RCLK_DSP_INTF_L": 11
+  },
+  "note": "Designs 0, 2 and 4 led to the corrections in rows.json. Designs 1, 3, 5, 6, c3 and u4 did not take part. The switches inside BRAM, DSP and URAM tiles have no positions of their own: the block fields predict every set position of these tiles without them."
+ },
+ "blocks": {
+  "command": "ultrascale_plus/block_model.py with families/usp/block-fields.json",
+  "fitted_on": {
+   "b1": "79ff98fc466467b1090b2e2b1467f6ac4309c6ea328ba82ef2a53b38cef6daaf",
+   "b2": "e9aff2a204bb5fb32dcd979c1864f9ea999b219917d7eedbe2dc2bf79e778bab",
+   "b3": "08a8ea16bae528d0806c5b8498dcd94d0f5b52973d66ae2cddba5031ac5ca95a",
+   "b6": "266be68c1f52059c261de624ab6be2bc6929393c1e2fb22b325ff66b7f289382",
+   "b7": "1e20d85956bc04b99a9970199414d99825216f5f68cc0e5e31747dcabc314fca",
+   "b8": "4ec67ca245f28c4e17c336b595ad8eb2d73378d2c8b229362b161d06f48c89fc",
+   "c1": "971f9a00cf70a87c2aa4b000b054b77fcfee48f33027e873931620222c40f816",
+   "c2": "fefe2999a9cebb1acce0bc2e7782b42b2fbcbe7b41962506726017e78d8afc69",
+   "u1": "3db68102db6a9943f64854ec942a5d77e4b4682a2e4f51bdc8e7d4569a5ab596",
+   "u2": "2c9f3c31f0527c5dbfffe632e569bed25de05da8ca822f84ab4033257d25be3a"
+  },
+  "checked_on": {
+   "u4": {
+    "bitstream_sha256": "98d7dc1cb80b9c3913ccd158e4e491dd2a97f5efdea0516ba5629b1b60741b5f",
+    "DSP48E2 cells": 60,
+    "RAMB18E2 cells": 23,
+    "contents right": 1787904,
+    "RAMB36E2 cells": 37,
+    "URAM288 cells": 76,
+    "positions right": 34770
+   },
+   "u3": {
+    "bitstream_sha256": "c43364a9ecfcc89002e5ffce6c3545be6d8972299ad73fff647b9eb28b1f0181",
+    "URAM288 cells": 77,
+    "positions right": 8608
+   },
+   "c3": {
+    "bitstream_sha256": "215f397faac03c4d1375dc282bb9187dad802c2476ce1db65b6437e6d1f7a251",
+    "DSP48E2 cells": 172,
+    "RAMB18E2 cells": 101,
+    "contents right": 5658624,
+    "RAMB36E2 cells": 103,
+    "URAM288 cells": 84,
+    "positions right": 88129
+   },
+   "b9": {
+    "bitstream_sha256": "f28dfab99bac4901574a5bc8443a117dd6eef75c9c65e9caab2888f0989890d9",
+    "DSP48E2 cells": 72,
+    "RAMB18E2 cells": 72,
+    "contents right": 3981312,
+    "RAMB36E2 cells": 72,
+    "URAM288 cells": 72,
+    "positions right": 52298
+   },
+   "b5": {
+    "bitstream_sha256": "3c2d3913510c0aba6c999583be02511ecdc26053f4867e0864e66d1be3960cfc",
+    "DSP48E2 cells": 200,
+    "RAMB18E2 cells": 67,
+    "contents right": 4294656,
+    "RAMB36E2 cells": 83,
+    "positions right": 75268
+   },
+   "b4": {
+    "bitstream_sha256": "0063d547f69f1a7663c929641df24b2c5d369f3550ea4ab42c4c6d9846398878",
+    "DSP48E2 cells": 120,
+    "RAMB18E2 cells": 100,
+    "contents right": 6266880,
+    "RAMB36E2 cells": 120,
+    "positions right": 71465
+   },
+   "1": {
+    "bitstream_sha256": "da1d0cd12a2d4c3c0339629f1ac2024ea86df7a19b73e35d49ff5a66fb332c5a",
+    "DSP48E2 cells": 39,
+    "RAMB18E2 cells": 46,
+    "contents right": 1806336,
+    "RAMB36E2 cells": 26,
+    "URAM288 cells": 4,
+    "positions right": 22040
+   },
+   "2": {
+    "bitstream_sha256": "1dced79aeaa4b8d8689d5001553d2943f289cb7b606d3a6ffe3316e3fac39416",
+    "DSP48E2 cells": 39,
+    "RAMB18E2 cells": 46,
+    "contents right": 2469888,
+    "RAMB36E2 cells": 44,
+    "URAM288 cells": 4,
+    "positions right": 26723
+   },
+   "3": {
+    "bitstream_sha256": "b990d6b0b74bf2bc3229ba21be20c0ab6efa5a726dfe4c725f1cd2bbc1805956",
+    "DSP48E2 cells": 40,
+    "RAMB18E2 cells": 27,
+    "contents right": 1787904,
+    "RAMB36E2 cells": 35,
+    "URAM288 cells": 8,
+    "positions right": 22653
+   },
+   "4": {
+    "bitstream_sha256": "15a64938e4fab4a35bb2d71b2787882aa1662409106fe89dc797471e0a45cdbe",
+    "DSP48E2 cells": 33,
+    "RAMB18E2 cells": 46,
+    "contents right": 2285568,
+    "RAMB36E2 cells": 39,
+    "URAM288 cells": 4,
+    "positions right": 24123
+   },
+   "5": {
+    "bitstream_sha256": "50d0df7a13b937f10ce4bb7b3776ac7aa247a70d4616107dd3c55d2b04f52cd0",
+    "DSP48E2 cells": 37,
+    "RAMB18E2 cells": 40,
+    "contents right": 1732608,
+    "RAMB36E2 cells": 27,
+    "URAM288 cells": 2,
+    "positions right": 20774
+   },
+   "6": {
+    "bitstream_sha256": "1d78084ea33d2d703b67e4017e7f49e2017ca179f45dd69179210dc3e870e547",
+    "DSP48E2 cells": 30,
+    "RAMB18E2 cells": 40,
+    "contents right": 2138112,
+    "RAMB36E2 cells": 38,
+    "positions right": 21883
+   }
+  },
+  "wrong": 0,
+  "set_without_a_field": 0,
+  "sealed_before_the_bitstream_existed": {
+   "design": "u4",
+   "block-fields.json": "656dd48da4f3bf3b7ae0d37d50205e5946ec2fab475c8bca7097dc6c9a0a0442",
+   "block_model.py": "21e2f475b4a7ee7754f57feb11be89f41b8b5df969f8fbe149a1a2d79dfd3282"
+  },
+  "earlier_versions": [
+   "The first sealed version passed on designs 5, 6 and b5, which have no cascade.",
+   "A version with cascades passed on design c3 and then failed on u1 and u2 with 200 wrong positions. All cascades up to then had four UltraRAM cells and started at the lowest site of a tile, so rules for a cell mixed with rules for its place. u1 and u2 have cascades of one to six cells at any site.",
+   "Designs 1 to 4 and b4 showed the positions of tied DSP pins and of a block RAM with unused outputs. The errors in designs 1 to 5, c3 and u3 showed that a rule for USE_EXT_CE was missing, and b8, b9, u1 and u2 gave it. Only u4 played no part in any rule."
+  ],
+  "not_covered": [
+   "FIFO18E2 and FIFO36E2",
+   "block RAM cascades with ports other than 18 or 36 bits",
+   "EN_ECC_PIPE",
+   "EN_ECC_READ and EN_ECC_WRITE together with a cascade",
+   "DSP inputs from PCIN",
+   "block RAM contents: random in 10 of 72 lines per block, 0 in the others"
+  ]
+ },
+ "open": {
+  "tile_types_with_configuration": 52,
+  "tile_types_with_rows_or_fields": 25,
+  "work_list": [
+   "clock tiles: CMT_L, RCLK_RCLK_XIPHY_INNER_FT, RCLK_CLEM_CLKBUF_L and CLK_LEAF switches",
+   "pads and their delay, serialiser and bank tiles",
+   "MMCM and PLL",
+   "GTH transceivers, PCIe and the processing system",
+   "BITSTREAM options",
+   "a test on a board"
+  ],
+  "tile_types_without": [
+   "AMS",
+   "CFGIO_IOB20",
+   "CFG_CONFIG",
+   "CMT_L",
+   "GTH_QUAD_RIGHT",
+   "HPIO_L",
+   "INT_INTF_LEFT_TERM_IO_FT",
+   "INT_INTF_L_CMT",
+   "INT_INTF_L_IO",
+   "INT_INTF_L_PCIE4",
+   "INT_INTF_R_PCIE4",
+   "INT_INTF_R_TERM_GT",
+   "PCIE4_PCIE4_FT",
+   "RCLK_CLEL_L_R",
+   "RCLK_CLEL_R_L",
+   "RCLK_CLEL_R_R",
+   "RCLK_CLEM_CLKBUF_L",
+   "RCLK_HPIO_L",
+   "RCLK_INTF_L_IBRK_IO_L",
+   "RCLK_INTF_L_IBRK_PCIE4_L",
+   "RCLK_INTF_L_IBRK_PCIE4_R",
+   "RCLK_INTF_R_IBRK_L",
+   "RCLK_INTF_R_TERM_GT",
+   "RCLK_RCLK_INTF_LEFT_TERM_DA6_FT",
+   "RCLK_RCLK_INTF_LEFT_TERM_IO_FT",
+   "RCLK_RCLK_XIPHY_INNER_FT",
+   "XIPHY_BYTE_L"
+  ]
+ },
+ "sources_sha256": {
+  "block_model.py": "21e2f475b4a7ee7754f57feb11be89f41b8b5df969f8fbe149a1a2d79dfd3282",
+  "build_design.tcl": "06c9284c4dd5c504be5639140ef6fc656534c541c2947129399b2f9c9fda2e68",
+  "check_rows.py": "15f0d119c2a6090168bd902b4945598aab88ec36c3346f24f035ecab9a9a0f61",
+  "frames.py": "87935cca2d7572010085dc8c17dcc61e666aff565dfd4392a689d51d993e63da",
+  "generate_block_design.py": "41f14b734dde01632598a762f0b75907c5830eb12e5c197cb250e62fa6c96057",
+  "generate_design.py": "6b9f75f5cc1e56e962de208d98d77ccbb5e71a039ff83d634b7f818f939510c4",
+  "grid.py": "e25ac7e046783a9d1cc8f4f8671f6db2f0972000ba17afb926ef08edaff241d3",
+  "list_tiles.tcl": "5e41d0907ef944b562e9aeb59170852737a1532cb340e8ab9312023aec465a50",
+  "packets.py": "370a48a2fd502211db41dd12674ffa838eee9c61a16e0c82ca66285d8b1010e8",
+  "solve_settings.py": "f03aaa1b52c469a4e07720dd26cad878ce5f0a6696b04d94f74989213d4be3d7"
+ }
+}

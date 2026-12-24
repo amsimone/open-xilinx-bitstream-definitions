@@ -1,0 +1,32 @@
+{
+ "base": {
+  "repository": "https://github.com/f4pga/prjuray-db",
+  "revision": "affbc5e555ebae16475f32e8fb2d6565d4204f3f",
+  "family": "zynqusp",
+  "licence": "CC0-1.0"
+ },
+ "format": "replace and add hold rows by tile type and feature. frame_bit counts from the first frame and bit of the tile, ! means clear.",
+ "replace": {
+  "INT": {
+   "PIP.CTRL_W5.INT_NODE_GLOBAL_0_INT_OUT1": "!36_32 !36_33 !37_32 !37_33 !38_32 !39_32 !46_31 47_33",
+   "PIP.CTRL_W5.INT_NODE_GLOBAL_1_INT_OUT0": "!36_32 36_33 !37_32 !37_33 !38_32 !39_32 !46_31 !47_33",
+   "PIP.CTRL_W5.INT_NODE_GLOBAL_3_INT_OUT1": "!36_32 !36_33 !37_32 !37_33 !38_32 39_32 !46_31 !47_33",
+   "PIP.CTRL_W5.INT_NODE_GLOBAL_5_INT_OUT1": "!36_32 !36_33 !37_32 !37_33 38_32 !39_32 !46_31 !47_33",
+   "PIP.CTRL_W5.INT_NODE_GLOBAL_6_INT_OUT0": "!36_32 !36_33 37_32 !37_33 !38_32 !39_32 !46_31 !47_33",
+   "PIP.CTRL_W5.INT_NODE_GLOBAL_8_INT_OUT0": "36_32 !36_33 !37_32 !37_33 !38_32 !39_32 !46_31 !47_33",
+   "PIP.CTRL_W5.INT_NODE_GLOBAL_10_INT_OUT1": "!36_32 !36_33 !37_32 !37_33 !38_32 !39_32 46_31 !47_33",
+   "PIP.CTRL_W5.INT_NODE_GLOBAL_14_INT_OUT0": "!36_32 !36_33 !37_32 37_33 !38_32 !39_32 !46_31 !47_33",
+   "PIP.CTRL_W5.VCC_WIRE": "!36_32 !36_33 !37_32 !37_33 !38_32 !39_32 !46_31 !47_33"
+  }
+ },
+ "add": {
+  "CLEM": {
+   "LCLKINV.V0": "!09_23",
+   "LCLKINV.V1": "09_23"
+  },
+  "CLEM_R": {
+   "LCLKINV.V0": "!09_23",
+   "LCLKINV.V1": "09_23"
+  }
+ }
+}
