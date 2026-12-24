@@ -6,20 +6,20 @@
  "database_revision": "8d6875ce04dbc9917aae791811e2fa4a72217ab4",
  "scope": "Vivado bitstreams only; no board has loaded them",
  "routes_held_out": {
-  "designs": 87,
-  "routed_pips": 769873,
+  "designs": 133,
+  "routed_pips": 1083900,
   "missing": 0,
   "extra": 0
  },
  "routes_directed": {
-  "designs": 158,
-  "routed_pips": 1415351,
+  "designs": 286,
+  "routed_pips": 1917793,
   "missing": 0,
   "extra": 0
  },
  "routes_forced": {
-  "designs": 84,
-  "routed_pips": 61597,
+  "designs": 85,
+  "routed_pips": 61747,
   "missing": 0,
   "extra": 0,
   "note": "routes grown through chosen pips; at unused block inputs only the source selection is compared"
@@ -30,8 +30,8 @@
   "wrong": 0
  },
  "clock_managers_held_out": {
-  "designs": 14,
-  "fields_compared": 3152,
+  "designs": 30,
+  "fields_compared": 6652,
   "wrong": 0,
   "reference": "XAPP888 arithmetic, the rules in families/xc7/clock-manager-fields.json, and the lock and filter tables that Vivado ships"
  },
@@ -145,18 +145,18 @@
     "rows": 320
    },
    "CLK_HROW_BOT_R CLB_IO_CLK": {
-    "confirmed_by_structure": 219,
-    "exercised": 2589,
+    "confirmed_by_structure": 218,
+    "exercised": 2590,
     "rows": 2840
    },
    "CLK_HROW_TOP_R CLB_IO_CLK": {
-    "confirmed_by_structure": 85,
-    "exercised": 2053,
+    "confirmed_by_structure": 83,
+    "exercised": 2055,
     "rows": 2840
    },
    "CMT_COLUMN CLB_IO_CLK": {
     "confirmed_by_structure": 3,
-    "exercised": 667,
+    "exercised": 668,
     "rows": 671
    },
    "CMT_TOP_L_LOWER_B CLB_IO_CLK": {
@@ -171,7 +171,7 @@
    },
    "CMT_TOP_R_LOWER_B CLB_IO_CLK": {
     "confirmed_by_structure": 0,
-    "exercised": 337,
+    "exercised": 338,
     "rows": 436
    },
    "CMT_TOP_R_UPPER_T CLB_IO_CLK": {
@@ -190,8 +190,8 @@
     "rows": 444
    },
    "HCLK_CMT CLB_IO_CLK": {
-    "confirmed_by_structure": 4,
-    "exercised": 692,
+    "confirmed_by_structure": 3,
+    "exercised": 693,
     "rows": 700
    },
    "HCLK_CMT_L CLB_IO_CLK": {
@@ -270,9 +270,9 @@
     "rows": 388
    }
   },
-  "confirmed_by_structure": 352,
-  "designs": 685,
-  "exercised": 97679,
+  "confirmed_by_structure": 348,
+  "designs": 731,
+  "exercised": 97685,
   "part": "xc7z020clg400-1",
   "percent_exercised": 98.42,
   "percent_with_structure": 98.77,
@@ -284,7 +284,7 @@
   "told_apart_by_unrelated_rows": 66,
   "not_told_apart_in_few_tiles": 3,
   "not_told_apart": 124,
-  "note": "not_told_apart: block RAM output pins, where the RAMB18 or FIFO name of the same pin depends on the cell type"
+  "note": "not_told_apart: all of them block RAM output pins, where the RAMB18 or FIFO name of the same pin depends on the cell type"
  },
  "designs_from_vivado_ip": {
   "z-clocks": {
@@ -300,16 +300,71 @@
    "unexplained_in_pads": {}
   }
  },
+ "evidence": "Held-out checks use designs whose predictions were saved before the build. Forced routes, directed routes and the row count also use designs that helped to find the rows. Some DSP48E1 and clock manager designs downgrade design rule checks, so they include settings that Vivado normally rejects.",
+ "added_rows": {
+  "rows": 1060,
+  "matched_in_sealed_runs": 880,
+  "same_positions_matched_in_a_twin_tile_or_on_the_other_part": 132,
+  "only_in_earlier_designs_or_never": [
+   "CLK_BUFG_BOT_R.CLK_BUFG_R_FBG_OUT0.USED",
+   "CLK_BUFG_BOT_R.CLK_BUFG_R_FBG_OUT1.USED",
+   "CLK_BUFG_BOT_R.CLK_BUFG_R_FBG_OUT15.USED",
+   "CLK_BUFG_BOT_R.CLK_BUFG_R_FBG_OUT2.USED",
+   "CLK_BUFG_BOT_R.CLK_BUFG_R_FBG_OUT4.USED",
+   "CLK_BUFG_BOT_R.CLK_BUFG_R_FBG_OUT7.USED",
+   "CLK_BUFG_TOP_R.CLK_BUFG_R_FBG_OUT0.USED",
+   "CLK_BUFG_TOP_R.CLK_BUFG_R_FBG_OUT1.USED",
+   "CLK_BUFG_TOP_R.CLK_BUFG_R_FBG_OUT3.USED",
+   "CLK_BUFG_TOP_R.CLK_BUFG_R_FBG_OUT4.USED",
+   "CLK_HROW_BOT_R.CLK_HROW_CK_INT_0_1.USED",
+   "CLK_HROW_TOP_R.CLK_HROW_CK_INT_0_1.USED",
+   "CMT_COLUMN.CMT_FREQ_PHASER_REFMUX_0.CMT_FREQ_BB_PREF_IN1",
+   "CMT_COLUMN.CMT_FREQ_PHASER_REFMUX_1.CMT_FREQ_BB_PREF_IN0",
+   "CMT_COLUMN.CMT_FREQ_PHASER_REFMUX_2.CMT_FREQ_BB_PREF_IN0",
+   "CMT_COLUMN.PHASER_OUT_Y1.PHASEREFCLK.PHASERREF_BELOW1",
+   "CMT_COLUMN.PLLOUT_CLK_FREQ_BB_REBUFOUT0.PLLOUT_CLK_FREQ_BB_REBUFIN0",
+   "CMT_COLUMN.PLLOUT_CLK_FREQ_BB_REBUFOUT0.PLLOUT_CLK_FREQ_BB_REBUFIN1",
+   "CMT_COLUMN.PLLOUT_CLK_FREQ_BB_REBUFOUT0.PLLOUT_CLK_FREQ_BB_REBUFIN2",
+   "CMT_COLUMN.PLLOUT_CLK_FREQ_BB_REBUFOUT0.PLLOUT_CLK_FREQ_BB_REBUFIN3",
+   "GTP_CHANNEL_2.GTPE2_CHANNEL.RXOUT_DIV.16",
+   "GTP_CHANNEL_2.GTPE2_CHANNEL.TXOUT_DIV.16",
+   "GTP_CHANNEL_2.GTPE2_CHANNEL.TX_DRIVE_MODE.PIPEGEN3",
+   "GTP_CHANNEL_3.GTPE2_CHANNEL.RXOUT_DIV.16",
+   "GTP_CHANNEL_3.GTPE2_CHANNEL.TXOUT_DIV.16",
+   "GTP_CHANNEL_3.GTPE2_CHANNEL.TX_DRIVE_MODE.PIPEGEN3",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_CLOCKS.GTGREFCLK",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_FBDIV.10",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_FBDIV.20",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_FBDIV.6",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_FBDIV.8",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_REFCLK_DIV.12",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_REFCLK_DIV.16",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_REFCLK_DIV.20",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_REFCLK_DIV.3",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_REFCLK_DIV.4",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_REFCLK_DIV.6",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_CLOCKS.GTGREFCLK",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_FBDIV.1",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_FBDIV.16",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_FBDIV.20",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_FBDIV.5",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_FBDIV.8",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_REFCLK_DIV.10",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_REFCLK_DIV.12",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_REFCLK_DIV.16",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_REFCLK_DIV.20",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_REFCLK_DIV.4"
+  ]
+ },
  "rows_not_reached": {
   "reasons": {
    "master only": 12,
    "no driver": 620,
    "not on part": 5,
-   "not written": 355,
-   "open": 1,
+   "not written": 352,
    "out of range": 8,
    "replaced": 2,
-   "same elsewhere": 40,
+   "same elsewhere": 42,
    "selection only": 10,
    "test pins": 114,
    "zero in tables": 52
@@ -1135,10 +1190,8 @@
     "CMT_TOP_L_UPPER_T.PLLE2_ADV.POWER_REG_POWER_REG_POWER_REG[7]",
     "CMT_TOP_L_UPPER_T.PLLE2_ADV.POWER_REG_POWER_REG_POWER_REG[8]",
     "CMT_TOP_L_UPPER_T.PLLE2_ADV.POWER_REG_POWER_REG_POWER_REG[9]",
-    "CMT_TOP_R_LOWER_B.MMCME2_ADV.CLKFBOUT_CLKOUT2_MX[0]",
     "CMT_TOP_R_LOWER_B.MMCME2_ADV.CLKFBOUT_CLKOUT2_MX[1]",
     "CMT_TOP_R_LOWER_B.MMCME2_ADV.CLKFBOUT_CLKOUT2_RESERVED[0]",
-    "CMT_TOP_R_LOWER_B.MMCME2_ADV.CLKOUT0_CLKOUT2_MX[0]",
     "CMT_TOP_R_LOWER_B.MMCME2_ADV.CLKOUT0_CLKOUT2_MX[1]",
     "CMT_TOP_R_LOWER_B.MMCME2_ADV.CLKOUT0_CLKOUT2_RESERVED[0]",
     "CMT_TOP_R_LOWER_B.MMCME2_ADV.CLKOUT1_CLKOUT2_FRAC[0]",
@@ -1159,7 +1212,6 @@
     "CMT_TOP_R_LOWER_B.MMCME2_ADV.CLKOUT3_CLKOUT2_FRAC[2]",
     "CMT_TOP_R_LOWER_B.MMCME2_ADV.CLKOUT3_CLKOUT2_FRAC_EN[0]",
     "CMT_TOP_R_LOWER_B.MMCME2_ADV.CLKOUT3_CLKOUT2_FRAC_WF_R[0]",
-    "CMT_TOP_R_LOWER_B.MMCME2_ADV.CLKOUT3_CLKOUT2_MX[0]",
     "CMT_TOP_R_LOWER_B.MMCME2_ADV.CLKOUT3_CLKOUT2_MX[1]",
     "CMT_TOP_R_LOWER_B.MMCME2_ADV.CLKOUT3_CLKOUT2_RESERVED[0]",
     "CMT_TOP_R_LOWER_B.MMCME2_ADV.CLKOUT4_CLKOUT2_FRAC[0]",
@@ -1315,9 +1367,6 @@
     "CMT_TOP_R_UPPER_T.PLLE2_ADV.POWER_REG_POWER_REG_POWER_REG[8]",
     "CMT_TOP_R_UPPER_T.PLLE2_ADV.POWER_REG_POWER_REG_POWER_REG[9]"
    ],
-   "open": [
-    "CMT_COLUMN.PHASER_IN_Y0.PHASEREFCLK.PHASERREF_BELOW1"
-   ],
    "out of range": [
     "CMT_TOP_L_LOWER_B.MMCME2_ADV.CLKFBOUT_CLKOUT2_NO_COUNT[0]",
     "CMT_TOP_L_UPPER_T.PLLE2_ADV.CLKFBOUT_CLKOUT2_NO_COUNT[0]",
@@ -1340,6 +1389,8 @@
     "BRAM_L.BRAM_ADDRBWRADDRU0.BRAM_CASCINBOT_ADDRBWRADDRU0",
     "CLBLL_R.SLICEL_X0.DOUTMUX.O5",
     "CLBLL_R.SLICEL_X1.DOUTMUX.O5",
+    "CMT_TOP_R_LOWER_B.MMCME2_ADV.CLKFBOUT_CLKOUT2_MX[0]",
+    "CMT_TOP_R_LOWER_B.MMCME2_ADV.CLKOUT0_CLKOUT2_MX[0]",
     "CMT_TOP_R_LOWER_B.MMCME2_ADV.COMP.ZHOLD_DELAY[1]",
     "CMT_TOP_R_LOWER_B.MMCM_CLK_FREQ_BB_NS0.MMCM_CLK_FREQ_BB_REBUF0_NS",
     "CMT_TOP_R_LOWER_B.MMCM_CLK_FREQ_BB_NS1.MMCM_CLK_FREQ_BB_REBUF1_NS",
@@ -1557,6 +1608,5 @@
     "CMT_TOP_R_UPPER_T.PLLE2_ADV.TABLE[1]"
    ]
   }
- },
- "evidence": "Held-out checks use designs whose predictions were saved before the build. Forced routes, directed routes and the row count also use designs that helped to find the rows. Some DSP48E1 and clock manager designs downgrade design rule checks, so they include settings that Vivado normally rejects."
+ }
 }

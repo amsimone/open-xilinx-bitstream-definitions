@@ -6,8 +6,8 @@
  "database_revision": "8d6875ce04dbc9917aae791811e2fa4a72217ab4",
  "scope": "Vivado bitstreams only; no board has loaded them",
  "routes_held_out": {
-  "designs": 89,
-  "routed_pips": 697010,
+  "designs": 140,
+  "routed_pips": 1018941,
   "missing": 0,
   "extra": 0
  },
@@ -17,8 +17,8 @@
   "wrong": 0
  },
  "clock_managers_held_out": {
-  "designs": 14,
-  "fields_compared": 4021,
+  "designs": 31,
+  "fields_compared": 8612,
   "wrong": 0,
   "reference": "XAPP888 arithmetic, the rules in families/xc7/clock-manager-fields.json, and the lock and filter tables that Vivado ships"
  },
@@ -75,7 +75,7 @@
   "told_apart_by_unrelated_rows": 87,
   "not_told_apart_in_few_tiles": 21,
   "not_told_apart": 84,
-  "note": "not_told_apart: block RAM output pins, where the RAMB18 or FIFO name of the same pin depends on the cell type"
+  "note": "not_told_apart: all of them block RAM output pins, where the RAMB18 or FIFO name of the same pin depends on the cell type"
  },
  "designs_from_vivado_ip": {
   "a-clocks": {
@@ -85,5 +85,60 @@
    "unexplained_in_pads": {}
   }
  },
- "evidence": "Held-out checks use designs whose predictions were saved before the build. Forced routes, directed routes and the row count also use designs that helped to find the rows. Some DSP48E1 and clock manager designs downgrade design rule checks, so they include settings that Vivado normally rejects."
+ "evidence": "Held-out checks use designs whose predictions were saved before the build. Forced routes, directed routes and the row count also use designs that helped to find the rows. Some DSP48E1 and clock manager designs downgrade design rule checks, so they include settings that Vivado normally rejects.",
+ "added_rows": {
+  "rows": 1060,
+  "matched_in_sealed_runs": 948,
+  "same_positions_matched_in_a_twin_tile_or_on_the_other_part": 64,
+  "only_in_earlier_designs_or_never": [
+   "CLK_BUFG_BOT_R.CLK_BUFG_R_FBG_OUT0.USED",
+   "CLK_BUFG_BOT_R.CLK_BUFG_R_FBG_OUT1.USED",
+   "CLK_BUFG_BOT_R.CLK_BUFG_R_FBG_OUT15.USED",
+   "CLK_BUFG_BOT_R.CLK_BUFG_R_FBG_OUT2.USED",
+   "CLK_BUFG_BOT_R.CLK_BUFG_R_FBG_OUT4.USED",
+   "CLK_BUFG_BOT_R.CLK_BUFG_R_FBG_OUT7.USED",
+   "CLK_BUFG_TOP_R.CLK_BUFG_R_FBG_OUT0.USED",
+   "CLK_BUFG_TOP_R.CLK_BUFG_R_FBG_OUT1.USED",
+   "CLK_BUFG_TOP_R.CLK_BUFG_R_FBG_OUT3.USED",
+   "CLK_BUFG_TOP_R.CLK_BUFG_R_FBG_OUT4.USED",
+   "CLK_HROW_BOT_R.CLK_HROW_CK_INT_0_1.USED",
+   "CLK_HROW_TOP_R.CLK_HROW_CK_INT_0_1.USED",
+   "CMT_COLUMN.CMT_FREQ_PHASER_REFMUX_0.CMT_FREQ_BB_PREF_IN1",
+   "CMT_COLUMN.CMT_FREQ_PHASER_REFMUX_1.CMT_FREQ_BB_PREF_IN0",
+   "CMT_COLUMN.CMT_FREQ_PHASER_REFMUX_2.CMT_FREQ_BB_PREF_IN0",
+   "CMT_COLUMN.PHASER_OUT_Y1.PHASEREFCLK.PHASERREF_BELOW1",
+   "CMT_COLUMN.PLLOUT_CLK_FREQ_BB_REBUFOUT0.PLLOUT_CLK_FREQ_BB_REBUFIN0",
+   "CMT_COLUMN.PLLOUT_CLK_FREQ_BB_REBUFOUT0.PLLOUT_CLK_FREQ_BB_REBUFIN1",
+   "CMT_COLUMN.PLLOUT_CLK_FREQ_BB_REBUFOUT0.PLLOUT_CLK_FREQ_BB_REBUFIN2",
+   "CMT_COLUMN.PLLOUT_CLK_FREQ_BB_REBUFOUT0.PLLOUT_CLK_FREQ_BB_REBUFIN3",
+   "GTP_CHANNEL_2.GTPE2_CHANNEL.RXOUT_DIV.16",
+   "GTP_CHANNEL_2.GTPE2_CHANNEL.TXOUT_DIV.16",
+   "GTP_CHANNEL_2.GTPE2_CHANNEL.TX_DRIVE_MODE.PIPEGEN3",
+   "GTP_CHANNEL_3.GTPE2_CHANNEL.RXOUT_DIV.16",
+   "GTP_CHANNEL_3.GTPE2_CHANNEL.TXOUT_DIV.16",
+   "GTP_CHANNEL_3.GTPE2_CHANNEL.TX_DRIVE_MODE.PIPEGEN3",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_CLOCKS.GTGREFCLK",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_FBDIV.10",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_FBDIV.20",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_FBDIV.6",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_FBDIV.8",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_REFCLK_DIV.12",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_REFCLK_DIV.16",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_REFCLK_DIV.20",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_REFCLK_DIV.3",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_REFCLK_DIV.4",
+   "GTP_COMMON.GTPE2_COMMON.PLL0_REFCLK_DIV.6",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_CLOCKS.GTGREFCLK",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_FBDIV.1",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_FBDIV.16",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_FBDIV.20",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_FBDIV.5",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_FBDIV.8",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_REFCLK_DIV.10",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_REFCLK_DIV.12",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_REFCLK_DIV.16",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_REFCLK_DIV.20",
+   "GTP_COMMON.GTPE2_COMMON.PLL1_REFCLK_DIV.4"
+  ]
+ }
 }
