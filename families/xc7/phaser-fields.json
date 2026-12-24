@@ -68,5 +68,14 @@
   "WR_DURATION_1": {"bits": ["28_2246", "29_2246", "28_2247", "29_2247", "28_2248", "29_2248"], "integer": true},
   "WR_DURATION_2": {"bits": ["28_2278", "29_2278", "28_2279", "29_2279", "28_2280", "29_2280"], "integer": true},
   "WR_DURATION_3": {"bits": ["28_2310", "29_2310", "28_2311", "29_2311", "28_2312", "29_2312"], "integer": true}
+ },
+ "PHY_CONTROL_sync_line": {
+  "note": "PHYCTLMSTREMPTY of the PHY_CONTROL blocks in one CMT column, fed by PHYCTLEMPTY of the leading block. Relative to the CMT column of the clock region for the first two entries, else to the tile. Vivado prints both directions of a switch as the same pip. Upstream lists CMT_PLL_PHYCTRL_SYNC_BB_UP.CMT_PLL_PHYCTRL_SYNC_BB_DN as always on.",
+  "region reached by the line": "29_1062 28_2368 29_2375",
+  "CMT_PHASER_TOP_SYNC_BB.CMT_PHASERTOP_PHYCTLEMPTY": "28_2376",
+  "CMT_MMCM_PHYCTRL_SYNC_BB_DN.CMT_MMCM_PHYCTRL_SYNC_BB_UP": "28_1056 28_1062",
+  "CMT_MMCM_PHYCTRL_SYNC_BB_UP.CMT_MMCM_PHYCTRL_SYNC_BB_DN": "28_1056 28_1063",
+  "CMT_PLL_PHYCTRL_SYNC_BB_DN.CMT_PLL_PHYCTRL_SYNC_BB_UP": "28_6 29_6",
+  "CMT_PLL_PHYCTRL_SYNC_BB_UP.CMT_PLL_PHYCTRL_SYNC_BB_DN": "28_7 29_6"
  }
 }

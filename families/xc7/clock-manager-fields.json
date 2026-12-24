@@ -90,14 +90,14 @@
    2
   ],
   "xc7a200t": [
-   null,
+   2,
    1,
    3,
    3,
    1
   ]
  },
- "ZHOLD_DELAY_note": "Bit 0 first in ZHOLD_DELAY. Rows count from Y0. null: no clock pad in the package, not measured. One bitstream each for the xc7z010, xc7a100t and xc7a200t.",
+ "ZHOLD_DELAY_note": "Bit 0 first in ZHOLD_DELAY. Rows count from Y0. null: no clock pad in the package, not measured. One bitstream each for the xc7z010 and xc7a100t. The xc7a200t row Y0 is reached from the pads of Y1 over the backbone.",
  "backbone_switches": {
   "note": "The four frequency lines cross into the next region here. i is the line, 0 to 3. Vivado prints both directions as the same pip.",
   "MMCM_CLK_FREQ_BB_NS{i}.MMCM_CLK_FREQ_BB_REBUF{i}_NS": "28_{1070+i} 29_{1065+i} 29_{1073+i} 29_{1077+i}",

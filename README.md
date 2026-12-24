@@ -49,6 +49,8 @@ A second [record](devices/xc7a35tcpg236-1/basys3-io-register-and-drp-fields.json
 
 The block field records of the [Basys 3](devices/xc7a35tcpg236-1/basys3-block-fields.json) and the [PYNQ-Z2](devices/xc7z020clg400-1/pynq-z2-block-fields.json) add memory interface blocks with their clocks, FIFO connections and memory-mode I/O, wide serialisers, I/O bank bias generators, XADC inputs, and, on the Artix part, the GTP transceivers and PCI Express. Together with the database, the rows explain every set position of 140 and 133 held-out random designs. Each row matches exactly where the settings and routes call for it, and every pad, DSP48E1, transceiver and PCI Express attribute position equals the prediction. The [field tables](families/xc7/README.md) hold the values of the settings. Of the 1,060 rows, 948 and 880 matched directly in these designs. Most others have the same positions as a row that matched in a mirrored tile or on the other part. The fabric check records list the remaining 48, which no held-out design reached. No board has loaded these bitstreams.
 
+The [NiteFury record](devices/xc7a200tfbg484-2/nitefury-block-fields.json) carries the rows over to the XC7A200T. Its rules were fixed before each of seven runs, and all 228 designs that Vivado built match, 54 of them in the larger `xc7a200tffg1156-1` package, which connects the transceiver quads that the NiteFury package leaves out. A design with PCI Express x4 and DDR3 on the board's pins showed one gap for all parts: the sync line that joins the `PHY_CONTROL` blocks of a memory interface over several banks. The earlier records had its positions in `PHY_CONTROL.IN_USE`. Their `corrected_rows` replace that row, and 18 new held-out designs on each of the two parts match.
+
 These upstream rows are wrong or misleading:
 
 - `DSP48.DSP_*.AREG_1` and `BREG_1` hold only when `INMODE[0]` or `INMODE[4]` is tied to 0. Otherwise one register sets none of the three positions.
@@ -58,9 +60,10 @@ These upstream rows are wrong or misleading:
 - `MMCM_CLK_FREQ_BB_NS*.MMCM_CLK_FREQ_BB_REBUF*_NS` covers one direction of a switch that works in both. The PLL tile has the same switches and no rows.
 - `CFG_CENTER_MID.ALWAYS_ON_PROP1` to `3` are the three positions of `ICAP_X0Y1` in use.
 - `GTPE2_COMMON.ENABLE_DRP` is set when the fabric drives `DRPWE` of a channel.
+- `CMT_PLL_PHYCTRL_SYNC_BB_UP.CMT_PLL_PHYCTRL_SYNC_BB_DN` is listed as always on. It is a real switch of the sync line, with positions `28_7 29_6`.
 - Phaser position `29_123` follows the strobe source, and `RCLK` plays no part in it.
 - The Zynq tables lack rows that the Artix tables have, 30 of them in `HCLK_CMT`. Where both families have a row, it is the same.
-- `ILOGIC.IFF.ZHOLD` depends on the die: `28_82 28_102 28_112 29_119` on the xc7a35t and `28_82 28_102 29_105 29_119` on the xc7z020. The hold delay of the clock managers depends on the die and the clock region.
+- `ILOGIC.IFF.ZHOLD` depends on the die: `28_82 28_102 28_112 29_119` on the xc7a35t, `28_82 28_102 29_105 29_119` on the xc7z020 and `28_82 28_90 28_102 29_119` on the xc7a200t. The hold delay of the clock managers depends on the die and the clock region.
 
 These settings have no upstream row at all: `ZHOLD` delay and fine phase shift of the clock managers, `IS_CLKDIV_INVERTED` and `IS_CLKDIVP_INVERTED` of `ISERDESE2`, and `DQS_BIAS`, which Vivado accepts only on differential SSTL inputs. The [clock manager table](families/xc7/clock-manager-fields.json) also gives the rules for spread spectrum, the power register and the output cascade.
 
@@ -70,9 +73,11 @@ Two effects depend on the netlist and do not make a row wrong. Vivado makes a co
 
 An explained position does not show that a row has the right name. The fabric check records of the [PYNQ-Z2](devices/xc7z020clg400-1/pynq-z2-fabric-checks.json) and the [Basys 3](devices/xc7a35tcpg236-1/basys3-fabric-checks.json) take Vivado's routes and settings as the reference: every routed pip has its row, no interconnect row matches without a routed pip, block RAM, look-up table and register contents are where the database puts them, and clock manager registers hold the values that the settings call for. Designs built from Vivado's own IP have no unexplained position either. On the PYNQ-Z2 the designs exercise 98.4% of the rows. The record gives a reason for every other row. The most common reason is that nothing on this part can drive the wire.
 
+On the XC7A200T the [checks](devices/xc7a200tfbg484-2/nitefury-fabric-checks.json) cover 3.4 million routed pips. The designs exercise 99.1% of the 115,250 rows, and 87 rows have neither a match nor a reason. In 52 forced designs, five routes through unused phasers are absent from the bitstream. Vivado writes the clock routes that leave a transceiver quad only if a clock also enters the quad. A tool that writes bitstreams has to know this rule, and no table states it.
+
 ## Configuration registers
 
-The configuration register records of the [Basys 3](devices/xc7a35tcpg236-1/basys3-configuration-registers.json) and the [PYNQ-Z2](devices/xc7z020clg400-1/pynq-z2-configuration-registers.json) cover the packets that Vivado's `BITSTREAM` options change: 31 and 41 bitstreams, all but one per part with random options, matched in every packet, CRC value and dedicated frame position. The design changes two registers as well. `CAPTUREE2` with `ONESHOT` sets `COR0` bit 23. `FRAME_ECCE2` clears `CTL0` bit 8, and its `FARSRC` value `FAR` sets bit 7. Encryption, per-frame CRC and debug streams are not covered.
+The configuration register records of the [Basys 3](devices/xc7a35tcpg236-1/basys3-configuration-registers.json) and the [PYNQ-Z2](devices/xc7z020clg400-1/pynq-z2-configuration-registers.json) cover the packets that Vivado's `BITSTREAM` options change: 31 and 41 bitstreams, all but one per part with random options, matched in every packet, CRC value and dedicated frame position. The design changes two registers as well. `CAPTUREE2` with `ONESHOT` sets `COR0` bit 23. `FRAME_ECCE2` clears `CTL0` bit 8, and its `FARSRC` value `FAR` sets bit 7. The [NiteFury record](devices/xc7a200tfbg484-2/nitefury-configuration-registers.json) adds 165 option mixes. It shows that Vivado writes `COR1` before `COR0` when an external master clock is enabled and `BPI_1ST_READ_CYCLE` is not 1. This order was measured on the XC7A200T only. Encryption, per-frame CRC and debug streams are not covered.
 
 ## First device mapping
 
