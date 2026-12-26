@@ -99,6 +99,92 @@
      "median_error_percent": 2.22
     }
    },
+   "g301": {
+    "bitstream_sha256": "58ae37059e4ba8940e122ff5bfdd809299a4ae685b924e0ab05b244f59eb36a4",
+    "delays_sha256": "c424a452bfb22407eb9f410342c6f97918cb83e75e83be8a8f4702447e6958de",
+    "endpoints": 223664,
+    "on_dedicated_wires": 8955,
+    "with_a_switch_that_the_fit_never_saw": 22,
+    "slow max": {
+     "endpoints": 214687,
+     "median_error_ps": 82.95,
+     "p95_error_ps": 291.13,
+     "max_error_ps": 844.0,
+     "bias_ps": 10.15,
+     "median_delay_ps": 3934.0,
+     "median_error_percent": 2.21
+    },
+    "slow min": {
+     "endpoints": 214687,
+     "median_error_ps": 57.65,
+     "p95_error_ps": 194.37,
+     "max_error_ps": 593.1,
+     "bias_ps": 11.37,
+     "median_delay_ps": 2631.0,
+     "median_error_percent": 2.28
+    },
+    "fast max": {
+     "endpoints": 214687,
+     "median_error_ps": 57.85,
+     "p95_error_ps": 189.3,
+     "max_error_ps": 548.4,
+     "bias_ps": 9.07,
+     "median_delay_ps": 2620.0,
+     "median_error_percent": 2.29
+    },
+    "fast min": {
+     "endpoints": 214687,
+     "median_error_ps": 45.08,
+     "p95_error_ps": 147.91,
+     "max_error_ps": 419.8,
+     "bias_ps": 7.91,
+     "median_delay_ps": 2023.0,
+     "median_error_percent": 2.32
+    }
+   },
+   "g302": {
+    "bitstream_sha256": "0585d26cb2a15ddb1c4e80f0bc9911bd7194558f236dc25e5f494f7719b8f221",
+    "delays_sha256": "e13856c11ce889574a556cabc71947d78385c7bd801579db3bdb8441992cf62a",
+    "endpoints": 225056,
+    "on_dedicated_wires": 10308,
+    "with_a_switch_that_the_fit_never_saw": 16,
+    "slow max": {
+     "endpoints": 214732,
+     "median_error_ps": 82.76,
+     "p95_error_ps": 291.95,
+     "max_error_ps": 819.8,
+     "bias_ps": 1.21,
+     "median_delay_ps": 4100.5,
+     "median_error_percent": 2.12
+    },
+    "slow min": {
+     "endpoints": 214732,
+     "median_error_ps": 56.15,
+     "p95_error_ps": 185.76,
+     "max_error_ps": 564.2,
+     "bias_ps": 6.41,
+     "median_delay_ps": 2743.0,
+     "median_error_percent": 2.16
+    },
+    "fast max": {
+     "endpoints": 214732,
+     "median_error_ps": 58.22,
+     "p95_error_ps": 192.39,
+     "max_error_ps": 563.9,
+     "bias_ps": 4.54,
+     "median_delay_ps": 2727.0,
+     "median_error_percent": 2.24
+    },
+    "fast min": {
+     "endpoints": 214732,
+     "median_error_ps": 44.94,
+     "p95_error_ps": 149.86,
+     "max_error_ps": 451.3,
+     "bias_ps": 4.46,
+     "median_delay_ps": 2106.0,
+     "median_error_percent": 2.26
+    }
+   },
    "g303": {
     "bitstream_sha256": "240a199deba191b2b158622ac98c00b21260d8d67bb0f3d03e33671be311ad65",
     "delays_sha256": "e5a2c0728d2f86dbaf8eb3c2d1bf8aafd807ac7fd62b69e3c79535fe8523f8ad",
@@ -140,6 +226,49 @@
      "bias_ps": 11.42,
      "median_delay_ps": 2080.0,
      "median_error_percent": 2.18
+    }
+   },
+   "g304": {
+    "bitstream_sha256": "379610a4fb01eb2538012597470df7bcfaecbcfa53e3a53501567c9c5d6e359e",
+    "delays_sha256": "269553975fdfa6afbd844b80d9e4ce5170d7a415bcbe0a59b04e75805eb7ec60",
+    "endpoints": 125827,
+    "on_dedicated_wires": 9762,
+    "with_a_switch_that_the_fit_never_saw": 99,
+    "slow max": {
+     "endpoints": 115966,
+     "median_error_ps": 98.07,
+     "p95_error_ps": 360.69,
+     "max_error_ps": 818.6,
+     "bias_ps": 13.64,
+     "median_delay_ps": 5622.0,
+     "median_error_percent": 1.91
+    },
+    "slow min": {
+     "endpoints": 115966,
+     "median_error_ps": 66.15,
+     "p95_error_ps": 248.93,
+     "max_error_ps": 548.3,
+     "bias_ps": 9.01,
+     "median_delay_ps": 3804.0,
+     "median_error_percent": 1.9
+    },
+    "fast max": {
+     "endpoints": 115966,
+     "median_error_ps": 67.34,
+     "p95_error_ps": 243.27,
+     "max_error_ps": 541.1,
+     "bias_ps": 11.78,
+     "median_delay_ps": 3732.0,
+     "median_error_percent": 2.0
+    },
+    "fast min": {
+     "endpoints": 115966,
+     "median_error_ps": 53.46,
+     "p95_error_ps": 193.37,
+     "max_error_ps": 439.8,
+     "bias_ps": 8.09,
+     "median_delay_ps": 2891.0,
+     "median_error_percent": 2.05
     }
    }
   }
@@ -237,7 +366,7 @@
  },
  "limits": [
   "The tail is long. On ordinary Verilog, 5% of the endpoints are off by more than 42 ps in one design and 147 ps in the other, at the slow maximum.",
-  "Small errors add up on long routes and on nets with many loads.",
+  "Small errors add up on long routes and on nets with many loads. In the four blind designs with long routes, 5% of the delays are off by more than 291 to 361 ps, with a median delay of 3.9 to 5.6 ns.",
   "The constants for columns hold for this part only."
  ],
  "fitted_to": {
