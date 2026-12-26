@@ -89,7 +89,9 @@ The [ZCU104 record](devices/xczu7ev-ffvc1156-2-e/zcu104-baseline.json) covers th
 
 The new block fields predict the DSP, block RAM and UltraRAM tiles of two sealed designs without an error. One has random settings, cascades and tied pins, and the other is ordinary Verilog. Three earlier versions passed their first test and then failed on a design made in another way, and the record says how. FIFOs and some setting combinations are not covered.
 
-In the eleven designs, 663 of 12.3 million set positions have no explanation. All of them lie in clock tiles and the transceiver column. Pads, clock managers, most clock tiles, transceivers, PCIe and the processing system are still missing.
+The clock tiles are predicted completely, except for the settings of MMCM and PLL. The rules were saved before the test designs were built. In 30 random designs they predicted 88,656 positions with none wrong, and two set positions had no explanation. After those were solved, a second test with 16 designs had nothing wrong either, and only tiles with an MMCM or a PLL had unexplained positions. Some of the clock rows have not been used by any design and are listed apart as inferred.
+
+In the eleven designs, 33 of 12.3 million set positions still have no explanation, all in the transceiver column. Pads, clock managers, transceivers, PCIe and the processing system are still missing.
 
 ## Configuration registers
 
