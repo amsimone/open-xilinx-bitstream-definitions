@@ -2,28 +2,30 @@
  "part": "xc7a200tfbg484-2",
  "status": "held-out-rows-matched",
  "headline": {
-  "confirmed_clear_only": 745886,
+  "confirmed_clear_only": 836214,
   "data_positions": 77449140,
   "inside_tiles": 64608142,
-  "never_set": 50421252,
-  "percent_inside_tiles": 41.33,
-  "percent_of_all": 34.48,
-  "percent_of_all_with_confirmed_clear": 35.45,
-  "set_without_evidence": 320552,
-  "with_evidence": 26707336,
-  "with_evidence_inside_tiles": 26704126
+  "never_set": 21378002,
+  "percent_inside_tiles": 86.06,
+  "percent_of_all": 71.8,
+  "percent_of_all_with_confirmed_clear": 72.88,
+  "set_without_evidence": 464264,
+  "with_evidence": 55606874,
+  "with_evidence_inside_tiles": 55603664
  },
  "method": [
   "A position has evidence if a Vivado 2026.2 design sets it and a rule predicts it there, or if a controlled comparison flipped it at that place.",
   "The rules are the rows of the pinned Project X-Ray database, which existed before the designs, and our own rows. Our own rows count only in designs that Vivado built after the rows were saved, and only if the row is still the same.",
-  "A design with one failed prediction adds nothing."
+  "A design with one failed prediction adds nothing.",
+  "The interconnect designs of vivado/SaturateRouting.java are part of the count. They route trees from slice outputs through every switch that they can reach. The generator picks the switches from the pinned rows, and Vivado writes the bitstream. A row still has to predict every position of a switch, set and clear, at that place."
  ],
  "limits": [
   "with_evidence counts positions that a design sets and a rule predicts. set_without_evidence counts positions that a design sets, but that no rule counted here predicts at that place. never_set counts positions that no design read here sets. The three add up to data_positions.",
   "set_without_evidence is not a list of unknown positions. Settings of cells and pads are checked only in the sealed designs, so most of these positions have a row that was not tested at that place. set_without_evidence_and_without_a_database_row gives those without a row in the pinned database; our own rows are not taken off.",
   "The Basys 3 figure also counts positions that its replays confirmed clear. percent_of_all_with_confirmed_clear is the comparable figure here.",
   "Designs made to test configuration options were not read.",
-  "No board has loaded these bitstreams."
+  "No board has loaded these bitstreams.",
+  "The trees of the interconnect designs need not end at a load, and the design rule checks that forbid this are lowered to warnings. These bitstreams test which bits a switch sets. They must never be loaded."
  ],
  "positions_with_a_database_row_or_candidate": 60652335,
  "positions_in_no_tile_window": 12840998,
@@ -36,7 +38,7 @@
   },
   "CLB_IO_CLK": {
    "data_positions": 58907700,
-   "with_evidence": 13251976,
+   "with_evidence": 42151514,
    "in_no_tile_window": 9249958
   }
  },
@@ -45,7 +47,8 @@
   "contents": 5,
   "bare": 50,
   "failed, not counted": 2,
-  "sealed": 204
+  "sealed": 204,
+  "interconnect": 24
  },
  "sources": {
   "prjxray_db_rows": "8d6875ce04dbc9917aae791811e2fa4a72217ab4",
@@ -56,8 +59,11 @@
    "nitefury-block-fields.json": "c1f69d07176ca8cd26a76747613c297a2d59ef9a16eea3b2af9e06f2ae1b33eb"
   },
   "positions_sha256": "4d97e56d25033d5a14e0be3e5daa30821db8a6714f9033ca6ed1f1ff3b2a4ad5",
-  "device_positions_sha256": "6563ea9db838ae8c1de0894ebf364d37a80a2b888e309f4fb28af8196ba310f3",
-  "collector_sha256": "c55e97cfeab7cdba3412b9b4ba4338b5c35b86ce78995d45bd62fc2b5229450d"
+  "device_positions_sha256": "c294cb41e63d837c3458e0e28aa262478b9a5d7643660c64746d1e1e8cac3043",
+  "collector_sha256": "c55e97cfeab7cdba3412b9b4ba4338b5c35b86ce78995d45bd62fc2b5229450d",
+  "interconnect_positions_sha256": "6f6173bc6287aac2c208f11098ab64364d4e1167bfba47433196323ed96c2ffe",
+  "interconnect_generator_sha256": "1b8d124f60788087afea66efa9f972ab7f258cf6299817ab7d0a7011ebead2aa",
+  "interconnect_top_up_generator_sha256": "07b9b979427462d838f143bfc0cfac43ad860f758787c11790e9026b99c4edeb"
  },
  "bitstreams_sha256": {
   "sealed": [
@@ -356,6 +362,32 @@
    "eb706e274753a513e4a524107921fa1426e317c1a58cbdc8ba8f353b3d15e49e",
    "ec8f20fbc9cbf297b8e9efcd6fe0d4e23dddb53340d58e03357288a2cf83439c",
    "ecff1da515bd51e895e22b23081c73bb19ca4df299a86014dfec022bed376147"
+  ],
+  "interconnect": [
+   "068d64ec00fdc2f839477cef04c2f677701a6ee7b1e3493a16601f522f72834e",
+   "0cc39844121bddbd694c4cfcdf7a3df40d13442b6353ef09600a8a58fb7343ae",
+   "1309b8fe76bd148b1993e8ab29a861f158e0b66090c791801d798f8bf0327c75",
+   "15cb7bfbf3aef457247da3af68193691d2118277d60261d74eec68e154c3ec59",
+   "2041b2baf7c42dae8241e67164b9e1fda7ae52494f2cdffe783f6ba502a1f572",
+   "240ea4f7a82d55a35068e7bcdf08fb9f5b2261fb57e7603716cd5974c854fa9c",
+   "2f87eb95b927f2037d6cea2826839c9caa3ea503748b902bb9513e6ce9bae1f8",
+   "2fb91f2f963ce67ecfb85e2cf69bfeb460a6e6d97881ea0ea9f49ab72284adbc",
+   "6be42990b03f02186659708b71392c277bf4915e77be309d9c08f86abc104ee0",
+   "79c97261a9de8715bd7f49e752a20ad91510c8c12a8154d93f8667c8a50108ba",
+   "7a25689162c90a125e38cbdb7f68cf0d7cc6bac5b9828533bce09845569b1e48",
+   "83758a26e45985b300da3fe3e66725016a2e817888bcdbf179a180716d46e472",
+   "8603182b04ec43969ba436a8d66177545da6f142108f12b0d7e5a76a67e3dc80",
+   "8d1bbc6e0f0508e80e8d0bd78325818a517675bac578dc880f471b16b1cd7155",
+   "9b1e4be43d08bb79360883e7a711e02def1b610871a96009794aec5857c0d8bc",
+   "a8445578a59dd17e8cdb50c72c2724bc82b67759b16f292eab50a601a3d1b26b",
+   "a92532343b9450d6e7ef4f70971b898b2ff75e591c9538753dba42e0dd580f0e",
+   "acb4ea31122dda28bbf66cd9a669bf82e4cfa40feae1430aeedc4b525c2d9839",
+   "c2e28ee29814978b77893b1d0ca5fe68eeaed637c72aa7198025d11077729536",
+   "c3f7fbec91084f38447a93e3f76ddf15168daad12983308cb174903e7728f519",
+   "c767a74e1b10308a9beab935c7d8be134dc6ea62d57fa8825bfdc13056ec7687",
+   "ccea2fcd5e40c978b5373fa212e6b8f6c39a755bbf6a62527e97fe3ebf9aa49d",
+   "d65b5661faeb2a29bad9742c700ab9a439d701a859ec070ee8515801ca949c5e",
+   "dc9cceb8414d6285ccc8faf513648c6112bc2d5ebf493ab9496615bf0dbed564"
   ]
  },
  "failed_designs": {
