@@ -26,7 +26,8 @@
   "xczu3eg_entries_equal_to_project_uray": 15694,
   "xczu3eg_differences": "extent of the HPIO, HDIO, CMT and PSS_ALTO tiles",
   "logic_location_entries_in_the_predicted_tile": 1477184,
-  "logic_location_entries_elsewhere": 0
+  "logic_location_entries_elsewhere": 0,
+  "correction": "RCLK_RCLK_URAM_INTF_L_FT tiles had no frames in the first version of grid.py. The designs listed under rows set no position there."
  },
  "rows": {
   "command": "ultrascale_plus/check_rows.py with families/usp/rows.json",
@@ -134,7 +135,10 @@
   "note": "Designs 0, 2 and 4 led to the corrections in rows.json. The others did not take part. rtl and rtl2 are ordinary Verilog. The switches inside BRAM, DSP and URAM tiles have no positions of their own: the block fields predict every set position of these tiles without them, and unused block tiles are empty. INT_INTF_R_PCIE4 sets 01_21, 02_27 and 03_24 when it routes a block output, like the interface flags of the blocks.",
   "set_positions": 12298733,
   "unexplained": 663,
-  "lut passes a signal": "In these LUTs the lower half passes one signal to the carry chain or a register. Vivado reports no cell or site pip for it. They were accepted from the bitstream, not predicted."
+  "lut passes a signal": "In these LUTs the lower half passes one signal to the carry chain or a register. Vivado reports no cell or site pip for it. They were accepted from the bitstream, not predicted.",
+  "unexplained_after_the_clock_rows": {
+   "GTH_QUAD_RIGHT": 33
+  }
  },
  "blocks": {
   "command": "ultrascale_plus/block_model.py with families/usp/block-fields.json",
@@ -321,10 +325,10 @@
   }
  },
  "open": {
-  "tile_types_with_configuration": 52,
-  "tile_types_with_rows_or_fields": 25,
+  "tile_types_with_configuration": 53,
+  "tile_types_with_rows_or_fields": 31,
   "work_list": [
-   "clock tiles: CMT_L, RCLK_RCLK_XIPHY_INNER_FT, RCLK_CLEM_CLKBUF_L and CLK_LEAF switches",
+   "clock pips in CFG_CONFIG and the clock rows under inferred",
    "pads and their delay, serialiser and bank tiles",
    "MMCM and PLL",
    "GTH transceivers, PCIe and the processing system",
@@ -335,7 +339,6 @@
    "AMS",
    "CFGIO_IOB20",
    "CFG_CONFIG",
-   "CMT_L",
    "GTH_QUAD_RIGHT",
    "HPIO_L",
    "INT_INTF_LEFT_TERM_IO_FT",
@@ -345,33 +348,186 @@
    "INT_INTF_R_PCIE4",
    "INT_INTF_R_TERM_GT",
    "PCIE4_PCIE4_FT",
-   "RCLK_CLEL_L_R",
    "RCLK_CLEL_R_L",
    "RCLK_CLEL_R_R",
-   "RCLK_CLEM_CLKBUF_L",
    "RCLK_HPIO_L",
    "RCLK_INTF_L_IBRK_IO_L",
    "RCLK_INTF_L_IBRK_PCIE4_L",
    "RCLK_INTF_L_IBRK_PCIE4_R",
    "RCLK_INTF_R_IBRK_L",
    "RCLK_INTF_R_TERM_GT",
-   "RCLK_RCLK_INTF_LEFT_TERM_DA6_FT",
    "RCLK_RCLK_INTF_LEFT_TERM_IO_FT",
-   "RCLK_RCLK_XIPHY_INNER_FT",
    "XIPHY_BYTE_L"
   ]
  },
  "sources_sha256": {
   "README.md": "99fb11264e47f64fd11eec1cafb8ae18b8ecf788a923f292a2b6613a8d3efee9",
   "block_model.py": "9471edf23424f259fb3b7fb0f7e13b590d6fe51fe146838804bcebbcd39f9797",
-  "build_design.tcl": "af52985c7965054234f52f467af2cf7c22a131835b8c01e5f6cba5373be09f6f",
+  "build_design.tcl": "fc63b5745d97dd01cf66c4952c213d3e113292bc191b7d0dfac49c8c617dd7b5",
   "check_rows.py": "15f0d119c2a6090168bd902b4945598aab88ec36c3346f24f035ecab9a9a0f61",
   "frames.py": "87935cca2d7572010085dc8c17dcc61e666aff565dfd4392a689d51d993e63da",
   "generate_block_design.py": "cd1db8763fa0fab67ceaf8182bf857711f8c31a3adb67b497aab515543529eda",
   "generate_design.py": "6b9f75f5cc1e56e962de208d98d77ccbb5e71a039ff83d634b7f818f939510c4",
-  "grid.py": "e25ac7e046783a9d1cc8f4f8671f6db2f0972000ba17afb926ef08edaff241d3",
+  "grid.py": "8a064c55676cc6d9f78888dde074c33514daa164d590ef22b5e69c49bf4eeae4",
   "list_tiles.tcl": "5e41d0907ef944b562e9aeb59170852737a1532cb340e8ab9312023aec465a50",
   "packets.py": "370a48a2fd502211db41dd12674ffa838eee9c61a16e0c82ca66285d8b1010e8",
-  "solve_settings.py": "fe2624eeb4474112152be215232b357db2710948c62509365dfc72efceea69df"
+  "solve_settings.py": "fe2624eeb4474112152be215232b357db2710948c62509365dfc72efceea69df",
+  "clock_model.py": "812d1b18ec71e4dbe71304e4cd00441b3b5e3386609b3b4c66c0d6bbdd586d7a",
+  "generate_clock_design.py": "ff79a7b4e289186ed8aabcab009095ea90de52f953076f860886ab5d52dabd74",
+  "generate_cascade_design.py": "c60809c9c590f257123ae1f157746b55024260f4b6c4b18d16d42cffc89349d1"
+ },
+ "clock_tiles": {
+  "command": "ultrascale_plus/clock_model.py with families/usp/rows.json",
+  "method": "The check predicts every position of the 959 clock tiles of a design (CMT_L and RCLK_*) from its routes, cells and clock buffer delays, and compares them all. The rules were saved with their checksums before the test designs were built.",
+  "first_test": {
+   "harness_commit": "f7f440548da586223325c89c71ec173ecff054e5",
+   "designs": 30,
+   "refused_by_the_placer": 6,
+   "positions_right": 88656,
+   "wrong": 0,
+   "unexplained": 2,
+   "note": "Random designs of generate_clock_design.py without clock managers. The two unexplained positions belong to a BUFGCTRL that takes its clock from its neighbour.",
+   "bitstreams_sha256": {
+    "q101": "1d22d0140d0a5bba619b5f3b01a8551d6927e7fe2fb225e97778ebc0e807a5cd",
+    "q102": "e16900190cc9e8bba5fadeb6dc371499781a0f17834f40c18815ee27b94c7463",
+    "q103": "664cd3bc8064730ac707edbb033bf1a02fce5bce863a8c03e7ba51fa6a791299",
+    "q105": "5b227c1f92185bffad8e2bbfd7dafa459311e8607c78d127bb82a07b8f591018",
+    "q106": "7157e5a0cd3f0909811e4b9bf7fed8b49592735e48ff82331abf057471d84727",
+    "q108": "8d06c32c527ee8e0373594dc34bf22c560829957d76989ce1b2aa4935b97c953",
+    "q109": "3cffebd3b7b7a228755172bd3aa54a7d6b29819061c034bbcde4db7ed91a3851",
+    "q111": "c5a80955636dd49c6fc956c674bf96b2c026ef39e5c9870312f1fe2a526c000b",
+    "q113": "638c7271d31cd00dcf1c5c7c872e59ab42ac6252429a6af8ff4380450fa038dc",
+    "q114": "debc00a71c8222e37e5dcd25ac250b5d5ad161097473da243003ec36fc06fdf5",
+    "q115": "2c748a4c69e8d73bc80ae0404b3ab3c230183320afef45c9d0729c8a112ccb74",
+    "q116": "a41cdc4f278bd9bf91c89556a04d4c9718d7beb1cf751b96092baf4cd938cc19",
+    "q118": "8723d1f98e57e5c6965db91c51a042ebb32ab3743d24c351533b64b6e15959fd",
+    "q119": "a4ad898301b5e2303c929e3e9bc37aeb4f280dcf16bd1900eeb25e794179e484",
+    "q120": "ac9d6b878a71e56ab24bcbab6c81147c19bda4a029572f46921a994035db7363",
+    "q121": "b203f09be12605bb20c908cfe59882608fb190da4760cd05dd3ff488e5febfdb",
+    "q122": "4909dcccb361fe0b1355697a147c6a68b789f894c00db0297ee197c2b8d1d5a8",
+    "q123": "1b34d6203621c7219433c3410f06bc7ced38b45176611b2360303b25ab0a81c7",
+    "q124": "879ad401a8b4d12b436c97c2294451e3689cbb72bb8702e96e9ca252e7471b59",
+    "q125": "ce8a37dd8a19931e46af27107ea53c578d39f01b489413a4a86c5d34f193f4fd",
+    "q126": "4d2bb910551763153b1acc3388e67cd6e27dd5a15baee73a2799cd5456d128af",
+    "q127": "d42b36cfe19ca5dcce6514fb2043b491efbc368e5b93c6b2e4b98b7c2976cd06",
+    "q129": "2eb67180edadb5f8e1a1d6025dcfd6fb4c575ec0e9ae597d8db767bd6ba5f912",
+    "q130": "dcc6acecb3df2a9073fbe5d4145c4188b3f5fa09de3586d2b1161d90eaf362a9",
+    "q131": "e701f4d0b1b4b07084f4b363943b95f3929f4782c4d8537d8e731f371343635b",
+    "q132": "aef8d087b22907c9695f38628c26e568680e4bdf20d407146b4ca5851e3e142c",
+    "q133": "75b1e3abd629538f74fb6cea76cc41f17fa2488d0155bade88717177e62c3bcf",
+    "q134": "11c538d207bee25e23377663494f2682393ff99b4d7d5ccc7ca0f65a60ad7e75",
+    "q135": "5ee704dac1a0aac2e3d72a1de93d1f2a0dd9fa7f98c2d38827a860977a8115fb",
+    "q136": "79753c13055b8a0b14cac22ea5739f926acc29f6315b5c2e46428bb7a16c9b7f"
+   }
+  },
+  "second_test": {
+   "harness_commit": "c1c39028fa95266c16225177210b10dbf3167029",
+   "designs": 16,
+   "refused_by_the_placer": 2,
+   "positions_right": 35635,
+   "wrong": 0,
+   "unexplained": 14051,
+   "note": "Adds cascaded BUFGCTRL cells, the feedback inputs of the PLLs and leaf delays, and uses four designs of generate_cascade_design.py and 5 with clock managers. All unexplained positions are in tiles with an MMCM or a PLL, whose own settings have no rows yet.",
+   "bitstreams_sha256": {
+    "q137": "ce0ad4a7490d1f2119978eb203a13c9449c0a7e81ab3c2f4ad8848b5226c586c",
+    "q138": "b268ab0c67ab6f18390a9d72f76ad1e76025cfdcc8a76edbf10dde88c8b78a55",
+    "q139": "db613ad69e8ea6172dd3ef6803667a608e18d813a7e6b2b7745e5a739cf38338",
+    "q140": "8d1c4bb082baedbb9728c15d23db09b9467ba8303dc0eb33535e10bb1c9fd170",
+    "q141": "462743defa2cc10777676bdd63225d8987387461c5325b0a93fa9253c165178d",
+    "q142": "a881aab136106b321a6f4b7f451c25db792c59da990b7f1879ec38003c05d2f6",
+    "q143": "cf11cd914b955219ffb8cb808529912923a178b4b1642eff3a10b4bd2e6d1a19",
+    "q151m": "969ccd3db00689dbbedf9b3562ccd4ab37ba16e2432883314430616234cb276a",
+    "q152m": "9526c2f4694fee7a6fc9312867215ec65666dd15e45d867cf1b07e6c55c8b606",
+    "q153m": "55313684541b88d055b8e2798b30071b95e1a2cc35f4a49b4bcd365e877a09b8",
+    "q154m": "6f79d04c4d1bbb97b1999beb666f937781b85161d2528b5e9d129cfca98af934",
+    "q155m": "9fa5b8e9dce7db09723194c9fadbd5fd507c562e4f419637f6ced67b183de800",
+    "cs3": "b171bbdaacde7a58f81f016071397c79aeecf106422ee2527063875c4595d4df",
+    "cs4": "c7eae6ebb17b1af7d652481b58ab607e4de0f877012121cc61338829e7285f72",
+    "cs5": "d2a60a4c88048d8434d500c6cdb3b816d8208ce4c4ae66e4f93fd610ffddc1ab",
+    "cs6": "ed80d3b074b17707adb30de5d42fdd132a383789a0106b3d99f5fe3d02400644"
+   }
+  },
+  "older_designs": {
+   "designs": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "c3",
+    "u4",
+    "rtl",
+    "rtl2",
+    "x1"
+   ],
+   "positions_right": 4896,
+   "wrong": 0,
+   "unexplained": 0,
+   "note": "The eleven designs under rows. They were built before the rules were saved, and the rules did not come from them. rtl and rtl2 are ordinary Verilog."
+  },
+  "rows_with_positions": {
+   "CMT_L": {
+    "used_by_a_design": 1441,
+    "inferred": 407
+   },
+   "RCLK_CLEM_CLKBUF_L": {
+    "used_by_a_design": 96,
+    "inferred": 0
+   },
+   "RCLK_RCLK_XIPHY_INNER_FT": {
+    "used_by_a_design": 96,
+    "inferred": 0
+   },
+   "RCLK_BRAM_INTF_L": {
+    "used_by_a_design": 8,
+    "inferred": 4
+   },
+   "RCLK_BRAM_INTF_TD_L": {
+    "used_by_a_design": 8,
+    "inferred": 4
+   },
+   "RCLK_BRAM_INTF_TD_R": {
+    "used_by_a_design": 7,
+    "inferred": 5
+   },
+   "RCLK_CLEL_L_L": {
+    "used_by_a_design": 2,
+    "inferred": 1
+   },
+   "RCLK_CLEL_L_R": {
+    "used_by_a_design": 23,
+    "inferred": 20
+   },
+   "RCLK_CLEM_L": {
+    "used_by_a_design": 2,
+    "inferred": 1
+   },
+   "RCLK_CLEM_R": {
+    "used_by_a_design": 2,
+    "inferred": 1
+   },
+   "RCLK_DSP_INTF_L": {
+    "used_by_a_design": 4,
+    "inferred": 2
+   },
+   "RCLK_DSP_INTF_R": {
+    "used_by_a_design": 5,
+    "inferred": 1
+   },
+   "RCLK_RCLK_URAM_INTF_L_FT": {
+    "used_by_a_design": 98,
+    "inferred": 74
+   },
+   "RCLK_RCLK_INTF_LEFT_TERM_DA6_FT": {
+    "used_by_a_design": 12,
+    "inferred": 12
+   }
+  },
+  "open": [
+   "settings of MMCM and PLL",
+   "inputs from pads, transceivers and the processing system",
+   "clock pips in CFG_CONFIG tiles"
+  ]
  }
 }
