@@ -93,7 +93,11 @@ The new block fields predict the DSP, block RAM and UltraRAM tiles of two sealed
 
 The clock tiles are predicted completely, except for the settings of MMCM and PLL. The rules were saved before the test designs were built. In 30 random designs they predicted 88,656 positions with none wrong, and two set positions had no explanation. After those were solved, a second test with 16 designs had nothing wrong either, and only tiles with an MMCM or a PLL had unexplained positions. Some of the clock rows have not been used by any design and are listed apart as inferred.
 
-In the eleven designs, 33 of 12.3 million set positions still have no explanation, all in the transceiver column. Pads, clock managers, transceivers, PCIe and the processing system are still missing.
+In the eleven designs, 33 of 12.3 million set positions still have no explanation, all in the transceiver column. Pads, transceivers, PCIe and the processing system are still missing.
+
+The settings of MMCM and PLL are predicted as well. The rules were saved first, and then all 88,968 predicted bits of 14 designs with random settings were right. The [manager fields](families/usp/manager-fields.json) hold the positions that are always set with a used MMCM or PLL. The registers are computed by `ultrascale_plus/manager_model.py` of the harness. It reads the lock and filter values from the installed Vivado.
+
+The [ZCU104 device coverage](devices/xczu7ev-ffvc1156-2-e/zcu104-device-coverage.json) counts each position on its own. A position has evidence if Vivado sets it and a rule that was saved earlier predicts it there. This holds for 91,420,675 of 152,279,136 data positions (60.03%), or 79.59% of the positions inside tiles. Another 697,799 were set without such a prediction, and 60,160,662 were never set by a design here. Of these, 37.4 million are in no tile. None of the 167 designs has a wrong prediction.
 
 ## Configuration registers
 
