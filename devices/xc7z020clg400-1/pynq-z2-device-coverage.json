@@ -2,21 +2,22 @@
  "part": "xc7z020clg400-1",
  "status": "held-out-rows-matched",
  "headline": {
-  "confirmed_clear_only": 281558,
+  "confirmed_clear_only": 316758,
   "data_positions": 32177124,
   "inside_tiles": 25036016,
-  "never_set": 20163040,
-  "percent_inside_tiles": 47.28,
-  "percent_of_all": 36.79,
-  "percent_of_all_with_confirmed_clear": 37.66,
-  "set_without_evidence": 177015,
-  "with_evidence": 11837069,
-  "with_evidence_inside_tiles": 11835803
+  "never_set": 10227366,
+  "percent_inside_tiles": 86.77,
+  "percent_of_all": 67.52,
+  "percent_of_all_with_confirmed_clear": 68.5,
+  "set_without_evidence": 224364,
+  "with_evidence": 21725394,
+  "with_evidence_inside_tiles": 21724128
  },
  "method": [
   "A position has evidence if a Vivado 2026.2 design sets it and a rule predicts it there, or if a controlled comparison flipped it at that place.",
   "The rules are the rows of the pinned Project X-Ray database, which existed before the designs, and our own rows. Our own rows count only in designs that Vivado built after the rows were saved, and only if the row is still the same.",
-  "A design with one failed prediction adds nothing."
+  "A design with one failed prediction adds nothing.",
+  "The interconnect designs of vivado/SaturateRouting.java are part of the count. They route trees from the outputs of look-up tables through every switch that they can reach. The generator picks the switches from the pinned rows, and Vivado writes the bitstream. A row still has to predict every position of a switch, set and clear, at that place."
  ],
  "limits": [
   "with_evidence counts positions that a design sets and a rule predicts. set_without_evidence counts positions that a design sets, but that no rule counted here predicts at that place. never_set counts positions that no design read here sets. The three add up to data_positions.",
@@ -24,7 +25,8 @@
   "The Basys 3 figure also counts positions that its replays confirmed clear. percent_of_all_with_confirmed_clear is the comparable figure here.",
   "Designs made to test configuration options were not read.",
   "No board has loaded these bitstreams.",
-  "The transfer pilot records in controlled_records_not_used need extraction models that this ledger does not load. Their positions are left out unless another design covers them."
+  "The transfer pilot records in controlled_records_not_used need extraction models that this ledger does not load. Their positions are left out unless another design covers them.",
+  "The trees of the interconnect designs need not end at a load, and the design rule checks that forbid this are lowered to warnings. These bitstreams test which bits a switch sets. They must never be loaded."
  ],
  "positions_with_a_database_row_or_candidate": 23628242,
  "positions_in_no_tile_window": 7141108,
@@ -37,7 +39,7 @@
   },
   "CLB_IO_CLK": {
    "data_positions": 24760548,
-   "with_evidence": 6676109,
+   "with_evidence": 16564434,
    "in_no_tile_window": 5458932
   }
  },
@@ -45,7 +47,8 @@
   "routes": 405,
   "contents": 5,
   "bare": 93,
-  "sealed": 159
+  "sealed": 159,
+  "interconnect": 12
  },
  "sources": {
   "prjxray_db_rows": "8d6875ce04dbc9917aae791811e2fa4a72217ab4",
@@ -57,8 +60,10 @@
    "pynq-z2-directed-route-int-r-x71y106-imux18.json": "df7652ceafac6319087e3ca1a03482f66de0642246ce397023d84a6537583876"
   },
   "positions_sha256": "1aa9a30dde2ed928545fa4d008e4a50615e214225d7084fe9b70a442c83ae432",
-  "device_positions_sha256": "6132367ea87d72eb304d574246b2ca56ce6dae30a00c8283932786a193f2ae63",
-  "collector_sha256": "c55e97cfeab7cdba3412b9b4ba4338b5c35b86ce78995d45bd62fc2b5229450d"
+  "device_positions_sha256": "57640287f9cf099907d8433fdf8d1b11337644344a49a21e4abad0a5d91c6987",
+  "collector_sha256": "c55e97cfeab7cdba3412b9b4ba4338b5c35b86ce78995d45bd62fc2b5229450d",
+  "interconnect_positions_sha256": "02de7b2e44d4a1c8ac6e39f9707078c98562146a508a14c636122ca231b530ac",
+  "interconnect_generator_sha256": "1b8d124f60788087afea66efa9f972ab7f258cf6299817ab7d0a7011ebead2aa"
  },
  "bitstreams_sha256": {
   "sealed": [
@@ -730,6 +735,20 @@
    "f59d933fba0a10b924219f6e080d50c84d758299d55729cdeab655ad8255b5ca",
    "f72cf04f549c49622d40be6679b61baad2c2d7c9f51462d45d7d234df5661ec8",
    "f9e919e7011120f00488c92e50eda7cbac4a711a3b83f2158be490b2cb2aaeaa"
+  ],
+  "interconnect": [
+   "0be49d7d83002a4a582a0c60301454396c07c4d4dbd4784145f0041fdb8e03ec",
+   "21ef5ae8769e972862131af3f0913948ed73541f3d90d3c408922ff0c42e1666",
+   "253f058bdeacb7706263044ffafa101f675d341835b7d4cd6fee1c07e7e566c2",
+   "69273da41f104182c591bc39173343e8dac31905665f6646274ab52e46bd9656",
+   "87780cdc2bd2961f2e8d151755287dae37fdd28abf0d91b53704bd8f9e4fce0b",
+   "b3b4c35ad2f1613c0a02dd0192bd40bcd6116e04e01bbbdc340d93e343264be4",
+   "bd400c467c7cdd91698574af57f9cfe9d191261326821e1ff2149d574c4a228f",
+   "cd87f1dabcb84ec370de9f214e332ec9fccc8756bd345b6dba06c16294a1dbac",
+   "d8581c7a1979bdb35c9bff2143232a7d3429d8f9705cd4a00e04a54302ce8ad4",
+   "dd83769f8b3ec272f5cce9ead6650425b52edc74ef966d25606225e409d18b70",
+   "ef24b8801d80f51014ae9414dae7c8d3a1686b738ad1c77328e169e930576ed4",
+   "f80dd31a5b2e15c3f8daefe16f2e49a6836d1da465964b22321a0bc9d344f5ca"
   ]
  },
  "failed_designs": {},
